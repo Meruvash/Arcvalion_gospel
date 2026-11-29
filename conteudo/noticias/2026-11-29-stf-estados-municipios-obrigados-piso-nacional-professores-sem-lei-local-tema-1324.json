@@ -184,8 +184,15 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-29T02:29:45-03:00",
+  "data": "2026-11-29T02:31:16-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-11-29T02:29:45-03:00"
+ "publicado_em": "2026-11-29T02:29:45-03:00",
+ "correcoes": [
+  {
+   "data": "2026-11-29",
+   "texto": "Correção: 5 ministros, e não 6, acompanharam o voto do relator Dias Toffoli no Tema 1.324."
+  }
+ ],
+ "atualizado_em": "2026-11-29T02:31:16-03:00"
 }
