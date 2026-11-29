@@ -1,0 +1,191 @@
+{
+ "slug": "stf-estados-municipios-obrigados-piso-nacional-professores-sem-lei-local-tema-1324",
+ "data": "2026-11-29",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "STF decide que estados e municípios têm de pagar o piso nacional dos professores",
+ "lide": "O Plenário do STF decidiu na quinta-feira (26), com repercussão geral, que estados, Distrito Federal e municípios devem pagar o piso salarial nacional dos professores da educação básica mesmo sem lei local. Se não reajustarem até o fim do ano em que a norma federal sair, a Justiça poderá mandar aplicar o valor, informou o STF.",
+ "por_que_importa": "Muitas redes municipais pagam ao professor iniciante menos que o piso alegando falta de lei própria. A tese vale para todos os tribunais do país e dá ao professor um caminho claro na Justiça, mas não estende o reajuste automaticamente ao resto da carreira.",
+ "numeros": [
+  [
+   "11.738/2008",
+   "é a lei que criou o piso nacional do magistério",
+   "Rondônia Dinâmica, 28/11/2026"
+  ],
+  [
+   "Tema 1.324",
+   "é o processo com repercussão geral sobre a obrigação de pagar o piso",
+   "STF, 26/11/2026"
+  ],
+  [
+   "6 ministros",
+   "seguiram o voto de Dias Toffoli no Tema 1.324",
+   "STF, 26/11/2026"
+  ]
+ ],
+ "corpo": [
+  "No Tema 1.324, relatado por Dias Toffoli, a maioria definiu que os entes devem adequar o piso inicial da carreira até o fim do exercício em que a norma federal for publicada. Flávio Dino ressaltou que a regra vale só para o salário inicial. Gilmar Mendes concordou com a obrigação, mas divergiu da intervenção imediata do Judiciário.",
+  "No Tema 1.218, o Plenário decidiu que o reajuste do piso não se estende automaticamente aos demais níveis e classes da carreira: esse escalonamento depende de lei específica. O presidente do STF, Edson Fachin, ficou parcialmente vencido nos dois recursos."
+ ],
+ "no_brasil": "A decisão vale para as redes estaduais e municipais de todo o país, inclusive Rondônia e Porto Velho. Professor que recebe menos que o piso no início da carreira pode cobrar na Justiça; o efeito em cascata para quem já subiu de nível depende do plano de carreira local.",
+ "critica": [
+  {
+   "fonte": "Ministro Alexandre de Moraes, no julgamento, segundo o Rondônia Dinâmica",
+   "texto": "É um mecanismo de valorização profissional para que o sistema educacional progrida.",
+   "citacao": true,
+   "url": "https://www.rondoniadinamica.com/noticias/2026/11/stf-estados-e-municipios-sao-obrigados-a-pagar-piso-dos-professores,259880.shtml"
+  },
+  {
+   "fonte": "Ministro Gilmar Mendes, voto-vista, segundo o STF",
+   "texto": "A nova forma de atualizar o piso (Lei 15.437/2026) e o fim do aumento da participação da União no Fundeb tendem a comprometer o equilíbrio federativo a partir de 2027.",
+   "citacao": false,
+   "url": "https://noticias.stf.jus.br/postsnoticias/estados-e-municipios-devem-observar-piso-salarial-nacional-de-professores-da-educacao-basica-decide-stf/"
+  }
+ ],
+ "para_quem": [
+  "Professores da rede pública em início de carreira",
+  "Prefeitos e secretários de educação",
+  "Pais que acompanham a valorização do professor na escola dos filhos"
+ ],
+ "nao_e_para": [
+  "Não garante reajuste automático para toda a carreira",
+  "Não vale para escolas particulares",
+  "Não define sozinho o valor de 2027, que segue a regra federal"
+ ],
+ "veredito": "Decisão sensata. Professor bem pago é parte de escola que funciona, e a lei federal existe desde 2008. Vale acompanhar o alerta de Gilmar Mendes sobre o caixa das prefeituras, para que o piso não vire promessa sem dinheiro.",
+ "versiculo": {
+  "texto": "Porque diz a Escritura: Não ligarás a boca ao boi que debulha. E: Digno é o obreiro do seu salário.",
+  "referencia": "1 Timóteo 5.18",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "STF: Estados e municípios devem observar piso salarial nacional de professores da educação básica, decide STF (26/11/2026)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/estados-e-municipios-devem-observar-piso-salarial-nacional-de-professores-da-educacao-basica-decide-stf/",
+   "data": "26/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Rondônia Dinâmica: STF: estados e municípios são obrigados a pagar piso dos professores (28/11/2026)",
+   "url": "https://www.rondoniadinamica.com/noticias/2026/11/stf-estados-e-municipios-sao-obrigados-a-pagar-piso-dos-professores,259880.shtml",
+   "data": "28/11/2026",
+   "tipo": "reportagem_local"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 63,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "educacao",
+   "porque": "Decisão do STF que obriga redes públicas a pagar o piso nacional aos professores"
+  },
+  "origem": {
+   "nome": "STF",
+   "url": "https://noticias.stf.jus.br/postsnoticias/estados-e-municipios-devem-observar-piso-salarial-nacional-de-professores-da-educacao-basica-decide-stf/"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 25,
+    "porque": "Tese com repercussão geral já fixada, de aplicação obrigatória nos tribunais"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Educação pública e valorização do professor, com efeito indireto para as famílias"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Julgamento de quinta-feira, 26/11, dentro de 7 dias"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Notícia oficial do STF confirmada por veículo de Rondônia com falas do julgamento"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Separa o que muda para o salário inicial do que fica para a carreira"
+   }
+  },
+  "publico": {
+   "pontos": 14,
+   "eixos": {
+    "valor": 7,
+    "viral": 5,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: notícia oficial do STF (2)",
+    "Proximidade: nacional, com efeito em Rondônia (2)",
+    "Personagens com nome: Toffoli, Gilmar Mendes, Moraes (1)",
+    "Utilidade: professor pode cobrar o piso na Justiça (3)",
+    "Tema que já mobiliza o público: salário de professor (3)",
+    "Passagem bíblica que um pastor usaria: 1 Timóteo 5.18 (2)",
+    "Gancho cristão: o trabalhador digno do seu salário (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Estados e municípios devem observar piso salarial nacional de professores da educação básica, decide STF",
+  "nucleo": "A - Brasil",
+  "categoria": "Educação / STF",
+  "coleta": "2026-11-29",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no STF e no Rondônia Dinâmica",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "acórdão ainda não publicado"
+  },
+  "duplicidade": {
+   "grupo": "Piso do magistério Temas 1.324 e 1.218",
+   "itens": [
+    "STF 26/11",
+    "Rondônia Dinâmica 28/11"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber se o município é obrigado a pagar o piso dos professores",
+   "entidades": [
+    "STF",
+    "piso nacional do magistério",
+    "Tema 1.324",
+    "Dias Toffoli",
+    "Lei 11.738/2008"
+   ],
+   "termos": [
+    "stf piso professores municípios",
+    "piso nacional magistério obrigatório",
+    "tema 1324 stf"
+   ],
+   "atualizacao": "publicação do acórdão e valor do piso de 2027"
+  }
+ },
+ "descricao_seo": "STF decide com repercussão geral que estados e municípios devem pagar o piso nacional dos professores mesmo sem lei local; cascata depende de lei.",
+ "instituicao": "Supremo Tribunal Federal",
+ "editora": "Supremo Tribunal Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da notícia oficial do STF e do Rondônia Dinâmica, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: diferença entre piso inicial e escalonamento explicada conforme o STF; voto divergente registrado; citação literal conferida na fonte; nenhum ente acusado. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/stf-estados-municipios-obrigados-piso-nacional-professores-sem-lei-local-tema-1324.jpg",
+  "credito": "Foto: Rafa Neddermeyer/Agência Brasil",
+  "alt": "Professora escreve no quadro branco diante de alunos em sala de aula (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/7M-FhEhukdDaBK-DTenfkQlP4yA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/06/25/img_7273.jpg_0.jpg?itok=HIHkUuZK",
+  "pagina": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/pe-de-meia-comeca-pagar-oitava-parcela-de-2026-estudantes"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-11-29T02:29:45-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-11-29T02:29:45-03:00"
+}
