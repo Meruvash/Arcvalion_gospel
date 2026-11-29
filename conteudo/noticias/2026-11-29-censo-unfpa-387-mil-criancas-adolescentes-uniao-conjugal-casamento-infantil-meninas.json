@@ -1,0 +1,191 @@
+{
+ "slug": "censo-unfpa-387-mil-criancas-adolescentes-uniao-conjugal-casamento-infantil-meninas",
+ "data": "2026-11-29",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Censo mostra 387 mil crianças e adolescentes vivendo em união conjugal no Brasil",
+ "lide": "Mais de 387 mil crianças e adolescentes de 10 a 17 anos viviam em união conjugal no Brasil em 2022, 82,1% delas meninas, segundo levantamento do Fundo de População das Nações Unidas (UNFPA) com os microdados do Censo do IBGE, divulgado na sexta-feira (27), Dia Internacional para a Eliminação do Casamento Infantil.",
+ "por_que_importa": "Atrás do número estão meninas que deixam a escola e a infância para assumir casa, marido e filhos. A maior parte dessas uniões é informal e não aparece em cartório, então só a pesquisa nas casas revela o tamanho do problema.",
+ "numeros": [
+  [
+   "387,3 mil",
+   "crianças e adolescentes de 10 a 17 anos viviam em união conjugal em 2022",
+   "UNFPA, 27/11/2026"
+  ],
+  [
+   "86,6 mil",
+   "tinham de 10 a 15 anos, abaixo da idade mínima de 16 anos para casar",
+   "UNFPA, 27/11/2026"
+  ],
+  [
+   "92,3%",
+   "das uniões são informais, sem registro civil nem cerimônia religiosa",
+   "UNFPA, 27/11/2026"
+  ]
+ ],
+ "corpo": [
+  "Aos 17 anos, uma em cada nove meninas brasileiras (10,8%) já vivia com cônjuge ou companheiro, quatro vezes mais que os meninos da mesma idade. Na Região Norte, a proporção chega a uma em cada seis; no Acre, a 21,9%. Entre os que vivem em união, 68,2% são pretos ou pardos e 84,5% moram em casas com renda de até um salário mínimo por pessoa.",
+  "Até agora o IBGE só tinha divulgado os dados da faixa de 10 a 14 anos. A Lei 13.811, de 2019, proíbe o casamento de quem tem menos de 16 anos, e o Código Penal trata como estupro de vulnerável a relação sexual com menor de 14 anos."
+ ],
+ "no_brasil": "O levantamento chega na mesma semana em que a Comissão de Direitos Humanos do Senado aprovou o PL 654/2026, que impede afastar a pena do estupro de vulnerável quando o réu forma família ou tem filho com a vítima. O texto ainda passa pela CCJ do Senado e pela Câmara.",
+ "critica": [
+  {
+   "fonte": "Florbela Fernandes, representante do UNFPA no Brasil",
+   "texto": "O casamento infantil não pode ser tratado apenas como uma questão cultural ou de cunho privado, mas como uma violação de direitos que precisa ser enfrentada",
+   "citacao": true,
+   "url": "https://brazil.unfpa.org/pt-br/news/dados-in%C3%A9ditos-do-censo-revelam-mais-de-387-mil-casamentos-infantis-no-brasil"
+  },
+  {
+   "fonte": "Limite do próprio levantamento, segundo o UNFPA",
+   "texto": "Os números são do Censo de 2022 e contam uniões declaradas nos domicílios; a maioria envolve adolescentes de 15 a 17 anos (90,7%).",
+   "citacao": false,
+   "url": "https://brazil.unfpa.org/pt-br/news/dados-in%C3%A9ditos-do-censo-revelam-mais-de-387-mil-casamentos-infantis-no-brasil"
+  }
+ ],
+ "para_quem": [
+  "Pais e mães de meninas adolescentes",
+  "Pastores, conselheiros tutelares e professores do Norte do país",
+  "Quem acompanha a proteção da infância no Congresso"
+ ],
+ "nao_e_para": [
+  "Os dados são de 2022, não de 2026",
+  "União informal não é casamento registrado: 92,3% não passaram por cartório nem igreja",
+  "O número inclui adolescentes de 16 e 17 anos, que podem casar com autorização dos pais"
+ ],
+ "veredito": "Menina não é esposa. O dado é um retrato de abandono: pobreza, evasão escolar e adultos que se aproveitam. A igreja tem lugar nessa luta, na porta da escola e na casa das famílias, e o Congresso deve fechar as brechas que ainda tratam abuso como arranjo de família.",
+ "versiculo": {
+  "texto": "Tudo tem o seu tempo determinado, e há tempo para todo o propósito debaixo do céu:",
+  "referencia": "Eclesiastes 3.1",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "UNFPA Brasil: Dados inéditos do Censo revelam mais de 387 mil casamentos infantis no Brasil (27/11/2026)",
+   "url": "https://brazil.unfpa.org/pt-br/news/dados-in%C3%A9ditos-do-censo-revelam-mais-de-387-mil-casamentos-infantis-no-brasil",
+   "data": "27/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Brasil tem 387 mil crianças e adolescentes em união conjugal (27/11/2026)",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/brasil-tem-387-mil-criancas-e-adolescentes-em-uniao-conjugal",
+   "data": "27/11/2026",
+   "tipo": "secundaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 63,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Casamento infantil: uniões conjugais de crianças e adolescentes, maioria meninas pobres"
+  },
+  "origem": {
+   "nome": "UNFPA Brasil",
+   "url": "https://brazil.unfpa.org/pt-br/news/dados-in%C3%A9ditos-do-censo-revelam-mais-de-387-mil-casamentos-infantis-no-brasil"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 5,
+    "porque": "Levantamento de dados, sem decisão ou norma nova; serve de base para políticas e projetos"
+   },
+   "afinidade": {
+    "pontos": 20,
+    "porque": "Proteção da infância e da família, tema central do público"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Divulgado na sexta-feira, 27/11, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Relatório do UNFPA lido na fonte e confirmado pela Agência Brasil"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Liga o dado ao PL 654/2026 e à lei que proíbe casamento abaixo de 16 anos"
+   }
+  },
+  "publico": {
+   "pontos": 18,
+   "eixos": {
+    "valor": 7,
+    "viral": 7,
+    "cristao": 4
+   },
+   "criterios": [
+    "Documento primário: relatório do UNFPA com microdados do Censo (2)",
+    "Proximidade: nacional, com destaque para o Norte e Rondônia (2)",
+    "Números fortes e verificáveis (3)",
+    "Tema que já mobiliza o público: abuso de meninas (4)",
+    "Utilidade: onde o problema é maior (2)",
+    "Passagem bíblica que um pastor usaria: Eclesiastes 3.1 (2)",
+    "Gancho cristão direto: proteção da infância e da família (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Dados inéditos do Censo revelam mais de 387 mil casamentos infantis no Brasil",
+  "nucleo": "A - Brasil",
+  "categoria": "Família / proteção da criança",
+  "coleta": "2026-11-29",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no UNFPA Brasil e na Agência Brasil",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "tabela própria do IBGE para 15 a 17 anos (agência do IBGE bloqueia robô)"
+  },
+  "duplicidade": {
+   "grupo": "Casamento infantil Censo 2022",
+   "itens": [
+    "UNFPA 27/11",
+    "Agência Brasil 27/11"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber quantas crianças vivem em união conjugal no Brasil",
+   "entidades": [
+    "UNFPA",
+    "Censo 2022",
+    "IBGE",
+    "casamento infantil",
+    "Lei 13.811/2019"
+   ],
+   "termos": [
+    "casamento infantil brasil",
+    "crianças em união conjugal censo",
+    "387 mil casamentos infantis"
+   ],
+   "atualizacao": "novos recortes do IBGE e votação do PL 654/2026"
+  }
+ },
+ "descricao_seo": "Levantamento do UNFPA com o Censo 2022 mostra 387 mil crianças e adolescentes em união conjugal no Brasil; 82% são meninas.",
+ "instituicao": "Fundo de População das Nações Unidas",
+ "editora": "UNFPA Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do relatório do UNFPA e da Agência Brasil, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números atribuídos ao UNFPA; deixa claro que dados são de 2022 e que adolescentes de 16 e 17 anos podem casar com autorização; opinião sem acusar pessoa ou grupo nomeado; citação literal conferida na fonte. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/censo-unfpa-387-mil-criancas-adolescentes-uniao-conjugal-casamento-infantil-meninas.jpg",
+  "credito": "Foto: Marcello Casal Jr./Agência Brasil",
+  "alt": "Adolescente grávida sentada na penumbra de uma casa simples, sem o rosto à mostra (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/RPyhw7Ay6JTSexx0Uw0PM5DTpec=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/child-marriage.jpg?itok=WdmRe0tO",
+  "pagina": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/brasil-tem-387-mil-criancas-e-adolescentes-em-uniao-conjugal"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-11-29T02:27:23-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-11-29T02:27:23-03:00"
+}
