@@ -55,8 +55,9 @@ a §3 falarem outra coisa, valem estas regras:
 - cenário menos regular e com mais atmosfera;
 - gesto do corpo, não só câmera e respiração.
 
-**Toda ficha nova** é desenhada neste estilo. "Duas fogueiras" ainda não foi produzido, por isso sua ficha deve ser
-redesenhada nele antes do render.
+**Toda ficha nova** é desenhada neste estilo. "Duas fogueiras" já tinha sido aprovado ("Sim e gera logo o video inteiro
+pula a prévia") e **entregue em 30/11/2026 no desenho antigo**, antes desta decisão (`pedro/`, commit e0611e4). Ele só é
+refeito neste estilo se o editor pedir.
 
 ## 1. Traço
 - Pena fina: cerca de **3 a 5 px a 1080 de largura**, desenhada com `kit.ink()`. O traço é um polígono de largura
