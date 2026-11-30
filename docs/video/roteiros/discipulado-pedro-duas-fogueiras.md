@@ -1,6 +1,6 @@
 # Roteiro: "Duas fogueiras" (Pedro negou três vezes e ouviu três vezes "você me ama?")
 
-**Status:** roteiro **aprovado pelo editor em 30/11/2026** ("Aprovo o Roteiro mas Jesus precisa de uma voz propria especial"). Jesus ganhou voz própria; a voz está em escolha pelo editor. A ficha do elenco e o título ainda aguardam aprovação. Nenhuma narração completa, trilha ou render antes disso.
+**Status:** roteiro **aprovado pelo editor em 30/11/2026** ("Aprovo o Roteiro mas Jesus precisa de uma voz propria especial"). Jesus ganhou voz própria: Lair (`4r3G9XKliGgVZLKMgjik`), escolhida pelo editor em 30/11. A ficha do elenco e o título ainda aguardam aprovação. Nenhuma narração completa, trilha ou render antes disso.
 **Lição do link:** "Deus me aceita de volta?" → https://opaladino.com.br/discipulado/deus-me-aceita-de-volta/
 **Pauta:** #1 da pesquisa de 30/11 (`docs/video/PAUTA_DISCIPULADO.md`, nota 28). Ela responde à dúvida mais buscada da
 coleta, "como saber se Deus me perdoou".
@@ -74,7 +74,7 @@ Falas entre aspas: NTLH letra por letra (Lucas 22:33-34, 56-62; João 21:7, 9, 1
     vozes de Pedro e dos acusadores. A voz é escolhida pelo editor entre 4 candidatas da biblioteca do ElevenLabs
     (amostras enviadas em 30/11/2026, todas conferidas no `scribe_v1`):
     1. Leo Antonio, `EbiSUflQjzm4g7S895SC`;
-    2. Lair, `4r3G9XKliGgVZLKMgjik`;
+    2. **Lair, `4r3G9XKliGgVZLKMgjik`: escolhida pelo editor em 30/11/2026 ("Voz 2")**;
     3. Lucas (natural e calmo), `SVgp5d1fyFQRW1eQbwkq`;
     4. Nelton, `EIkHVdkuarjkYUyMnoes`.
 - **Pergunta final:** "E a sua fogueira, qual foi?" é nova e não repete o "tá esperando merecer" do filho pródigo.

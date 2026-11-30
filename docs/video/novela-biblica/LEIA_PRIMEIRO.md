@@ -66,7 +66,7 @@ planos.
 
 ## Pendências com o editor (30/11/2026)
 1. ~~Aprovar o roteiro de "Duas fogueiras"~~: **aprovado em 30/11**, com Jesus em voz própria.
-2. Escolher a voz de Jesus entre as 4 amostras (ver o roteiro, "Escolhas que o editor pode mudar").
+2. ~~Escolher a voz de Jesus~~: **Lair `4r3G9XKliGgVZLKMgjik`**, escolhida em 30/11.
 3. Aprovar a ficha do elenco de "Duas fogueiras" e escolher um dos 3 títulos.
 4. Prints do canal ZelvaStudio, se quiser a nota de fidelidade no pixel (`PADRAO_GRAFICO.md` §9).
 5. Pesquisa histórica de figurino com fonte: opcional, se quiser rigor.
