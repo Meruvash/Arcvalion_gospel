@@ -1,4 +1,4 @@
-# "O vizinho mudou a cerca?": divisa, posse e o prazo de ano e dia (roteiro v1, aguardando aprovação, 30/11/2026)
+# "O vizinho mudou a cerca?": divisa, posse e o prazo de ano e dia (aprovado e entregue, 30/11/2026)
 
 Segue o modelo da servidão (25/11/2026): dúvida do Google, a favor do produtor, 100% pintura em código, cada movimento com
 função e uma cena espacial (mapa) porque a mensagem é de divisa. Não há cena com gente, então não entra Higgsfield.
@@ -131,3 +131,66 @@ vermelho de destaque); 9 e 10, baixa (manhã limpa, câmera parada).
 2. `cerca-quadro2-mapa.jpg`: o mapa em três momentos (demarcação riscada, faixa "EM BRIGA", "MEIO A MEIO").
 
 Cartões: CC, arts. 1.210, § 2º, e 1.298; CPC, art. 558 no rodapé. Trilha: agronejo (o poço usou catira).
+
+## Entrega (30/11/2026)
+- **Vídeo:** `cerca-divisa-ano-e-dia.mp4`, 1080×1080, 58,9 s, 13,2 Mbps (render a 16 Mbps, master só no áudio), áudio de
+  48 kHz. Fica fora do repositório (`/home/user/webdoc-research/roteiros/`).
+- **Capa:** "O VIZINHO MUDOU A CERCA?" sobre a abertura. Capas do Instagram em 9:16 e 4:5, com o carimbo "ANO E DIA" e o
+  subtítulo "o prazo que quase ninguém sabe".
+- **Imagem:** 100% pintura em código, sem IA. Quatro cenas em `cenas/dv_scenes.js` (`dv_costa`, `dv_ano`, `dv_mapa`,
+  `dv_paz`; tempos internos em `cenas/eras_dv.js`). Montagem em `montar_exemplo_cerca.py`.
+- **Voz:** narrador ElevenLabs; editor pelo `voz_editor_s_neutro.py` (candidata 7).
+- **Trilha:** agronejo (o poço usou catira), 0 palavras na transcrição, −30 LUFS.
+
+### Crivo de qualidade, artístico e de motion
+- **Qualidade (H1–H7):** aprovado; não há gente. Os avisos de nitidez caem nas transições (36,2 e 47,2 s) e na cartela.
+- **Corrigido na revisão das folhas:**
+  - a árvore da abertura cobria a cerca nova e foi afastada para a borda;
+  - a copa da paineira saía em "Y" e atrás de um mourão; foi redesenhada redonda e entre os mourões;
+  - as etiquetas da fala 4 encostavam no arco do calendário e ficaram menores;
+  - o cartão do art. 1.298 aparecia por menos de 1 s e passou a entrar na "divisa confusa".
+- **Crivo artístico (A1–A10):** quadros completos, com linha que conduz (a cerca até o horizonte), foco no terço direito
+  (os mourões novos), céu de tempestade contra o rasgo de sol na abertura e a mesma vista de manhã no fecho.
+- **Crivo de motion (M1–M8):** aprovado. Aproximação em "mudou", faixa invadida em "defender", o ano passando na cor e no
+  arco (MEDIR), subida para o mapa na fala 7, demarcação em "demarcar", faixa em briga em "confusa", divisão em "meio",
+  descida para o mesmo chão da abertura na fala 9. Uma coisa importante se move por vez.
+- **`auditar_video.py`:** 6/7. O S2 marca as falas 2, 3 e 5, em que a mudança é o letreiro "ANO E DIA", a faixa âmbar e o
+  "PASSOU" do arco: mudanças suaves, por escolha da direção de motion.
+
+## Publicação
+**Título do YouTube:**
+> O vizinho mudou a cerca pra dentro da sua terra? O prazo de ano e dia que decide tudo
+
+Alternativas:
+- Vizinho invadiu parte do meu terreno: o que fazer e qual o prazo
+- Cerca fora do lugar na divisa: pode tirar? O que diz o Código Civil
+
+**Descrição do YouTube:**
+```
+O vizinho mudou a cerca pra dentro da sua terra? A lei deixa quem tem a posse se defender por conta própria, "contanto que o faça logo", e sem ir "além do indispensável" (Código Civil, art. 1.210, § 1º). Nada de violência: passou o momento, o caminho é a Justiça.
+
+Entrando com a ação em até um ano e um dia da invasão, vale o rito especial, em que o juiz pode mandar devolver a área já no começo, sem ouvir o réu, se a petição estiver bem instruída (CPC, arts. 558 e 562). Depois desse prazo, o processo segue pelo procedimento comum, sem perder o caráter possessório; o pedido de urgência comum continua possível.
+
+Na briga pela posse, alegar que é dono não impede a reintegração (CC, art. 1.210, § 2º). Se o marco sumiu, o vizinho pode ser obrigado a fazer a demarcação, com as despesas repartidas (CC, art. 1.297; CPC, art. 569, I). E, com os limites confusos e sem prova da posse, o terreno contestado se divide em partes iguais (CC, art. 1.298).
+
+Anote a data, fotografe a cerca e guarde a prova. Cada caso depende das provas. Fontes: Código Civil, arts. 1.210, 1.297 e 1.298; CPC, arts. 558, 562 e 569 (Planalto).
+Pinturas e mapa feitos em código à maneira de João Batista da Costa. Trilha original.
+
+#divisa #direitorural #produtorrural #agro #Shorts
+```
+
+**Legenda do Instagram:**
+```
+O vizinho mudou a cerca pra dentro da sua terra? 🚧
+
+Você pode desfazer, mas só se for logo e sem exagero. Depois, o prazo que decide é de ano e dia: dentro dele, o juiz pode mandar devolver a área logo no começo. E, se a divisa ficar confusa e ninguém provar a posse, o pedaço em briga pode ser dividido ao meio.
+
+Anote a data, fotografe e guarde a prova.
+
+Na sua região, alguém já viu a cerca da divisa andar sozinha? Conta aqui 👇
+
+Fontes: Código Civil, arts. 1.210, 1.297 e 1.298; CPC, arts. 558, 562 e 569.
+Pinturas feitas em código.
+
+#direitorural #produtorrural #agro #divisa #fazenda #advogadoagro
+```

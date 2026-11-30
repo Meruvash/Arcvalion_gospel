@@ -1,1 +1,1 @@
-window.SCENE_LIBS=['dv_scenes.js'];window.PUNCH=0;window.ERAS=[{id:"dv_costa",dur:10},{id:"dv_mapa",dur:9},{id:"dv_paz",dur:8}];
+window.SCENE_LIBS=['dv_scenes.js'];window.PUNCH=0;window.DV_COSTA={faixa:13.0};window.DV_ANO={ini:1.0,fim:7.2,passa:8.9};window.DV_MAPA={marcos:1.2,risca:2.9,confusa:6.5,meio:9.3};window.ERAS=[{id:"dv_costa",dur:19},{id:"dv_ano",dur:20},{id:"dv_mapa",dur:13},{id:"dv_paz",dur:12}];
