@@ -70,6 +70,7 @@ Depois de cada vídeo entregue ou pauta recusada, registre na tabela abaixo.
 | 30/11/2026 | "Ele voltou pedindo emprego e ganhou uma festa" | Filho pródigo (Lucas 15:11-32) | arrepender-se | "filho pródigo significado"; "como saber se Deus me perdoou" | pedido absurdo (herança com o pai vivo) | entregue em 30/11/2026 |
 | 30/11/2026 | "Duas fogueiras" | Pedro nega e é restaurado (Lucas 22:31-62; João 21:1-19) | deus-me-aceita-de-volta | "como saber se Deus me perdoou" | fato do texto original (a palavra grega das brasas só aparece duas vezes no NT) | **vídeo completo entregue em 30/11/2026** (roteiro, voz de Jesus e ficha aprovados; título escolhido pelo editor no final) |
 | 30/11/2026 | "Ela foi buscar água e voltou sem o pote" | A samaritana no poço (João 4:1-42) | adoracao | "a mulher samaritana era adúltera"; "o que é adoração a Deus" | fato do texto (o Messias revelado a uma samaritana, num poço, ao meio-dia) | **vídeo entregue em 30/11/2026** (1º episódio no estilo referência; título escolhido pelo editor no final) |
+| 30/11/2026 | "Dez foram curados. Só um voltou" | Os dez leprosos (Lucas 17:11-19) | gratidao | "dez leprosos só um voltou para agradecer" | fato do texto (a cura veio no caminho) + revelação (o que volta é samaritano) | roteiro enviado ao editor em 30/11/2026 (1º episódio no padrão v2; com convite ao canal) |
 
 ## 6. Pesquisa de 30/11/2026
 
@@ -123,3 +124,17 @@ Coleta em `docs/video/pesquisa/autocomplete_2026-11-30.json`: 30 começos de bus
 - **Sugestões de lição para a rotina do Discipulado,** para virarem vídeo depois:
   - "O que significa o Advento?", antes do Natal;
   - a parábola do semeador.
+
+## 7. Coleta complementar de 30/11/2026 (`docs/video/pesquisa/autocomplete_2026-11-30_b.json`)
+
+12 começos de busca (YouTube e Google) para histórias ainda sem vídeo.
+- **Dez leprosos:** o Google sugere "dez leprosos só um voltou para agradecer" e "os dez leprosos que jesus curou"; o
+  YouTube, "os dez leprosos só um voltou". Lição publicada: gratidao. **Escolhida** para o 1º episódio no padrão v2.
+- **Jesus acalma a tempestade e Jesus anda sobre as águas:** muita procura ("explicação", "reflexão", "e chama Pedro"),
+  ligadas à lição vencer-o-medo. É a melhor candidata para o episódio seguinte.
+- **A mulher do fluxo de sangue:** muita procura ("estudo", "the chosen"), mas não há lição que trate dela; vira
+  sugestão de lição.
+- **Lázaro, Zaqueu, Bartimeu e o bom samaritano:** muitas sugestões são de músicas (playback, letra, cifra). É sinal de
+  outro público; ficam para depois.
+- **Regra nova (pedido do editor, 30/11):** todo vídeo tem um convite ao canal, sutil e tirado do tema da história, no
+  fim, depois da pergunta final.
