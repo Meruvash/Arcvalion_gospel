@@ -67,7 +67,7 @@ Depois de cada vídeo entregue ou pauta recusada, registre na tabela abaixo.
 
 | Data | Vídeo | História | Lição do link | Dúvida que responde | Tipo de gancho | Situação |
 |---|---|---|---|---|---|---|
-| 30/11/2026 | "Ele voltou pedindo emprego e ganhou uma festa" | Filho pródigo (Lucas 15:11-32) | arrepender-se | "filho pródigo significado"; "como saber se Deus me perdoou" | pedido absurdo (herança com o pai vivo) | roteiro aguardando aprovação |
+| 30/11/2026 | "Ele voltou pedindo emprego e ganhou uma festa" | Filho pródigo (Lucas 15:11-32) | arrepender-se | "filho pródigo significado"; "como saber se Deus me perdoou" | pedido absurdo (herança com o pai vivo) | entregue em 30/11/2026 |
 
 ## 6. Pesquisa de 30/11/2026
 
