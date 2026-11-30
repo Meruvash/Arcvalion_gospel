@@ -33,7 +33,8 @@
  ],
  "corpo": [
   "Segundo o relatório, o relator escolheu as programações com mais sugestões e maior repercussão para o setor. Para o seguro rural, o deputado Daniel Agrobom (PSD-GO) havia sugerido R$ 2,9 bilhões, e o próprio Pezenti, R$ 1 bilhão. Os dados abertos da Câmara registram a aprovação das emendas nos termos do relatório, na reunião de 18 de novembro.",
-  "Na mesma reunião, a comissão aprovou emendas de texto ao projeto da Lei de Diretrizes Orçamentárias de 2027 e uma meta para ampliar o acesso do produtor aos instrumentos de mitigação de riscos climáticos. As emendas seguem para a Comissão Mista de Orçamento, que decide o que entra no texto final."
+  "Na mesma reunião, a comissão aprovou emendas de texto ao projeto da Lei de Diretrizes Orçamentárias de 2027 e uma meta para ampliar o acesso do produtor aos instrumentos de mitigação de riscos climáticos. As emendas seguem para a Comissão Mista de Orçamento, que decide o que entra no texto final.",
+  "Atualização (30/11): a Comissão Mista de Orçamento aprovou em 26/11 o relatório preliminar do Orçamento de 2027 (PLN 24/2026). A senadora Tereza Cristina (PP-MS) lembrou que o seguro rural virou despesa obrigatória e que o valor previsto, de R$ 1 bilhão, não cobre a necessidade. O relator, senador Eduardo Braga (MDB-AM), disse que não podia mudar o valor no relatório preliminar, por limitação legislativa, mas se comprometeu a resolver o seguro rural no relatório geral, com votação do Orçamento prevista para 17 de dezembro, segundo a Rádio Senado."
  ],
  "no_brasil": "O Congresso tem até dezembro para votar o Orçamento de 2027. Na véspera, a CNA disse à Comissão Mista de Orçamento que o seguro rural precisaria de R$ 4 bilhões por ano, segundo a Agência Câmara. A Lei 15.526, de 2026, tornou obrigatória a subvenção ao prêmio, e o ajuste fiscal em análise na Câmara permite contingenciar despesas obrigatórias com teto.",
  "critica": [
@@ -78,6 +79,12 @@
    "nome": "Agência Câmara: Setor agropecuário defende aumento de recursos no Orçamento de 2027",
    "url": "https://www.camara.leg.br/noticias/1320734-setor-agropecuario-defende-aumento-de-recursos-no-orcamento-de-2027",
    "data": "18/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Rádio Senado: CMO aprova relatório preliminar do orçamento para 2027",
+   "url": "https://www12.senado.leg.br/radio/1/noticia/2026/11/26/cmo-aprova-relatorio-preliminar-do-orcamento-para-2027",
+   "data": "26/11/2026",
    "tipo": "primaria"
   }
  ],
@@ -144,7 +151,7 @@
    "grau_de_confianca": "alto",
    "status": "conferido no relatório da comissão e nos dados abertos da Câmara",
    "contradicoes": "nenhuma",
-   "sem_confirmacao": "valor do seguro rural no PLOA 2027 original; conteúdo das emendas de texto à LDO (SLD 1 e 2/2026)"
+   "sem_confirmacao": "conteúdo das emendas de texto à LDO (SLD 1 e 2/2026); valor final do seguro rural no relatório geral da CMO"
   },
   "duplicidade": {
    "grupo": "Seguro rural e orçamento",
@@ -170,7 +177,7 @@
     "emendas comissão de agricultura 2027",
     "subvenção seguro rural 3 bilhões"
    ],
-   "atualizacao": "atualizar com o parecer setorial de Agricultura na CMO"
+   "atualizacao": "atualizar com o relatório geral da CMO (votação prevista para 17/12) e o valor final do seguro rural"
   },
   "agro": {
    "demanda": "Produtores que dependem da subvenção ao prêmio do seguro rural e entidades que disputam recursos no Orçamento de 2027",
@@ -198,8 +205,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-19T15:00:39-03:00",
+  "data": "2026-11-30T14:50:56-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-11-19T15:00:39-03:00"
+ "publicado_em": "2026-11-19T15:00:39-03:00",
+ "atualizado_em": "2026-11-30T14:50:56-03:00"
 }
