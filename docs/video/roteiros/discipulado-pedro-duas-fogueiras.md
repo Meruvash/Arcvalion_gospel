@@ -1,6 +1,6 @@
 # Roteiro: "Duas fogueiras" (Pedro negou três vezes e ouviu três vezes "você me ama?")
 
-**Status:** roteiro **aprovado pelo editor em 30/11/2026** ("Aprovo o Roteiro mas Jesus precisa de uma voz propria especial"). Jesus ganhou voz própria: Lair (`4r3G9XKliGgVZLKMgjik`), escolhida pelo editor em 30/11. A ficha do elenco e o título ainda aguardam aprovação. Nenhuma narração completa, trilha ou render antes disso.
+**Status:** roteiro **aprovado pelo editor em 30/11/2026** ("Aprovo o Roteiro mas Jesus precisa de uma voz propria especial"). Jesus com voz própria: Lair (`4r3G9XKliGgVZLKMgjik`), escolhida pelo editor. Jesus redesenhado "mais bonito" e "másculo". Ficha aprovada em 30/11 ("Sim e gera logo o video inteiro pula a prévia"): **vídeo completo entregue em 30/11/2026** (75,3 s, vertical, -14,9 LUFS, -1,5 dBTP), sem prévia, a pedido do editor. Título do YouTube: o editor escolhe no final. Código: `tools/video/novela-biblica/pedro/`.
 **Lição do link:** "Deus me aceita de volta?" → https://opaladino.com.br/discipulado/deus-me-aceita-de-volta/
 **Pauta:** #1 da pesquisa de 30/11 (`docs/video/PAUTA_DISCIPULADO.md`, nota 28). Ela responde à dúvida mais buscada da
 coleta, "como saber se Deus me perdoou".
@@ -102,3 +102,18 @@ Falas entre aspas: NTLH letra por letra (Lucas 22:33-34, 56-62; João 21:7, 9, 1
 8. **O argumento do acusador é plausível?** Sim: ser galileu era um indício real, e a previsão se cumpre com exatidão.
 9. **O gancho final nasce da virada?** Sim. "Venha comigo!" é o chamado do começo da história de Pedro, e foi plantado
    na lição.
+
+## Vozes do filme (30/11/2026)
+
+Um falante por fala, todas no `eleven_multilingual_v2`, conferidas no `scribe_v1` palavra por palavra (20 de 20 iguais ao roteiro):
+
+| Personagem | Voz | voice_id |
+|---|---|---|
+| Narrador | Marcio | `plASsyS7JE6GCAvx9uIc` |
+| Jesus | Lair (escolha do editor) | `4r3G9XKliGgVZLKMgjik` |
+| Pedro | Adriano (grave e rústico) | `hwnuNyWkl9DjdTFykrN6` |
+| A empregada | Luana | `rthJ5Dw4ng8Orz8mYafh` |
+| O homem (guarda) | Matheus Moretti | `F7823wtD50WK1gnmgBk5` |
+| O outro | Vagner de Souza | `IlrWo5tGgTuxNTHyGhWD` |
+
+Texto NTLH reconferido no BibleGateway em 30/11/2026 (Lucas 22:31-62; João 18:15-27; João 21:1-19). Os 13 efeitos e a trilha são do ElevenLabs (`pedro/gen_audio.py`).

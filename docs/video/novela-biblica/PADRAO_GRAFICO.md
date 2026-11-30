@@ -175,6 +175,9 @@ Aplicado ao quadro inteiro já composto, **antes** da legenda:
     especial"). Perfil: homem adulto, grave e caloroso, calmo, sem tom teatral nem sotaque forçado, diferente do narrador
     e do resto do elenco. **Voz escolhida: Lair `4r3G9XKliGgVZLKMgjik`** (editor, 30/11/2026). Só fala o texto bíblico NTLH, letra por letra, sem introdução do narrador. Amostra de escolha:
     `eleven_multilingual_v2`, `stability` 0,6, `similarity_boost` 0,85, `style` 0,1, conferida no `scribe_v1`.
+  - Elenco de vozes de "Duas fogueiras" (registro para não repetir em outra história): Pedro Adriano
+    `hwnuNyWkl9DjdTFykrN6`, empregada Luana `rthJ5Dw4ng8Orz8mYafh`, guarda Matheus Moretti `F7823wtD50WK1gnmgBk5`,
+    o outro Vagner de Souza `IlrWo5tGgTuxNTHyGhWD`. Personagens com `stability` 0,38 a 0,40 e `style` 0,40 a 0,45 (atuação).
 - **Trilha:** `/v1/music` (`music_v1`), descrevendo só o som, sem nome de compositor nem de obra. Exemplo em
   `prodigo/gen_audio.py`: violão dedilhado, violoncelo, toque de oud, final em festa. Instrumental, sem voz.
 - **Efeitos:** `/v1/sound-generation`, um por evento (chicote, moedas, susto, canto do galo, estalo de brasa), cerca de 8

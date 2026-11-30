@@ -45,6 +45,7 @@ filho pródigo e o roteiro e a ficha de "Duas fogueiras" com as regras da noveli
 | `prodigo/gen_audio.py` | trilha (`/v1/music`) e efeitos (`/v1/sound-generation`) |
 | `prodigo/gerar_vozes_v2.py` | narração ElevenLabs por fala (`falas.json`) |
 | `prodigo/youtube_exemplo.md` | modelo do pacote do YouTube |
+| `pedro/` | "Duas fogueiras": `falas.json`, `gerar_vozes.py` (6 vozes), `processar_vozes.py` (tratamento e `scribe_v1`), `gen_audio.py`, `filme.py` (34 planos), `youtube.md` |
 
 **Arquivos gerados** (`previa.py` e `filme.py` só rodam depois de gerar as vozes em `voz/proc/`; vozes, `*.pkl`, quadros, mp4) não vão para o git; recrie com os scripts. Para um episódio novo,
 copie `prodigo/` para `<episodio>/` e troque o elenco (`import pedro_cast as PC`), os cenários, `falas.json` e os
@@ -67,6 +68,7 @@ planos.
 ## Pendências com o editor (30/11/2026)
 1. ~~Aprovar o roteiro de "Duas fogueiras"~~: **aprovado em 30/11**, com Jesus em voz própria.
 2. ~~Escolher a voz de Jesus~~: **Lair `4r3G9XKliGgVZLKMgjik`**, escolhida em 30/11.
-3. Aprovar a ficha do elenco de "Duas fogueiras". O título do YouTube o editor escolhe no final; o vídeo abre com a capa "NEGOU JESUS 3 VEZES".
+3. ~~Aprovar a ficha~~: **aprovada em 30/11**; vídeo completo de "Duas fogueiras" entregue sem prévia, a pedido do editor.
+   Falta só o editor escolher o título do YouTube (3 propostas em `pedro/youtube.md`).
 4. Prints do canal ZelvaStudio, se quiser a nota de fidelidade no pixel (`PADRAO_GRAFICO.md` §9).
 5. Pesquisa histórica de figurino com fonte: opcional, se quiser rigor.

@@ -1,0 +1,22 @@
+[
+ {"id": 1, "quem": "empregada", "fala": "Este homem também estava com Jesus!"},
+ {"id": 2, "quem": "pedro", "fala": "Mulher, eu nem conheço esse homem!"},
+ {"id": 3, "quem": "narrador", "fala": "Você sabia? A palavra grega dessas brasas só aparece duas vezes no Novo Testamento. E nas duas, Pedro está perto."},
+ {"id": 4, "quem": "pedro", "fala": "Estou pronto para ser preso e morrer com o senhor!"},
+ {"id": 5, "quem": "jesus", "fala": "Hoje, antes que o galo cante, você dirá três vezes que não me conhece."},
+ {"id": 6, "quem": "homem", "fala": "Você também é um deles!"},
+ {"id": 7, "quem": "pedro", "fala": "Homem, eu não sou um deles."},
+ {"id": 8, "quem": "narrador", "fala": "Uma hora depois, outro insistiu:"},
+ {"id": 9, "quem": "outro", "fala": "Você estava mesmo com ele porque também é galileu."},
+ {"id": 10, "quem": "pedro", "fala": "Homem, eu não sei do que é que você está falando!"},
+ {"id": 11, "quem": "narrador", "fala": "E o galo cantou."},
+ {"id": 12, "quem": "narrador", "fala": "Então o Senhor virou-se e olhou firme para Pedro. Então Pedro saiu dali e chorou amargamente."},
+ {"id": 13, "quem": "narrador", "fala": "Dias depois, no lago, alguém gritou que era Jesus. Pedro vestiu a capa e se jogou na água."},
+ {"id": 14, "quem": "narrador", "fala": "Na praia, de novo, brasas. E quem estava ali era Jesus."},
+ {"id": 15, "quem": "jesus", "fala": "Simão, filho de João, você me ama?"},
+ {"id": 16, "quem": "narrador", "fala": "Três vezes. Uma pra cada negação."},
+ {"id": 17, "quem": "narrador", "fala": "Pedro ficou triste e respondeu:"},
+ {"id": 18, "quem": "pedro", "fala": "O senhor sabe tudo e sabe que eu o amo, Senhor!"},
+ {"id": 19, "quem": "narrador", "fala": "E a sua fogueira, qual foi? Antes de você voltar, ele já olhou pra você."},
+ {"id": 20, "quem": "jesus", "fala": "Venha comigo!"}
+]

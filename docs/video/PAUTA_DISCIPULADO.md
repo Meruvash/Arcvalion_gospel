@@ -68,7 +68,7 @@ Depois de cada vídeo entregue ou pauta recusada, registre na tabela abaixo.
 | Data | Vídeo | História | Lição do link | Dúvida que responde | Tipo de gancho | Situação |
 |---|---|---|---|---|---|---|
 | 30/11/2026 | "Ele voltou pedindo emprego e ganhou uma festa" | Filho pródigo (Lucas 15:11-32) | arrepender-se | "filho pródigo significado"; "como saber se Deus me perdoou" | pedido absurdo (herança com o pai vivo) | entregue em 30/11/2026 |
-| 30/11/2026 | "Duas fogueiras" | Pedro nega e é restaurado (Lucas 22:31-62; João 21:1-19) | deus-me-aceita-de-volta | "como saber se Deus me perdoou" | fato do texto original (a palavra grega das brasas só aparece duas vezes no NT) | roteiro aprovado em 30/11/2026 (Jesus com voz própria); voz de Jesus escolhida (Lair); ficha aguarda o editor; título escolhido no final |
+| 30/11/2026 | "Duas fogueiras" | Pedro nega e é restaurado (Lucas 22:31-62; João 21:1-19) | deus-me-aceita-de-volta | "como saber se Deus me perdoou" | fato do texto original (a palavra grega das brasas só aparece duas vezes no NT) | **vídeo completo entregue em 30/11/2026** (roteiro, voz de Jesus e ficha aprovados; título escolhido pelo editor no final) |
 
 ## 6. Pesquisa de 30/11/2026
 
