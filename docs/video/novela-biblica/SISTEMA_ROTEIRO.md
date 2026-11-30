@@ -49,7 +49,7 @@ O roteiro junta três sistemas já testados:
 |---|---|---|---|
 | Zaqueu (teste de 10 s) | — | teste de estilo aprovado com a correção da cabeça presa | — |
 | "Ele voltou pedindo emprego e ganhou uma festa" (filho pródigo) | arrepender-se | **entregue em 30/11/2026**, com o filme completo, a versão leve e o pacote do YouTube | `docs/video/roteiros/discipulado-filho-prodigo-arrepender-se.md` |
-| "Duas fogueiras" (Pedro) | deus-me-aceita-de-volta | roteiro **aprovado em 30/11/2026**, com Jesus em voz própria; voz de Jesus escolhida (Lair); ficha e título aguardam o editor | `docs/video/roteiros/discipulado-pedro-duas-fogueiras.md` |
+| "Duas fogueiras" (Pedro) | deus-me-aceita-de-volta | roteiro **aprovado em 30/11/2026**, com Jesus em voz própria; voz de Jesus escolhida (Lair); ficha aguarda o editor; título escolhido no final | `docs/video/roteiros/discipulado-pedro-duas-fogueiras.md` |
 
 **Próximas pautas da pesquisa de 30/11:**
 - samaritana (adoracao);

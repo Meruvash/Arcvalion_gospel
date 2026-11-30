@@ -38,6 +38,7 @@ Falas entre aspas: NTLH letra por letra (Lucas 22:33-34, 56-62; João 21:7, 9, 1
 
 | # | Tempo | Batida | Imagem | Voz |
 |---|---|---|---|---|
+| 0 | quadro 0 | **Capa** (título chamativo no começo do vídeo, decisão do editor de 30/11) | Close de Pedro com a cara de medo, rosto vermelho do fogo, brasas desfocadas atrás. Etiqueta amarela "LUCAS 22 · JOÃO 21"; título gigante branco **"NEGOU JESUS 3 VEZES"**; reforço amarelo "e Jesus o esperou em outra fogueira". | — |
 | 1 | 0–3 s | **GANCHO (corpo)** | Noite, pátio. A empregada para diante da fogueira e **aponta o dedo** na cara de Pedro; a roda inteira vira a cabeça. Close no dedo e depois no rosto de Pedro. | EMPREGADA: "Este homem também estava com Jesus!" |
 | 2 | 3–5 s | 1ª negação | Pedro recua meio passo, mãos para cima. | PEDRO: "Mulher, eu nem conheço esse homem!" |
 | 3 | 5–12 s | **Pergunta-gancho (Você sabia)** | Congela. Zoom nas brasas: **estalo** (assinatura). Cartela "anthrakiá · João 18:18 · João 21:9". | NARRADOR: Você sabia? A palavra grega dessas brasas só aparece duas vezes no Novo Testamento. E nas duas, Pedro está perto. |
@@ -78,7 +79,8 @@ Falas entre aspas: NTLH letra por letra (Lucas 22:33-34, 56-62; João 21:7, 9, 1
     3. Lucas (natural e calmo), `SVgp5d1fyFQRW1eQbwkq`;
     4. Nelton, `EIkHVdkuarjkYUyMnoes`.
 - **Pergunta final:** "E a sua fogueira, qual foi?" é nova e não repete o "tá esperando merecer" do filho pródigo.
-- **Título do YouTube (proposta):**
+- **Título do YouTube:** o editor escolhe no final, com o vídeo pronto (decisão de 30/11/2026). O começo do vídeo usa a
+  capa chamativa do plano 0 ("NEGOU JESUS 3 VEZES"). Propostas para a escolha final:
   1. "Duas fogueiras na vida de Pedro (e por que a segunda muda tudo) | João 21"
   2. "Ele negou Jesus 3 vezes. Jesus perguntou 3 vezes"
   3. "Como saber se Deus me perdoou? A história de Pedro em 1 minuto"
