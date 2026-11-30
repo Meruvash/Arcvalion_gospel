@@ -1,0 +1,123 @@
+# Pesquisa de pauta: vídeos do Discipulado (histórias bíblicas em desenho)
+
+Pedido do editor (30/11/2026): "o que faz os vídeos do agro darem certo é a pesquisa do que as pessoas estão querendo
+saber". Esta política vale **antes** de qualquer roteiro de vídeo do Discipulado e espelha `docs/video/PAUTA_AGRO.md`.
+
+Cada vídeo conta **uma história bíblica que responde a uma dúvida real** e termina com o link da lição publicada que
+aprofunda o tema (`https://opaladino.com.br/discipulado/<slug>/`).
+
+## 1. Pesquisa mínima antes de propor
+
+Levante **pelo menos 5 pautas candidatas**, cada uma com:
+- a **dúvida** que as pessoas buscam;
+- a **história bíblica** que responde a ela;
+- a **lição publicada** que leva o link.
+
+**1. Demanda do público (obrigatória).** Use os começos de busca da seção 4. Guarde o JSON da coleta em
+`docs/video/pesquisa/` com a data.
+- **Autocomplete do YouTube** (mostra o que se procura em vídeo):
+  `https://suggestqueries.google.com/complete/search?client=youtube&ds=yt&hl=pt-BR&gl=BR&q=<começo>`
+- **Autocomplete do Google**: `client=firefox`, no mesmo endereço.
+- **Google Trends**: só o autocomplete de tópicos. A página de comparação responde 429 e **não se contorna**.
+- **Reddit e "Pessoas também perguntam"**: só pelo que a WebSearch mostrar.
+
+**2. Calendário.** Datas cristãs que se aproximam (Advento e Natal, Páscoa, Pentecostes) e assuntos do momento, sem
+sensacionalismo.
+
+**3. Acervo.** Confira se há lição publicada sobre a dúvida (`conteudo/discipulado/*/licao.json`, status `publicado`).
+Sem lição, a pauta vira **sugestão de lição** para a rotina do Discipulado, e o vídeo só sai depois que ela estiver no ar.
+
+**Nunca use as ferramentas para contornar bloqueio:** sem trocar o user-agent e respeitando o robots.txt.
+
+## 2. Critérios (nota de 1 a 5)
+
+| Critério | Pergunta |
+|---|---|
+| Demanda | A dúvida ou a história aparece no autocomplete do YouTube **e** do Google, e bem colocada? |
+| Gancho | Cabe num "Você sabia…" verdadeiro, que surpreende, tirado do próprio texto bíblico? |
+| Cena | A história tem ação, virada e personagens desenháveis (não só conceito)? |
+| Lição | Há lição publicada que responde à dúvida, para o link final? |
+| Momento | Conversa com a época (data cristã, notícia, série em alta)? |
+| Originalidade | Personagens, livro e tipo de gancho são diferentes dos últimos vídeos (§ 5)? |
+
+Apresente ao editor as **3 melhores**, com nota e uma linha de justificativa, mais a recomendação. Só depois escreva o
+roteiro (estrutura de 10 batidas de `PROMPT_VIDEO_AGRO.md`, adaptada; ver
+`docs/video/roteiros/` para o modelo do filho pródigo).
+
+## 3. Cuidados de conteúdo
+
+- **Texto bíblico:** NTLH lido na fonte (Bíblia Online; reserva: BibleGateway). Citação só letra por letra.
+- **Linha editorial pentecostal** (`docs/PADRAO_EDITORIAL.md`). O que for disputado entre igrejas vira pergunta, nunca
+  afirmação.
+- **Público:** o vídeo é para adultos e jovens que estão começando na fé.
+  - A busca por "história bíblica infantil" e "para dormir" é enorme, mas é outro público.
+  - Desenho infantil só se o editor pedir.
+- **Temas de "crente pode…" e "é pecado…"** (tatuagem, bebida, festa junina): muita procura e muita divisão. Só com
+  lição publicada que trate do tema e com os dois lados.
+
+## 4. Começos de busca que rendem
+
+"parábola do", "parábola de", "história bíblica", "como saber se Deus", "Deus me perdoa", "por que Deus", "o que a
+bíblia diz sobre", "é pecado", "crente pode", "como orar", e o nome de cada personagem ("zaqueu", "pedro negou",
+"davi e golias", "a mulher samaritana", "josé do egito", "jonas", "lázaro", "judas").
+
+## 5. Registro
+
+Depois de cada vídeo entregue ou pauta recusada, registre na tabela abaixo.
+
+| Data | Vídeo | História | Lição do link | Dúvida que responde | Tipo de gancho | Situação |
+|---|---|---|---|---|---|---|
+| 30/11/2026 | "Ele voltou pedindo emprego e ganhou uma festa" | Filho pródigo (Lucas 15:11-32) | arrepender-se | "filho pródigo significado"; "como saber se Deus me perdoou" | pedido absurdo (herança com o pai vivo) | roteiro aguardando aprovação |
+
+## 6. Pesquisa de 30/11/2026
+
+Coleta em `docs/video/pesquisa/autocomplete_2026-11-30.json`: 30 começos de busca × YouTube e Google, `hl=pt-BR`, `gl=BR`.
+
+### O que as pessoas procuram
+
+- **Perdão e voltar para Deus.** "como saber se Deus me perdoou" é a 1ª sugestão do Google e a 2ª do YouTube para "como
+  saber se Deus". "Deus me perdoa pelos meus pecados" aparece nos dois. É a dúvida mais forte da coleta.
+- **Parábolas.** Na ordem do YouTube:
+  1. semeador
+  2. talentos
+  3. filho pródigo
+  4. bom samaritano
+  5. joio e trigo
+  6. trabalhadores da vinha
+  7. rico e Lázaro
+
+  O Google repete os cinco primeiros, com "filho pródigo significado" e "parábola do semeador explicação".
+- **"Por que Deus…"** (perguntas de mistério, boas para gancho):
+  - destruiu Sodoma e Gomorra;
+  - endureceu o coração de Faraó;
+  - não aceitou a oferta de Caim;
+  - criou o Leviatã.
+- **Personagens.** "a mulher samaritana era adúltera" (Google) e "a mulher samaritana the chosen" (YouTube) mostram
+  curiosidade sobre ela. "judas se enforcou" e "zaqueu o publicano" também aparecem.
+- **Época.** "o que significa advento" aparece em "o que significa" no YouTube e no Google. O Advento começa agora, e o
+  Natal está perto. **Não há lição de Natal ou Advento publicada.**
+- **Vídeo bíblico em desenho é muito procurado** ("desenho bíblico", "história bíblica animada"), mas quase sempre para
+  crianças (§ 3).
+
+### Pautas candidatas
+
+| # | Pauta (história → dúvida) | Lição do link | Demanda | Gancho | Cena | Lição | Momento | Original. | Total |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | **Pedro negou três vezes e ouviu três vezes "você me ama?"** → "como saber se Deus me perdoou" | deus-me-aceita-de-volta | 5 | 5 | 5 | 5 | 3 | 5 | **28** |
+| 2 | Filho pródigo → "filho pródigo significado", arrependimento | arrepender-se | 4 | 5 | 5 | 5 | 3 | 4 | **26** |
+| 3 | Pedro anda sobre as águas e afunda → medo | vencer-o-medo | 3 | 4 | 5 | 5 | 3 | 4 | **24** |
+| 4 | A samaritana no poço → "era adúltera?" e o que Jesus disse sobre adorar | adoracao | 4 | 4 | 4 | 4 | 4 (série em alta) | 5 | **25** |
+| 5 | Dez curados, um volta para agradecer → gratidão | gratidao | 2 | 4 | 4 | 5 | 3 | 5 | **23** |
+| 6 | Advento e Natal: o que significa esperar → "o que significa advento" | **não há lição** | 4 | 3 | 4 | 1 | 5 | 5 | sugerir lição |
+| 7 | Parábola do semeador (a mais procurada) | **não há lição** | 5 | 3 | 4 | 1 | 3 | 5 | sugerir lição |
+
+### Recomendação
+
+- **Ordem dos vídeos:**
+  - Seguir com o **filho pródigo**, cujo roteiro já está pronto.
+  - O **próximo vídeo** deve ser o **#1, Pedro**: é a resposta mais direta à dúvida mais buscada.
+  - O #1 e o #2 respondem à mesma dúvida de perdão com histórias diferentes. **Não fazer os dois seguidos sem outra
+    história no meio**, se o editor preferir variar.
+- **Sugestões de lição para a rotina do Discipulado,** para virarem vídeo depois:
+  - "O que significa o Advento?", antes do Natal;
+  - a parábola do semeador.
