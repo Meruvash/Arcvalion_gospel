@@ -1,0 +1,20 @@
+[
+ {"id": 1, "quem": "jesus", "fala": "Por favor, me dê um pouco de água."},
+ {"id": 2, "quem": "mulher", "fala": "O senhor é judeu, e eu sou samaritana. Então como é que o senhor me pede água?"},
+ {"id": 3, "quem": "narrador", "fala": "Você sabia? Foi a essa mulher, num poço, ao meio-dia, que Jesus revelou que era o Messias."},
+ {"id": 4, "quem": "narrador", "fala": "Jesus disse que, se ela soubesse quem estava pedindo,"},
+ {"id": 5, "quem": "jesus", "fala": "você pediria, e ele lhe daria a água da vida."},
+ {"id": 6, "quem": "mulher", "fala": "O senhor não tem balde para tirar água, e o poço é fundo."},
+ {"id": 7, "quem": "jesus", "fala": "Vá chamar o seu marido e volte aqui!"},
+ {"id": 8, "quem": "mulher", "fala": "Eu não tenho marido!"},
+ {"id": 9, "quem": "narrador", "fala": "E Jesus contou a vida dela: ela já tinha tido cinco maridos, e o de agora não era seu marido."},
+ {"id": 10, "quem": "mulher", "fala": "Agora eu sei que o senhor é um profeta!"},
+ {"id": 11, "quem": "narrador", "fala": "E ela mudou de assunto: em que monte se deve adorar a Deus?"},
+ {"id": 12, "quem": "jesus", "fala": "Deus é Espírito, e por isso os que o adoram devem adorá-lo em espírito e em verdade."},
+ {"id": 13, "quem": "mulher", "fala": "Eu sei que o Messias, chamado Cristo, tem de vir."},
+ {"id": 14, "quem": "jesus", "fala": "Pois eu, que estou falando com você, sou o Messias."},
+ {"id": 15, "quem": "narrador", "fala": "Ela deixou ali o seu pote e correu para a cidade."},
+ {"id": 16, "quem": "mulher", "fala": "Venham ver o homem que disse tudo o que eu tenho feito. Será que ele é o Messias?"},
+ {"id": 17, "quem": "narrador", "fala": "Ela foi ao poço buscar água e voltou sem o pote. E muitos daquela cidade creram em Jesus."},
+ {"id": 18, "quem": "narrador", "fala": "E você: o que deixaria no poço?"}
+]

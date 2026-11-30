@@ -286,7 +286,7 @@ def hand(c, x, y, ang, sc=1.0, kind='open', skin=None):
     line(c, rot([(-14, 40), (6, 52), (24, 38)], ang - math.pi/2, x, y, sc), 0.9)
 
 # ================================================================ corpos (quadrinho: cabeça ~1/6,5 da altura)
-NECK = (450, 220)          # onde o queixo encosta (cabeça presa)
+NECK = (650, 220)          # onde o queixo encosta (cabeça presa)
 HEAD_SC = 0.56             # escala da cabeça sobre o corpo
 
 def limb(c, pts, w0, w1, col):
@@ -320,6 +320,10 @@ def pose_pts(pose, sgn, sx, sy, sw):
         return (sx + 20, sy + 300), (sx - 90, sy + 470), 'hold'
     if pose == 'corre':
         return (sx + sgn*40, sy + 300), (sx + sgn*10 + (120 if sgn == 1 else -60), sy + (430 if sgn == 1 else 520)), 'fist'
+    if pose == 'sit_offer' and sgn == -1:
+        return (sx - 60, sy + 300), (sx - 250, sy + 360), 'open_up'
+    if pose.startswith('sit'):
+        return (sx + sgn*50, sy + 330), (sx - sgn*40, sy + 640), 'open'
     return (sx + sgn*36, sy + 320), (sx + sgn*44, sy + 620), 'open'
 
 SIZES = {   # ombro (meia largura), cintura, barra, comprimento da barra
@@ -327,9 +331,12 @@ SIZES = {   # ombro (meia largura), cintura, barra, comprimento da barra
 
 def body(kind, pose='down'):
     """corpo de quadrinho (cabeça ~1/6,5 da altura). Desenha num quadro 900x1880, pescoço em NECK; devolve a imagem."""
-    c = Canvas(900, 1880, seed=21)
-    cx = 450
+    c = Canvas(1300, 1880, seed=21)
+    cx = 650
     sw, ww, hw, hem = SIZES[kind]
+    sit = pose.startswith('sit')
+    if sit:                                           # sentado: joelhos para a frente, saia curta e larga
+        hem, hw = 1260, hw*1.35
     sy = 290                                          # altura dos ombros
     wy = 900 if kind != 'disc1' else 860              # cintura
     tun = {'jesus': CREAM, 'mulher': OCHRE, 'disc1': GREY, 'disc2': hexc('#8a6a4e')}[kind]
