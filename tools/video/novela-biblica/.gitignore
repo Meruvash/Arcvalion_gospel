@@ -1,0 +1,11 @@
+toon/fonts/
+*.pkl
+*.mp4
+*.wav
+*.mp3
+frames/
+fframes/
+bframes/
+voz/
+sfx/
+*.png
