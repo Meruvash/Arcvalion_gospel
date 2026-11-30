@@ -1,0 +1,190 @@
+{
+ "slug": "dino-prazo-final-rondonia-relatorio-queimadas-multa-100-mil-adpf-743",
+ "data": "2026-11-30",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Dino dá prazo final a Rondônia sobre queimadas, sob multa diária de R$ 100 mil",
+ "lide": "O ministro Flávio Dino, do STF, deu cinco dias corridos, improrrogáveis, para que os governos de Rondônia e do Pará entreguem relatório atualizado sobre as medidas de prevenção e combate aos incêndios florestais, sob pena de multa diária de R$ 100 mil. A decisão foi assinada na quinta-feira (26), informaram o Rondoniagora e o Rondoniaovivo.",
+ "por_que_importa": "A fumaça das queimadas fecha escolas, adoece crianças e idosos e trava a vida no campo e na cidade. Se a multa correr, quem paga é o caixa do Estado, ou seja, o contribuinte de Rondônia, por um relatório que não foi entregue a tempo.",
+ "numeros": [
+  [
+   "5 dias",
+   "corridos é o prazo final, sem prorrogação, para entregar o relatório",
+   "Rondoniagora, 29/11/2026"
+  ],
+  [
+   "R$ 100 mil",
+   "por dia é a multa para cada estado que descumprir",
+   "Rondoniaovivo, 28/11/2026"
+  ],
+  [
+   "10 dias",
+   "era o prazo da decisão de 31 de outubro, que Rondônia e Pará não cumpriram",
+   "Rondoniagora, 29/11/2026"
+  ]
+ ],
+ "corpo": [
+  "Em 31 de outubro, Dino havia mandado os estados da Amazônia Legal e do Pantanal informarem suas ações contra o fogo. Segundo o ministro, quase todos atenderam, mas Rondônia e Pará ficaram sem resposta depois do fim do prazo. A multa tem base nos artigos 139 e 536 do Código de Processo Civil.",
+  "A cobrança ocorre na ADPF 743, ação da Rede Sustentabilidade de 2021 em que o STF reconheceu falhas estruturais nas políticas contra incêndios e desmatamento e passou a exigir relatórios periódicos da União e dos estados. Até a publicação, não localizamos manifestação do governo de Rondônia sobre a decisão."
+ ],
+ "no_brasil": "O prazo vence nesta semana. Se Rondônia entregar o relatório, não há multa; se não entregar, a cobrança diária começa a correr contra o Estado. O Pará vive a pior temporada de focos de calor para novembro em 17 anos, segundo dados do Inpe citados pelo Rondoniaovivo.",
+ "critica": [
+  {
+   "fonte": "Ministro Flávio Dino, na decisão, segundo o Rondoniagora",
+   "texto": "A quase totalidade dos Estados apresentou as informações solicitadas. O Estado do Pará (um dos mais afetados) e o Estado de Rondônia, contudo, permaneceram inertes após o encerramento do prazo",
+   "citacao": true,
+   "url": "https://www.rondoniagora.com/geral/flavio-dino-da-ultimato-a-rondonia-apos-descumprimento-de-decisao-do-stf-e-fixa-multa-diaria-de-r-100-mil"
+  },
+  {
+   "fonte": "Governo de Rondônia",
+   "texto": "Não localizamos nota do governo estadual sobre a decisão até a publicação; o espaço fica aberto para a manifestação.",
+   "citacao": false,
+   "url": "https://www.rondoniaovivo.com/noticia/geral/2026/11/28/fogo-na-amazonia-rondonia-e-para-descumprem-ordem-do-stf-e-recebem-prazo-final-contra-queimadas.html"
+  }
+ ],
+ "para_quem": [
+  "Moradores de Rondônia afetados pela fumaça",
+  "Produtores rurais e brigadistas da região",
+  "Quem acompanha as contas do governo estadual"
+ ],
+ "nao_e_para": [
+  "A multa só corre se o prazo de 5 dias for descumprido",
+  "A decisão cobra informação, não pune produtor rural",
+  "Não localizamos a decisão no site do STF; os fatos vêm de dois veículos de Rondônia"
+ ],
+ "veredito": "Vale acompanhar. Entregar um relatório no prazo é o mínimo que se espera de um governo diante do fogo. Rondônia não precisa de multa, precisa de plano em dia e de brigada no campo.",
+ "versiculo": {
+  "texto": "Quem é fiel no mínimo também é fiel no muito; quem é injusto no mínimo também é injusto no muito.",
+  "referencia": "Lucas 16.10",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "Rondoniagora: Flávio Dino dá ultimato a Rondônia após descumprimento de decisão do STF e fixa multa diária de R$ 100 mil (29/11/2026)",
+   "url": "https://www.rondoniagora.com/geral/flavio-dino-da-ultimato-a-rondonia-apos-descumprimento-de-decisao-do-stf-e-fixa-multa-diaria-de-r-100-mil",
+   "data": "29/11/2026",
+   "tipo": "reportagem_local"
+  },
+  {
+   "nome": "Rondoniaovivo: Rondônia e Pará descumprem ordem do STF e recebem prazo final contra queimadas (28/11/2026)",
+   "url": "https://www.rondoniaovivo.com/noticia/geral/2026/11/28/fogo-na-amazonia-rondonia-e-para-descumprem-ordem-do-stf-e-recebem-prazo-final-contra-queimadas.html",
+   "data": "28/11/2026",
+   "tipo": "reportagem_local"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 66,
+  "trilha": "quente",
+  "abrangencia": "rondonia",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Governo de Rondônia descumpre ordem do STF sobre queimadas e pode pagar multa diária com dinheiro público"
+  },
+  "origem": {
+   "nome": "Rondoniagora",
+   "url": "https://www.rondoniagora.com/geral/flavio-dino-da-ultimato-a-rondonia-apos-descumprimento-de-decisao-do-stf-e-fixa-multa-diaria-de-r-100-mil"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 25,
+    "porque": "Decisão em vigor com prazo final e multa diária contra o Estado"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Gestão pública e campo em Rondônia, com efeito indireto para as famílias"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Decisão divulgada em 28 e 29/11, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 9,
+    "porque": "Duas reportagens de veículos de Rondônia diferentes, com trechos da decisão"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Explica quando a multa começa a correr e quem paga"
+   }
+  },
+  "publico": {
+   "pontos": 15,
+   "eixos": {
+    "valor": 7,
+    "viral": 6,
+    "cristao": 2
+   },
+   "criterios": [
+    "Proximidade: Rondônia (4)",
+    "Personagens com nome: Flávio Dino (1)",
+    "Utilidade: prazo e multa explicados (2)",
+    "Tema que já mobiliza o público: fumaça e queimadas (3)",
+    "Conflito claro: STF e governo estadual (3)",
+    "Passagem bíblica que um pastor usaria: Lucas 16.10 (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Flávio Dino dá ultimato a Rondônia após descumprimento de decisão do STF e fixa multa diária de R$ 100 mil",
+  "nucleo": "B - Rondônia",
+  "categoria": "Política / STF / meio ambiente",
+  "coleta": "2026-11-30",
+  "verificacao": {
+   "grau_de_confianca": "medio",
+   "status": "confirmado em dois veículos locais independentes",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "texto integral da decisão (portal de processos do STF bloqueia robô) e resposta do governo de Rondônia"
+  },
+  "duplicidade": {
+   "grupo": "ADPF 743 Rondônia",
+   "itens": [
+    "Rondoniaovivo 28/11",
+    "Rondoniagora 29/11"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber por que Rondônia pode pagar multa ao STF por causa das queimadas",
+   "entidades": [
+    "Flávio Dino",
+    "STF",
+    "Rondônia",
+    "ADPF 743",
+    "queimadas"
+   ],
+   "termos": [
+    "dino multa rondônia queimadas",
+    "adpf 743 rondônia",
+    "stf prazo rondônia incêndios"
+   ],
+   "atualizacao": "entrega do relatório ou início da multa"
+  }
+ },
+ "descricao_seo": "Flávio Dino dá 5 dias a Rondônia e ao Pará para relatório sobre queimadas, sob multa diária de R$ 100 mil, na ADPF 743 do STF.",
+ "instituicao": "Supremo Tribunal Federal",
+ "editora": "Rondoniagora",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura de duas reportagens de Rondônia, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: fatos atribuídos aos dois veículos; citação literal da decisão conferida no Rondoniagora; espaço para o governo estadual registrado; opinião sobre o ato público (não entrega de relatório), sem acusar pessoa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/dino-prazo-final-rondonia-relatorio-queimadas-multa-100-mil-adpf-743.jpg",
+  "credito": "Foto: Joédson Alves/Agência Brasil",
+  "alt": "Gado em pasto seco diante de nuvem de fumaça de queimada (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/0BlcaCD6c1sLDSzq9RSqvIPIob8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_ja_2854.jpg?itok=3bJbC0Y7",
+  "pagina": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-01/janeiro-tem-numero-de-focos-de-calor-duas-vezes-maior-que-media"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-11-30T02:28:34-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-11-30T02:28:34-03:00"
+}
