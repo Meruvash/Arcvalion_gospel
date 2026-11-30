@@ -191,8 +191,6 @@ def mulher_close(c, cx, top, s=1.0, expr='smirk'):
         c.poly(c.ellipse_pts(cx + sgn*104*s, top + 424*s, 36*s, 26*s, 14), col, jitter=0)
     freckles(c, cx, top + 400*s, 140*s, 48*s, 110, seed=7)
     L(c, face, 2.6, closed=True)
-    # sombra preta do véu na testa
-    fill(c, [P(-150, 170), P(-80, 150), P(0, 146), P(80, 150), P(150, 170), P(120, 200), P(0, 190), P(-120, 200)], BLK)
     raised = expr == 'smirk'
     brow(c, [P(-140, 262 - (26 if raised else 0)), P(-96, 240 - (30 if raised else 0)), P(-44, 252 - (14 if raised else 0))], 8*s, HAIR_M, 3)
     brow(c, [P(44, 256), P(96, 248), P(140, 262)], 8*s, HAIR_M, 4)
@@ -211,10 +209,19 @@ def mulher_close(c, cx, top, s=1.0, expr='smirk'):
         mo = [P(-40, ly - 4), P(0, ly - 10), P(40, ly - 4), P(24, ly + 26), P(0, ly + 30), P(-24, ly + 26)]
         fill(c, mo, hexc('#4a1418')); fill(c, [P(-28, ly - 4), P(28, ly - 4), P(24, ly + 5), P(-24, ly + 5)], WHITE, smooth=False)
         L(c, mo, 2.0, closed=True)
-    # cabelo por baixo do véu, mechas escuras saindo na testa e nas laterais
-    for k in range(6):
-        sg = -1 if k < 3 else 1; i = k % 3
-        hair_clump(c, P(sg*(30 + i*40), 150), P(sg*(70 + i*44), 240 + i*20), 46*s, HAIR_M, 2, bend=-sg*10, seed=60 + k)
+    # cabelo cheio por baixo do véu: franja repartida no meio cobrindo o alto da testa e mechas pelas laterais do rosto
+    hair = [P(-176, 200), P(-120, 130), P(-40, 112), P(0, 120), P(40, 112), P(120, 130), P(176, 200), P(182, 330), P(170, 450),
+            P(150, 470), P(138, 360), P(120, 262), P(70, 226), P(16, 214), P(0, 200), P(-16, 214), P(-70, 226), P(-120, 262),
+            P(-138, 360), P(-150, 470), P(-170, 450), P(-182, 330)]
+    fill(c, hair, HAIR_M); L(c, hair, 2.0, closed=True)
+    for sg in (-1, 1):
+        for k in range(4):                              # mechas com fios na franja
+            hair_clump(c, P(sg*(8 + k*34), 126), P(sg*(40 + k*36), 222 + k*12), 44*s, HAIR_M, 3, bend=-sg*12, seed=60 + k + (10 if sg > 0 else 0))
+        for k in range(2):                              # mechas descendo pelas têmporas até o queixo
+            hair_clump(c, P(sg*(150 + k*16), 240), P(sg*(152 + k*14), 470 + k*30), 40*s, HAIR_M, 2, bend=sg*10, seed=80 + k + (10 if sg > 0 else 0))
+    for k in range(10):                                 # brilho no cabelo
+        x = -120 + k*26
+        L(c, [P(x, 140 + abs(x)*0.3), P(x + 8, 190 + abs(x)*0.25)], 1.0, col=hexc('#5a3a2e'))
     front = [P(-190, 260), P(-170, 120), P(-90, 40), P(0, 20), P(90, 40), P(170, 120), P(190, 260), P(150, 180), P(70, 130), P(0, 118),
              P(-70, 130), P(-150, 180)]
     fill(c, front, VEIL); L(c, front, 2.4, closed=True)

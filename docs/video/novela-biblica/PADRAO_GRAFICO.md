@@ -18,7 +18,34 @@ Consolidado em 30/11/2026 a partir da conversa em que nasceram o teste do Zaqueu
 | sempre | **Nenhuma imagem gerada por IA.** Tudo é desenhado em código. |
 | sempre | Elenco novo a cada história, sem copiar personagens de canal nenhum (estilo de referência: ZelvaStudio). |
 
-## 0.1 Estilo vigente: "estilo referência" (aprovado em 30/11/2026)
+## 0.0 Padrão atual: "estilo referência v2" (aprovado em 30/11/2026)
+
+**Decisão do editor:** "Ficou muito bom." e "vamos utilizar esse novo padrão". O traço foi estudado quadro a quadro no
+vídeo de referência, com cores medidas nos pixels. Ele vale para todos os episódios a partir de agora.
+
+- **Código:** `tools/video/novela-biblica/toon/ref2.py`. Imagens de prova em `docs/video/novela-biblica/previews/`.
+- **Render:** só no processador (CPU), sem GPU. Cerca de 3 s por quadro; o RunPod só entra se um dia usarmos o Blender
+  com luz 3D.
+
+| Item | Como é |
+|---|---|
+| Sombra | **preta sólida**: debaixo do queixo e no pescoço (em cunha), no lado do nariz na sombra e na gola |
+| Rosto | anguloso de quadrinho (têmpora, maçã, ângulo do queixo); lado na sombra em tom mais escuro, de borda dura |
+| Pele | rosa-clara **#e8989c** (medida na referência); sombra #c67a90; luz #f4b4ac |
+| Olho | amendoado, com pálpebra pesada e traço grosso em cima; íris castanha meio coberta; brilho; vinco e bolsa em linha fina |
+| Boca | lábio **salmão #f06e66**; ao falar, boca escura com dentes |
+| Bochecha | círculo chapado e **muitas sardas** (#c8603e) |
+| Cabelo | massa em **mechas** com fios por dentro e pontas que quebram o contorno; cabelo **cheio** por baixo do véu (nada de testa careca) |
+| Roupa | gola com sombra preta, dobras em linha fina e **hachura** |
+| Cenário | pintado e **desfocado**, com céu pêssego e lavanda, montes sumindo na névoa e raios de sol suaves |
+| Luz | quente do lado do sol e fria do outro; **contorno de luz** na borda virada para o sol; poeira brilhando; brilho e grão fino |
+| Câmera | close de cabeça e ombros; plano por cima do ombro com o outro personagem desfocado em primeiro plano |
+| Legenda | amarelo-ouro (240, 192, 44), contorno escuro grosso e sombra deslocada |
+
+**Ainda falta, para os próximos episódios:** corpo inteiro neste traço (o plano aberto ainda usa os corpos antigos) e um
+rosto próprio para cada personagem.
+
+## 0.1 Estilo anterior: "estilo referência" (aprovado em 30/11/2026; substituído pelo v2 acima)
 
 Teste aprovado: `tools/video/novela-biblica/toon/estilo_ref.py`, um close de Pedro na fogueira com cerca de 50% de
 semelhança com a referência. A paleta medida, a análise e os prompts estão em `PROMPT_ESTILO_REFERENCIA.md`. Onde as §1

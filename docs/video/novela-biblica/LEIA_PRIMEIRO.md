@@ -39,6 +39,7 @@ filho pródigo e o roteiro e a ficha de "Duas fogueiras" com as regras da noveli
 | `toon/zaqueu.py` | personagens e cenário do teste de 10 s |
 | `toon/prodigo_cast.py` | ficha do filho pródigo: `head`, `body`, `hand`, `figure` com cabeça ancorada, `pig`, paleta |
 | `toon/pedro_cast.py` | ficha de "Duas fogueiras": Pedro, Jesus, os 3 acusadores, `point_hand`, `tied_hands`, `fogueira`, `galo` |
+| `toon/ref2.py` | **padrão atual (estilo referência v2)**: `jesus_close`, `mulher_close`, roupas, pote, fundo pintado, `luz`, `poeira`, `acabamento`, legenda |
 | `toon/estilo_ref.py` | teste aprovado do estilo referência (close de Pedro na fogueira) |
 | `toon/samaritana_cast.py` | ficha da samaritana no estilo referência: `head`, `body` (corpo de quadrinho, braços com cotovelo e punho, mãos grandes), `figure`, `pote`, `poco`, `cenario_poco`, `luz` |
 | `toon/brut_REPROVADO.py` | teste do Brutalismo, só para registro (não usar) |
