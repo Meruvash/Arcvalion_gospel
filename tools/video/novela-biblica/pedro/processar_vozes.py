@@ -15,7 +15,8 @@ for f in falas:
     i = f["id"]; src = f"{HERE}/voz/fala{i}.mp3"; out = f"{HERE}/voz/proc/fala{i}.wav"
     af = ("silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,"
           "silenceremove=stop_periods=-1:stop_duration=0.3:stop_threshold=-45dB,"
-          f"atempo={TEMPO[f['quem']]}")
+          f"atempo={TEMPO[f['quem']]},"
+          "loudnorm=I=-20:TP=-3:LRA=7")   # mesmo volume em todas as falas (consistência entre vozes)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-af", af, "-ar", "44100", "-ac", "1", out], check=True)
     j = subprocess.run(["curl", "-s", "-H", "xi-api-key: dummy", "-F", "model_id=scribe_v1", "-F", "language_code=por",
                         "-F", f"file=@{out}", "https://api.elevenlabs.io/v1/speech-to-text"], capture_output=True, text=True).stdout

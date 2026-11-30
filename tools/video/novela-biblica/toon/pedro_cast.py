@@ -435,7 +435,7 @@ def tied_hands(c, x, y, seed=0):
     c.ink([(x + 40, y + 24), (x + 70, y + 90), (x + 60, y + 150)], 1.2, INK, taper=0.2)
 
 # ================================================================ corpos
-def body(kind):
+def body(kind, pose=None):
     """corpo de frente. pescoço em (350, 90). devolve (imagem, pé)"""
     c = Canvas(760, 1180, seed=21)
     cx = 350
@@ -540,7 +540,7 @@ def body(kind):
     for sgn in (-1, 1):
         c.reseed(70 + sgn)
         sx = cx + sgn*sw
-        if kind == 'empregada' and sgn == -1:            # braço esticado, apontando
+        if kind == 'empregada' and sgn == -1 and pose != 'calmo':   # braço esticado, apontando
             arm = [(sx + 10, 140), (sx - 60, 170), (sx - 190, 230), (sx - 196, 270), (sx - 150, 272), (sx - 30, 240)]
             c.poly(arm, PALE_D); c.ink(arm, 3.2, closed=True)
             point_hand(c, sx - 214, 252, math.pi, sc=1.1, seed=1)
@@ -562,7 +562,7 @@ def body(kind):
             arm = [(sx - sgn*10, 140), (sx + sgn*40, 200), (cx + sgn*60, 470), (cx + sgn*10, 470), (sx - sgn*40, 250)]
             c.poly(arm, PALE); c.ink(arm, 3.2, closed=True)
             continue
-        if kind == 'pedro_patio' and sgn == -1:          # mão aberta pra frente: "eu não!"
+        if kind == 'pedro_patio' and sgn == -1 and pose != 'calmo':  # mão aberta pra frente: "eu não!"
             arm = [(sx + 10, 140), (sx - 60, 200), (sx - 120, 330), (sx - 90, 360), (sx - 20, 260)]
             c.poly(arm, acol); c.ink(arm, 3.2, closed=True)
             hand(c, sx - 116, 352, 2.9, lit=True, seed=7, sc=1.15)
@@ -661,8 +661,9 @@ def galo():
 # ================================================================ montagem
 ANCHOR = {'pedro': 230, 'jesus': 190, 'empregada': 125, 'homem': 125, 'outro': 125}
 
-def figure(kind, who, expr, hs):
-    b, fy = body(kind)
+def figure(kind, who, expr, hs, pose=None):
+    """pose='calmo': sem o gesto da ficha (Pedro com as mãos baixas, empregada sem apontar)"""
+    b, fy = body(kind, pose)
     h = head(who, expr)
     hb = h.getbbox()
     hsm = h.resize((int(h.width*hs), int(h.height*hs)), Image.LANCZOS)

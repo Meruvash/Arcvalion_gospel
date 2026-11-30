@@ -63,7 +63,7 @@ def words(i, t0):
     j = json.load(open(f'{HERE}/voz/stt/fala{i}.json'))
     return [dict(w=w['text'], s=t0 + w['start'], e=t0 + w['end']) for w in j['words'] if w['type'] == 'word']
 T, D, W = {}, {}, {}
-t = 1.0
+t = 2.4            # capa (1 s) + plano de abertura da roda em volta do fogo
 for i in range(1, N + 1):
     T[i] = t; D[i] = dur(f'{HERE}/voz/proc/fala{i}.wav'); W[i] = words(i, t)
     t += D[i] + GAP[i]
@@ -79,7 +79,7 @@ def s(i, txt, k=0, off=-0.06): return at(i, txt, k)['s'] + off
 def e(i): return W[i][-1]['e']
 
 SHOTS = [
-    ('capa', 0, T[1]),
+    ('capa', 0, 1.0), ('roda', 1.0, T[1]),
     ('acusa', T[1], s(1, 'estava')), ('dedo', s(1, 'estava'), T[2]),
     ('nega1', T[2], e(2) + 0.15),
     ('brasas', e(2) + 0.15, s(3, 'só')), ('brasas2', s(3, 'só'), s(3, 'duas', 1) - 0.25), ('duas', s(3, 'duas', 1) - 0.25, T[4]),
@@ -338,7 +338,8 @@ def cast():
     A = {}
     hs = {'pedro': 0.92, 'jesus': 0.9, 'empregada': 0.82, 'homem': 0.86, 'outro': 0.9}
     for ex in ('neutral', 'talk', 'shock', 'grief', 'blink'):
-        A[('pp', ex)] = night(PC.figure('pedro_patio', 'pedro', ex, hs['pedro']))
+        A[('pp', ex)] = night(PC.figure('pedro_patio', 'pedro', ex, hs['pedro'], pose='calmo'))   # mãos baixas
+        A[('ppn', ex)] = night(PC.figure('pedro_patio', 'pedro', ex, hs['pedro']))                # mão erguida: só quando nega
     for ex in ('neutral', 'talk', 'joy', 'blink'):
         A[('pc', ex)] = warm(PC.figure('pedro_patio', 'pedro', ex, hs['pedro']))             # na ceia
     for ex in ('neutral', 'joy', 'grief', 'talk', 'blink', 'shock'):
@@ -350,7 +351,9 @@ def cast():
         A[('jr', ex)] = PC.figure('jesus_praia', 'jesus', ex, hs['jesus'])
     for who in ('empregada', 'homem', 'outro'):
         for ex in ('talk', 'neutral', 'shock', 'blink'):
-            A[(who, ex)] = night(PC.figure(who, who, ex, hs[who]))
+            A[(who, ex)] = night(PC.figure(who, who, ex, hs[who], pose='calmo'))
+    for ex in ('talk', 'neutral'):
+        A[('empa', ex)] = night(PC.figure('empregada', 'empregada', ex, hs['empregada']))   # apontando
     A['fog1'] = PC.fogueira(False); A['fog2'] = PC.fogueira(True); A['galo'] = PC.galo()
     A['patio'] = patio_noite(); A['fora'] = fora_noite(); A['ceia'] = ceia_bg(); A['mesa'] = mesa()
     A['lago'] = lago_bg(); A['praia'] = praia_bg(); A['barco'] = barco()
@@ -397,26 +400,37 @@ def frame(f, A):
         bg = cam(A['patio_blur'], 1.6, FIRE_X, 1700)
         img = close(bg, A[('pp', 'shock')], t, x=560, top=820, h=1700)
         fire_fx(img, 300, 1960, 1.4, t)
-    elif name == 'acusa':
-        # plano aberto: a roda em volta do fogo; a empregada aponta e todos viram a cabeça
-        turned = t > s0 + 0.35
-        cl = [(A[('outro', 'neutral')], 1010, 1930, 760, not turned),
-              (A[('homem', 'neutral')], 330, 1910, 820, turned),
-              (A[('empregada', talking(1, t))], 300, 2230, 1050, True),
-              (A[('pp', 'shock' if t > s(1, 'homem') else 'neutral')], 930, 2250, 1120, False)]
+    elif name == 'roda':
+        # abertura: Pedro se aquece na roda; a empregada entra pela esquerda, para e fica olhando para ele
+        k = ease(min(1, (t - s0)/(0.75*(s1 - s0))))
+        cl = [(A[('outro', blinky(t, 'neutral', 1.7))], 1060, 1930, 760, True),
+              (A[('homem', 'neutral')], 250, 1910, 820, False),
+              (A[('pp', blinky(t, 'neutral', 1.1))], 1010, 2250, 1120, False),
+              (A[('empregada', 'neutral')], -120 + 400*k, 2230 - 14*abs(math.sin(t*9))*(1 - k), 1050, True)]
         w = patio_world(A, t, cl)
-        img = cam(w, 1.0 + 0.10*ease(u), 650 + 60*u, 1640)
+        img = cam(w, 1.0 + 0.04*ease(u), 650, 1600)
+    elif name == 'acusa':
+        # a empregada estica o braço e aponta para Pedro; a roda inteira vira para ele; Pedro ainda não entendeu
+        lift = spring(t - s0, 9, 18)
+        cl = [(A[('outro', 'neutral')], 1060, 1930, 760, t < s0 + 0.3),
+              (A[('homem', 'neutral')], 250, 1910, 820, t > s0 + 0.3),
+              (A[('pp', 'neutral' if t < s(1, 'homem') else 'shock')], 1010, 2250, 1120, False),
+              (A[('empa', talking(1, t))], 300, 2230, 1050 + 10*lift, True)]
+        w = patio_world(A, t, cl)
+        img = cam(w, 1.02 + 0.08*ease(u), 650 + 30*ease(u), 1640)
     elif name == 'dedo':
+        # por cima do ombro da empregada: o braço dela entra pela esquerda e o dedo aponta para o rosto de Pedro
         bg = cam(A['patio_blur'], 1.8, 950, 1700)
-        img = close(bg, A[('pp', 'shock')], t, x=640, top=300, h=1700)
-        hc = Canvas(700, 400, seed=77); PC.point_hand(hc, 600, 200, math.pi, sc=2.6, seed=1)   # o dedo em primeiro plano
-        hand = night(hc.finish(1.0)).filter(ImageFilter.GaussianBlur(1.2))
+        img = close(bg, A[('pp', 'neutral' if t < s0 + 0.25 else 'shock')], t, x=700, top=300, h=1650)
+        fg = Image.new('RGBA', (FW, FH), (0, 0, 0, 0))
         k = spring(t - s0, 10, 20)
-        img.alpha_composite(hand, (int(-260 + 120*k), 1020))
+        put(fg, A[('empa', talking(1, t))], -120 + 40*k, 2650, 2300, flip=True)
+        img.alpha_composite(fg.filter(ImageFilter.GaussianBlur(2.5)))
     elif name == 'nega1':
+        # só agora a mão sobe: "eu nem conheço esse homem!"
         bg = cam(A['patio_blur'], 1.8, 950 + 40*u, 1700)
         ex = talking(2, t, 'shock', 'talk')
-        img = close(bg, A[('pp', ex)], t, x=600 + 60*ease(u), top=300 + 30*ease(u), h=1700)     # recua meio passo
+        img = close(bg, A[('ppn', ex)], t, x=600 + 60*ease(u), top=300 + 30*ease(u), h=1700)     # recua meio passo
     elif name in ('brasas', 'brasas2'):
         # congela: zoom nas brasas, estalo; tudo escurece em volta
         w = A['patio'].copy(); put(w, A['fog1'], FIRE_X, FIRE_Y + 40, 300)
@@ -469,7 +483,7 @@ def frame(f, A):
         img = cam(w, 1.15 + 0.12*ease(u), 700, 1600)
     elif name == 'nega2':
         bg = cam(A['patio_blur'], 1.8, 820, 1650)
-        img = close(bg, A[('pp', talking(7, t, 'neutral', 'talk'))], t, x=520, top=280, h=1700, flip=True)
+        img = close(bg, A[('ppn', talking(7, t, 'neutral', 'talk'))], t, x=520, top=280, h=1700, flip=True)
     elif name == 'hora':
         # uma hora depois: a lua andou; o outro se aproxima
         k = ease(u)
@@ -490,7 +504,7 @@ def frame(f, A):
     elif name == 'nega3':
         bg = cam(A['patio_blur'], 1.9, 650, 1800)
         z = 1 + 0.08*ease(u)
-        img = close(bg, A[('pp', talking(10, t, 'shock', 'talk'))], t, x=540, top=240, h=1760)
+        img = close(bg, A[('ppn', talking(10, t, 'shock', 'talk'))], t, x=540, top=240, h=1760)
         img = cam(img, z, 540, 760)
         fire_fx(img, 120, 1980, 1.2, t)
     elif name == 'galo':
@@ -752,7 +766,7 @@ def caption(img, t):
 def audio():
     shot = {n: (a, b) for n, a, b in SHOTS}
     crow = T[11] - 1.75
-    sfx = [('noite', 0.0, 0.18, shot['nega3'][1]), ('multidao', T[1], 0.22, 7.5),
+    sfx = [('noite', 0.0, 0.18, shot['nega3'][1]), ('multidao', 1.0, 0.22, 8.5), ('passo', 1.3, 0.35, 1), ('passo', 1.75, 0.3, 1),
            ('susto', s(1, 'estava'), 0.45, 1), ('brasa', shot['brasas'][0], 0.8, 2.5), ('sting', shot['brasas'][0] + 0.05, 0.35, 2),
            ('brasa', shot['duas'][0] + 0.1, 0.5, 2), ('passo', T[6] - 0.05, 0.7, 1), ('passo', T[9] - 0.5, 0.5, 1),
            ('multidao', T[8], 0.2, 6), ('galo', crow, 0.9, 3), ('sting', T[12] + 0.6, 0.35, 2),

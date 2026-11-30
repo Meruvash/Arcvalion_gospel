@@ -117,3 +117,15 @@ Um falante por fala, todas no `eleven_multilingual_v2`, conferidas no `scribe_v1
 | O outro | Vagner de Souza | `IlrWo5tGgTuxNTHyGhWD` |
 
 Texto NTLH reconferido no BibleGateway em 30/11/2026 (Lucas 22:31-62; João 18:15-27; João 21:1-19). Os 13 efeitos e a trilha são do ElevenLabs (`pedro/gen_audio.py`).
+
+## Correções do editor na versão 2 (30/11/2026)
+
+Pedido: "Inconsistências enormes na cena inicial e problema de consistência nas vozes; use uma voz mais suave pra Pedro, aquela que já foi usada nas frases finais, e construa a cena da mulher que aponta pra ele direito."
+
+- **Cena inicial refeita:**
+  - novo plano de abertura (1,4 s) da roda em volta do fogo: Pedro se aquece de mãos baixas, e a empregada entra pela esquerda e para do outro lado da fogueira;
+  - na acusação, ela estica o braço e aponta para Pedro, com a fogueira entre os dois, e a roda vira a cabeça;
+  - o close é por cima do ombro dela: o braço inteiro, ligado ao corpo, entra pela esquerda, e não há mais mão solta no ar;
+  - Pedro só se assusta depois de ser apontado e só ergue a mão ("eu não!") quando nega. Nos outros planos ele fica de mãos baixas (`pose='calmo'` em `pedro_cast.figure`).
+- **Voz de Pedro consistente:** as falas 2, 4, 7 e 10 foram refeitas com a mesma voz (Adriano). Para cada fala foram geradas 5 candidatas, e ficou a mais próxima da fala 18 (a confissão, aprovada pelo editor) em tom, brilho e energia (`pedro/escolher_pedro.py`). A fala 18 ficou como estava.
+- **Volume igual entre as vozes:** todas as falas são niveladas em -20 LUFS antes da mixagem (`processar_vozes.py`).
