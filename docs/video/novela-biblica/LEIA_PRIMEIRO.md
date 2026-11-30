@@ -25,8 +25,9 @@ filho pródigo e o roteiro e a ficha de "Duas fogueiras" com as regras da noveli
    - **Pesquisa do formato Reel de novela:** `reel_novela/`.
    - **Direção do agro:** `DIRECAO_ARTISTICA`, `DIRECAO_MOTION`, `PADRAO_CASEIRO`, `AUDITORIA_PADRAO_OURO`.
 
-   Os originais completos (com folhas, vozes e ferramentas `tools/video/novela/`) estão no ramo
-   `claude/hexfield-novela-roteiro-parte2-swiidk`: `git show origin/claude/hexfield-novela-roteiro-parte2-swiidk:<caminho>`.
+   Os originais completos da novelinha rural (folhas de personagem, vozes, roteiros, produções V1 a V3 e as ferramentas
+   `tools/video/novela/`, com a skill `novela` e os testes) foram trazidos para a main em 30/11/2026, em
+   `docs/video/novela/`. A cópia em `referencias/` é um atalho de leitura.
 
 ## Código (`tools/video/novela-biblica/`)
 
