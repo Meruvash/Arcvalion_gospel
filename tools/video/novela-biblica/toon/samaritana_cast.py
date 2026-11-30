@@ -67,13 +67,13 @@ def head(who, expr='neutral'):
                 x0 = cx + sgn*(rx - 6 + k*12)
                 c.ink([(x0, 360 + k*12), (x0 + sgn*20, 520), (x0 + sgn*4, 660), (x0 + sgn*24, 820 - k*10)], 1.5, HAIR_L, taper=0.5, swell=0.1)
     elif who == 'mulher':
-        veil = [(cx - rx - 56, 880), (cx - rx - 64, 520), (cx - rx - 30, 300), (cx - 120, 180), (cx, 150), (cx + 120, 180),
-                (cx + rx + 30, 300), (cx + rx + 64, 520), (cx + rx + 56, 880)]
-        c.poly(veil, VEIL, jitter=0.4); line(c, veil, 2.4)
+        veil = [(cx - rx - 30, 790), (cx - rx - 64, 520), (cx - rx - 30, 300), (cx - 120, 180), (cx, 150), (cx + 120, 180),
+                (cx + rx + 30, 300), (cx + rx + 64, 520), (cx + rx + 30, 790), (cx + 150, 846), (cx, 872), (cx - 150, 846)]   # barra arredondada
+        c.poly(veil, VEIL, jitter=0.4); line(c, veil, 2.4, closed=True)
         for sgn in (-1, 1):
-            c.poly([(cx + sgn*(rx + 20), 560), (cx + sgn*(rx + 58), 600), (cx + sgn*(rx + 52), 880), (cx + sgn*(rx + 10), 880)], VEIL_D, jitter=0.3)
+            c.poly([(cx + sgn*(rx + 20), 560), (cx + sgn*(rx + 58), 600), (cx + sgn*(rx + 40), 780), (cx + sgn*(rx + 6), 820)], VEIL_D, jitter=0.3)
             for k in range(3):
-                line(c, [(cx + sgn*(rx + 10 + k*14), 420 + k*40), (cx + sgn*(rx + 22 + k*12), 860)], 1.1)
+                line(c, [(cx + sgn*(rx + 10 + k*14), 420 + k*40), (cx + sgn*(rx + 18 + k*10), 790 - k*20)], 1.1)
     # orelhas (não na mulher nem em Jesus: cobertas)
     if who in ('disc1', 'disc2'):
         for sgn in (-1, 1):
