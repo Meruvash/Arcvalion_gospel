@@ -32,6 +32,7 @@ def head_jesus(expr):
     nariz fino, barba cheia e bem desenhada, cabelo ondulado com brilho, lábios. Mesmo traço e mesma paleta."""
     c = Canvas(600, 760, seed=11)
     cx, cy, rx, ry, _, _ = FACES['jesus']
+    rx += 14                     # másculo (pedido do editor): rosto mais largo, mandíbula forte
     joy, blink, talk, stern = (expr == e for e in ('joy', 'blink', 'talk', 'stern'))
 
     # cabelo de trás: ondas que caem até os ombros
@@ -53,16 +54,19 @@ def head_jesus(expr):
         a = 2*math.pi*i/24 - math.pi/2
         r = 1 + c.rng.uniform(-0.012, 0.012)
         s = math.sin(a)
-        narrow = 1 - 0.16*max(0, s)**2
-        pts.append((cx + rx*r*math.cos(a)*narrow, cy + ry*r*s))
+        narrow = 1 - 0.05*max(0, s)**2
+        x = cx + rx*r*math.cos(a)*narrow
+        if s > 0.3:              # ângulo da mandíbula
+            x += math.copysign(18*(s - 0.3), math.cos(a))
+        pts.append((x, cy + ry*r*s))
     c.reseed(4); c.poly(pts, SKIN)
     mask = Canvas(600, 760); mask.reseed(4); mask.poly(pts, SKIN)
     sh = Canvas(600, 760); sh.reseed(5)
     sh.poly([(40, 120), (560, 120), (560, 222), (40, 222)], SKIN_D, smooth=False)      # sombra do cabelo na testa
+    for sgn in (-1, 1):   # sombra sob o osso da face
+        sh.poly([(cx + sgn*104, 470), (cx + sgn*156, 452), (cx + sgn*152, 464), (cx + sgn*108, 480)], SKIN_D)
     c.im.alpha_composite(mask_with(sh.im, mask.im))
     hl = Canvas(600, 760); hl.reseed(6)
-    for sgn in (-1, 1):   # maçãs do rosto
-        hl.poly([(cx + sgn*78, 448), (cx + sgn*108, 443), (cx + sgn*110, 452), (cx + sgn*82, 457)], SKIN_L)
     hl.poly([(cx - 6, 404), (cx + 2, 404), (cx + 2, 468), (cx - 6, 468)], SKIN_L)       # brilho do nariz
     c.im.alpha_composite(mask_with(hl.im, mask.im))
     c.reseed(9); c.ink(pts, 4.0, closed=True)
@@ -81,41 +85,41 @@ def head_jesus(expr):
             c.ink([(ex - 18, ey + 16), (ex, ey + 20), (ex + 18, ey + 16)], 1.4, FINE)        # bochecha que sobe
             c.ink([(ex + sgn*30, ey + 2), (ex + sgn*42, ey - 4)], 1.3, FINE)
         else:
-            eye = [(ex - 28, ey + 2), (ex - 12, ey - 13), (ex + 10, ey - 14), (ex + 28, ey - 1), (ex + 12, ey + 11), (ex - 10, ey + 11)]
+            eye = [(ex - 26, ey + 2), (ex - 12, ey - 10), (ex + 10, ey - 11), (ex + 26, ey - 1), (ex + 12, ey + 9), (ex - 10, ey + 9)]
             c.poly(eye, LILAC)
             pdx = -sgn*4 if stern else 0
-            c.d.ellipse([(ex + pdx - 12)*K, (ey - 11)*K, (ex + pdx + 12)*K, (ey + 11)*K], fill=IRIS + (255,))
+            c.d.ellipse([(ex + pdx - 10)*K, (ey - 9)*K, (ex + pdx + 10)*K, (ey + 9)*K], fill=IRIS + (255,))
             c.d.ellipse([(ex + pdx - 6)*K, (ey - 5)*K, (ex + pdx + 6)*K, (ey + 7)*K], fill=INK + (255,))
             c.d.ellipse([(ex + pdx - 7)*K, (ey - 8)*K, (ex + pdx - 2)*K, (ey - 3)*K], fill=PALE + (255,))
-            low = 0.12 if stern else 0.0
+            low = 0.3 if stern else 0.2
             c.poly([(ex - 30, ey - 22), (ex + 30, ey - 22), (ex + 28, ey - 6 + 14*low), (ex - 28, ey - 4 + 14*low)], SKIN, smooth=False) if low else None
-            c.ink([(ex - 29, ey + 1), (ex - 12, ey - 13 + 12*low), (ex + 10, ey - 14 + 12*low), (ex + 29, ey - 1)], 4.4, INK)
-            c.ink([(ex + sgn*27, ey - 2), (ex + sgn*36, ey - 9)], 2.2, INK, taper=0.5)        # cílio de fora
-            c.ink([(ex - 22, ey - 24), (ex, ey - 30), (ex + 22, ey - 24)], 1.3, FINE)         # vinco da pálpebra
+            c.ink([(ex - 28, ey + 1), (ex - 12, ey - 10 + 12*low), (ex + 10, ey - 11 + 12*low), (ex + 28, ey - 1)], 5.2, INK)
+            c.ink([(ex - 22, ey - 18), (ex, ey - 22), (ex + 22, ey - 18)], 1.3, FINE)         # vinco da pálpebra
             c.ink([(ex - 16, ey + 11), (ex + 12, ey + 11)], 1.2, FINE)
         # sobrancelhas: arco suave; no olhar firme, retas e um pouco mais baixas (firmeza sem raiva)
         if stern:
-            br = [(ex - sgn*32, ey - 40), (ex, ey - 42), (ex + sgn*34, ey - 44)]
+            br = [(ex - sgn*32, ey - 28), (ex, ey - 32), (ex + sgn*36, ey - 34)]
         elif joy:
-            br = [(ex - 32, ey - 44), (ex, ey - 56), (ex + 34, ey - 46)]
+            br = [(ex - sgn*32, ey - 36), (ex, ey - 44), (ex + sgn*36, ey - 40)]
         else:
-            br = [(ex - sgn*30, ey - 40), (ex - sgn*4, ey - 50), (ex + sgn*34, ey - 44)]
-        c.ink(br, 9, HAIR, taper=0.55)
+            br = [(ex - sgn*32, ey - 32), (ex - sgn*4, ey - 38), (ex + sgn*36, ey - 36)]
+        c.ink(br, 15, HAIR, taper=0.3)
 
     # nariz fino e reto: só a linha do lado da sombra e a ponta
     c.reseed(60)
-    c.ink([(cx + 10, 404), (cx + 12, 450), (cx + 18, 486)], 2.4, FINE, taper=0.5)
-    tip = [(cx - 20, 492), (cx - 8, 480), (cx + 8, 480), (cx + 20, 492), (cx + 8, 504), (cx - 8, 504)]
+    c.ink([(cx + 12, 396), (cx + 16, 450), (cx + 24, 484)], 3.2, INK, taper=0.4)
+    c.ink([(cx - 12, 404), (cx - 14, 446)], 1.4, FINE, taper=0.5)
+    tip = [(cx - 26, 494), (cx - 10, 478), (cx + 10, 478), (cx + 26, 494), (cx + 10, 508), (cx - 10, 508)]
     c.poly(tip, SKIN)
-    c.ink([(cx - 22, 490), (cx - 12, 504), (cx, 506), (cx + 12, 504), (cx + 22, 490)], 2.8)
-    for nx in (cx - 11, cx + 11):
-        nb = c.ellipse_pts(nx, 500, 5, 3, 8); c.poly(nb, INK)
+    c.ink([(cx - 28, 490), (cx - 14, 506), (cx, 509), (cx + 14, 506), (cx + 28, 490)], 3.4)
+    for nx in (cx - 13, cx + 13):
+        nb = c.ellipse_pts(nx, 503, 6, 3.5, 8); c.poly(nb, INK)
 
     # barba cheia e bem desenhada, com ondas e ponta suave no queixo
     c.reseed(71)
-    bd = [(cx - rx + 8, 420), (cx - rx + 16, 520), (cx - 118, 610), (cx - 56, 668), (cx, 688), (cx + 56, 668),
-          (cx + 118, 610), (cx + rx - 16, 520), (cx + rx - 8, 420), (cx + 132, 500), (cx + 92, 566), (cx + 46, 590),
-          (cx, 594), (cx - 46, 590), (cx - 92, 566), (cx - 132, 500)]
+    bd = [(cx - rx + 4, 420), (cx - rx + 8, 540), (cx - 140, 640), (cx - 80, 692), (cx, 704), (cx + 80, 692),
+          (cx + 140, 640), (cx + rx - 8, 540), (cx + rx - 4, 420), (cx + 132, 500), (cx + 92, 566), (cx + 46, 580),
+          (cx, 584), (cx - 46, 580), (cx - 92, 566), (cx - 132, 500)]
     c.poly(bd, HAIR); c.ink(bd[:9], 2.6)
     c.ink(bd[8:] + [bd[0]], 1.4, HAIR_L)
     for k, xx in enumerate((-80, -40, 0, 40, 80)):
@@ -123,8 +127,8 @@ def head_jesus(expr):
     for sgn in (-1, 1):
         c.ink([(cx + sgn*140, 500), (cx + sgn*128, 560), (cx + sgn*100, 620)], 1.5, HAIR_L, taper=0.4)
     # bigode que desce para a barba, deixando os lábios
-    mu = [(cx - 76, 566), (cx - 46, 534), (cx - 8, 526), (cx, 530), (cx + 8, 526), (cx + 46, 534), (cx + 76, 566),
-          (cx + 60, 560), (cx + 30, 546), (cx, 544), (cx - 30, 546), (cx - 60, 560)]
+    mu = [(cx - 84, 572), (cx - 50, 530), (cx - 8, 520), (cx, 526), (cx + 8, 520), (cx + 50, 530), (cx + 84, 572),
+          (cx + 64, 566), (cx + 30, 548), (cx, 546), (cx - 30, 548), (cx - 64, 566)]
     c.poly(mu, HAIR); c.ink(mu[:7], 2.0)
 
     # boca e lábios
@@ -143,7 +147,7 @@ def head_jesus(expr):
         for sgn in (-1, 1):
             c.ink([(cx + sgn*44, my - 6), (cx + sgn*48, my + 4)], 1.6, FINE)
     else:
-        c.poly(lower, SKIN_D); c.ink(lower[3:], 1.3, FINE)
+        c.ink(lower[3:], 1.3, FINE)
         curve = 3 if not stern else 0
         c.ink([(cx - 30, my + 3 - curve), (cx - 12, my + 6), (cx + 12, my + 6), (cx + 30, my + 3 - curve)], 3.0)
 

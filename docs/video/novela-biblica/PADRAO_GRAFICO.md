@@ -11,6 +11,7 @@ Consolidado em 30/11/2026 a partir da conversa em que nasceram o teste do Zaqueu
 | 30/11 | **"Eu não gosto de cabeça voando, não."** A cabeça fica presa: o corpo tem pescoço e o queixo (ou a barba) apoia na gola. A cabeça nunca sobe nem desce separada do corpo. |
 | 30/11 | **Brutalismo Mitológico Cinematográfico reprovado** ("Pode voltar pro padrão de imagem anterior que esse não deu certo"). O prompt e o código ficam só como registro (`toon/brut_REPROVADO.py`, §7). |
 | 30/11 | **"Preciso que você deixe Jesus mais bonito."** Jesus tem desenho próprio (`pedro_cast.head_jesus`): rosto oval harmonioso, olhos amendoados com íris castanha e brilho, nariz fino, barba cheia e bem desenhada, cabelo ondulado com brilho e lábios. Nada de feiura de caricatura nele; o resto do elenco segue a caricatura. |
+| 30/11 | **"Jesus tem que ser másculo."** Bonito e másculo: mandíbula larga e quadrada, sobrancelhas grossas, retas e baixas, olhos sem cílio de enfeite e com pálpebra pesada, nariz reto e forte, sombra sob o osso da face, barba cheia e quadrada cobrindo o queixo, sem maçãs rosadas. |
 | 30/11 | Som sempre gerado no ElevenLabs (narração, trilha e efeitos), como nos vídeos do agro. |
 | sempre | **Nenhuma imagem gerada por IA.** Tudo é desenhado em código. |
 | sempre | Elenco novo a cada história, sem copiar personagens de canal nenhum (estilo de referência: ZelvaStudio). |
