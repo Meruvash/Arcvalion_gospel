@@ -127,7 +127,10 @@ Aplicado ao quadro inteiro já composto, **antes** da legenda:
     aquela fala.
 - **Vozes de personagem (sistema da novela):** uma voz por personagem, um falante por fala.
   - Ver `referencias/novela_rural/ELENCO_FIXO.md` para o método de escolha.
-  - Jesus fica na voz do narrador, a menos que o editor decida outra coisa.
+  - **Jesus tem voz própria, escolhida pelo editor** (decisão de 30/11/2026: "Jesus precisa de uma voz propria
+    especial"). Perfil: homem adulto, grave e caloroso, calmo, sem tom teatral nem sotaque forçado, diferente do narrador
+    e do resto do elenco. Só fala o texto bíblico NTLH, letra por letra, sem introdução do narrador. Amostra de escolha:
+    `eleven_multilingual_v2`, `stability` 0,6, `similarity_boost` 0,85, `style` 0,1, conferida no `scribe_v1`.
 - **Trilha:** `/v1/music` (`music_v1`), descrevendo só o som, sem nome de compositor nem de obra. Exemplo em
   `prodigo/gen_audio.py`: violão dedilhado, violoncelo, toque de oud, final em festa. Instrumental, sem voz.
 - **Efeitos:** `/v1/sound-generation`, um por evento (chicote, moedas, susto, canto do galo, estalo de brasa), cerca de 8

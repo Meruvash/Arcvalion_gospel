@@ -65,7 +65,8 @@ planos.
   - entregar o vídeo e a capa ao editor como arquivo (no repositório entram só roteiros e código).
 
 ## Pendências com o editor (30/11/2026)
-1. Aprovar o roteiro e a ficha de "Duas fogueiras" (Pedro), e escolher um dos 3 títulos.
-2. Decidir se Jesus fala na voz do narrador (proposta) ou com uma voz própria.
-3. Prints do canal ZelvaStudio, se quiser a nota de fidelidade no pixel (`PADRAO_GRAFICO.md` §9).
-4. Pesquisa histórica de figurino com fonte: opcional, se quiser rigor.
+1. ~~Aprovar o roteiro de "Duas fogueiras"~~: **aprovado em 30/11**, com Jesus em voz própria.
+2. Escolher a voz de Jesus entre as 4 amostras (ver o roteiro, "Escolhas que o editor pode mudar").
+3. Aprovar a ficha do elenco de "Duas fogueiras" e escolher um dos 3 títulos.
+4. Prints do canal ZelvaStudio, se quiser a nota de fidelidade no pixel (`PADRAO_GRAFICO.md` §9).
+5. Pesquisa histórica de figurino com fonte: opcional, se quiser rigor.
