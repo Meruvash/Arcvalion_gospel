@@ -12,9 +12,51 @@ Consolidado em 30/11/2026 a partir da conversa em que nasceram o teste do Zaqueu
 | 30/11 | **Brutalismo Mitológico Cinematográfico reprovado** ("Pode voltar pro padrão de imagem anterior que esse não deu certo"). O prompt e o código ficam só como registro (`toon/brut_REPROVADO.py`, §7). |
 | 30/11 | **"Preciso que você deixe Jesus mais bonito."** Jesus tem desenho próprio (`pedro_cast.head_jesus`): rosto oval harmonioso, olhos amendoados com íris castanha e brilho, nariz fino, barba cheia e bem desenhada, cabelo ondulado com brilho e lábios. Nada de feiura de caricatura nele; o resto do elenco segue a caricatura. |
 | 30/11 | **"Jesus tem que ser másculo."** Bonito e másculo: mandíbula larga e quadrada, sobrancelhas grossas, retas e baixas, olhos sem cílio de enfeite e com pálpebra pesada, nariz reto e forte, sombra sob o osso da face, barba cheia e quadrada cobrindo o queixo, sem maçãs rosadas. |
+| 30/11 | **Sem IA por custo** ("o custo da IA torna a publicação inviável"): o estilo da referência é perseguido só em código. |
+| 30/11 | **"Gostei vamos usar esse estilo nas próximas histórias."** O **estilo referência** (§0.1) passa a ser o padrão e substitui o desenho de tinta antigo das §1 a §3 onde houver conflito. |
 | 30/11 | Som sempre gerado no ElevenLabs (narração, trilha e efeitos), como nos vídeos do agro. |
 | sempre | **Nenhuma imagem gerada por IA.** Tudo é desenhado em código. |
 | sempre | Elenco novo a cada história, sem copiar personagens de canal nenhum (estilo de referência: ZelvaStudio). |
+
+## 0.1 Estilo vigente: "estilo referência" (aprovado em 30/11/2026)
+
+Teste aprovado: `tools/video/novela-biblica/toon/estilo_ref.py`, um close de Pedro na fogueira com cerca de 50% de
+semelhança com a referência. A paleta medida, a análise e os prompts estão em `PROMPT_ESTILO_REFERENCIA.md`. Onde as §1
+a §3 falarem outra coisa, valem estas regras:
+
+| Item | Estilo referência (vale) | Desenho antigo (substituído) |
+|---|---|---|
+| Tinta | **preto puro #0b0b0e**, fino e quase uniforme (`line()`: `taper` 0,12, `swell` 0,12, de 1 a 2,6 px) | sépia #170b08, pena com pressão |
+| Pele | **rosa #d690a7**; envelhecida ou queimada #cc6a7f; sombra #b47390 | salmão #ef7a5a |
+| Rosto | bochecha em **círculo chapado** #e8737f, **sardas** laranja #d9733f, rugas e vincos em linha fina, nariz só com o traço do lado da sombra | cabeça de caricatura e traço de massa |
+| Olhos | branco, **íris azul** #5b9ad6, pupila e brilho, pálpebra pesada, sobrancelha com fios; no susto, disco branco com ponto preto | branco lilás e pupila preta |
+| Proporção | **corpo de quadrinho** (cabeça de 1/6 a 1/7 da altura); caricatura e exagero só nos vilões e figurantes | cabeça de 30% a 45% da altura |
+| Cabelo e barba | massa chapada com fios soltos por dentro e mechas que quebram o contorno | cachos e farpas |
+| Luz no personagem | luz da cena por cima da figura: quente do lado da fonte, fria do outro (`warm_light`) | dois tons chapados |
+| Cenário | **pintado com luz**: degradê de céu, brilho radial da fonte (fogueira, sol), névoa, **fundo desfocado** atrás de close, primeiro plano desfocado, faíscas, poeira e bloom | camadas chapadas |
+| Acabamento | bloom suave e grão fino; **sem** o desalinhamento de cor do desenho antigo | `finish()` de desenho antigo |
+| Legenda | amarelo-ouro (240, 192, 44) com contorno escuro grosso e sombra deslocada, de 1 a 3 palavras | amarelo #ffe21a |
+
+**O que continua valendo:**
+- cabeça presa ao corpo;
+- paleta travada por episódio;
+- teste de silhueta;
+- expressões;
+- câmera sempre em movimento;
+- etapas de aprovação;
+- som pelo ElevenLabs;
+- nenhuma IA;
+- o Jesus bonito e másculo (§0).
+
+**Próximos ajustes já mapeados, para chegar perto de 60%:**
+- cabelo com mechas soltas;
+- dobras e costuras na roupa;
+- mãos grandes e expressivas em quase todo plano;
+- cenário menos regular e com mais atmosfera;
+- gesto do corpo, não só câmera e respiração.
+
+**Toda ficha nova** é desenhada neste estilo. "Duas fogueiras" ainda não foi produzido, por isso sua ficha deve ser
+redesenhada nele antes do render.
 
 ## 1. Traço
 - Pena fina: cerca de **3 a 5 px a 1080 de largura**, desenhada com `kit.ink()`. O traço é um polígono de largura
