@@ -39,6 +39,8 @@ filho pródigo e o roteiro e a ficha de "Duas fogueiras" com as regras da noveli
 | `toon/zaqueu.py` | personagens e cenário do teste de 10 s |
 | `toon/prodigo_cast.py` | ficha do filho pródigo: `head`, `body`, `hand`, `figure` com cabeça ancorada, `pig`, paleta |
 | `toon/pedro_cast.py` | ficha de "Duas fogueiras": Pedro, Jesus, os 3 acusadores, `point_hand`, `tied_hands`, `fogueira`, `galo` |
+| `toon/estilo_ref.py` | teste aprovado do estilo referência (close de Pedro na fogueira) |
+| `toon/samaritana_cast.py` | ficha da samaritana no estilo referência: `head`, `body` (corpo de quadrinho, braços com cotovelo e punho, mãos grandes), `figure`, `pote`, `poco`, `cenario_poco`, `luz` |
 | `toon/brut_REPROVADO.py` | teste do Brutalismo, só para registro (não usar) |
 | `prodigo/previa.py` | prévia de 10 s: cenários `patio` e `chiqueiro`, `put`, `cam`, `capa_text`, legenda por palavra |
 | `prodigo/filme.py` | filme completo de 22 planos: estrada, cidade, festa, bezerro, cartelas, câmera limitada, mixagem |
@@ -72,3 +74,4 @@ planos.
    Falta só o editor escolher o título do YouTube (3 propostas em `pedro/youtube.md`).
 4. Prints do canal ZelvaStudio, se quiser a nota de fidelidade no pixel (`PADRAO_GRAFICO.md` §9).
 5. Pesquisa histórica de figurino com fonte: opcional, se quiser rigor.
+6. **Samaritana (próximo episódio, estilo referência):** aprovar o roteiro e a ficha, e decidir a cor da íris (castanha, proposta, ou a azul da referência).
