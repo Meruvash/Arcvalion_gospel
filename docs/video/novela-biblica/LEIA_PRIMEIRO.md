@@ -47,6 +47,7 @@ filho pródigo e o roteiro e a ficha de "Duas fogueiras" com as regras da noveli
 | `prodigo/gen_audio.py` | trilha (`/v1/music`) e efeitos (`/v1/sound-generation`) |
 | `prodigo/gerar_vozes_v2.py` | narração ElevenLabs por fala (`falas.json`) |
 | `prodigo/youtube_exemplo.md` | modelo do pacote do YouTube |
+| `samaritana/` | 1º episódio no estilo referência: `falas.json`, `gerar_vozes.py`, `processar_vozes.py`, `gen_audio.py`, `filme.py` (28 planos), `capa_youtube.py`, `youtube.md` |
 | `pedro/` | "Duas fogueiras": `falas.json`, `gerar_vozes.py` (6 vozes), `processar_vozes.py` (tratamento e `scribe_v1`), `gen_audio.py`, `filme.py` (34 planos), `youtube.md` |
 
 **Arquivos gerados** (`previa.py` e `filme.py` só rodam depois de gerar as vozes em `voz/proc/`; vozes, `*.pkl`, quadros, mp4) não vão para o git; recrie com os scripts. Para um episódio novo,
@@ -74,4 +75,4 @@ planos.
    Falta só o editor escolher o título do YouTube (3 propostas em `pedro/youtube.md`).
 4. Prints do canal ZelvaStudio, se quiser a nota de fidelidade no pixel (`PADRAO_GRAFICO.md` §9).
 5. Pesquisa histórica de figurino com fonte: opcional, se quiser rigor.
-6. **Samaritana (próximo episódio, estilo referência):** aprovar o roteiro e a ficha, e decidir a cor da íris (castanha, proposta, ou a azul da referência).
+6. ~~Samaritana: roteiro, ficha e voz~~: **aprovados em 30/11** (voz Livia, íris castanha). Vídeo entregue; falta escolher o título (`samaritana/youtube.md`).

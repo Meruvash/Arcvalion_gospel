@@ -5,7 +5,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 VOZES = {  # voice_id e ajustes (stability, style)
     "narrador": ("plASsyS7JE6GCAvx9uIc", 0.45, 0.25),   # Marcio, o mesmo dos outros episódios
     "jesus":    ("4r3G9XKliGgVZLKMgjik", 0.60, 0.10),   # Lair, escolhida pelo editor (a mesma em todos os episódios)
-    "mulher":   ("MZxV5lN3cv7hi1376O0m", 0.42, 0.35),   # PROVISÓRIA (amostra 1) até a escolha do editor
+    "mulher":   ("UZ8QqWVrz7tMdxiglcLh", 0.42, 0.35),   # Livia (amostra 3), escolhida pelo editor em 30/11/2026
 }
 falas = json.load(open(f"{HERE}/falas.json", encoding="utf-8"))
 ids = {f["id"] for f in falas} if sys.argv[1] == "todas" else {int(x) for x in sys.argv[1].split(",")}

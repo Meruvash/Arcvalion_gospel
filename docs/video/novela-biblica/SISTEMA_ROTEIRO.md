@@ -50,7 +50,7 @@ O roteiro junta três sistemas já testados:
 | Zaqueu (teste de 10 s) | — | teste de estilo aprovado com a correção da cabeça presa | — |
 | "Ele voltou pedindo emprego e ganhou uma festa" (filho pródigo) | arrepender-se | **entregue em 30/11/2026**, com o filme completo, a versão leve e o pacote do YouTube | `docs/video/roteiros/discipulado-filho-prodigo-arrepender-se.md` |
 | "Duas fogueiras" (Pedro) | deus-me-aceita-de-volta | **vídeo completo entregue em 30/11/2026** (roteiro, voz de Jesus e ficha aprovados; título escolhido pelo editor no final) | `docs/video/roteiros/discipulado-pedro-duas-fogueiras.md` |
-| "Ela foi buscar água e voltou sem o pote" (a samaritana) | adoracao | roteiro e ficha **aguardando o editor**; 1º episódio no estilo referência | `docs/video/roteiros/discipulado-samaritana-adoracao.md` |
+| "Ela foi buscar água e voltou sem o pote" (a samaritana) | adoracao | **vídeo completo entregue em 30/11/2026**; 1º episódio no estilo referência; título escolhido no final | `docs/video/roteiros/discipulado-samaritana-adoracao.md` |
 
 **Próximas pautas da pesquisa de 30/11:**
 - Pedro afunda (vencer-o-medo);

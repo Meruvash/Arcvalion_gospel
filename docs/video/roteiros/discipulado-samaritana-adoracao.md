@@ -1,6 +1,6 @@
 # Roteiro: "Ela foi buscar água e voltou sem o pote" (a samaritana no poço)
 
-**Status:** proposta para o editor (30/11/2026). É o primeiro episódio no **estilo referência** (`PADRAO_GRAFICO.md` §0.1).
+**Status:** roteiro e ficha **aprovados pelo editor em 30/11/2026** ("Sim"); íris castanha (proposta mantida). Voz da samaritana: **Livia** (`UZ8QqWVrz7tMdxiglcLh`, amostra 3, escolhida pelo editor). **Vídeo completo entregue em 30/11/2026**, sem prévia. Título do YouTube: o editor escolhe no final. Código: `tools/video/novela-biblica/samaritana/`.
 Nenhuma voz, trilha ou render antes da aprovação do roteiro e da ficha.
 **Lição do link:** "O que é adoração?" → https://opaladino.com.br/discipulado/adoracao/ (status `publicado`; o versículo
 -chave da lição é João 4:24).
@@ -102,3 +102,13 @@ escrever o nome.
 - **Não chamar a mulher de adúltera nem de prostituta.** O texto diz só que ela teve cinco maridos e que o de agora não
   era seu marido. Se aparecer nos comentários, a resposta é que a Bíblia não diz por quê.
 - **Sem sensualizar a personagem:** véu, vestido longo de trabalho e o pote. Público adulto e jovem.
+
+## Vozes do filme (30/11/2026)
+
+| Personagem | Voz | voice_id |
+|---|---|---|
+| Narrador | Marcio | `plASsyS7JE6GCAvx9uIc` |
+| Jesus | Lair | `4r3G9XKliGgVZLKMgjik` |
+| A samaritana | Livia | `UZ8QqWVrz7tMdxiglcLh` |
+
+As 18 falas foram conferidas no `scribe_v1`. Para a voz dela ficar constante, as falas 10, 13 e 16 foram refeitas, e ficou a candidata mais parecida (em tom, brilho e energia) com as falas 2, 6 e 8. Todas as falas foram niveladas em -20 LUFS.
