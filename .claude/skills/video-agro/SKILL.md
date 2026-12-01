@@ -78,6 +78,7 @@ description: Produz vídeo curto de agronegócio (Reels quadrado, ~1 min) no pad
 ## Entrega técnica
 - **Qualidade do arquivo (26/11/2026):** render com `--video-frame-format png --video-bitrate 16M --max-bitrate 24M` e master com
   `-c:v copy`, recomprimindo só o áudio. Alvo: 10 Mbps ou mais (60 a 100 MB por minuto). Nunca recomprimir o vídeo no master.
+- **Download pelo editor (01/12/2026):** o mp4 final e as capas vão para o ramo `entregas-videos` (só entregas, nunca no `main`), e o editor recebe o link `https://github.com/Meruvash/Arcvalion_gospel/raw/entregas-videos/<pasta>/<arquivo>`. O app não dá botão de download para mp4 grande. Ver `docs/video/GUIA_SESSAO_NOVA.md`, seção 6.1.
 - Áudio final em **48 kHz** (`-ar 48000` depois do `loudnorm`). Confira com `ffprobe` antes de entregar. Ver a direção, seção 3.
 - **Sem limpeza de metadados** (decisão do editor, 19/11/2026): o arquivo sai igual ao do caseiro e do irmão, com a etiqueta padrão do ffmpeg. Nada de `-map_metadata -1`, `-fflags +bitexact` ou remoção de `encoder`.
 

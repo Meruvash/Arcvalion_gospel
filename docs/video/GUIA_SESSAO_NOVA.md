@@ -187,6 +187,18 @@ Os números e as análises completas estão em `PADRAO_CASEIRO.md`, seções 1 e
 - **Item S2 do `auditar_video.py`:** marca falas em que só entra um letreiro suave. É aceitável pela direção de motion,
   mas avise o editor.
 
+## 6.1 Como entregar o vídeo para o editor baixar (01/12/2026)
+O cartão de arquivo do app não dá botão de download para mp4 grande (nem como anexo nem em .zip), e o Google Drive
+conectado só aceita uploads de até 10 MB por aqui. Criar "release" no GitHub é bloqueado nesta sessão. O que funciona:
+- **Ramo `entregas-videos`** (autorizado pelo editor em 01/12/2026): ramo separado, só com os arquivos finais, que
+  **nunca** entra no `main` nem no site. Uma pasta por vídeo (`AAAA-MM-DD-tema/`) com o mp4 e as capas. Clone à parte (por
+  exemplo `/home/user/webdoc-research/entregas-git`), commit e `git push origin entregas-videos`.
+- **Link para o editor:** `https://github.com/Meruvash/Arcvalion_gospel/raw/entregas-videos/<pasta>/<arquivo>` (baixa direto
+  no celular). Confira com `curl -sL <link> | sha256sum` contra o arquivo local antes de mandar.
+- Limite do GitHub: 100 MB por arquivo. Os vídeos de 60 s a 16 Mbps ficam perto de 100 MB; se passar, exporte com
+  `--video-bitrate 12M`.
+- Continue mandando também pelo `SendUserFile` (para ver no app), mas o link é o caminho garantido do download.
+
 ## 7. O que fica fora do repositório (e como refazer)
 
 - **Vídeos finais, capas e prévias:** `/home/user/webdoc-research/roteiros/` (o contêiner da sessão é apagado). Se o
