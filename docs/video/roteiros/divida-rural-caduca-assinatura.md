@@ -1,4 +1,8 @@
-# "A dívida rural caduca?": prescrição × reconhecer a dívida (roteiro v1, aguardando aprovação, 01/12/2026)
+# "A dívida rural caduca?": prescrição × reconhecer a dívida (RECUSADO pelo editor em 01/12/2026)
+
+> **Recusado (01/12/2026):** "Tu já fez um vídeo quase que exatamente assim e não deu bom. Lembre-se da regra: sempre
+> pesquise trends pra pauta." Repete o ângulo de "O relógio zerou" (prazo que recomeça) e da prescrição da multa. Os quadros
+> de estilo (`as_scenes.js`) podem ser reaproveitados em outro tema.
 
 Eixo A (dívida e crédito), depois de dois vídeos do eixo B (cerca e servidão) e um do H (poço). O vídeo da cerca passou
 de 5.000 visualizações (editor, 01/12/2026). Segue o mesmo processo: dúvida do Google, a favor do produtor, 100% pintura

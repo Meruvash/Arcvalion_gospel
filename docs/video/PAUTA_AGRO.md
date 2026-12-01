@@ -18,6 +18,16 @@ O que fica de fora:
 **Rodízio:** alternar A e B. Nunca dois vídeos seguidos com a mesma norma ou o mesmo ângulo. Por esta decisão, deixa de
 valer o limite de "1 em cada 4" do eixo A.
 
+## 0. A pauta sai da tendência, não do rodízio (pedido do editor, 01/12/2026)
+> "Tu já fez um vídeo quase que exatamente assim e não deu bom. Lembre-se da regra: sempre pesquise trends pra pauta."
+
+- **Primeiro a tendência, depois o eixo.** Antes de escolher a pauta, faça a pesquisa ampla da seção 2 (autocomplete do
+  Google e do YouTube com sementes de família, herança, terra e dívida; vídeos fortes da semana no Virlo; notícias da semana).
+  O rodízio só desempata entre pautas que já apareceram na pesquisa; ele nunca escolhe a pauta sozinho.
+- **Conferir o histórico de ângulos**, não só de normas: em `PAUTAS_USADAS.md`, procure vídeos com a mesma ideia ("prazo
+  que recomeça", "prescreve", "o banco toma"). Ângulo parecido com vídeo que foi mal é recusa.
+- A lista do que está em alta, com as buscas literais, vai no topo do roteiro.
+
 ## 0. Lado do produtor (decisão do editor, 23/11/2026)
 O portal é **a favor do produtor rural**. A pauta defende o produtor: o que ele ganha, como se protege, o prazo que corre a
 favor dele. Não entra pauta que ensine empregado, caseiro, peão, arrendatário ou fiscal a cobrar o produtor, mesmo
