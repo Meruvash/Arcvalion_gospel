@@ -270,67 +270,169 @@ def mao(t, x, y, s, pele, ang=math.pi/2, aberta=False):
         t.forma([R(-30, -44), R(40, -50), R(70, -14), R(66, 30), R(20, 50), R(-30, 40)], pele, sombra=([R(10, -50), R(70, -14), R(66, 30), R(20, 50)], esc(pele, 0.8)), contorno=4)
         for k in range(3): t.linha([R(40, -30 + k*22), R(64, -26 + k*22)], w=2.5)
 
+def recortado(t, pts, desenha):
+    """desenha os detalhes numa camada à parte e cola só dentro da forma 'pts' (os pontos já suavizados); refaz o contorno"""
+    from PIL import ImageChops
+    S = CT.S
+    td = CT.Tela(t.img.width//S, t.img.height//S); desenha(td)
+    m = Image.new('L', t.img.size, 0); ImageDraw.Draw(m).polygon([(x*S, y*S) for x, y in pts], fill=255)
+    t.img.paste(td.img, (0, 0), ImageChops.multiply(td.img.getchannel('A'), m))
+    Q = [(x*S, y*S) for x, y in pts]
+    t.d.line(Q + [Q[0], Q[1]], fill=INK, width=int(CT.OUTW*S), joint='curve')
+
+def dobras(t, P, linhas, cor, w=3):
+    for pts in linhas:
+        t.linha([P(*q) for q in pts], w=w, cor=cor)
+
+def barra_padrao(t, P, x0, x1, y, h, cor, cor2, tipo='listras'):
+    """faixa decorada (barra da túnica, do manto ou do véu)"""
+    t.forma([P(x0, y), P(x1, y), P(x1, y + h), P(x0, y + h)], cor, suave=False, contorno=3)
+    if tipo == 'listras':
+        t.linha([P(x0, y + h*0.3), P(x1, y + h*0.3)], w=3, cor=cor2); t.linha([P(x0, y + h*0.7), P(x1, y + h*0.7)], w=3, cor=cor2)
+    elif tipo == 'zigue':
+        n = max(2, int(abs(x1 - x0)/40)); pts = []
+        for k in range(n + 1):
+            pts.append(P(x0 + (x1 - x0)*k/n, y + (h*0.25 if k % 2 else h*0.75)))
+        t.linha(pts, w=3, cor=cor2, suave=False)
+    elif tipo == 'pontos':
+        n = max(2, int(abs(x1 - x0)/34))
+        for k in range(n):
+            x = x0 + (x1 - x0)*(k + 0.5)/n; q = P(x, y + h/2)
+            t.elipse(q[0], q[1], 5, 5, cor2, contorno=0)
+
+def _detalhes_tunica(t, P, p, bw, r, rs, rd, rl, deb):
+    t.forma([P(-bw*0.75, 140), P(-bw*0.55, 120), P(-bw*0.5, 1150), P(-bw*0.78, 1150)], rl, contorno=0)
+    tecido = p.get('tecido', 'linho')
+    for k in range(int(bw*2/26)):
+        x = -bw + 13 + k*26
+        if tecido == 'linho':
+            t.linha([P(x, 60 + (k % 3)*20), P(x + 3, 1150)], w=1, cor=esc(r if x < bw*0.2 else rs, 0.93), suave=False)
+        else:                                               # lã: tracinhos de trama
+            for yy in range(120, 1150, 60):
+                q = yy + (k % 2)*30
+                t.linha([P(x, q), P(x + 8, q + 10)], w=1.4, cor=esc(r if x < bw*0.2 else rs, 0.88), suave=False)
+    # dobras: caem do peito e da cintura até a barra, mais fundas embaixo do cinto
+    dobras(t, P, [[(-bw*0.55, 620), (-bw*0.62, 860), (-bw*0.58, 1150)], [(-bw*0.2, 620), (-bw*0.26, 900), (-bw*0.18, 1150)],
+                  [(bw*0.15, 620), (bw*0.10, 880), (bw*0.18, 1150)], [(bw*0.5, 620), (bw*0.58, 900), (bw*0.5, 1150)],
+                  [(-bw*0.42, 200), (-bw*0.36, 380), (-bw*0.4, 540)], [(bw*0.3, 220), (bw*0.36, 400), (bw*0.3, 540)]], rd, w=3)
+    for xx in (-bw*0.36, bw*0.32):                          # vincos fundos (cunhas de sombra)
+        t.forma([P(xx - 10, 640), P(xx + 8, 640), P(xx + 22, 1150), P(xx - 22, 1150)], rd, contorno=0)
+    if p.get('clavos'):                                     # as duas faixas verticais da túnica antiga
+        for sg in (-1, 1):
+            t.forma([P(sg*100, 20), P(sg*126, 20), P(sg*134, 1150), P(sg*104, 1150)], p['clavos'], suave=False, contorno=2)
+    # barra decorada
+    if p.get('barra'):
+        barra_padrao(t, P, -bw - 30, bw + 30, 1050, 46, p['barra'], p.get('barra2', deb), p.get('barra_tipo', 'listras'))
+
 def corpo(t, cx, y0, s, p, gesto=None):
+    """corpo com roupa detalhada (pedido do editor, 01/12/2026): dobras, tecido, debrum na gola e nos punhos, barra
+    decorada, cinto de pano com nó e pontas, manto com barra e sombra projetada"""
     P = lambda x, y: (cx + x*s, y0 + y*s)
     pele = PELES[p.get('pele', 'oliva')]
     r, rs = p.get('roupa', ((196, 176, 140), (156, 136, 100)))
+    rd = esc(rs, 0.78); rl = mist(r, (255, 250, 240), 0.22)
+    deb = p.get('debrum', esc(r, 0.55) if sum(r) > 380 else mist(r, (230, 200, 140), 0.45))
     bw = p.get('ombro', 340); crianca = p.get('crianca', False)
     if crianca: bw *= 0.72
-    barriga = p.get('barriga', 0)
-    tronco = [P(-70, 0), P(-bw*0.6, 30), P(-bw, 110), P(-bw - 20 - barriga*0.3, 300), P(-bw - 30 - barriga, 700), P(-bw - 20, 1150),
-              P(bw + 20, 1150), P(bw + 30 + barriga, 700), P(bw + 20 + barriga*0.3, 300), P(bw, 110), P(bw*0.6, 30), P(70, 0)]
-    t.forma(tronco, r, sombra=([P(bw*0.15, 0), P(bw + 60, 60), P(bw + 80, 1160), P(bw*0.25, 1160)], rs))
+    bar = p.get('barriga', 0)
+    tronco = [P(-70, 0), P(-bw*0.6, 30), P(-bw, 110), P(-bw - 20 - bar*0.3, 300), P(-bw - 30 - bar, 700), P(-bw - 20, 1150),
+              P(bw + 20, 1150), P(bw + 30 + bar, 700), P(bw + 20 + bar*0.3, 300), P(bw, 110), P(bw*0.6, 30), P(70, 0)]
+    tpts = t.forma(tronco, r, sombra=([P(bw*0.15, 0), P(bw + 60, 60), P(bw + 80, 1160), P(bw*0.25, 1160)], rs))
+    def detalhes_tunica(t):
+        _detalhes_tunica(t, P, p, bw, r, rs, rd, rl, deb)
+    recortado(t, tpts, detalhes_tunica)
+    # gola com debrum e pontos de costura
     gola = p.get('gola', 'v')
     if gola == 'v':
-        t.forma([P(-64, -4), P(0, 90), P(64, -4), P(40, -4), P(0, 60), P(-40, -4)], rs, contorno=3, suave=False)
+        t.forma([P(-76, -6), P(0, 104), P(76, -6), P(54, -6), P(0, 70), P(-54, -6)], deb, contorno=3)
+        for k in range(6):
+            a = k/5
+            for sg in (-1, 1):
+                q = P(sg*(64 - 60*a), -2 + 90*a); t.elipse(q[0], q[1], 2.2*s*2, 2.2*s*2, esc(deb, 0.6), contorno=0)
     else:
-        t.forma([P(-80, 0), P(0, 40), P(80, 0), P(70, 26), P(0, 64), P(-70, 26)], rs, contorno=3)
-    if p.get('clavos'):                                     # as duas faixas verticais da túnica antiga
-        for sg in (-1, 1):
-            t.forma([P(sg*110, 20), P(sg*150, 20), P(sg*160, 1150), P(sg*118, 1150)], p['clavos'], suave=False, contorno=3)
+        t.forma([P(-84, -2), P(0, 44), P(84, -2), P(78, 22), P(0, 68), P(-78, 22)], deb, contorno=3)
     if p.get('bordado'):
-        t.forma([P(-90, 2), P(0, 60), P(90, 2), P(96, 26), P(0, 86), P(-96, 26)], p['bordado'], contorno=3)
+        t.forma([P(-96, 2), P(0, 66), P(96, 2), P(104, 34), P(0, 100), P(-104, 34)], p['bordado'], contorno=3)
+        barra_padrao(t, P, -40, 40, 70, 0, p['bordado'], esc(p['bordado'], 0.6), 'pontos')
+    # cinto de pano: faixa com vincos, nó e duas pontas com franja
+    def _cinto(t):
+        if True:
+            c = p['cinto']; cs = esc(c, 0.72); cy = 560
+            L, R = -bw - 40 - bar, bw + 40 + bar
+            t.forma([P(L, cy), P(R, cy), P(R, cy + 54), P(L, cy + 54)], c, sombra=([P(R*0.3, cy), P(R + 10, cy), P(R + 10, cy + 60), P(R*0.3, cy + 60)], cs), contorno=4)
+            for k in range(3): t.linha([P(L + 10, cy + 14 + k*14), P(R - 10, cy + 10 + k*16)], w=2, cor=cs)
+            if not p.get('cinto_simples'):
+                kx = -bw*0.3
+                t.elipse(cx + kx*s, y0 + (cy + 28)*s, 34*s, 30*s, c, contorno=4)
+                for dx, ang in ((-24, -10), (16, 12)):
+                    t.forma([P(kx + dx - 14, cy + 50), P(kx + dx + 14, cy + 50), P(kx + dx + 22 + ang, cy + 250), P(kx + dx - 18 + ang, cy + 250)], c,
+                            sombra=([P(kx + dx, cy + 50), P(kx + dx + 14, cy + 50), P(kx + dx + 22 + ang, cy + 250), P(kx + dx + 2 + ang, cy + 250)], cs), contorno=4)
+                    for f in range(5): t.linha([P(kx + dx - 14 + ang + f*8, cy + 250), P(kx + dx - 14 + ang + f*8, cy + 280)], w=2.4, cor=c)
     if p.get('cinto'):
-        cy = 560
-        t.forma([P(-bw - 30 - barriga, cy), P(bw + 30 + barriga, cy), P(bw + 30 + barriga, cy + 50), P(-bw - 30 - barriga, cy + 50)], p['cinto'], suave=False, contorno=4)
-        if p.get('cinto_ponta'): t.forma([P(60, cy + 40), P(100, cy + 40), P(120, cy + 260), P(70, cy + 250)], p['cinto'], contorno=4)
+        recortado(t, tpts, _cinto)
+    # manto
     manto = p.get('manto')
     if manto:
-        m, ms = manto; tipo = p.get('manto_tipo', 'diagonal')
+        m, ms = manto; tipo = p.get('manto_tipo', 'diagonal'); mb = p.get('manto_barra', mist(m, (236, 200, 120), 0.5)); md = esc(ms, 0.8)
         if tipo == 'diagonal':
+            borda = [P(-bw*0.15, 40), P(bw + 30, 900)]
+            t.forma([P(-bw*0.15 + 30, 60), P(bw + 40, 920), P(bw + 40, 1000), P(-bw*0.15 + 10, 120)], esc(r, 0.7), contorno=0)   # sombra projetada
             t.forma([P(-bw + 10, 110), P(-bw*0.5, 20), P(-bw*0.15, 40), P(bw + 30, 900), P(bw + 30, 1150), P(bw - 120, 1150), P(-bw - 30, 360)], m,
                     sombra=([P(-bw + 10, 110), P(-bw*0.5, 20), P(-bw*0.35, 40), P(-bw*0.6, 380), P(-bw - 30, 360)], ms))
-            for k in range(3): t.linha([P(-bw*0.4 + k*50, 90 + k*24), P(bw*0.6 + k*36, 1000)], w=3)
+            t.linha([P(-bw*0.15 + 6, 50), P(bw + 26, 906)], w=14*s*2, cor=mb, suave=False)                                     # barra do manto
+            t.linha([P(-bw*0.15 + 6, 50), P(bw + 26, 906)], w=3, cor=esc(mb, 0.6), suave=False)
+            dobras(t, P, [[(-bw*0.45, 80), (-bw*0.1, 420), (bw*0.5, 1000)], [(-bw*0.6, 150), (-bw*0.3, 520), (bw*0.2, 1100)],
+                          [(-bw*0.75, 260), (-bw*0.55, 600), (-bw*0.2, 1150)], [(-bw*0.3, 60), (0, 300), (bw*0.6, 860)]], md, w=3.4)
+            for k, (a, b2) in enumerate(((-bw*0.5, 320), (-bw*0.2, 600))):
+                t.forma([P(a - 14, b2), P(a + 10, b2 - 10), P(a + 160, b2 + 330), P(a + 130, b2 + 340)], md, contorno=0)
         elif tipo == 'ombros':                              # manto caindo dos dois ombros, aberto na frente
             for sg in (-1, 1):
+                t.forma([P(sg*(bw*0.25 - 26), 500), P(sg*(bw*0.45 - 30), 1150), P(sg*(bw*0.45 - 6), 1150), P(sg*(bw*0.25), 500)], esc(r, 0.7), contorno=0)
                 t.forma([P(sg*60, 10), P(sg*(bw + 10), 100), P(sg*(bw + 40), 1150), P(sg*(bw*0.45), 1150), P(sg*(bw*0.25), 500), P(sg*90, 60)], m,
                         sombra=([P(sg*(bw*0.6), 120), P(sg*(bw + 50), 100), P(sg*(bw + 50), 1160), P(sg*(bw*0.7), 1160)], ms) if sg > 0 else None)
-        elif tipo == 'xale':                                # xale de oração com listras e franjas
+                t.linha([P(sg*92, 60), P(sg*(bw*0.25 + 4), 500), P(sg*(bw*0.45 + 8), 1150)], w=12*s*2, cor=mb)
+                dobras(t, P, [[(sg*(bw*0.5), 140), (sg*(bw*0.55), 600), (sg*(bw*0.6), 1150)], [(sg*(bw*0.8), 160), (sg*(bw*0.85), 640), (sg*(bw*0.82), 1150)]], md, w=3.4)
+            if p.get('broche'):
+                for sg in (-1, 1): t.elipse(cx + sg*80*s, y0 + 50*s, 16*s, 16*s, p['broche'], contorno=3)
+        elif tipo == 'xale':                                # xale de oração com listras, franjas e as borlas nas pontas
             for sg in (-1, 1):
-                t.forma([P(sg*50, 0), P(sg*(bw + 20), 90), P(sg*(bw + 30), 860), P(sg*(bw*0.35), 860), P(sg*90, 60)], m, contorno=5)
+                t.forma([P(sg*50, 0), P(sg*(bw + 20), 90), P(sg*(bw + 30), 860), P(sg*(bw*0.35), 860), P(sg*90, 60)], m,
+                        sombra=([P(sg*(bw*0.7), 80), P(sg*(bw + 40), 90), P(sg*(bw + 40), 870), P(sg*(bw*0.8), 870)], ms) if sg > 0 else None, contorno=5)
                 for k in range(3):
                     t.linha([P(sg*(bw*0.4), 760 + k*24), P(sg*(bw + 26), 760 + k*24)], w=8, cor=p.get('listra', (40, 70, 150)))
-                for k in range(4):
-                    t.linha([P(sg*(bw*0.45 + k*36), 862), P(sg*(bw*0.45 + k*36 + 4), 940)], w=4, cor=(236, 230, 214))
-    # braços
+                for k in range(5):
+                    t.linha([P(sg*(bw*0.42 + k*30), 862), P(sg*(bw*0.42 + k*30 + 4), 930)], w=3, cor=(236, 230, 214))
+                for q in ((sg*(bw*0.38), 870), (sg*(bw + 26), 870)):                                                # borlas
+                    t.linha([P(q[0], q[1]), P(q[0], q[1] + 110)], w=5, cor=(236, 230, 214))
+                    for nk in range(3): t.elipse(cx + q[0]*s, y0 + (q[1] + 20 + nk*28)*s, 8*s, 8*s, (226, 220, 204), contorno=2)
+                    t.linha([P(q[0], q[1] + 100), P(q[0], q[1] + 140)], w=3, cor=p.get('listra', (40, 70, 150)))
+                dobras(t, P, [[(sg*(bw*0.6), 120), (sg*(bw*0.62), 500), (sg*(bw*0.58), 740)]], md, w=3)
+    # braços: manga com dobras no cotovelo e punho com debrum
+    def manga(pts, punho_a, punho_b, sombra=None):
+        mp = t.forma(pts, r, sombra=sombra)
+        recortado(t, mp, lambda td: td.linha([punho_a, punho_b], w=46*s, cor=deb, suave=False))
     for sg in (-1, 1):
         if gesto == 'aponta' and sg == 1:
-            t.forma([P(bw - 20, 130), P(bw + 220, 250), P(bw + 280, 210), P(bw + 300, 270), P(bw + 220, 330), P(bw - 10, 280)], r,
-                    sombra=([P(bw - 10, 250), P(bw + 220, 310), P(bw + 220, 330), P(bw - 10, 280)], rs))
+            manga([P(bw - 20, 130), P(bw + 220, 250), P(bw + 280, 210), P(bw + 300, 270), P(bw + 220, 330), P(bw - 10, 280)], P(bw + 270, 214), P(bw + 292, 272),
+                  ([P(bw - 10, 250), P(bw + 220, 310), P(bw + 220, 330), P(bw - 10, 280)], rs))
+            dobras(t, P, [[(bw + 90, 200), (bw + 110, 230), (bw + 100, 270)], [(bw + 140, 220), (bw + 150, 250), (bw + 140, 290)]], rd, w=2.6)
             mao(t, cx + (bw + 310)*s, y0 + 240*s, s, pele, ang=-0.2)
         elif gesto == 'mostra' and sg == 1:
-            t.forma([P(bw - 20, 140), P(bw + 40, 400), P(bw - 140, 470), P(bw - 170, 410), P(bw - 40, 360)], r,
-                    sombra=([P(bw + 20, 300), P(bw + 40, 400), P(bw - 40, 360)], rs))
+            manga([P(bw - 20, 140), P(bw + 40, 400), P(bw - 140, 470), P(bw - 170, 410), P(bw - 40, 360)], P(bw - 150, 474), P(bw - 176, 408),
+                  ([P(bw + 20, 300), P(bw + 40, 400), P(bw - 40, 360)], rs))
+            dobras(t, P, [[(bw + 4, 300), (bw - 30, 340), (bw - 60, 360)]], rd, w=2.6)
             mao(t, cx + (bw - 190)*s, y0 + 440*s, s, pele, ang=math.pi, aberta=True)
-        elif gesto == 'bracos' :                             # braços abertos (acolhida)
-            t.forma([P(sg*(bw - 20), 130), P(sg*(bw + 200), 300), P(sg*(bw + 230), 360), P(sg*(bw + 160), 380), P(sg*(bw - 20), 300)], r, contorno=6)
+        elif gesto == 'bracos':
+            manga([P(sg*(bw - 20), 130), P(sg*(bw + 200), 300), P(sg*(bw + 230), 360), P(sg*(bw + 160), 380), P(sg*(bw - 20), 300)], P(sg*(bw + 230), 356), P(sg*(bw + 166), 384))
             mao(t, cx + sg*(bw + 240)*s, y0 + 370*s, s, pele, ang=(0.3 if sg > 0 else math.pi - 0.3), aberta=True)
         elif gesto == 'maos_juntas':
-            t.forma([P(sg*(bw - 10), 130), P(sg*(bw + 30), 400), P(sg*60, 520), P(sg*30, 460), P(sg*(bw - 40), 360)], r, contorno=6)
+            manga([P(sg*(bw - 10), 130), P(sg*(bw + 30), 400), P(sg*60, 520), P(sg*30, 460), P(sg*(bw - 40), 360)], P(sg*70, 524), P(sg*34, 456))
             if sg > 0: mao(t, cx, y0 + 470*s, s, pele, ang=-math.pi/2)
         else:
-            t.forma([P(sg*(bw - 18), 130), P(sg*(bw + 36), 300), P(sg*(bw + 44), 560), P(sg*(bw - 36), 580), P(sg*(bw - 50), 300)], r,
-                    sombra=([P(sg*(bw - 6), 300), P(sg*(bw + 44), 560), P(sg*(bw + 4), 570)], rs) if sg > 0 else None)
+            manga([P(sg*(bw - 18), 130), P(sg*(bw + 36), 300), P(sg*(bw + 44), 560), P(sg*(bw - 36), 580), P(sg*(bw - 50), 300)], P(sg*(bw + 46), 556), P(sg*(bw - 38), 578),
+                  ([P(sg*(bw - 6), 300), P(sg*(bw + 44), 560), P(sg*(bw + 4), 570)], rs) if sg > 0 else None)
+            dobras(t, P, [[(sg*(bw - 30), 330), (sg*(bw), 350), (sg*(bw + 30), 340)], [(sg*(bw - 26), 380), (sg*(bw + 6), 404), (sg*(bw + 34), 392)],
+                          [(sg*(bw - 10), 160), (sg*(bw + 4), 240)]], rd, w=2.4)
             mao(t, cx + sg*(bw + 4)*s, y0 + 604*s, s, pele, ang=math.pi/2)
 
 # ================================================================ elenco
@@ -339,83 +441,83 @@ VERM = ((168, 44, 36), (122, 28, 24))
 AZUL = ((44, 84, 156), (28, 56, 110))
 E = {
     # Jesus: o rosto da iconografia tradicional; cabelo castanho comprido repartido, barba cheia, olhar sereno; túnica clara e manto vermelho
-    'jesus':     dict(pele='oliva', larg=168, maxilar=128, queixo=46, queixo_y=626, olho_dx=80, olho_tam=1.05, iris=(86, 56, 30), nariz='reto', nariz_larg=0.95,
+    'jesus':     dict(clavos=(150, 60, 44), manto_barra=(206, 160, 80), debrum=(150, 60, 44), pele='oliva', larg=168, maxilar=128, queixo=46, queixo_y=626, olho_dx=80, olho_tam=1.05, iris=(86, 56, 30), nariz='reto', nariz_larg=0.95,
                       cabelo='longo_meio', cor_cabelo=(84, 50, 28), barba='cheia', cor_barba=(76, 44, 24), sobr=13, idade=0.3,
                       roupa=LINHO, manto=VERM, manto_tipo='diagonal', ombro=340, expr='sereno'),
     # Pedro: pescador mais velho e forte, testa alta, cabelo e barba grisalhos e encaracolados, nariz largo; manto azul
-    'pedro':     dict(pele='morena', larg=188, maxilar=160, queixo=64, queixo_y=630, olho_dx=86, olho_tam=0.92, nariz='largo', nariz_larg=1.35, testa_y=70,
+    'pedro':     dict(tecido='la', cinto=(120, 80, 46), debrum=(96, 66, 40), manto_barra=(200, 176, 120), pele='morena', larg=188, maxilar=160, queixo=64, queixo_y=630, olho_dx=86, olho_tam=0.92, nariz='largo', nariz_larg=1.35, testa_y=70,
                       cabelo='grisalho_calvo', cor_cabelo=(170, 166, 160), barba='cheia', cor_barba=(186, 182, 176), sobr=18, cor_sobr=(140, 136, 130), idade=0.7,
                       roupa=((150, 110, 70), (112, 78, 46)), manto=AZUL, manto_tipo='diagonal', ombro=390, barriga=20, expr='neutro'),
     # João: o mais jovem, sem barba, cabelo castanho-claro comprido, rosto delicado
-    'joao':      dict(pele='clara', larg=160, maxilar=118, queixo=40, queixo_y=600, olho_dx=78, olho_tam=1.1, iris=(80, 110, 70), nariz='pequeno',
+    'joao':      dict(debrum=(150, 110, 60), cinto=(150, 110, 60), manto_barra=(220, 196, 130), pele='clara', larg=160, maxilar=118, queixo=40, queixo_y=600, olho_dx=78, olho_tam=1.1, iris=(80, 110, 70), nariz='pequeno',
                       cabelo='longo_liso', cor_cabelo=(150, 100, 56), sobr=10, idade=0.0,
                       roupa=((220, 200, 150), (180, 160, 110)), manto=((60, 120, 90), (40, 88, 64)), manto_tipo='diagonal', ombro=320, expr='sereno'),
     # André: irmão de Pedro, magro, cabelo e barba revoltos, rosto comprido
-    'andre':     dict(pele='morena', larg=158, maxilar=120, queixo=44, queixo_y=650, olho_dx=76, olho_tam=0.95, nariz='aquilino', cabelo='despenteado',
+    'andre':     dict(tecido='la', debrum=(80, 90, 70), barra=(90, 100, 80), barra2=(60, 66, 52), pele='morena', larg=158, maxilar=120, queixo=44, queixo_y=650, olho_dx=76, olho_tam=0.95, nariz='aquilino', cabelo='despenteado',
                       cor_cabelo=(66, 44, 30), barba='cheia', cor_barba=(70, 48, 32), sobr=14, idade=0.45,
                       roupa=((120, 130, 110), (88, 96, 80)), ombro=310, cinto=(90, 60, 36), expr='neutro'),
     # Tomé: cabelo curto, barba curta, rosto quadrado, sobrancelhas grossas, desconfiado
-    'tome':      dict(pele='oliva', larg=178, maxilar=158, queixo=60, queixo_y=620, olho_dx=80, olho_tam=0.9, nariz='reto', nariz_larg=1.1, cabelo='curto',
+    'tome':      dict(tecido='la', cinto=(110, 70, 40), debrum=(150, 110, 60), manto_barra=(200, 160, 90), pele='oliva', larg=178, maxilar=158, queixo=60, queixo_y=620, olho_dx=80, olho_tam=0.9, nariz='reto', nariz_larg=1.1, cabelo='curto',
                       cor_cabelo=(44, 30, 22), barba='curta', cor_barba=(50, 34, 24), sobr=19, idade=0.35, palpebra=0.1,
                       roupa=((90, 120, 70), (64, 88, 50)), manto=((140, 100, 60), (104, 72, 42)), manto_tipo='ombros', ombro=350, expr='bravo'),
-    'disc1':     dict(pele='escura', larg=176, maxilar=146, queixo=56, olho_dx=84, nariz='largo', nariz_larg=1.3, cabelo='cacheado', cor_cabelo=(24, 18, 14),
+    'disc1':     dict(tecido='la', cinto=(90, 60, 36), debrum=(110, 60, 36), pele='escura', larg=176, maxilar=146, queixo=56, olho_dx=84, nariz='largo', nariz_larg=1.3, cabelo='cacheado', cor_cabelo=(24, 18, 14),
                       barba='curta', cor_barba=(30, 22, 18), idade=0.3, roupa=((160, 90, 60), (120, 64, 40)), ombro=350, expr='neutro'),
-    'disc2':     dict(pele='clara', larg=170, maxilar=140, queixo=50, olho_dx=80, nariz='arrebitado', cabelo='curto', cor_cabelo=(120, 60, 30),
+    'disc2':     dict(cinto=(140, 100, 60), debrum=(60, 60, 96), pele='clara', larg=170, maxilar=140, queixo=50, olho_dx=80, nariz='arrebitado', cabelo='curto', cor_cabelo=(120, 60, 30),
                       barba='rala', cor_barba=(130, 70, 36), idade=0.15, roupa=((90, 90, 130), (64, 64, 96)), ombro=330, expr='neutro'),
-    'disc3':     dict(pele='morena', larg=182, maxilar=150, queixo=58, olho_dx=84, nariz='aquilino', nariz_larg=1.1, cabelo='calvo', cor_cabelo=(40, 30, 24),
+    'disc3':     dict(tecido='la', cinto=(120, 80, 50), debrum=(140, 112, 70), barra=(150, 110, 60), barra_tipo='zigue', pele='morena', larg=182, maxilar=150, queixo=58, olho_dx=84, nariz='aquilino', nariz_larg=1.1, cabelo='calvo', cor_cabelo=(40, 30, 24),
                       barba='longa', cor_barba=(50, 40, 34), idade=0.55, roupa=((180, 150, 100), (140, 112, 70)), ombro=360, barriga=30, expr='neutro'),
     # Maria, mãe de Jesus: véu azul sobre véu branco, rosto suave de meia-idade
-    'maria':     dict(pele='oliva', fem=True, larg=150, maxilar=112, queixo=40, queixo_y=600, olho_dx=74, olho_tam=1.05, iris=(70, 50, 34), nariz='pequeno', nariz_larg=0.85,
+    'maria':     dict(debrum=(52, 92, 168), barra=(52, 92, 168), barra2=(244, 240, 230), cinto=(150, 120, 90), pele='oliva', fem=True, larg=150, maxilar=112, queixo=40, queixo_y=600, olho_dx=74, olho_tam=1.05, iris=(70, 50, 34), nariz='pequeno', nariz_larg=0.85,
                       cobertura='veu', veu_cor=(52, 92, 168), veu2=(244, 240, 230), cor_cabelo=(50, 32, 22), sobr=8, idade=0.35, boca_larg=38,
                       labio=(176, 96, 90), roupa=((214, 196, 170), (176, 158, 130)), ombro=300, expr='sereno'),
     # Maria Madalena: cabelo ruivo comprido aparecendo sob o manto vermelho
-    'madalena':  dict(pele='clara', fem=True, larg=152, maxilar=114, queixo=40, queixo_y=604, olho_dx=76, olho_tam=1.12, iris=(70, 110, 80), nariz='arrebitado', nariz_larg=0.8,
+    'madalena':  dict(debrum=(160, 40, 50), cinto=(160, 40, 50), manto_barra=(220, 170, 90), broche=(220, 170, 90), pele='clara', fem=True, larg=152, maxilar=114, queixo=40, queixo_y=604, olho_dx=76, olho_tam=1.12, iris=(70, 110, 80), nariz='arrebitado', nariz_larg=0.8,
                       cabelo='longo_ruivo', cor_cabelo=(170, 74, 34), sobr=8, idade=0.2, boca_larg=38, labio_grosso=4, labio=(190, 80, 80),
                       roupa=((200, 170, 150), (160, 130, 112)), manto=((160, 40, 50), (116, 26, 36)), manto_tipo='ombros', ombro=300, expr='triste'),
-    'marta':     dict(pele='morena', fem=True, larg=160, maxilar=128, queixo=46, queixo_y=610, olho_dx=76, olho_tam=0.95, nariz='aquilino', nariz_larg=0.95,
+    'marta':     dict(tecido='la', debrum=(196, 150, 70), cinto=(196, 150, 70), barra=(196, 150, 70), barra_tipo='zigue', barra2=(110, 60, 30), pele='morena', fem=True, larg=160, maxilar=128, queixo=46, queixo_y=610, olho_dx=76, olho_tam=0.95, nariz='aquilino', nariz_larg=0.95,
                       cobertura='veu', veu_cor=(196, 150, 70), cor_cabelo=(30, 20, 16), sobr=10, idade=0.45, boca_larg=40,
                       roupa=((150, 96, 60), (112, 68, 40)), ombro=320, expr='triste'),
-    'maria_b':   dict(pele='oliva', fem=True, larg=148, maxilar=110, queixo=38, queixo_y=598, olho_dx=74, olho_tam=1.1, nariz='pequeno', cobertura='veu', veu_cor=(120, 90, 130),
+    'maria_b':   dict(debrum=(120, 90, 130), cinto=(120, 90, 130), pele='oliva', fem=True, larg=148, maxilar=110, queixo=38, queixo_y=598, olho_dx=74, olho_tam=1.1, nariz='pequeno', cobertura='veu', veu_cor=(120, 90, 130),
                       cor_cabelo=(40, 26, 20), sobr=8, idade=0.2, boca_larg=36, roupa=((170, 150, 170), (130, 112, 130)), ombro=290, expr='triste'),
     # os empregados de Caná: um rapaz magro de cabelo raspado e um homem de pele escura, risonho
-    'empregado': dict(pele='morena', larg=164, maxilar=130, queixo=48, olho_dx=78, olho_tam=1.05, nariz='arrebitado', cabelo='raspado', cor_cabelo=(30, 22, 16),
+    'empregado': dict(tecido='la', debrum=(130, 100, 60), pele='morena', larg=164, maxilar=130, queixo=48, olho_dx=78, olho_tam=1.05, nariz='arrebitado', cabelo='raspado', cor_cabelo=(30, 22, 16),
                       idade=0.05, roupa=((176, 150, 110), (136, 112, 76)), cinto=(110, 70, 40), ombro=300, expr='riso'),
-    'empregado2': dict(pele='escura', larg=184, maxilar=160, queixo=62, olho_dx=84, olho_tam=0.95, nariz='largo', nariz_larg=1.4, cabelo='curto', cor_cabelo=(20, 16, 12),
+    'empregado2': dict(tecido='la', debrum=(96, 80, 60), pele='escura', larg=184, maxilar=160, queixo=62, olho_dx=84, olho_tam=0.95, nariz='largo', nariz_larg=1.4, cabelo='curto', cor_cabelo=(20, 16, 12),
                       barba='rala', cor_barba=(30, 24, 20), idade=0.4, labio_grosso=6, roupa=((130, 120, 100), (96, 88, 72)), cinto=(110, 70, 40), ombro=370, barriga=30, expr='riso'),
     # o mestre-sala, bem vestido e de barba pontuda
-    'dirigente': dict(pele='clara', larg=176, maxilar=140, queixo=48, queixo_y=640, olho_dx=80, olho_tam=0.9, nariz='aquilino', nariz_larg=1.1, cabelo='calvo',
+    'dirigente': dict(barra=(226, 176, 60), barra_tipo='zigue', barra2=(120, 40, 80), debrum=(226, 176, 60), pele='clara', larg=176, maxilar=140, queixo=48, queixo_y=640, olho_dx=80, olho_tam=0.9, nariz='aquilino', nariz_larg=1.1, cabelo='calvo',
                       cor_cabelo=(90, 60, 40), barba='pontuda', cor_barba=(100, 68, 46), idade=0.55, roupa=((120, 40, 80), (86, 26, 58)), bordado=(226, 176, 60),
                       cinto=(226, 176, 60), ombro=360, barriga=50, expr='riso'),
-    'noivo':     dict(pele='oliva', larg=166, maxilar=134, queixo=46, olho_dx=80, olho_tam=1.05, nariz='reto', cabelo='cacheado', cor_cabelo=(40, 26, 18),
+    'noivo':     dict(barra=(196, 58, 40), barra_tipo='pontos', barra2=(226, 176, 60), debrum=(196, 58, 40), pele='oliva', larg=166, maxilar=134, queixo=46, olho_dx=80, olho_tam=1.05, nariz='reto', cabelo='cacheado', cor_cabelo=(40, 26, 18),
                       barba='rala', idade=0.1, faixa=(226, 176, 60), roupa=LINHO, bordado=(196, 58, 40), cinto=(196, 58, 40), ombro=330, expr='medo'),
     # o oficial do rei: turbante e roupa rica, rosto de homem importante e aflito
-    'oficial':   dict(pele='oliva', larg=180, maxilar=150, queixo=56, olho_dx=82, olho_tam=0.95, nariz='aquilino', nariz_larg=1.15, cobertura='turbante',
+    'oficial':   dict(barra=(226, 176, 60), barra_tipo='zigue', barra2=(60, 70, 120), debrum=(226, 176, 60), manto_barra=(226, 176, 60), broche=(226, 176, 60), pele='oliva', larg=180, maxilar=150, queixo=56, olho_dx=82, olho_tam=0.95, nariz='aquilino', nariz_larg=1.15, cobertura='turbante',
                       turbante_cor=(60, 70, 130), joia=(226, 176, 60), barba='curta', cor_barba=(40, 28, 20), cor_cabelo=(40, 28, 20), idade=0.45,
                       roupa=((60, 70, 120), (40, 46, 84)), bordado=(226, 176, 60), manto=VERM, manto_tipo='ombros', cinto=(226, 176, 60), ombro=360, expr='medo'),
-    'filho':     dict(pele='oliva', crianca=True, larg=170, maxilar=136, queixo=50, queixo_y=590, olho_dx=78, olho_tam=1.25, nariz='pequeno', nariz_larg=0.8,
+    'filho':     dict(debrum=(196, 58, 40), cinto=(196, 58, 40), pele='oliva', crianca=True, larg=170, maxilar=136, queixo=50, queixo_y=590, olho_dx=78, olho_tam=1.25, nariz='pequeno', nariz_larg=0.8,
                       cabelo='cacheado', cor_cabelo=(40, 26, 18), idade=0.0, boca_larg=36, roupa=LINHO, expr='riso'),
     # o homem de Betesda: 38 anos doente, magro, cabelo e barba grisalhos e compridos, olhar cansado
-    'paralitico': dict(pele='morena', larg=150, maxilar=112, queixo=40, queixo_y=640, olho_dx=74, olho_tam=0.9, nariz='aquilino', nariz_larg=1.0,
+    'paralitico': dict(tecido='la', debrum=(100, 94, 86), cinto=(90, 70, 50), cinto_simples=True, pele='morena', larg=150, maxilar=112, queixo=40, queixo_y=640, olho_dx=74, olho_tam=0.9, nariz='aquilino', nariz_larg=1.0,
                       cabelo='longo_ondulado', cor_cabelo=(120, 112, 104), barba='longa', cor_barba=(140, 132, 124), sobr=12, idade=0.85, palpebra=0.15, olheira=True,
                       roupa=((130, 124, 116), (96, 90, 84)), ombro=280, expr='triste'),
-    'menino':    dict(pele='morena', crianca=True, larg=172, maxilar=138, queixo=50, queixo_y=590, olho_dx=80, olho_tam=1.3, nariz='arrebitado', nariz_larg=0.8,
+    'menino':    dict(tecido='la', debrum=(64, 104, 64), pele='morena', crianca=True, larg=172, maxilar=138, queixo=50, queixo_y=590, olho_dx=80, olho_tam=1.3, nariz='arrebitado', nariz_larg=0.8,
                       cabelo='despenteado', cor_cabelo=(36, 24, 18), idade=0.0, boca_larg=36, roupa=((90, 140, 90), (64, 104, 64)), cinto=(140, 90, 50), expr='riso'),
     # o cego de nascença: jovem, magro, roupa de mendigo; os olhos ficam fechados até ser curado
-    'cego':      dict(pele='morena', larg=160, maxilar=124, queixo=46, queixo_y=626, olho_dx=78, olho_tam=1.0, nariz='reto', nariz_larg=1.05, cabelo='longo_liso',
+    'cego':      dict(tecido='la', debrum=(110, 90, 66), pele='morena', larg=160, maxilar=124, queixo=46, queixo_y=626, olho_dx=78, olho_tam=1.0, nariz='reto', nariz_larg=1.05, cabelo='longo_liso',
                       cor_cabelo=(30, 22, 16), barba='rala', cor_barba=(40, 30, 22), idade=0.2, roupa=((150, 130, 100), (114, 96, 72)), cinto=(90, 60, 36), ombro=300, expr='neutro'),
     # fariseus: xale de oração listrado sobre a cabeça, filactério na testa, barba longa
-    'fariseu':   dict(pele='clara', larg=172, maxilar=136, queixo=44, queixo_y=640, olho_dx=78, olho_tam=0.85, nariz='aquilino', nariz_larg=1.2, cobertura='tallit',
+    'fariseu':   dict(barra=(40, 70, 150), barra2=(226, 176, 60), debrum=(226, 176, 60), cinto=(40, 70, 150), pele='clara', larg=172, maxilar=136, queixo=44, queixo_y=640, olho_dx=78, olho_tam=0.85, nariz='aquilino', nariz_larg=1.2, cobertura='tallit',
                       veu_cor=(240, 236, 224), listra=(40, 70, 150), barba='longa', cor_barba=(196, 190, 180), cor_cabelo=(190, 184, 176), sobr=16,
                       cor_sobr=(170, 166, 160), idade=0.8, palpebra=0.12, roupa=((40, 50, 80), (28, 34, 58)), manto=((240, 236, 224), (204, 196, 180)), manto_tipo='xale',
                       ombro=350, expr='bravo'),
-    'fariseu2':  dict(pele='morena', larg=184, maxilar=160, queixo=60, queixo_y=630, olho_dx=84, olho_tam=0.85, nariz='largo', nariz_larg=1.3, cobertura='tallit',
+    'fariseu2':  dict(barra=(120, 30, 30), barra2=(226, 176, 60), debrum=(226, 176, 60), cinto=(120, 30, 30), pele='morena', larg=184, maxilar=160, queixo=60, queixo_y=630, olho_dx=84, olho_tam=0.85, nariz='largo', nariz_larg=1.3, cobertura='tallit',
                       veu_cor=(226, 214, 186), listra=(120, 30, 30), barba='cheia', cor_barba=(26, 20, 16), cor_cabelo=(26, 20, 16), sobr=20, idade=0.5,
                       roupa=((90, 50, 50), (64, 34, 34)), manto=((226, 214, 186), (190, 176, 148)), manto_tipo='xale', listra_m=(120, 30, 30), ombro=380, barriga=40, expr='bravo'),
     # Lázaro, saindo do túmulo, enrolado em panos
-    'lazaro':    dict(pele='oliva', larg=162, maxilar=128, queixo=46, olho_dx=78, nariz='reto', cobertura='veu', veu_cor=(236, 232, 220), cor_cabelo=(40, 26, 20),
+    'lazaro':    dict(debrum=(210, 204, 190), pele='oliva', larg=162, maxilar=128, queixo=46, olho_dx=78, nariz='reto', cobertura='veu', veu_cor=(236, 232, 220), cor_cabelo=(40, 26, 20),
                       barba='curta', cor_barba=(46, 32, 24), idade=0.35, roupa=((236, 232, 220), (200, 194, 178)), ombro=320, expr='sereno'),
     # uma pessoa de hoje
-    'hoje':      dict(pele='morena', larg=166, maxilar=130, queixo=48, queixo_y=616, olho_dx=80, olho_tam=1.05, nariz='reto', cabelo='cacheado', cor_cabelo=(24, 16, 12),
+    'hoje':      dict(tecido='la', debrum=(28, 62, 118), pele='morena', larg=166, maxilar=130, queixo=48, queixo_y=616, olho_dx=80, olho_tam=1.05, nariz='reto', cabelo='cacheado', cor_cabelo=(24, 16, 12),
                       idade=0.15, roupa=((40, 90, 160), (28, 62, 118)), gola='redonda', ombro=330, expr='sereno'),
 }
 ELENCO = E
@@ -454,3 +556,24 @@ def closes(nomes, out='closes.png'):
 
 if __name__ == '__main__':
     ficha()
+
+NOMES = {'jesus': 'Jesus', 'pedro': 'Pedro', 'joao': 'João', 'andre': 'André', 'tome': 'Tomé', 'disc1': 'Discípulo 1', 'disc2': 'Discípulo 2',
+         'disc3': 'Discípulo 3', 'maria': 'Maria, mãe de Jesus', 'madalena': 'Maria Madalena', 'marta': 'Marta', 'maria_b': 'Maria de Betânia',
+         'empregado': 'Empregado de Caná', 'empregado2': 'Empregado de Caná 2', 'dirigente': 'Mestre-sala de Caná', 'noivo': 'O noivo',
+         'oficial': 'O oficial do rei', 'filho': 'O filho do oficial', 'paralitico': 'O homem de Betesda', 'menino': 'O menino dos pães',
+         'cego': 'O cego de nascença', 'fariseu': 'Fariseu 1', 'fariseu2': 'Fariseu 2', 'lazaro': 'Lázaro', 'hoje': 'Uma pessoa de hoje'}
+
+def fotos(pasta='fotos_personagens', nomes=None):
+    """uma foto por personagem (1200x1500), para o editor aprovar antes do vídeo"""
+    from PIL import ImageFont
+    d0 = os.path.join(HERE, pasta); os.makedirs(d0, exist_ok=True)
+    f = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf', 56)
+    for n in (nomes or E):
+        bg = Image.new('RGB', (1200, 1500), (0, 0, 0)); a = np.zeros((1500, 1200, 3), np.float32)
+        yy = np.linspace(0, 1, 1500)[:, None, None]; a[:] = (np.array([96, 70, 52])*(1 - yy) + np.array([40, 28, 22])*yy)
+        bg = Image.fromarray(a.astype(np.uint8))
+        im = sprite(n, s=0.62, olhos='fechados' if n == 'cego' else 'abertos'); im.thumbnail((1100, 1330))
+        bg.paste(im, ((1200 - im.width)//2, 40), im)
+        ImageDraw.Draw(bg).text((600, 1440), NOMES.get(n, n), font=f, fill=(255, 226, 160), anchor='mm', stroke_width=5, stroke_fill=(20, 12, 8))
+        bg.save(os.path.join(d0, f'{n}.jpg'), quality=92)
+    print(d0)

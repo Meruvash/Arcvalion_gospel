@@ -20,6 +20,10 @@
 - Nunca use imagem gerada por IA em matéria. Nunca coloque segredo no repositório (ver `docs/DEPLOY.md`).
 - Antes de commit: `python3 tools/noticias/checar_noticia.py`, `python3 tools/estudos/checar_estudo.py`, `python3 tools/discipulado/checar_licao.py`, `python3 -m unittest discover -s tests`, `python3 tools/checar_isolamento.py`.
 - O workflow Deploy publica a cada push na main (aprovado em 29/10/2026); o que está em revisão fica só em /previa/.
+- **Novela Bíblica: personagens aprovados antes do vídeo** (pedido do editor, 01/12/2026): antes de gerar qualquer vídeo,
+  mande ao editor a foto de cada personagem, separada, e só gere vozes, render e cortes depois da aprovação. Os rostos do
+  elenco v2 (`tools/video/novela-biblica/sinais/personagens.py`) foram aprovados. Os vídeos sempre abrem com uma cena,
+  não com uma série de perguntas.
 - Design: copiado do Elite Boardgamers com o preto trocado por azul (tools/estilo_elite.py). Mantenha classes e medidas.
 - `exemplos/` é conteúdo FICTÍCIO só para prévia e testes: nunca copie dali para `conteudo/`.
 - **Vídeos do agro: padrão MP 1.376, mais animação e menos documento** (pedido do editor, 10/11/2026): todo vídeo de agronegócio usa a skill `video-agro`. Roteiro "Você sabia" (`docs/video/PROMPT_VIDEO_AGRO.md`) e imagem conforme `docs/video/DIRECAO_VIDEO_AGRO.md`: pinturas animadas em código à maneira de mestres em domínio público (no mínimo 70% do tempo de tela), abertura bonita e próspera em cores vivas, documento oficial só como prova curta (2 a 3 inserções), segunda voz só se realmente necessária (padrão: sem), nenhuma imagem nem frase-fórmula repetida entre vídeos (registro em `docs/video/CENAS_USADAS.md`) (nada de "Parece erro. Mas não é." virar padrão), legenda amarela. Ferramentas em `tools/video/agro-arte/`.
