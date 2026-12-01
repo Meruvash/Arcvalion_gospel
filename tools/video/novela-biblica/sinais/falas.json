@@ -1,0 +1,783 @@
+[
+ {
+  "id": 1,
+  "batida": 0,
+  "quem": "narrador",
+  "fala": "Jesus deu comida a cinco mil pessoas."
+ },
+ {
+  "id": 2,
+  "batida": 0,
+  "quem": "narrador",
+  "fala": "No dia seguinte, muitos o abandonaram."
+ },
+ {
+  "id": 3,
+  "batida": 1,
+  "quem": "narrador",
+  "fala": "Por que eles foram embora?"
+ },
+ {
+  "id": 4,
+  "batida": 1,
+  "quem": "narrador",
+  "fala": "Quem viu o primeiro sinal antes de todo mundo?"
+ },
+ {
+  "id": 5,
+  "batida": 1,
+  "quem": "narrador",
+  "fala": "Qual é o oitavo sinal, que Jesus anunciou logo no começo?"
+ },
+ {
+  "id": 6,
+  "batida": 1,
+  "quem": "narrador",
+  "fala": "E por que João escolheu justamente esses?"
+ },
+ {
+  "id": 7,
+  "batida": 2,
+  "quem": "narrador",
+  "fala": "Hoje: os sete sinais de João, contados por quem recebeu."
+ },
+ {
+  "id": 8,
+  "batida": 2,
+  "quem": "narrador",
+  "fala": "E, no fim, o oitavo."
+ },
+ {
+  "id": 9,
+  "batida": 3,
+  "quem": "narrador",
+  "fala": "Primeiro sinal: um casamento em Caná."
+ },
+ {
+  "id": 10,
+  "batida": 3,
+  "quem": "maria",
+  "fala": "O vinho acabou.",
+  "ref": "João 2:3"
+ },
+ {
+  "id": 11,
+  "batida": 3,
+  "quem": "jesus",
+  "fala": "Ainda não chegou a minha hora.",
+  "ref": "João 2:4"
+ },
+ {
+  "id": 12,
+  "batida": 4,
+  "quem": "narrador",
+  "fala": "Guarde essa palavra: hora. Ela vai voltar."
+ },
+ {
+  "id": 13,
+  "batida": 5,
+  "quem": "narrador",
+  "fala": "Mesmo assim, Jesus mandou fazer uma coisa estranha."
+ },
+ {
+  "id": 14,
+  "batida": 5,
+  "quem": "jesus",
+  "fala": "Encham de água estes potes.",
+  "ref": "João 2:7"
+ },
+ {
+  "id": 15,
+  "batida": 6,
+  "quem": "narrador",
+  "fala": "Então o dirigente da festa provou a água, e a água tinha virado vinho. Ele não sabia de onde tinha vindo aquele vinho, mas os empregados sabiam.",
+  "ref": "João 2:9"
+ },
+ {
+  "id": 16,
+  "batida": 7,
+  "quem": "narrador",
+  "fala": "Quem viu primeiro foram os empregados, os que carregaram a água."
+ },
+ {
+  "id": 17,
+  "batida": 8,
+  "quem": "narrador",
+  "fala": "Segundo sinal: um pai."
+ },
+ {
+  "id": 18,
+  "batida": 8,
+  "quem": "jesus",
+  "fala": "Vocês só creem quando veem grandes milagres!",
+  "ref": "João 4:48"
+ },
+ {
+  "id": 19,
+  "batida": 8,
+  "quem": "oficial",
+  "fala": "Senhor, venha depressa, antes que o meu filho morra!",
+  "ref": "João 4:49"
+ },
+ {
+  "id": 20,
+  "batida": 9,
+  "quem": "narrador",
+  "fala": "Jesus não foi com ele."
+ },
+ {
+  "id": 21,
+  "batida": 9,
+  "quem": "narrador",
+  "fala": "Só disse uma frase."
+ },
+ {
+  "id": 22,
+  "batida": 9,
+  "quem": "jesus",
+  "fala": "Volte para casa! O seu filho vai viver!",
+  "ref": "João 4:50",
+  "estavel": true,
+  "tts": "Volte, para casa! O seu filho vai viver!"
+ },
+ {
+  "id": 23,
+  "batida": 10,
+  "quem": "narrador",
+  "fala": "Na volta, ele pergunta a hora em que o menino melhorou."
+ },
+ {
+  "id": 24,
+  "batida": 10,
+  "quem": "empregado",
+  "fala": "Ontem, à uma da tarde, a febre passou.",
+  "ref": "João 4:52"
+ },
+ {
+  "id": 25,
+  "batida": 11,
+  "quem": "narrador",
+  "fala": "Terceiro sinal: um doente havia trinta e oito anos, ao lado de um tanque."
+ },
+ {
+  "id": 26,
+  "batida": 11,
+  "quem": "narrador",
+  "fala": "Por que nunca entrou?"
+ },
+ {
+  "id": 27,
+  "batida": 11,
+  "quem": "jesus",
+  "fala": "Você quer ficar curado?",
+  "ref": "João 5:6"
+ },
+ {
+  "id": 28,
+  "batida": 12,
+  "quem": "paralitico",
+  "fala": "Senhor, eu não tenho ninguém para me pôr no tanque quando a água se mexe.",
+  "ref": "João 5:7"
+ },
+ {
+  "id": 29,
+  "batida": 13,
+  "quem": "jesus",
+  "fala": "Levante-se, pegue a sua cama e ande!",
+  "ref": "João 5:8"
+ },
+ {
+  "id": 30,
+  "batida": 14,
+  "quem": "narrador",
+  "fala": "Ninguém em trinta e oito anos. Até Jesus."
+ },
+ {
+  "id": 31,
+  "batida": 15,
+  "quem": "narrador",
+  "fala": "Quarto sinal: cinco mil pessoas com fome, e o lanche de um menino."
+ },
+ {
+  "id": 32,
+  "batida": 15,
+  "quem": "andre",
+  "fala": "Está aqui um menino que tem cinco pães de cevada e dois peixinhos. Mas o que é isso para tanta gente?",
+  "ref": "João 6:9",
+  "estavel": true,
+  "tts": "Está aqui um menino que tem cinco pães de cevada e dois peixinhos. Mas o que é isso, para tanta gente?"
+ },
+ {
+  "id": 33,
+  "batida": 16,
+  "quem": "narrador",
+  "fala": "E todos comeram à vontade.",
+  "ref": "João 6:11"
+ },
+ {
+  "id": 34,
+  "batida": 17,
+  "quem": "narrador",
+  "fala": "E a multidão quis mais do que pão."
+ },
+ {
+  "id": 35,
+  "batida": 17,
+  "quem": "narrador",
+  "fala": "Jesus ficou sabendo que queriam levá-lo à força para o fazerem rei; então voltou sozinho para o monte.",
+  "ref": "João 6:15"
+ },
+ {
+  "id": 36,
+  "batida": 18,
+  "quem": "narrador",
+  "fala": "Quinto sinal, na mesma noite."
+ },
+ {
+  "id": 37,
+  "batida": 18,
+  "quem": "narrador",
+  "fala": "Os discípulos estão no meio do lago, e alguém vem andando em cima da água."
+ },
+ {
+  "id": 38,
+  "batida": 18,
+  "quem": "narrador",
+  "fala": "E ficaram com muito medo.",
+  "ref": "João 6:19"
+ },
+ {
+  "id": 39,
+  "batida": 19,
+  "quem": "jesus",
+  "fala": "Não tenham medo, sou eu!",
+  "ref": "João 6:20"
+ },
+ {
+  "id": 40,
+  "batida": 20,
+  "quem": "narrador",
+  "fala": "No dia seguinte, a multidão voltou atrás de pão."
+ },
+ {
+  "id": 41,
+  "batida": 20,
+  "quem": "narrador",
+  "fala": "E Jesus disse a verdade."
+ },
+ {
+  "id": 42,
+  "batida": 20,
+  "quem": "jesus",
+  "fala": "vocês estão me procurando porque comeram os pães e ficaram satisfeitos e não porque entenderam os meus milagres.",
+  "ref": "João 6:26"
+ },
+ {
+  "id": 43,
+  "batida": 20,
+  "quem": "jesus",
+  "fala": "Eu sou o pão da vida.",
+  "ref": "João 6:35"
+ },
+ {
+  "id": 44,
+  "batida": 20,
+  "quem": "narrador",
+  "fala": "Por causa disso muitos seguidores de Jesus o abandonaram e não o acompanhavam mais.",
+  "ref": "João 6:66"
+ },
+ {
+  "id": 45,
+  "batida": 21,
+  "quem": "narrador",
+  "fala": "Eles queriam um Jesus que desse pão."
+ },
+ {
+  "id": 46,
+  "batida": 21,
+  "quem": "narrador",
+  "fala": "Um mestre se admira à distância; não se adora, nem se obedece."
+ },
+ {
+  "id": 47,
+  "batida": 21,
+  "quem": "narrador",
+  "fala": "Jesus perguntou aos doze:"
+ },
+ {
+  "id": 48,
+  "batida": 21,
+  "quem": "jesus",
+  "fala": "Será que vocês também querem ir embora?",
+  "ref": "João 6:67"
+ },
+ {
+  "id": 49,
+  "batida": 21,
+  "quem": "pedro",
+  "fala": "Quem é que nós vamos seguir? O senhor tem as palavras que dão vida eterna!",
+  "ref": "João 6:68"
+ },
+ {
+  "id": 50,
+  "batida": 22,
+  "quem": "narrador",
+  "fala": "O sexto sinal custou caro a quem recebeu."
+ },
+ {
+  "id": 51,
+  "batida": 23,
+  "quem": "narrador",
+  "fala": "Sexto sinal: um cego de nascença."
+ },
+ {
+  "id": 52,
+  "batida": 23,
+  "quem": "narrador",
+  "fala": "Os discípulos queriam um culpado. Quem tinha pecado?"
+ },
+ {
+  "id": 53,
+  "batida": 23,
+  "quem": "discipulo",
+  "fala": "Foi por causa dos pecados dele ou por causa dos pecados dos pais dele?",
+  "ref": "João 9:2"
+ },
+ {
+  "id": 54,
+  "batida": 23,
+  "quem": "jesus",
+  "fala": "É cego para que o poder de Deus se mostre nele.",
+  "ref": "João 9:3"
+ },
+ {
+  "id": 55,
+  "batida": 24,
+  "quem": "narrador",
+  "fala": "Jesus fez lama, passou nos olhos dele e o mandou ao tanque de Siloé."
+ },
+ {
+  "id": 56,
+  "batida": 24,
+  "quem": "narrador",
+  "fala": "O cego foi, lavou o rosto e voltou vendo.",
+  "ref": "João 9:7"
+ },
+ {
+  "id": 57,
+  "batida": 25,
+  "quem": "narrador",
+  "fala": "Mas os líderes não aceitaram, e o interrogaram duas vezes. Ele respondeu:"
+ },
+ {
+  "id": 58,
+  "batida": 25,
+  "quem": "cego",
+  "fala": "De uma coisa eu sei: eu era cego e agora vejo!",
+  "ref": "João 9:25"
+ },
+ {
+  "id": 59,
+  "batida": 25,
+  "quem": "fariseu",
+  "fala": "Você nasceu cheio de pecado e é você que quer nos ensinar?",
+  "ref": "João 9:34"
+ },
+ {
+  "id": 60,
+  "batida": 25,
+  "quem": "narrador",
+  "fala": "E o expulsaram da sinagoga.",
+  "ref": "João 9:34"
+ },
+ {
+  "id": 61,
+  "batida": 26,
+  "quem": "narrador",
+  "fala": "O único que enxergava na sala era o que tinha nascido cego."
+ },
+ {
+  "id": 62,
+  "batida": 26,
+  "quem": "narrador",
+  "fala": "Agora, expulso e sozinho: quem iria atrás dele?"
+ },
+ {
+  "id": 63,
+  "batida": 27,
+  "quem": "narrador",
+  "fala": "E aí vem o detalhe que quase ninguém percebe:"
+ },
+ {
+  "id": 64,
+  "batida": 27,
+  "quem": "narrador",
+  "fala": "Jesus ficou sabendo que tinham expulsado o homem da sinagoga. Foi procurá-lo",
+  "ref": "João 9:35"
+ },
+ {
+  "id": 65,
+  "batida": 27,
+  "quem": "cego",
+  "fala": "Eu creio, Senhor!",
+  "ref": "João 9:38"
+ },
+ {
+  "id": 66,
+  "batida": 28,
+  "quem": "narrador",
+  "fala": "O sétimo sinal seria o maior de todos."
+ },
+ {
+  "id": 67,
+  "batida": 28,
+  "quem": "narrador",
+  "fala": "E o mais perigoso."
+ },
+ {
+  "id": 68,
+  "batida": 29,
+  "quem": "narrador",
+  "fala": "Sétimo sinal: Lázaro, o amigo de Jesus, estava doente."
+ },
+ {
+  "id": 69,
+  "batida": 29,
+  "quem": "narrador",
+  "fala": "E Jesus esperou. Por quê?"
+ },
+ {
+  "id": 70,
+  "batida": 29,
+  "quem": "narrador",
+  "fala": "Porém quando soube que Lázaro estava doente, ainda ficou dois dias onde estava.",
+  "ref": "João 11:6"
+ },
+ {
+  "id": 71,
+  "batida": 30,
+  "quem": "narrador",
+  "fala": "Ele explicou:"
+ },
+ {
+  "id": 72,
+  "batida": 30,
+  "quem": "jesus",
+  "fala": "eu estou alegre por não ter estado lá com ele, pois assim vocês vão crer.",
+  "ref": "João 11:15"
+ },
+ {
+  "id": 73,
+  "batida": 31,
+  "quem": "narrador",
+  "fala": "Quando chegou, Lázaro estava sepultado havia quatro dias."
+ },
+ {
+  "id": 74,
+  "batida": 31,
+  "quem": "marta",
+  "fala": "Se o senhor estivesse aqui, o meu irmão não teria morrido!",
+  "ref": "João 11:21"
+ },
+ {
+  "id": 75,
+  "batida": 31,
+  "quem": "jesus",
+  "fala": "Eu sou a ressurreição e a vida. Quem crê em mim, ainda que morra, viverá",
+  "ref": "João 11:25"
+ },
+ {
+  "id": 76,
+  "batida": 32,
+  "quem": "narrador",
+  "fala": "Jesus mandou abrir o túmulo."
+ },
+ {
+  "id": 77,
+  "batida": 32,
+  "quem": "narrador",
+  "fala": "Depois de quatro dias, ainda dava?"
+ },
+ {
+  "id": 78,
+  "batida": 32,
+  "quem": "marta",
+  "fala": "Senhor, ele está cheirando mal, pois já faz quatro dias que foi sepultado!",
+  "ref": "João 11:39"
+ },
+ {
+  "id": 79,
+  "batida": 33,
+  "quem": "narrador",
+  "fala": "E então, o versículo mais curto da Bíblia."
+ },
+ {
+  "id": 80,
+  "batida": 33,
+  "quem": "narrador",
+  "fala": "Jesus chorou.",
+  "ref": "João 11:35"
+ },
+ {
+  "id": 81,
+  "batida": 34,
+  "quem": "narrador",
+  "fala": "Jesus sentiu fome, cansaço e sede, e chorou diante do túmulo de um amigo."
+ },
+ {
+  "id": 82,
+  "batida": 34,
+  "quem": "narrador",
+  "fala": "Não era Deus fingindo ser homem."
+ },
+ {
+  "id": 83,
+  "batida": 35,
+  "quem": "narrador",
+  "fala": "Então tiraram a pedra.",
+  "ref": "João 11:41"
+ },
+ {
+  "id": 84,
+  "batida": 35,
+  "quem": "jesus",
+  "fala": "Lázaro, venha para fora!",
+  "ref": "João 11:43"
+ },
+ {
+  "id": 85,
+  "batida": 35,
+  "quem": "narrador",
+  "fala": "E o morto saiu.",
+  "ref": "João 11:44"
+ },
+ {
+  "id": 86,
+  "batida": 36,
+  "quem": "narrador",
+  "fala": "E aqui está o perigo: esse milagre decidiu a morte de Jesus."
+ },
+ {
+  "id": 87,
+  "batida": 36,
+  "quem": "narrador",
+  "fala": "Então, daquele dia em diante, os líderes judeus fizeram planos para matar Jesus.",
+  "ref": "João 11:53"
+ },
+ {
+  "id": 88,
+  "batida": 37,
+  "quem": "narrador",
+  "fala": "Lembra da hora que ainda não tinha chegado, lá em Caná?"
+ },
+ {
+  "id": 89,
+  "batida": 37,
+  "quem": "narrador",
+  "fala": "Jesus sabia que tinha chegado a hora de deixar este mundo e ir para o Pai.",
+  "ref": "João 13:1"
+ },
+ {
+  "id": 90,
+  "batida": 38,
+  "quem": "narrador",
+  "fala": "Ele deu vida a Lázaro, e isso custou a vida dele."
+ },
+ {
+  "id": 91,
+  "batida": 38,
+  "quem": "jesus",
+  "fala": "Tudo está completado!",
+  "ref": "João 19:30"
+ },
+ {
+  "id": 92,
+  "batida": 38,
+  "quem": "narrador",
+  "fala": "Então baixou a cabeça e morreu.",
+  "ref": "João 19:30"
+ },
+ {
+  "id": 93,
+  "batida": 39,
+  "quem": "narrador",
+  "fala": "Sete sinais. E agora, um túmulo fechado."
+ },
+ {
+  "id": 94,
+  "batida": 39,
+  "quem": "narrador",
+  "fala": "Parecia o fim. Sexta-feira. Sábado."
+ },
+ {
+  "id": 95,
+  "batida": 39,
+  "quem": "narrador",
+  "fala": "O silêncio mais longo da história."
+ },
+ {
+  "id": 96,
+  "batida": 40,
+  "quem": "narrador",
+  "fala": "Mas lá no começo, depois de Caná, pediram uma prova a Jesus. Ele tinha respondido:"
+ },
+ {
+  "id": 97,
+  "batida": 40,
+  "quem": "jesus",
+  "fala": "Derrubem este Templo, e eu o construirei de novo em três dias!",
+  "ref": "João 2:19"
+ },
+ {
+  "id": 98,
+  "batida": 41,
+  "quem": "narrador",
+  "fala": "O oitavo sinal."
+ },
+ {
+  "id": 99,
+  "batida": 41,
+  "quem": "narrador",
+  "fala": "Domingo bem cedo, quando ainda estava escuro, Maria Madalena foi até o túmulo e viu que a pedra que tapava a entrada tinha sido tirada.",
+  "ref": "João 20:1"
+ },
+ {
+  "id": 100,
+  "batida": 41,
+  "quem": "jesus",
+  "fala": "Mulher, por que você está chorando? Quem é que você está procurando?",
+  "ref": "João 20:15"
+ },
+ {
+  "id": 101,
+  "batida": 41,
+  "quem": "jesus",
+  "fala": "Maria!",
+  "ref": "João 20:16"
+ },
+ {
+  "id": 102,
+  "batida": 42,
+  "quem": "narrador",
+  "fala": "Mas faltava um. Tomé não estava lá, e avisou:"
+ },
+ {
+  "id": 103,
+  "batida": 42,
+  "quem": "tome",
+  "fala": "Se eu não vir o sinal dos pregos nas mãos dele, e não tocar ali com o meu dedo, e também se não puser a minha mão no lado dele, não vou crer!",
+  "ref": "João 20:25"
+ },
+ {
+  "id": 104,
+  "batida": 43,
+  "quem": "narrador",
+  "fala": "Oito dias depois, Jesus apareceu de novo."
+ },
+ {
+  "id": 105,
+  "batida": 43,
+  "quem": "jesus",
+  "fala": "Veja as minhas mãos e ponha o seu dedo nelas. Estenda a mão e ponha no meu lado. Pare de duvidar e creia!",
+  "ref": "João 20:27"
+ },
+ {
+  "id": 106,
+  "batida": 43,
+  "quem": "tome",
+  "fala": "Meu Senhor e meu Deus!",
+  "ref": "João 20:28"
+ },
+ {
+  "id": 107,
+  "batida": 43,
+  "quem": "jesus",
+  "fala": "Felizes são os que não viram, mas assim mesmo creram!",
+  "ref": "João 20:29"
+ },
+ {
+  "id": 108,
+  "batida": 44,
+  "quem": "narrador",
+  "fala": "Repare: Tomé chamou Jesus de Deus, e Jesus aceitou."
+ },
+ {
+  "id": 109,
+  "batida": 44,
+  "quem": "narrador",
+  "fala": "Os primeiros cristãos já o adoravam como Deus."
+ },
+ {
+  "id": 110,
+  "batida": 44,
+  "quem": "narrador",
+  "fala": "Por isso não dá para ficar no meio do caminho."
+ },
+ {
+  "id": 111,
+  "batida": 44,
+  "quem": "narrador",
+  "fala": "Um homem que fosse apenas homem e dissesse o tipo de coisa que Jesus disse não seria um grande mestre de moral."
+ },
+ {
+  "id": 112,
+  "batida": 45,
+  "quem": "narrador",
+  "fala": "Então, o que fazer com isso?"
+ },
+ {
+  "id": 113,
+  "batida": 45,
+  "quem": "narrador",
+  "fala": "Comece pela fonte: leia o Evangelho de Marcos, como quem lê a biografia de alguém que vai encontrar em breve."
+ },
+ {
+  "id": 114,
+  "batida": 45,
+  "quem": "narrador",
+  "fala": "Converse com ele com as suas palavras: ele conhece a fome, o cansaço e a traição por dentro."
+ },
+ {
+  "id": 115,
+  "batida": 45,
+  "quem": "narrador",
+  "fala": "E faça o que João escreveu: alguns creram nele e o receberam."
+ },
+ {
+  "id": 116,
+  "batida": 46,
+  "quem": "narrador",
+  "fala": "E por que esses sinais?"
+ },
+ {
+  "id": 117,
+  "batida": 46,
+  "quem": "narrador",
+  "fala": "O próprio João responde."
+ },
+ {
+  "id": 118,
+  "batida": 46,
+  "quem": "narrador",
+  "fala": "Mas estes foram escritos para que vocês creiam que Jesus é o Messias, o Filho de Deus. E para que, crendo, tenham vida por meio dele.",
+  "ref": "João 20:31"
+ },
+ {
+  "id": 119,
+  "batida": 47,
+  "quem": "narrador",
+  "fala": "Os empregados de Caná viram primeiro, porque estavam perto."
+ },
+ {
+  "id": 120,
+  "batida": 47,
+  "quem": "narrador",
+  "fala": "Fica perto: segue o canal para a próxima história."
+ },
+ {
+  "id": 121,
+  "batida": 47,
+  "quem": "narrador",
+  "fala": "E responde aqui embaixo: quem você diz que Jesus é?"
+ }
+]
