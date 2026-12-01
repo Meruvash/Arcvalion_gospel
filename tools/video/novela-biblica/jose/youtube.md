@@ -5,21 +5,35 @@ Tudo pronto para copiar e colar. Os arquivos ficam em `tools/video/novela-biblic
 - **Thumbnails:** `thumbs/thumb_A_vendido_pelos_irmaos.jpg`, `thumb_B_nao_o_reconheceram.jpg` e
   `thumb_C_quem_roubou_o_copo.jpg` (1280x720, cada uma com menos de 2 MB).
 
-## Título (escolha 1; recomendo o 1)
+## Título (versão 2, pesquisa de padrões de 01/12/2026)
 
-1. **Vendido pelos irmãos. 22 anos depois, eles se ajoelharam diante dele**
-2. Eles não o reconheceram: a história de José do Egito
-3. José do Egito: do poço ao palácio (história completa)
-4. O irmão que eles venderam | José do Egito
-5. Por que José chorou tão alto que o palácio inteiro ouviu?
+**O que a pesquisa mostra:**
+- As thumbnails que mais se destacam trazem um rosto ou alto contraste, quase sempre com texto curto por cima.
+- Mais de um rosto tende a funcionar melhor que um só.
+- O título e a thumbnail devem se completar, não repetir a mesma frase: é a dupla que cria a curiosidade.
+- Promessa que o vídeo não cumpre faz a pessoa sair na hora. Por isso, todos os títulos abaixo são fiéis ao texto
+  bíblico.
 
-Todos têm menos de 100 caracteres, e "José do Egito", o termo mais buscado da pauta, aparece nos títulos 2, 3 e 4.
+**Recomendado (título + thumbnail):**
+- **Título:** "Venderam o próprio irmão. 22 anos depois, se ajoelharam diante dele"
+- **Thumbnail:** `thumb_IA1_eles_nao_sabiam.jpg`, com o texto "ELES NÃO SABIAM".
+
+**Outras opções de título**, para trocar se a taxa de cliques ficar abaixo de 4% nas primeiras 48 horas:
+1. O governador era o irmão que eles venderam
+2. Ele chorou tão alto que o palácio inteiro ouviu
+3. José do Egito: a vingança que nunca aconteceu
+4. Venderam o irmão como escravo… e não o reconheceram
+5. Vendido pelos irmãos. 22 anos depois, eles se ajoelharam diante dele
 
 ## Thumbnail
 
-- **Principal:** A, "VENDIDO PELOS IRMÃOS / 22 anos depois...". O título 1 conversa com ela sem repetir as mesmas palavras.
-- **Teste A/B:** em "Testar e comparar" do YouTube Studio, suba as 3 (A, B e C) e deixe o YouTube escolher a que tem
-  mais tempo de exibição.
+- **Teste A/B** ("Testar e comparar", no YouTube Studio), com 3 versões:
+  - `thumb_IA1_eles_nao_sabiam.jpg`, a principal;
+  - `thumb_IA2_22_anos_depois.jpg`;
+  - `thumb_IA3_eles_nao_sabiam_b.jpg`.
+- **Como foram feitas:** imagem gerada no Higgsfield (gpt_image_2_6), a pedido do editor em 01/12/2026, com os
+  personagens do filme como referência. O texto foi posto em código, para os acentos saírem certos.
+- **Versões sem IA:** as 3 feitas em código (`thumb_A`, `thumb_B` e `thumb_C`) ficam como reserva.
 
 ## Descrição
 
@@ -45,7 +59,7 @@ https://opaladino.com.br/discipulado/perdoar/
 
 "É verdade que vocês planejaram aquela maldade contra mim, mas Deus mudou o mal em bem." (Gênesis 50:20)
 
-Texto bíblico: Nova Tradução na Linguagem de Hoje (NTLH), Sociedade Bíblica do Brasil. As falas entre aspas são da Bíblia; a narração e as imagens são dramatização. Animação desenhada em código, sem imagem gerada por inteligência artificial.
+Texto bíblico: Nova Tradução na Linguagem de Hoje (NTLH), Sociedade Bíblica do Brasil. As falas entre aspas são da Bíblia; a narração e as imagens são dramatização. Animação desenhada em código; a imagem de capa foi feita com auxílio de inteligência artificial a partir dos personagens do filme.
 
 🔔 Inscreva-se para ver a próxima história da Bíblia.
 
@@ -69,7 +83,7 @@ Lição completa sobre perdão: https://opaladino.com.br/discipulado/perdoar/
 
 - **Público:** "Não, não é conteúdo para crianças". O vídeo é para jovens e adultos, e marcar "para crianças" desliga
   comentários e notificações.
-- **Conteúdo alterado ou sintético:** "Não". É desenho feito em código, sem pessoa ou cena realista gerada por IA.
+- **Conteúdo alterado ou sintético:** "Não". O aviso vale para o vídeo, que é desenho feito em código. A thumbnail, feita com IA, é desenho e não retrata pessoa real de forma realista.
 - **Categoria:** Pessoas e blogs, ou Educação.
 - **Idioma do vídeo:** Português (Brasil).
 - **Legenda:** a legenda já está gravada no vídeo. Se quiser legenda automática também, deixe ativada.
