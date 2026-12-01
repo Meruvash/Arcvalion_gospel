@@ -37,8 +37,8 @@ for k, (a, b) in enumerate(zip(inicios, fins)):
     poe(mus, m, a)
 # abaixa a trilha quando há voz (envelope suave)
 env = np.abs(voz).max(axis=1)
-win = int(0.25*SR); k = np.ones(win)/win
-env = np.convolve(env, k, mode='same')
+win = int(0.25*SR); cs = np.concatenate([[0], np.cumsum(env)])          # média móvel rápida (soma acumulada)
+env = np.interp(np.arange(N), np.arange(N - win + 1) + win//2, (cs[win:] - cs[:-win])/win)
 duck = 1 - 0.72*np.clip(env/0.05, 0, 1)
 mix = voz*1.0 + fx + mus*0.32*duck[:, None]
 mix = np.clip(mix, -1, 1)
