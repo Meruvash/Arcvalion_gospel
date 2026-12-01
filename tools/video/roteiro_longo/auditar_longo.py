@@ -2,7 +2,7 @@
 Entrada: roteiro em JSON com 'batidas'. Cada batida tem:
   rodada (int ou null), marcas (lista), narr (texto do narrador), cit (lista de [referência, texto, voz]), pausa (s).
 Marcas reconhecidas: gancho, promessa, rodada_inicio, vitoria_aparente, virada, re_gancho, segredo_meio, falsa_vitoria,
-virada_principal, pico, sentenca, convite, rima, riso.
+virada_principal, pico, sentenca, convite, rima, riso, licao, aplicacao.
 O tempo de cada batida sai das palavras (narração a NARR_WPS palavras/s, citação a CIT_WPS) mais a pausa.
 Uso: python3 auditar_longo.py roteiro.json"""
 import json, re, sys, statistics
@@ -56,6 +56,8 @@ def auditar(rot):
     sem_ref = [c for x in b for c in x.get('cit', []) if not re.search(r'\d+:\d+', c[0])]
     r('L17', not sem_ref, 'obrig', f'{len(sem_ref)} citações sem referência')
     ri = pos('riso'); r('L18', ri and 0.35 <= ri[0] <= 0.75, 0.4, f'riso a {ri[0]:.2f}' if ri else 'sem riso')
+    li = pos('licao'); ap = pos('aplicacao')
+    r('L19', len(li) >= 3 and ap and 0.85 <= ap[0] <= 0.95, 0.8, f'{len(li)} pontos da lição; aplicação a {ap[0]:.2f}' if ap else f'{len(li)} pontos da lição; sem aplicação')
     pesos = [p for _, _, p, _ in res if p != 'obrig']
     nota = sum(p for _, ok, p, _ in res if ok and p != 'obrig')/sum(pesos)
     obrig = all(ok for _, ok, p, _ in res if p == 'obrig')

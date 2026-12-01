@@ -51,6 +51,7 @@ pontos.
 | L16 | Fala por minuto, contando as pausas de imagem | 120 a 160 palavras | a nossa medida (José: cerca de 131) | 0,6 |
 | L17 | Citação bíblica marcada com a referência | todas | regra do canal | obrigatória |
 | L18 | Riso ou alívio | um, entre 0,35T e 0,75T | M2 | 0,4 |
+| L19 | Profundidade da lição do site (pedido do editor, 01/12/2026) | 3 ou mais pontos da lição de Discipulado ditos no vídeo, mais uma aplicação prática entre 0,85T e 0,95T | regra do canal | 0,8 |
 
 - **Nota:** soma dos pesos das metas cumpridas, dividida pela soma dos pesos (sem contar as obrigatórias). Aprova com
   0,85 ou mais e com todas as obrigatórias.

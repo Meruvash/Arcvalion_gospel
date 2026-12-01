@@ -1,0 +1,693 @@
+{
+ "titulo": "Os 7 sinais de Jesus contados por quem recebeu",
+ "par": "PC",
+ "licao": "https://opaladino.com.br/discipulado/quem-e-jesus/",
+ "batidas": [
+  {
+   "rodada": null,
+   "marcas": [
+    "gancho"
+   ],
+   "narr": "Um noivo sem vinho. Um pai desesperado. Um cego expulso. Uma irmã chorando num túmulo.",
+   "cit": [],
+   "pausa": 0.3,
+   "imagem": "Cinco rostos em sequência rápida, cada um num cenário."
+  },
+  {
+   "rodada": null,
+   "marcas": [
+    "gancho"
+   ],
+   "narr": "O que essas pessoas viram? Por que uma multidão foi embora depois do maior milagre? Por que o último sinal custou a vida de Jesus? E qual era o oitavo sinal?",
+   "cit": [],
+   "pausa": 0.3,
+   "imagem": "Sete potes de pedra se acendendo um por um; o oitavo fica escuro."
+  },
+  {
+   "rodada": null,
+   "marcas": [
+    "gancho",
+    "promessa"
+   ],
+   "narr": "Hoje você vai ver os sete sinais do Evangelho de João, contados por quem recebeu cada um.",
+   "cit": [],
+   "pausa": 0.8,
+   "imagem": "Título: \"OS 7 SINAIS\"."
+  },
+  {
+   "rodada": 1,
+   "marcas": [
+    "rodada_inicio"
+   ],
+   "narr": "Primeiro sinal: um casamento em Caná.",
+   "cit": [
+    [
+     "João 2:3",
+     "O vinho acabou.",
+     "maria"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Festa de casamento; potes vazios; o noivo aflito."
+  },
+  {
+   "rodada": 1,
+   "marcas": [
+    "vitoria_aparente"
+   ],
+   "narr": "Jesus mandou fazer uma coisa estranha.",
+   "cit": [
+    [
+     "João 2:7",
+     "Encham de água estes potes.",
+     "jesus"
+    ]
+   ],
+   "pausa": 0.3,
+   "imagem": "Empregados enchendo seis potes de pedra."
+  },
+  {
+   "rodada": 1,
+   "marcas": [
+    "virada"
+   ],
+   "narr": "",
+   "cit": [
+    [
+     "João 2:9",
+     "Então o dirigente da festa provou a água, e a água tinha virado vinho. Ele não sabia de onde tinha vindo aquele vinho, mas os empregados sabiam.",
+     "narrador"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "O dirigente prova o vinho; os empregados se entreolham, sorrindo."
+  },
+  {
+   "rodada": 1,
+   "marcas": [
+    "re_gancho"
+   ],
+   "narr": "Quem viu o milagre foram os empregados.",
+   "cit": [],
+   "pausa": 0.4,
+   "imagem": "Close dos empregados, sorrindo."
+  },
+  {
+   "rodada": 2,
+   "marcas": [
+    "rodada_inicio"
+   ],
+   "narr": "Segundo sinal: um pai.",
+   "cit": [
+    [
+     "João 4:48",
+     "Vocês só creem quando veem grandes milagres!",
+     "jesus"
+    ],
+    [
+     "João 4:49",
+     "Senhor, venha depressa, antes que o meu filho morra!",
+     "oficial"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Um oficial de roupa rica, ajoelhado na estrada."
+  },
+  {
+   "rodada": 2,
+   "marcas": [
+    "virada"
+   ],
+   "narr": "",
+   "cit": [
+    [
+     "João 4:50",
+     "Volte para casa! O seu filho vai viver!",
+     "jesus"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "O oficial volta pela estrada sem Jesus."
+  },
+  {
+   "rodada": 2,
+   "marcas": [
+    "re_gancho"
+   ],
+   "narr": "Na volta, ele pergunta a hora.",
+   "cit": [
+    [
+     "João 4:52",
+     "Ontem, à uma da tarde, a febre passou.",
+     "empregado"
+    ]
+   ],
+   "pausa": 0.4,
+   "imagem": "O pai abraça o filho curado."
+  },
+  {
+   "rodada": 3,
+   "marcas": [
+    "rodada_inicio"
+   ],
+   "narr": "Terceiro sinal: um doente havia trinta e oito anos.",
+   "cit": [
+    [
+     "João 5:6",
+     "Você quer ficar curado?",
+     "jesus"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Tanque de Betesda com colunas; muitos doentes deitados."
+  },
+  {
+   "rodada": 3,
+   "marcas": [
+    "vitoria_aparente"
+   ],
+   "narr": "",
+   "cit": [
+    [
+     "João 5:7",
+     "Senhor, eu não tenho ninguém para me pôr no tanque quando a água se mexe.",
+     "paralitico"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "O homem deitado, sozinho."
+  },
+  {
+   "rodada": 3,
+   "marcas": [
+    "virada"
+   ],
+   "narr": "",
+   "cit": [
+    [
+     "João 5:8",
+     "Levante-se, pegue a sua cama e ande!",
+     "jesus"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "O homem se levanta com a esteira debaixo do braço."
+  },
+  {
+   "rodada": 3,
+   "marcas": [
+    "re_gancho"
+   ],
+   "narr": "Ninguém em trinta e oito anos. Até Jesus.",
+   "cit": [],
+   "pausa": 0.4,
+   "imagem": "Uma multidão subindo um monte."
+  },
+  {
+   "rodada": 4,
+   "marcas": [
+    "rodada_inicio"
+   ],
+   "narr": "Quarto sinal: cinco mil pessoas com fome, e o lanche de um menino.",
+   "cit": [
+    [
+     "João 6:9",
+     "Está aqui um menino que tem cinco pães de cevada e dois peixinhos. Mas o que é isso para tanta gente?",
+     "andre"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Um menino estende uma cesta pequena."
+  },
+  {
+   "rodada": 4,
+   "marcas": [
+    "virada"
+   ],
+   "narr": "",
+   "cit": [
+    [
+     "João 6:11",
+     "E todos comeram à vontade.",
+     "narrador"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Cestos cheios passando de mão em mão."
+  },
+  {
+   "rodada": 4,
+   "marcas": [
+    "re_gancho"
+   ],
+   "narr": "E a multidão quis mais do que pão.",
+   "cit": [
+    [
+     "João 6:15",
+     "Jesus ficou sabendo que queriam levá-lo à força para o fazerem rei; então voltou sozinho para o monte.",
+     "narrador"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "A multidão tenta levantar Jesus nos ombros; ele se afasta."
+  },
+  {
+   "rodada": 5,
+   "marcas": [
+    "rodada_inicio"
+   ],
+   "narr": "Quinto sinal, na mesma noite: os discípulos no meio do lago.",
+   "cit": [
+    [
+     "João 6:19",
+     "quando viram Jesus andando em cima da água e chegando perto do barco. E ficaram com muito medo.",
+     "narrador"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Barco no lago escuro; Jesus caminhando sobre as ondas."
+  },
+  {
+   "rodada": 5,
+   "marcas": [],
+   "narr": "",
+   "cit": [
+    [
+     "João 6:20",
+     "Não tenham medo, sou eu!",
+     "jesus"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Close de Jesus estendendo a mão."
+  },
+  {
+   "rodada": 5,
+   "marcas": [
+    "vitoria_aparente"
+   ],
+   "narr": "No dia seguinte, a multidão voltou atrás de pão. E Jesus disse a verdade.",
+   "cit": [
+    [
+     "João 6:26",
+     "vocês estão me procurando porque comeram os pães e ficaram satisfeitos e não porque entenderam os meus milagres.",
+     "jesus"
+    ],
+    [
+     "João 6:35",
+     "Eu sou o pão da vida.",
+     "jesus"
+    ],
+    [
+     "João 6:66",
+     "Por causa disso muitos seguidores de Jesus o abandonaram e não o acompanhavam mais.",
+     "narrador"
+    ]
+   ],
+   "pausa": 1.0,
+   "imagem": "A multidão dá as costas e desce o monte; poucos ficam."
+  },
+  {
+   "rodada": 5,
+   "marcas": [
+    "licao",
+    "virada"
+   ],
+   "narr": "Queriam um Jesus que desse pão. Um mestre se admira à distância; não se adora, nem se obedece. Jesus perguntou aos doze:",
+   "cit": [
+    [
+     "João 6:67",
+     "Será que vocês também querem ir embora?",
+     "jesus"
+    ],
+    [
+     "João 6:68",
+     "Quem é que nós vamos seguir? O senhor tem as palavras que dão vida eterna!",
+     "pedro"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Os doze ao redor de Jesus no monte vazio."
+  },
+  {
+   "rodada": 5,
+   "marcas": [
+    "re_gancho"
+   ],
+   "narr": "O sexto sinal custou caro a quem recebeu.",
+   "cit": [],
+   "pausa": 0.6,
+   "imagem": "Um cego sentado à beira do caminho."
+  },
+  {
+   "rodada": 6,
+   "marcas": [
+    "rodada_inicio"
+   ],
+   "narr": "Sexto sinal: um cego de nascença. Os discípulos queriam um culpado.",
+   "cit": [
+    [
+     "João 9:2",
+     "Foi por causa dos pecados dele ou por causa dos pecados dos pais dele?",
+     "discipulo"
+    ],
+    [
+     "João 9:3",
+     "É cego para que o poder de Deus se mostre nele.",
+     "jesus"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "O cego, os discípulos apontando."
+  },
+  {
+   "rodada": 6,
+   "marcas": [],
+   "narr": "Jesus fez lama, passou nos olhos dele e o mandou ao tanque de Siloé.",
+   "cit": [
+    [
+     "João 9:7",
+     "O cego foi, lavou o rosto e voltou vendo.",
+     "narrador"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "O homem com o rosto molhado, vendo a luz pela primeira vez."
+  },
+  {
+   "rodada": 6,
+   "marcas": [
+    "vitoria_aparente"
+   ],
+   "narr": "Mas os líderes não aceitaram, e o interrogaram duas vezes. Ele respondeu:",
+   "cit": [
+    [
+     "João 9:25",
+     "De uma coisa eu sei: eu era cego e agora vejo!",
+     "cego"
+    ],
+    [
+     "João 9:34",
+     "Você nasceu cheio de pecado e é você que quer nos ensinar? E o expulsaram da sinagoga.",
+     "fariseu"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "O homem jogado para fora da porta da sinagoga."
+  },
+  {
+   "rodada": 6,
+   "marcas": [
+    "riso"
+   ],
+   "narr": "O único que enxergava na sala era o que tinha nascido cego.",
+   "cit": [],
+   "pausa": 0.6,
+   "imagem": "Os líderes de olhos fechados, braços cruzados."
+  },
+  {
+   "rodada": 6,
+   "marcas": [
+    "virada",
+    "re_gancho",
+    "segredo_meio"
+   ],
+   "narr": "Expulso. Sozinho. E aí vem o detalhe que quase ninguém percebe:",
+   "cit": [
+    [
+     "João 9:35",
+     "Jesus ficou sabendo que tinham expulsado o homem da sinagoga. Foi procurá-lo",
+     "narrador"
+    ],
+    [
+     "João 9:38",
+     "Eu creio, Senhor!",
+     "cego"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Jesus encontra o homem na rua; ele se ajoelha."
+  },
+  {
+   "rodada": 6,
+   "marcas": [
+    "re_gancho"
+   ],
+   "narr": "O sétimo sinal seria o maior de todos. E o mais perigoso.",
+   "cit": [],
+   "pausa": 0.6,
+   "imagem": "Uma casa em Betânia; mulheres de luto."
+  },
+  {
+   "rodada": 7,
+   "marcas": [
+    "rodada_inicio"
+   ],
+   "narr": "Sétimo sinal: Lázaro, o amigo de Jesus, estava doente. E Jesus esperou. Por quê?",
+   "cit": [
+    [
+     "João 11:6",
+     "Porém quando soube que Lázaro estava doente, ainda ficou dois dias onde estava.",
+     "narrador"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Jesus parado; um mensageiro esperando resposta."
+  },
+  {
+   "rodada": 7,
+   "marcas": [
+    "vitoria_aparente"
+   ],
+   "narr": "Quando chegou, Lázaro estava sepultado havia quatro dias.",
+   "cit": [
+    [
+     "João 11:21",
+     "Se o senhor estivesse aqui, o meu irmão não teria morrido!",
+     "marta"
+    ],
+    [
+     "João 11:25",
+     "Eu sou a ressurreição e a vida. Quem crê em mim, ainda que morra, viverá",
+     "jesus"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Marta diante de Jesus, olhos vermelhos."
+  },
+  {
+   "rodada": 7,
+   "marcas": [
+    "licao"
+   ],
+   "narr": "E então, o versículo mais curto da Bíblia.",
+   "cit": [
+    [
+     "João 11:35",
+     "Jesus chorou.",
+     "narrador"
+    ]
+   ],
+   "pausa": 1.2,
+   "imagem": "Close de Jesus chorando diante do túmulo."
+  },
+  {
+   "rodada": 7,
+   "marcas": [
+    "re_gancho"
+   ],
+   "narr": "Jesus sentiu fome, cansaço e sede, e chorou diante do túmulo de um amigo. Não era Deus fingindo ser homem.",
+   "cit": [],
+   "pausa": 0.6,
+   "imagem": "A multidão olhando Jesus."
+  },
+  {
+   "rodada": 7,
+   "marcas": [
+    "virada"
+   ],
+   "narr": "",
+   "cit": [
+    [
+     "João 11:43",
+     "Lázaro, venha para fora!",
+     "jesus"
+    ],
+    [
+     "João 11:44",
+     "E o morto saiu.",
+     "narrador"
+    ]
+   ],
+   "pausa": 1.0,
+   "imagem": "Lázaro sai do túmulo enfaixado."
+  },
+  {
+   "rodada": 7,
+   "marcas": [
+    "re_gancho"
+   ],
+   "narr": "Você sabia? Esse milagre decidiu a morte de Jesus.",
+   "cit": [
+    [
+     "João 11:53",
+     "Então, daquele dia em diante, os líderes judeus fizeram planos para matar Jesus.",
+     "narrador"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Os líderes reunidos à luz de lamparinas."
+  },
+  {
+   "rodada": 8,
+   "marcas": [
+    "rodada_inicio"
+   ],
+   "narr": "Ele deu vida a Lázaro, e isso custou a vida dele.",
+   "cit": [
+    [
+     "João 19:30",
+     "Tudo está completado! Então baixou a cabeça e morreu.",
+     "jesus"
+    ]
+   ],
+   "pausa": 1.0,
+   "imagem": "A cruz contra o céu escuro."
+  },
+  {
+   "rodada": 8,
+   "marcas": [
+    "falsa_vitoria"
+   ],
+   "narr": "Sete sinais. E agora, um túmulo fechado. Parecia o fim. Sexta-feira. Sábado. O silêncio mais longo da história.",
+   "cit": [],
+   "pausa": 3.5,
+   "imagem": "A pedra rolando e fechando o túmulo."
+  },
+  {
+   "rodada": 8,
+   "marcas": [
+    "rima",
+    "re_gancho"
+   ],
+   "narr": "Mas lá no começo, depois de Caná, pediram um sinal a Jesus. Ele tinha respondido:",
+   "cit": [
+    [
+     "João 2:19",
+     "Derrubem este Templo, e eu o construirei de novo em três dias!",
+     "jesus"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Volta rápida à cena do Templo, no capítulo 2."
+  },
+  {
+   "rodada": 8,
+   "marcas": [
+    "virada_principal"
+   ],
+   "narr": "O oitavo sinal.",
+   "cit": [
+    [
+     "João 20:1",
+     "Domingo bem cedo, quando ainda estava escuro, Maria Madalena foi até o túmulo e viu que a pedra que tapava a entrada tinha sido tirada.",
+     "narrador"
+    ],
+    [
+     "João 20:15",
+     "Mulher, por que você está chorando? Quem é que você está procurando?",
+     "jesus"
+    ],
+    [
+     "João 20:16",
+     "Maria!",
+     "jesus"
+    ]
+   ],
+   "pausa": 1.0,
+   "imagem": "O túmulo aberto ao amanhecer; Maria se vira."
+  },
+  {
+   "rodada": 8,
+   "marcas": [
+    "pico",
+    "licao"
+   ],
+   "narr": "E o último a receber o sinal foi o que duvidava.",
+   "cit": [
+    [
+     "João 20:27",
+     "Veja as minhas mãos e ponha o seu dedo nelas. Pare de duvidar e creia!",
+     "jesus"
+    ],
+    [
+     "João 20:28",
+     "Meu Senhor e meu Deus!",
+     "tome"
+    ],
+    [
+     "João 20:29",
+     "Felizes são os que não viram, mas assim mesmo creram!",
+     "jesus"
+    ]
+   ],
+   "pausa": 1.0,
+   "imagem": "Tomé de joelhos diante de Jesus."
+  },
+  {
+   "rodada": 8,
+   "marcas": [
+    "licao"
+   ],
+   "narr": "Repare: Tomé chamou Jesus de Deus, e Jesus aceitou. Os primeiros cristãos já o adoravam como Deus. Por isso não dá para ficar no meio do caminho. Um homem que fosse apenas homem e dissesse o tipo de coisa que Jesus disse não seria um grande mestre de moral.",
+   "cit": [],
+   "pausa": 0.6,
+   "imagem": "Cartela: C. S. Lewis, \"Cristianismo Puro e Simples\"."
+  },
+  {
+   "rodada": null,
+   "marcas": [
+    "aplicacao",
+    "re_gancho"
+   ],
+   "narr": "Então, o que fazer com isso? Comece pela fonte: leia o Evangelho de Marcos, como quem lê a biografia de alguém que vai encontrar em breve. Converse com ele com as suas palavras: ele conhece a fome, o cansaço e a traição por dentro. E faça o que João escreveu: alguns creram nele e o receberam.",
+   "cit": [],
+   "pausa": 0.6,
+   "imagem": "Uma pessoa de hoje abrindo a Bíblia em Marcos."
+  },
+  {
+   "rodada": null,
+   "marcas": [
+    "sentenca"
+   ],
+   "narr": "João mesmo explica por que escolheu estes sinais.",
+   "cit": [
+    [
+     "João 20:31",
+     "Mas estes foram escritos para que vocês creiam que Jesus é o Messias, o Filho de Deus. E para que, crendo, tenham vida por meio dele.",
+     "narrador"
+    ]
+   ],
+   "pausa": 2.0,
+   "imagem": "Os oito potes de pedra acesos."
+  },
+  {
+   "rodada": null,
+   "marcas": [
+    "convite"
+   ],
+   "narr": "Os empregados de Caná viram primeiro, porque estavam perto. Fica perto: segue o canal para a próxima história. E responde aqui embaixo: quem você diz que Jesus é?",
+   "cit": [],
+   "pausa": 1.0,
+   "imagem": "Botão \"Seguir\"; os empregados de Caná sorrindo."
+  },
+  {
+   "rodada": null,
+   "marcas": [],
+   "narr": "",
+   "cit": [],
+   "pausa": 5.0,
+   "imagem": "Cartela: lição \"Quem é Jesus Cristo?\" · opaladino.com.br/discipulado/quem-e-jesus."
+  }
+ ]
+}

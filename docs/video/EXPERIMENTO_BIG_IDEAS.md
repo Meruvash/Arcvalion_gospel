@@ -39,34 +39,45 @@ desconta a ordem.
 | 9 | CM | Tudo o que Jesus disse sobre o inferno | Mateus 5, 10, 25; Marcos 9 | salvacao |
 | 10 | PD | A noite da cruz pelos olhos de Pedro: 3 detalhes que quase ninguém percebe | Lucas 22-23 | deus-me-aceita-de-volta |
 
-## 3. Formato: Shorts primeiro
+## 3. Formato: vídeo longo, com cortes de divulgação (decisão do editor, 01/12/2026)
 
-Formato recomendado: **Shorts de 75 a 90 s**, no visual aprovado.
-- **Por que Shorts:**
-  - cada um sai em poucas horas;
-  - o YouTube mostra cada Short a centenas ou milhares de pessoas em 1 a 3 dias, o que já dá números para comparar;
-  - 10 vídeos longos levariam semanas e cada um conta muito pouco para a estatística.
-- **Depois:** as 2 ideias que vencerem viram o próximo vídeo longo, e esse vídeo confirma o resultado.
+Cada vídeo do experimento é um **vídeo longo**:
+- de 8 a 10 minutos, em 16:9, no visual aprovado;
+- escrito pelo padrão matemático (`docs/video/PADRAO_MATEMATICO_ROTEIRO.md`) e aprovado no verificador;
+- com **profundidade da lição do site** (meta L19): pelo menos 3 pontos da lição do Discipulado ditos no vídeo, mais uma
+  aplicação prática entre 85% e 95%.
+
+Cada um também ganha **3 cortes verticais** (Shorts), sempre os mesmos 3 tipos de trecho:
+- o gancho;
+- o segredo do meio;
+- a virada principal.
+
+Todos levam "Vídeo relacionado" apontando para o longo. Como os 10 vídeos recebem a mesma divulgação, a comparação
+continua justa.
 
 **O que fica igual em todos**, para só a ideia mudar:
-- duração (de 75 a 90 s);
+- a duração (de 8 a 10 min);
 - o mesmo narrador e o mesmo visual;
-- o gancho nos primeiros 3 s;
+- o gancho de até 30 s;
 - o convite no fim;
-- a mesma hora de postagem: um vídeo a cada 2 dias, sempre no mesmo horário;
-- o mesmo padrão de título: até 60 caracteres, com o termo buscado.
+- a nota 0,85 ou mais no verificador;
+- o mesmo dia da semana e a mesma hora de publicação;
+- a mesma regra de título: o termo buscado mais a emoção;
+- o mesmo padrão de thumbnail.
 
 **A demanda do tema** muda de vídeo para vídeo e não dá para igualar. Por isso ela é medida: nota de 0 a 3 pelo
 autocomplete do YouTube, coletado antes de publicar. Ela entra no modelo como correção.
 
+**Ritmo:** de 1 a 2 vídeos longos por semana. Os 10 ficam prontos em 5 a 10 semanas.
+
 ## 4. O que medir (YouTube Studio, 7 dias depois de cada publicação)
 
 Preencher `tools/video/experimento/plano_videos.csv`:
-- **views_7d:** visualizações em 7 dias. É o número principal; entra no modelo em logaritmo.
-- **pct_viu_vs_pulou** ("Visualizado" contra "Deslizado para fora"): o melhor sinal de gancho num Short.
-- **pct_assistido_medio:** a retenção.
+- **views_7d:** visualizações do vídeo longo em 7 dias. É o número principal; entra no modelo em logaritmo.
+- **impressoes_7d e ctr_7d:** a taxa de cliques mede o título e a thumbnail.
+- **pct_assistido_medio:** a porcentagem média assistida, que mede o roteiro. É o número que mais conversa com o padrão matemático.
+- **pct_viu_vs_pulou:** só nos cortes ("Visualizado" contra "Deslizado para fora"); dado de apoio.
 - **inscritos_7d:** inscritos ganhos em 7 dias.
-- **impressoes_7d e ctr_7d:** só para os vídeos longos.
 
 ## 5. A conta
 
