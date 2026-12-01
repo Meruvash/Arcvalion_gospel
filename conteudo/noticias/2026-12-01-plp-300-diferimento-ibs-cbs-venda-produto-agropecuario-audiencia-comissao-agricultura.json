@@ -1,0 +1,218 @@
+{
+ "slug": "plp-300-diferimento-ibs-cbs-venda-produto-agropecuario-audiencia-comissao-agricultura",
+ "data": "2026-12-01",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Projeto quer adiar IBS e CBS na venda da produção rural; comissão debate quinta",
+ "lide": "O projeto de lei complementar 300/2026, do deputado Alceu Moreira (MDB-RS), permite que o produtor que vende grãos, gado e outros produtos in natura a outra empresa do regime regular deixe o IBS e a CBS para a etapa seguinte da cadeia, sem perder os créditos. A Comissão de Agricultura da Câmara faz audiência sobre o texto nesta quinta-feira (3), às 10h.",
+ "por_que_importa": "A CBS passa a ser cobrada por inteiro em 2027, no lugar do PIS e da Cofins. Pela regra atual da reforma tributária, o produtor do regime regular recolhe o imposto na venda, muitas vezes antes de receber o preço, como nas vendas a fixar e nas entregas em armazém. O projeto tenta tirar esse custo de caixa do campo antes de a cobrança começar.",
+ "numeros": [
+  [
+   "§ 11 e § 12",
+   "são os dois parágrafos que o projeto acrescenta ao art. 138 da Lei Complementar 214/2025, que hoje já prevê o diferimento para insumos agropecuários",
+   "PLP 300/2026, texto apresentado em 11/11/2026"
+  ],
+  [
+   "2027",
+   "é o ano em que a CBS passa a ser cobrada integralmente, com a extinção do PIS e da Cofins, segundo a justificação do projeto",
+   "PLP 300/2026, justificação"
+  ],
+  [
+   "8",
+   "convidados para a audiência; 3 confirmados até a madrugada de terça: Aprosoja-MT, Acrimat e Acebra",
+   "Câmara dos Deputados, dados abertos, evento de 3/12"
+  ],
+  [
+   "0",
+   "relatores designados: o projeto ainda aguarda o despacho da Mesa e não passou por nenhuma comissão",
+   "Câmara dos Deputados, tramitação do PLP 300/2026"
+  ]
+ ],
+ "corpo": [
+  "Pelo texto, o diferimento é uma opção do fornecedor e vale para os produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura listados no art. 137 da lei da reforma tributária, desde que a venda seja entre contribuintes do regime regular do IBS e da CBS. O segundo parágrafo garante que o diferimento não obriga o fornecedor a estornar nem anular os créditos que apropriou na compra dos insumos.",
+  "Na justificação, o autor diz que, sem o diferimento, o comprador financia o crédito do imposto até compensá-lo, e esse custo volta ao produtor no preço. Também afirma que o produtor pode pagar o tributo antes de receber pela venda, porque a apuração é mensal e o pagamento vence no mês seguinte. Segundo o deputado, a medida não é renúncia de receita, e o regime do produtor não contribuinte, com crédito presumido, continua igual.",
+  "A audiência foi pedida pela deputada Coronel Fernanda (PL-MT), em requerimento aprovado em 18 de novembro. Foram convidados CNA, OCB, Acebra, Aprosoja-MT, Acrimat, Abiove, a União Nacional do Etanol de Milho e o assessor da Fazenda para a reforma tributária, João Pedro Nobre. Fazenda, CNA e OCB ainda aparecem como presença a confirmar."
+ ],
+ "no_brasil": "A Lei Complementar 214/2025 regulamentou o IBS e a CBS, os dois tributos que substituem PIS, Cofins, ICMS e ISS. O art. 137 dá redução de 60% nas alíquotas para produtos agropecuários in natura, e o art. 138 já permite adiar a cobrança na venda de insumos agropecuários, segundo a justificação do projeto. O ICMS dos estados usa o diferimento na produção primária há décadas.",
+ "critica": [
+  {
+   "fonte": "Deputado Alceu Moreira (MDB-RS), justificação do PLP 300/2026",
+   "texto": "A medida não reduz alíquota, não reduz base de cálculo, não cria benefício e não elimina controle.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3194046"
+  },
+  {
+   "fonte": "Deputada Coronel Fernanda (PL-MT), requerimento de audiência 111/2026",
+   "texto": "Sem o diferimento, o produtor rural é obrigado a destacar e recolher o tributo antes mesmo do ingresso financeiro da venda",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3194785"
+  },
+  {
+   "fonte": "Ministério da Fazenda",
+   "texto": "Não há manifestação da Fazenda sobre o projeto nos documentos oficiais lidos; o assessor da pasta para a reforma tributária foi convidado e ainda não confirmou presença.",
+   "citacao": false,
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85543"
+  }
+ ],
+ "para_quem": [
+  "Produtor do regime regular do IBS e da CBS que vende grãos, gado ou outros produtos in natura a cerealistas, frigoríficos, cooperativas ou indústrias: acompanhe a audiência de quinta (3/12) e a tramitação; nada muda antes de o projeto virar lei",
+  "Quem vende a fixar ou entrega em armazém: é o caso citado pelo autor em que o imposto pode vencer antes do pagamento; vale planejar o caixa de 2027 com o contador",
+  "Cerealistas, cooperativas e indústrias compradoras: o projeto mexe no crédito que vocês apropriam e financiam"
+ ],
+ "nao_e_para": [
+  "Não é lei: o projeto foi apresentado em 11/11, ainda aguarda despacho e não tem relator",
+  "Não reduz imposto: segundo o próprio autor, só muda o momento da cobrança",
+  "Não muda a situação do produtor rural não contribuinte, que segue com o regime de crédito presumido, segundo a justificação"
+ ],
+ "veredito": "A gente apoia a ideia: imposto que vence antes de o produtor receber pela safra é custo que a reforma prometeu não criar. Mas é projeto recém-apresentado, sem relator, e o relógio corre contra: a CBS cheia começa em 2027. Vale cobrar da Fazenda uma posição clara na audiência.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: PLP 300/2026, texto e justificação (Dep. Alceu Moreira)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3194046",
+   "data": "11/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: REQ 111/2026 CAPADR, pedido de audiência pública (Dep. Coronel Fernanda)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3194785",
+   "data": "12/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: audiência da CAPADR sobre o diferimento do IBS e da CBS (evento 85543)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85543",
+   "data": "01/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: tramitação do PLP 300/2026",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652977/tramitacoes",
+   "data": "01/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 62,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Projeto que muda o momento da cobrança do IBS e da CBS na venda da produção rural, com audiência marcada na Comissão de Agricultura"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3194046"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Mexe no caixa de todo produtor do regime regular a partir de 2027, mas ainda é projeto sem relator"
+   },
+   "afinidade": {
+    "pontos": 18,
+    "porque": "Tributos do campo e reforma tributária na venda da produção, eixo da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 14,
+    "porque": "Audiência marcada para quinta-feira (3/12); projeto apresentado em 11/11"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Texto do projeto, requerimento e agenda oficial lidos na íntegra nos sistemas da Câmara"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Explicamos o efeito de caixa citado no projeto e cruzamos com a lista de convidados e a tramitação"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: texto do projeto (2)",
+    "Ato de quem tem poder: comissão marca audiência (2)",
+    "Proximidade: nacional (2)",
+    "Utilidade: o que muda no caixa do produtor (1)",
+    "Calendário: audiência na quinta e CBS cheia em 2027 (1)",
+    "Personagem com nome: Alceu Moreira e Coronel Fernanda (1)",
+    "Duas fontes independentes: projeto e agenda oficial (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PLP 300/2026: diferimento do IBS e da CBS nas operações com produtos agropecuários in natura",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Tributos do campo",
+  "coleta": "2026-12-01",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no texto do projeto, no requerimento e na agenda oficial da Câmara",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "posição do Ministério da Fazenda; texto dos arts. 137 e 138 da LC 214/2025 lido só como descrito na justificação (Planalto fora do ar)"
+  },
+  "duplicidade": {
+   "grupo": "Reforma tributária no agro",
+   "itens": [
+    "PLP 300/2026",
+    "REQ 111/2026 CAPADR",
+    "evento 85543"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se o produtor vai pagar IBS e CBS na venda da safra e o que muda com o PLP 300",
+   "entidades": [
+    "PLP 300/2026",
+    "IBS",
+    "CBS",
+    "reforma tributária",
+    "Alceu Moreira",
+    "Comissão de Agricultura"
+   ],
+   "termos": [
+    "diferimento IBS CBS produtor rural",
+    "PLP 300 2026",
+    "reforma tributária venda de grãos"
+   ],
+   "atualizacao": "atualizar com o resultado da audiência de 3/12 e a posição da Fazenda"
+  },
+  "agro": {
+   "demanda": "Produtor do regime regular que pode ter de recolher IBS e CBS antes de receber pela venda da produção a partir de 2027",
+   "prazo": "audiência em 3/12/2026; CBS integral em 2027",
+   "quem": "Produtores contribuintes do regime regular, cerealistas, cooperativas e agroindústrias"
+  }
+ },
+ "descricao_seo": "PLP 300/2026 permite adiar o IBS e a CBS na venda de produtos agropecuários in natura; a Comissão de Agricultura debate o texto em 3/12.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do requerimento e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: conteúdo do projeto e do requerimento citado literalmente e atribuído aos autores; a nota diz que o texto não é lei, não tem relator e não reduz imposto; a falta de posição da Fazenda é registrada sem atribuir opinião a ela. Os arts. 137 e 138 da LC 214/2025 são descritos como estão na justificação. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/plp-300-diferimento-ibs-cbs-venda-produto-agropecuario-audiencia-comissao-agricultura.jpg",
+  "credito": "Camille Pissarro, Duas jovens camponesas (1891–92), The Metropolitan Museum of Art",
+  "alt": "Pintura de Pissarro com duas camponesas conversando à beira de um campo cultivado",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DT1860.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/437304"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-01T02:30:10-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-01T02:30:10-03:00"
+}
