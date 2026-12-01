@@ -153,3 +153,43 @@ visualizações: a validação é a procura ("completa", "narrado", "filme") e a
 - **Sansão e Dalila:** "completa", "superbook", "infantil". Lições: arrepender-se, deus-me-aceita-de-volta.
 - **Davi e Golias, Moisés, Daniel, Ester:** muita procura, mas com mais ruído (nomes de pessoas, novelas da TV).
 - Os vídeos curtos (dez leprosos) ficam pausados enquanto o editor decide o longo.
+
+## 9. "Big ideas" que deram certo em canais de animação cristã (pesquisa de 01/12/2026)
+
+**Base:** o canal Bible Animations (@bible.animations, Austrália).
+- **Números:** 820 mil inscritos e 71,5 milhões de visualizações, segundo o vidIQ em 01/12/2026. Faz 0,7 vídeo por
+  semana, e 94% das visualizações vêm de vídeo longo.
+- **Leitura do Outlierkit (17/07/2026):** o canal estoura quando transforma "um mistério bíblico de muita curiosidade e
+  muito em jogo num explicador animado completo".
+- **Canais brasileiros** (Anima Gospel, NT Kids, Criança Cristã): não achei números confiáveis por vídeo, e quase
+  todos são infantis.
+
+| Vídeo | Visualizações | Padrão |
+|---|---|---|
+| Every Angel in the Bible Drawn and Explained | 6,37 mi | catálogo completo "desenhado e explicado" |
+| The Entire Biblical Story told from Satan's Perspective | 4,57 mi (35,8x a média do canal) | a história conhecida contada por outro ponto de vista |
+| 23 Bible Stories with Deeper Meanings | 3,11 mi | significados escondidos em histórias conhecidas |
+| The Humans BEFORE Adam and Eve were SCARY... | 2,63 mi | mistério e medo (especulação: não serve para nós) |
+| The Unforgivable Sin is FAR worse than I thought... | 2,34 mi | a pergunta teológica que dá medo |
+| What REALLY Happens After You Die According To The Bible? | 1,8 mi | o que acontece depois da morte |
+| WILD Deeper Meaning about LEPERS in the Bible | 54 mil nas primeiras 7 horas (30/11/2026) | significado escondido; o tema é o dos nossos dez leprosos |
+
+Fontes: [vidIQ](https://vidiq.com/youtube-stats/channel/@bible.animations) e
+[Outlierkit](https://outlierkit.com/channel/bible-animations).
+
+**As 5 big ideas para o nosso canal.** São o padrão comprovado mais o que é nosso (novela, NTLH lida na fonte, linha
+pentecostal, lição do Discipulado):
+1. **"A história contada por quem estava do outro lado".** Por exemplo, "A crucificação contada por Pedro, o que
+   negou" ou "José do Egito contado pelos irmãos que o venderam". É o padrão de 35,8x. A narração fica presa ao texto
+   bíblico: a perspectiva muda, os fatos não.
+2. **"Todos os ___ da Bíblia, desenhados e explicados"**, com as listas tiradas do próprio texto e com versículo:
+   anjos; demônios e a batalha espiritual (lição o-diabo-existe); milagres de Jesus; profetas.
+3. **"Detalhes escondidos em histórias que você conhece".** É o nosso "Você sabia" em versão longa: dez leprosos
+   (lição gratidao, roteiro pronto), samaritana, Pedro e as duas fogueiras.
+4. **"A pergunta que dá medo"**: "O pecado imperdoável: o que Jesus realmente disse" (lição
+   quem-e-o-espirito-santo, linha pentecostal) e "O que acontece depois que a gente morre, segundo a Bíblia" (lição
+   ressurreicao).
+5. **"Jesus vai voltar: o que a Bíblia diz, sem sensacionalismo"** (lição jesus-vai-voltar). Escatologia é o tema que
+   mais rende nesses canais. Exige cuidado com o "nada inventado".
+
+**Regra:** antes de qualquer roteiro, confirmar a procura em português no autocomplete, como na seção 8.
