@@ -9,13 +9,13 @@ Gênesis 50:20-21 na seção "Perdoar não é dizer que não foi nada").
 "narrado por Cid Moreira", "em desenho") e aparece até na busca genérica "história bíblica completa".
 **Texto bíblico:** Gênesis 37, 39 a 46 e 50, NTLH, lido no BibleGateway (`version=NTLH`) em 01/12/2026. As falas entre
 aspas são letra por letra. Sem aspas, é narração nossa.
-**Duração:** cerca de 8 min 15 s (a voz decide o tempo final).
+**Duração:** cerca de 9 min; com os cortes de §6, 8 min (a voz decide o tempo final).
 
 ## 1. Os padrões dos roteiros aprovados da novela do agro
 
 Li no repositório os roteiros da novela que viraram vídeo ou foram aprovados para produção:
 - V1, «O livro do pai», cena atuada, prévia entregue em 23/11/2026;
-- V2c, «A marca da Estrela», no ar depois de reescrita;
+- V2c, «A marca da Estrela», reescrita e aprovada pelo editor ("Ficou bom"). É o **modelo** (§1.1);
 - Parte 2, «O vídeo inteiro», aprovado em 25/11/2026, com 17 planos.
 
 Li também o sistema que os gerou: `docs/video/novela/FORMULAS_NOVELA.md` (medido no modelo de 1 hora),
@@ -45,6 +45,35 @@ fogueiras e a samaritana).
 - **Ciclos-pilar depois:** a casa de Potifar, a cadeia, o palácio, o primeiro encontro, o banquete com o copo e Judá.
   Cada um tem humilhação em escada e virada depois do meio do ciclo.
 - **Uma descoberta por ciclo, nunca duas.**
+
+## 1.1 O modelo: «A marca da Estrela» (`docs/video/novela/AUDITORIA_V2C.md`)
+
+A primeira versão passou em todos os verificadores e "não tinha história". A reescrita, aprovada, consertou 5 coisas. O
+José segue as 5:
+
+| O que fez a Estrela funcionar | Na Estrela | No José |
+|---|---|---|
+| **A prova que prova, vista na tela** | a anca limpa, e a câmera sobe até o R no pescoço | o copo saindo do saco do caçula (plano 3) e, no fim, Judá de pé no lugar de Benjamim (plano 46): o público vê a mudança, ninguém precisa explicá-la |
+| **O plantio antes da virada** | a Rosa mostra o R "como meu pai ensinou" | o sonho dos feixes (7a e 7b), as vinte barras (13) e Judá dizendo "vamos vendê-lo" (12b) |
+| **O protagonista age, não só fala: a armadilha** | o Dr. manda perguntar onde ela marcou **antes** de olhar a vaca | José manda pôr o copo no saco **antes** (43), e os irmãos se comprometem antes de abrir os sacos: "ele será morto" (2), como a Cleide com "Pode olhar!" |
+| **O final responde ao começo, e quem errou paga na tela** | a vaca vendida, a terra salva, a Cleide expulsa | os irmãos rasgam as roupas e passam pelo mesmo que fizeram José passar (cadeia, acusação sem prova); a família é salva da fome; o fim é o perdão |
+| **Um gancho que paga o que foi plantado** | o celular da Cleide, plantado na V1 | o convite ao canal paga o copeiro "que esqueceu" (25) |
+
+**A aura do protagonista** (pedido do editor na parte 2: alguém da cena reage ou dá razão a ele):
+1. **Entrada:** os guardas correm até a cadeia, e José sai do escuro de barba feita (28).
+2. **Previsão:** "É Deus quem dá à gente a capacidade de explicar os sonhos" (23). O copeiro confirma diante do rei:
+   "E tudo deu certo, exatamente como ele havia falado." (27b)
+3. **A palavra:** "É Deus quem vai dar uma resposta" (29). O rei dá razão: "um homem em quem está o Espírito de
+   Deus." (30b)
+4. **A dedução, ou armadilha:** o copo no saco (43) e a porta aberta (45).
+5. **Fecho:** "Eu sou José" (50), "Não briguem pelo caminho" (53) e "Deus mudou o mal em bem" (57).
+
+**Ritmo dos planos da Estrela:**
+- um falante por plano;
+- fala curta: até 12 palavras quando a boca aparece;
+- frase maior dividida em dois planos, ou dita "só de voz" sobre uma imagem sem boca (pintura do sonho, inserto,
+  costas);
+- a única fala longa é a de Judá, pela regra da fala longa do padrão ouro.
 
 ## 2. Teste da história
 
@@ -101,7 +130,7 @@ Vozes: **NARR** é o narrador (Marcio); **JOSÉ** é o mesmo ator jovem e adulto
 |---|---|---|---|---|
 | 0 | quadro 0 | **Capa** | Close de José adulto, egípcio, barba feita, corrente de ouro, olhos molhados; ao fundo, desfocados, homens de rosto no chão. Título **"VENDIDO PELOS IRMÃOS"**; reforço "e eles não o reconheceram" | — |
 | 1 | 0:00–0:06 | **GANCHO (corpo)** | Estrada de terra no amanhecer. Onze sacos no chão. A mão do administrador entra no primeiro saco: **tilintar de prata** (assinatura, 1ª vez). | ADMINISTRADOR: "Por que roubaram o copo de prata do meu patrão?" |
-| 2 | 0:06–0:14 | Escada | Os irmãos, ofendidos, abrem os braços. | JUDÁ: "Se o senhor encontrar o copo com algum de nós, ele será morto, e nós ficaremos seus escravos." |
+| 2 | 0:06–0:14 | **A aposta** (como a Cleide: "Pode olhar!") | Os irmãos, ofendidos, abrem os braços. | JUDÁ: "Se o senhor encontrar o copo com algum de nós, ele será morto, e nós ficaremos seus escravos." |
 | 3 | 0:14–0:22 | Contagem | Saco após saco, do mais velho ao mais moço. Close do último: o rapaz mais novo, imóvel. A mão sai com um **copo de prata**. Silêncio. | NARR: Do mais velho ao mais moço. E o copo estava no saco do caçula. |
 | 4 | 0:22–0:30 | Reação | Os irmãos rasgam as roupas (dois planos: antes e depois). Corte: salão de pedra, onze homens de rosto no chão diante de um governador egípcio. | NARR: Onze irmãos com o rosto no chão. Nenhum deles sabe quem é esse governador. |
 | 5 | 0:30–0:40 | **Pergunta-gancho** | Close do governador: olhos molhados, maxilar firme. Cartela "GÊNESIS 37–50". | NARR: Mas ele sabe muito bem quem eles são. Vinte e dois anos atrás, esses homens o venderam por vinte barras de prata. |
@@ -111,23 +140,28 @@ Vozes: **NARR** é o narrador (Marcio); **JOSÉ** é o mesmo ator jovem e adulto
 | # | Tempo | Batida | Imagem | Voz |
 |---|---|---|---|---|
 | 6 | 0:40–0:50 | O que está em jogo | Tenda em Canaã. Jacó, velho, veste no filho de dezessete anos uma túnica longa de mangas compridas. Os irmãos olham da porta. | NARR: Jacó amava José mais do que a todos os outros filhos. E mandou fazer para ele uma túnica longa. Os irmãos viram, e passaram a odiá-lo. |
-| 7 | 0:50–1:00 | **Plantio: o sonho** | Pintura do sonho: feixes de trigo num campo dourado, onze feixes se curvando diante de um. | JOSÉ (17): "Sonhei que estávamos no campo amarrando feixes de trigo. De repente, o meu feixe ficou de pé, e os feixes de vocês se colocaram em volta do meu e se curvavam diante dele." |
+| 7a | 0:50–0:55 | **Plantio: o sonho** | José, de 17 anos, conta animado; os irmãos de braços cruzados. | JOSÉ (17): "Sonhei que estávamos no campo amarrando feixes de trigo." |
+| 7b | 0:55–1:02 | Plantio (só de voz) | Pintura do sonho: campo dourado, um feixe se ergue e os outros se curvam diante dele. | JOSÉ (17, só voz): "De repente, o meu feixe ficou de pé, e os feixes de vocês se colocaram em volta do meu e se curvavam diante dele." |
 | 8 | 1:00–1:05 | Humilhação 1 | Um irmão ri de lado e cospe a palha. | UM DOS IRMÃOS: "Quer dizer que você vai ser nosso rei e que vai mandar em nós?" |
-| 9 | 1:05–1:15 | **Ruptura e escada** | Dotã, campo aberto. Os irmãos, sentados, veem um vulto de túnica longa no horizonte. Um se levanta. | UM DOS IRMÃOS: "Lá vem o sonhador! Venham, vamos matá-lo agora. Assim, veremos no que vão dar os sonhos dele." |
+| 9a | 1:05–1:10 | **Ruptura e escada** | Dotã, campo aberto. Os irmãos, sentados, veem um vulto de túnica longa no horizonte. Um se levanta. | UM DOS IRMÃOS: "Lá vem o sonhador! Venham, vamos matá-lo agora." |
+| 9b | 1:10–1:15 | **A frase solta** (volta no plano 32) | Outro irmão sorri de lado, olhando o vulto se aproximar. | OUTRO IRMÃO: "Assim, veremos no que vão dar os sonhos dele." |
 | 10 | 1:15–1:22 | Contra-ataque | Rúben segura o braço do irmão. | RÚBEN: "Não vamos matá-lo. Não derramem sangue." |
 | 11 | 1:22–1:32 | **Objeto, 1ª vez** | Arrancam a túnica de José (dois planos). Ele cai no poço seco. Do alto: os irmãos se sentam para comer; lá embaixo, o rosto dele pedindo, sem som. | NARR: Arrancaram a túnica. Jogaram José num poço seco. E sentaram-se para comer. |
-| 12 | 1:32–1:42 | Humilhação 2 (o lucro) | Uma caravana de camelos no horizonte. Judá fala com a boca cheia de pão. | JUDÁ: "O que vamos ganhar se matarmos o nosso irmão e depois escondermos a sua morte? Em vez de o matarmos, vamos vendê-lo a esses ismaelitas." |
+| 12a | 1:32–1:37 | Humilhação 2 (o lucro) | Uma caravana de camelos no horizonte. Judá fala com a boca cheia de pão. | JUDÁ: "O que vamos ganhar se matarmos o nosso irmão" |
+| 12b | 1:37–1:42 | **Plantio de Judá** | Judá aponta a caravana com o pão. | JUDÁ: "Em vez de o matarmos, vamos vendê-lo a esses ismaelitas." |
 | 13 | 1:42–1:48 | **Prata, 2ª vez** | Barras de prata caem numa mão, uma a uma: **tilintar**. José amarrado atrás de um camelo, olhando para trás. | NARR: Vinte barras de prata. |
 | 14 | 1:48–1:55 | Reviravolta 3 | Rúben volta sozinho e olha o poço vazio. | RÚBEN: "O rapaz não está mais lá! E agora o que é que eu vou fazer?" |
-| 15 | 1:55–2:05 | **Mentira 1** | A túnica mergulhada em sangue de cabrito. Na tenda, Jacó a recebe com as mãos tremendo. | UM DOS IRMÃOS: "Achamos isso aí. Será que é a túnica do seu filho?" · JACÓ: "Sim, é a túnica do meu filho! Certamente algum animal selvagem o despedaçou e devorou." |
-| 16 | 2:05–2:12 | Custo | Jacó rasga a roupa e se cobre de luto. Os filhos em volta, calados. | JACÓ: "Vou ficar de luto por meu filho até que vá me encontrar com ele no mundo dos mortos." |
+| 15a | 1:55–2:00 | **Mentira 1** | A túnica mergulhada em sangue de cabrito. Na tenda, um irmão a estende ao pai. | UM DOS IRMÃOS: "Achamos isso aí. Será que é a túnica do seu filho?" |
+| 15b | 2:00–2:05 | Reação | Jacó recebe a túnica com as mãos tremendo. | JACÓ: "Sim, é a túnica do meu filho!" |
+| 16 | 2:05–2:12 | Custo | Jacó de costas, rasgando a roupa; os filhos em volta, calados (sem boca na tela). | JACÓ (só voz): "Vou ficar de luto por meu filho até que vá me encontrar com ele no mundo dos mortos." |
 
 ### Ato 2, A capa (2:12–2:50) · "A segunda mentira"
 
 | # | Tempo | Batida | Imagem | Voz |
 |---|---|---|---|---|
 | 17 | 2:12–2:25 | **Poder escondido, 1º degrau** | Mercado no Egito; José vendido a Potifar. Montagem: ele carregando, contando, comandando; Potifar entrega a ele as chaves. | NARR: No Egito, José foi vendido de novo, a Potifar, capitão da guarda. Mas o Senhor Deus estava com José. E o escravo passou a cuidar de tudo o que era do seu dono. |
-| 18 | 2:25–2:35 | Tentação | Corredor da casa. A mulher de Potifar segura a capa dele. José recua. | NARR: A mulher do seu dono começou a cobiçar José. · JOSÉ: "Como poderia eu fazer uma coisa tão imoral e pecar contra Deus?" |
+| 18a | 2:25–2:29 | Tentação | Corredor da casa. A mulher de Potifar o observa de longe. | NARR: A mulher do seu dono começou a cobiçar José. |
+| 18b | 2:29–2:35 | Recusa | Ela segura a capa dele. José recua. | JOSÉ: "Como poderia eu fazer uma coisa tão imoral e pecar contra Deus?" |
 | 19 | 2:35–2:42 | **Objeto, 2ª vez** | Ela puxa a capa; ele escapa e corre. Close: a capa vazia nas mãos dela. | NARR: Ele fugiu. E a capa ficou nas mãos dela. |
 | 20 | 2:42–2:50 | **Mentira 2** | Potifar entra. Ela ergue a capa como prova. | MULHER DE POTIFAR: "Veja só de que jeito o seu escravo me tratou!" |
 
@@ -138,7 +172,8 @@ Vozes: **NARR** é o narrador (Marcio); **JOSÉ** é o mesmo ator jovem e adulto
 | 21 | 2:50–2:58 | Queda | Porta de cadeia batendo. José no escuro, a luz de uma fresta no rosto. | NARR: Duas vezes tiraram a roupa de José. Duas vezes contaram uma mentira com ela. |
 | 22 | 2:58–3:08 | Poder escondido, 2º degrau | O carcereiro entrega a José as chaves dos presos. Dois presos novos e abatidos: o copeiro e o padeiro do rei. | NARR: Mas o Senhor estava com ele. Na cadeia, José passou a cuidar de todos os presos, até de dois servidores do rei. |
 | 23 | 3:08–3:16 | Escada | José ouve o sonho do copeiro (uma parreira de três galhos pintada em volta deles). | JOSÉ: "É Deus quem dá à gente a capacidade de explicar os sonhos." |
-| 24 | 3:16–3:26 | **Descrença (súplica)** | José segura o braço do copeiro na porta da cela. | JOSÉ: "Lembre de mim e por favor tenha a bondade de falar a meu respeito com o rei, ajudando-me assim a sair desta cadeia. Mesmo aqui no Egito não fiz nada para vir parar na cadeia." |
+| 24a | 3:16–3:21 | **Súplica** | José segura o braço do copeiro na porta da cela. | JOSÉ: "Lembre de mim e por favor tenha a bondade de falar a meu respeito com o rei" |
+| 24b | 3:21–3:26 | **Descrença** | Close de José, a voz baixa. | JOSÉ: "Mesmo aqui no Egito não fiz nada para vir parar na cadeia." |
 | 25 | 3:26–3:35 | **Reviravolta 6** | O copeiro sai sorrindo para a luz e não olha para trás. A porta fecha. Marcas de dias riscadas na parede (dramatização). | NARR: Três dias depois, o copeiro voltou ao palácio. E esqueceu dele completamente. Dois anos se passaram. |
 
 ### Ato 4, O palácio (3:35–4:20) · "Do cárcere ao trono"
@@ -146,10 +181,12 @@ Vozes: **NARR** é o narrador (Marcio); **JOSÉ** é o mesmo ator jovem e adulto
 | # | Tempo | Batida | Imagem | Voz |
 |---|---|---|---|---|
 | 26 | 3:35–3:45 | Ruptura | O Nilo em pintura: sete vacas gordas e sete magras. O rei acorda assustado; os sábios se calam. | NARR: O rei do Egito teve um sonho que ninguém sabia explicar. Até que o copeiro lembrou. |
-| 27 | 3:45–3:52 | Confissão pequena | O copeiro de joelhos diante do rei. | COPEIRO: "Chegou a hora de confessar um erro que cometi." |
+| 27a | 3:45–3:50 | Confissão pequena | O copeiro de joelhos diante do rei. | COPEIRO: "Chegou a hora de confessar um erro que cometi." |
+| 27b | 3:50–3:55 | **Aura: a testemunha** | O rei se inclina para a frente no trono. | COPEIRO: "E tudo deu certo, exatamente como ele havia falado." |
 | 28 | 3:52–4:00 | **Reviravolta 7** | Guardas correndo pelo corredor da cadeia. Navalha, água, roupa limpa: José sai do escuro de cabeça erguida. | NARR: Foram depressa tirá-lo da cadeia. Ele fez a barba, trocou de roupa e se apresentou ao rei. |
 | 29 | 4:00–4:07 | A chave | José diante do trono, sem medo. | JOSÉ: "Isso não depende de mim. É Deus quem vai dar uma resposta para o bem do senhor, ó rei." |
-| 30 | 4:07–4:15 | Explicação em imagem | Pinturas: celeiros cheios, depois campos rachados. | NARR: Sete anos de fartura. Depois, sete anos de fome. E José disse como salvar o país. |
+| 30a | 4:07–4:15 | Explicação em imagem | Pinturas: celeiros cheios, depois campos rachados. | NARR: Sete anos de fartura. Depois, sete anos de fome. E José disse como salvar o país. |
+| 30b | 4:15–4:21 | **Aura: o rei dá razão** | O rei se levanta e olha os seus funcionários. | O REI: "Um homem em quem está o Espírito de Deus." |
 | 31 | 4:15–4:22 | **Objeto, 3ª vez: a roupa honesta** | O rei tira o anel do dedo e põe no de José; linho fino, corrente de ouro, o carro, o povo abrindo caminho. | O REI: "Neste momento eu o ponho como governador de todo o Egito." |
 
 ### Ato 5, Os sacos de trigo (4:22–5:35) · "Eles não o reconheceram"
@@ -159,18 +196,23 @@ Vozes: **NARR** é o narrador (Marcio); **JOSÉ** é o mesmo ator jovem e adulto
 | 32 | 4:22–4:30 | **Reviravolta 8 (o segredo do meio, 54%)** | Fila de estrangeiros nos armazéns. Dez homens de Canaã chegam empoeirados e **se ajoelham com o rosto no chão**. Corte rápido: os feixes do sonho se curvando. | NARR: A fome chegou também a Canaã. E dez irmãos foram ao Egito comprar trigo. Ajoelharam-se diante do governador e encostaram o rosto no chão. |
 | 33 | 4:30–4:38 | Ironia dramática | Close de José: reconhece cada rosto. Contraplano: os irmãos de cabeça baixa. | NARR: José reconheceu os seus irmãos. Mas eles não o reconheceram. |
 | 34 | 4:38–4:46 | Ataque (o espelho) | José de pé, voz dura, através de um intérprete. | JOSÉ: "Vocês são espiões que vieram para ver os pontos fracos do nosso país." |
-| 35 | 4:46–4:54 | **Descrença no espelho** | Judá abre as mãos. | JUDÁ: "Nós não somos espiões, senhor! Somos gente honesta." · JOSÉ: "Não acredito." |
+| 35a | 4:46–4:51 | **Descrença no espelho** | Judá abre as mãos. | JUDÁ: "Nós não somos espiões, senhor! Somos gente honesta." |
+| 35b | 4:51–4:54 | Corte seco | Close de José, sem piscar. | JOSÉ: "Não acredito." |
 | 36 | 4:54–5:00 | Consequência | Os dez na cadeia. A mesma fresta de luz da cela de José. | NARR: E os pôs na cadeia por três dias. |
-| 37 | 5:00–5:12 | **Confissão diante dele (reviravolta 10)** | Os irmãos cochicham em hebraico. José, a dois passos, finge não entender. | UM DOS IRMÃOS: "De fato, nós agora estamos sofrendo por causa daquilo que fizemos com o nosso irmão." · RÚBEN: "Eu bem que disse que não maltratassem o rapaz, mas vocês não quiseram me ouvir." |
+| 37a | 5:00–5:06 | **Confissão diante dele (reviravolta 10)** | Os irmãos cochicham em hebraico. José, a dois passos, finge não entender. | UM DOS IRMÃOS: "Nós agora estamos sofrendo por causa daquilo que fizemos com o nosso irmão." |
+| 37b | 5:06–5:12 | Culpa | Rúben, de dente cerrado, para os outros. | RÚBEN: "Eu bem que disse que não maltratassem o rapaz" |
 | 38 | 5:12–5:20 | Reação | José vira as costas, sai e chora atrás de uma coluna. Volta de rosto lavado e manda amarrar Simeão. | NARR: Eles não sabiam que José entendia cada palavra. Ele saiu de perto e começou a chorar. |
-| 39 | 5:20–5:28 | **Prata, 3ª vez** | Noite, acampamento. Um irmão abre o saco: **tilintar** de prata. | UM DOS IRMÃOS: "Vejam só! O meu dinheiro está aqui no meu saco de mantimentos!" · TODOS: "O que será isso que Deus fez com a gente?" |
-| 40 | 5:28–5:38 | **Dilema** | Na tenda, Jacó abraça Benjamim. Judá ajoelhado diante do pai. | JACÓ: "Vocês querem que eu perca todos os meus filhos?" · JUDÁ: "Eu fico responsável por Benjamim." |
+| 39a | 5:20–5:25 | **Prata, 3ª vez** | Noite, acampamento. Um irmão abre o saco: **tilintar** de prata. | UM DOS IRMÃOS: "Vejam só! O meu dinheiro está aqui no meu saco de mantimentos!" |
+| 39b | 5:25–5:30 | Medo | Os outros, de costas para a fogueira, se entreolham (sem boca na tela). | OUTRO IRMÃO (só voz): "O que será isso que Deus fez com a gente?" |
+| 40a | 5:30–5:35 | **Dilema** | Na tenda, Jacó abraça Benjamim. | JACÓ: "Vocês querem que eu perca todos os meus filhos?" |
+| 40b | 5:35–5:40 | Judá assume | Judá ajoelhado diante do pai. | JUDÁ: "Eu fico responsável por Benjamim." |
 
 ### Ato 6, O banquete e o copo (5:38–6:30) · "A mesma cena, vinte e dois anos depois"
 
 | # | Tempo | Batida | Imagem | Voz |
 |---|---|---|---|---|
-| 41 | 5:38–5:48 | Emoção contida | Casa de José. Ele vê Benjamim e para. Corre para o quarto, chora, lava o rosto, volta sério. | JOSÉ: "Que Deus o abençoe, meu filho!" · NARR: Ele foi para o quarto e chorou. Depois lavou o rosto e voltou. |
+| 41a | 5:40–5:44 | Emoção contida | Casa de José. Ele vê Benjamim e para. | JOSÉ: "Que Deus o abençoe, meu filho!" |
+| 41b | 5:44–5:50 | O choro escondido | Ele corre para o quarto, chora, lava o rosto, volta sério. | NARR: Ele foi para o quarto e chorou. Depois lavou o rosto e voltou. |
 | 42 | 5:48–5:58 | **Riso (65%)** | Os irmãos são postos à mesa por ordem de idade e se entreolham, espantados. Depois chegam os pratos: o de Benjamim vem cinco vezes maior; ele olha para o prato, depois para os dez, de boca cheia. | NARR: Sentados por ordem de idade, do mais velho ao mais moço. E Benjamim ganhou cinco vezes mais comida do que os outros. |
 | 43 | 5:58–6:08 | **O teste se revela** | José, sozinho com o administrador, aponta para o saco do caçula. | JOSÉ: "Na boca do saco de mantimentos que pertence ao irmão mais moço, ponha o meu copo de prata." |
 | 44 | 6:08–6:18 | **Reprise da abertura** | Repetem-se os planos 1 a 4, agora em cortes rápidos: a estrada, os sacos, o copo, as roupas rasgadas. | NARR: Agora você sabe. José montou a mesma cena de vinte e dois anos atrás: o filho querido do pai, prata, e o caminho livre para voltar para casa sem ele. |
@@ -190,7 +232,9 @@ Vozes: **NARR** é o narrador (Marcio); **JOSÉ** é o mesmo ator jovem e adulto
 | 48 | 7:12–7:18 | Limiar | José bate a mão na mesa; os empregados saem. Porta fechando. | JOSÉ: "Saiam todos daqui!" |
 | 49 | 7:18–7:25 | Choro | José chora alto. Do lado de fora, egípcios param e escutam. | NARR: Ele chorou tão alto que os egípcios ouviram, e a notícia chegou até o palácio do rei. |
 | 50 | 7:25–7:32 | **REVELAÇÃO (85%)** | José, sem a máscara de governador. Zoom de soco nos irmãos, petrificados. | JOSÉ: "Eu sou José. O meu pai ainda está vivo?" |
-| 51 | 7:32–7:45 | O perdão nasce | Eles recuam; ele estende as mãos. | JOSÉ: "Cheguem mais perto de mim, por favor. Eu sou o seu irmão José, aquele que vocês venderam. Agora não fiquem tristes. Foi para salvar vidas que Deus me enviou na frente de vocês." |
+| 51a | 7:32–7:36 | O perdão nasce | Eles recuam; ele estende as mãos. | JOSÉ: "Cheguem mais perto de mim, por favor." |
+| 51b | 7:36–7:41 | O nome do crime | Os irmãos, de perto, encaram o rosto dele pela primeira vez. | JOSÉ: "Eu sou o seu irmão José, aquele que vocês venderam" |
+| 51c | 7:41–7:47 | O sentido | José segura o rosto de Judá. | JOSÉ: "Foi para salvar vidas que Deus me enviou na frente de vocês." |
 | 52 | 7:45–7:52 | **Prata, 4ª vez (o troco)** | José abraça Benjamim, os dois chorando. Roupas novas para todos; um baú abre: **tilintar** de prata. | NARR: Ele, que foi vendido por vinte barras de prata, deu trezentas a Benjamim. E roupas novas a todos. |
 | 53 | 7:52–7:58 | **Humor do fecho** | Os onze partindo com as carretas; José, da porta, aponta para eles. | JOSÉ: "Não briguem pelo caminho." |
 
@@ -198,16 +242,19 @@ Vozes: **NARR** é o narrador (Marcio); **JOSÉ** é o mesmo ator jovem e adulto
 
 | # | Tempo | Batida | Imagem | Voz |
 |---|---|---|---|---|
-| 54 | 7:58–8:06 | **Descrença do pai** | Canaã. Jacó ouve, gelado; vê as carretas do Egito no horizonte e se levanta. | IRMÃOS: "José está vivo!" · JACÓ: "Já chega! O meu filho José ainda está vivo. Quero vê-lo antes de eu morrer." |
+| 54a | 7:58–8:01 | **Descrença do pai** | Canaã. Os filhos chegam correndo à tenda. | UM DOS IRMÃOS: "José está vivo!" |
+| 54b | 8:01–8:07 | Ressurreição do pai | Jacó, gelado; vê as carretas do Egito no horizonte e se levanta. | JACÓ: "O meu filho José ainda está vivo. Quero vê-lo antes de eu morrer." |
 | 55 | 8:06–8:12 | O abraço | Gosém. José desce do carro e abraça o pai. | NARR: José abraçou o pai e chorou abraçado com ele por muito tempo. |
-| 56 | 8:12–8:22 | **Última virada** | Anos depois. Jacó morre. Os irmãos, com medo, de rosto no chão diante de José pela última vez. | NARR: Quando o pai morreu, os irmãos tiveram medo. Talvez agora viesse a vingança. · IRMÃOS: "Aqui estamos; somos seus criados." |
-| 57 | 8:22–8:32 | **Sentença final (97%)** | José os levanta, um por um. | JOSÉ: "Não tenham medo. É verdade que vocês planejaram aquela maldade contra mim, mas Deus mudou o mal em bem." |
+| 56a | 8:12–8:18 | **Última virada** | Anos depois. Jacó morre. Os irmãos se olham, com medo. | NARR: Quando o pai morreu, os irmãos tiveram medo. Talvez agora viesse a vingança. |
+| 56b | 8:18–8:22 | O espelho do começo | Os irmãos de rosto no chão diante de José, como na abertura. | JUDÁ: "Aqui estamos; somos seus criados." |
+| 57a | 8:22–8:27 | **Sentença final (97%)** | José os levanta, um por um. | JOSÉ: "Não tenham medo." · (pausa) "É verdade que vocês planejaram aquela maldade contra mim" |
+| 57b | 8:27–8:32 | A frase do vídeo | Close de José, olhos molhados, sorriso pequeno. | JOSÉ: "mas Deus mudou o mal em bem" |
 | 58 | 8:32–8:38 | **Pergunta final** | José sozinho, olhando o Nilo ao pôr do sol. | NARR: José não fingiu que não doeu. Ele chamou o mal de mal e mesmo assim perdoou. Tem alguém que você ainda não perdoou? |
 | 59 | 8:38–8:46 | **Convite ao canal** | Botão "Seguir" discreto acende sobre o Nilo e some. | NARR: O copeiro esqueceu de José por dois anos. Pra você não esquecer da próxima história, segue o canal. |
 | 60 | 8:46–8:52 | **Cartela** | Lição "O que significa perdoar?" · opaladino.com.br/discipulado/perdoar, com "Siga o canal" pequeno embaixo. | — |
 
 **Medidas** (contadas antes da gravação; os tempos reais saem da voz):
-- **Duração:** cerca de 8 min 50 s. Se o editor quiser 8:00 cravados, os cortes estão em §6.
+- **Duração:** cerca de 9 min. Com os cortes de §6, 8 min.
 - **Virada da história:** o segredo do meio ("eles não o reconheceram") cai a 4:22, ou 50%. O teste revelado cai a
   6:08 (69%).
 - **Confissão:** o discurso de Judá, a 76%.
@@ -236,11 +283,14 @@ Vozes: **NARR** é o narrador (Marcio); **JOSÉ** é o mesmo ator jovem e adulto
   é igual. Do longo, saem 3 ou 4 Shorts verticais de 60 s (o poço, a capa, "Eu sou José"), cada um apontando para o
   longo.
 - **Para cravar 8:00** (cortes sem quebrar a história):
-  - plano 26 + 27 (o sonho do rei): fica só a narração, menos 10 s;
-  - plano 23 (o sonho do copeiro), menos 8 s;
+  - plano 26 (o sonho do rei vira uma frase só), menos 6 s;
+  - plano 22 (a cadeia: fica só "Mas o Senhor estava com ele"), menos 5 s;
   - plano 49 (o choro ouvido no palácio), menos 7 s;
   - plano 55 (o abraço no pai), menos 6 s;
-  - plano 36, menos 6 s.
+  - plano 36 (a cadeia dos irmãos vira inserto de 2 s), menos 4 s;
+  - plano 41b (o choro escondido: fica só a imagem), menos 4 s;
+  - narração do plano 17 encurtada para "Mas o Senhor Deus estava com José", menos 6 s;
+  - total: cerca de 40 s, sem tirar nenhum dos 5 consertos da Estrela nem a aura.
 - **Capítulos do YouTube:** os títulos de cada ato (acima) já servem como capítulos.
 - **Títulos do YouTube** (o editor escolhe no final):
   1. "Vendido pelos irmãos. 22 anos depois, eles se ajoelharam diante dele"
@@ -281,11 +331,13 @@ Vozes: **NARR** é o narrador (Marcio); **JOSÉ** é o mesmo ator jovem e adulto
 - **A túnica:** a NTLH diz "túnica longa, de mangas compridas". Não chamamos de "colorida".
 - **A cena da mulher de Potifar:** mostrada com recato, só a capa e a fuga. A frase "Venha, vamos para a cama" fica
   fora: a narração diz "começou a cobiçar José", com as palavras da NTLH.
-- **Falas condensadas:** as falas longas (Judá, José no plano 51) juntam versículos seguidos e cortam trechos, sem
-  mudar nenhuma palavra do que fica. Versículos usados em cada uma:
-  - Judá: 44:18, 27, 28, 30-31, 33 e 34;
-  - José, plano 51: 45:4 e 5;
-  - José, planos 18, 24 e 43 (39:9, 40:14-15 e 44:2): a fala começa no meio do versículo, e a primeira letra fica maiúscula.
+- **Falas cortadas ou condensadas:** a fala de Judá junta versículos seguidos e corta trechos, sem mudar nenhuma palavra
+  do que fica (44:18, 27, 28, 30-31, 33 e 34). As outras falas começam ou terminam no meio do versículo, com a primeira
+  letra em maiúscula quando a fala começa no meio da frase:
+  - planos 18b, 24a, 24b, 30b, 37a, 37b e 43;
+  - versículos: 39:9, 40:14-15, 41:38, 42:21-22 e 44:2;
+  - plano 54b: a fala de Jacó (45:28) tira o "Já chega!";
+  - plano 57: a fala de José (50:19-20) tira "eu não posso me colocar no lugar de Deus".
 
   A legenda segue a voz.
 - **Imagens que são dramatização** (o texto não descreve):
