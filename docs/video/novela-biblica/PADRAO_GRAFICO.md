@@ -24,8 +24,10 @@ Consolidado em 30/11/2026 a partir da conversa em que nasceram o teste do Zaqueu
 vídeo de referência, com cores medidas nos pixels. Ele vale para todos os episódios a partir de agora.
 
 - **Código:** `tools/video/novela-biblica/toon/ref2.py`. Imagens de prova em `docs/video/novela-biblica/previews/`.
-- **Render:** só no processador (CPU), sem GPU. Cerca de 3 s por quadro; o RunPod só entra se um dia usarmos o Blender
-  com luz 3D.
+- **Render:** só no processador (CPU), sem GPU, com `toon/render_rapido.py` (`Acabamento` pré-calculado e
+  `render_paralelo`, que manda os quadros crus direto para o ffmpeg, sem PNG). Medido em 01/12/2026 nesta máquina de
+  4 vCPU: **0,14 s por quadro**, 2x mais rápido que o render antigo (0,29 s). Isso dá uns 5 a 6 minutos para 75 s de
+  vídeo e uns 35 minutos para 8 minutos. O RunPod só entra se um dia usarmos o Blender com luz 3D.
 
 | Item | Como é |
 |---|---|
