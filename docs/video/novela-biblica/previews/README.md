@@ -12,3 +12,8 @@ Para gerar de novo: `cd tools/video/novela-biblica/toon && python3 ref2.py` (sa�
 
 A comparação lado a lado com o vídeo de referência não fica aqui: ela contém quadros do vídeo, que tem direito autoral
 (ver `PROMPT_ESTILO_REFERENCIA.md`).
+
+## 01/12/2026: estilo "cartum de contorno grosso" (nova referência do editor)
+- `2026-12-01_cartum_jose_governador.jpg`: primeira prévia em 16:9 do José governador ("Eles não o reconheceram"),
+  feita em código por `tools/video/novela-biblica/toon/cartum.py`. Os quadros da referência foram usados só para
+  medir (contorno, paleta, olhos, legenda) e não ficam no repositório.
