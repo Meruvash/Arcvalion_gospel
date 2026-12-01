@@ -30,7 +30,7 @@ um vídeo novo" (01/12/2026), por isso foi direto à produção, sem a etapa de 
 | 9 | "Na sua região, alguém já perdeu a lavoura numa terra arrendada que mudou de dono?" |
 | 10 | DR. PELICIONI: "Eu sou o Dr. Pelicioni, advogado. Me segue pra proteger a sua terra." |
 
-## Auditoria de padrão ouro: 22/23
+## Auditoria de padrão ouro: 21/23
 | Item | Este roteiro | Caseiro | Irmão |
 |---|---|---|---|
 | A1 fala 1 abre num molde aprovado (sabia, pergunta+resposta, ordem contrária, suspense, imagina) | ✅ imagina | ✅ você sabia | ✅ você sabia |
@@ -59,7 +59,7 @@ um vídeo novo" (01/12/2026), por isso foi direto à produção, sem a etapa de 
 
 **Nota automática:** 21/23 (caseiro 23/23, irmão 23/23).
 
-O ponto perdido é o H2: a fala 10 ficou só com a apresentação e o "Me segue" porque a cota do ElevenLabs acabou (23 créditos
+Os pontos perdidos são o H1 e o H2: a fala 10 ficou só com a apresentação e o "Me segue" porque a cota do ElevenLabs acabou (23 créditos
 restantes; renova em 09/12/2026). O fecho foi montado com trechos da voz do editor do vídeo da cerca (mesmo clone, mesmo
 seletor de "S"), e a frase de fecho foi para a cartela: "terra arrendada: confira a matrícula antes de plantar". O roteiro
 original, com "Em terra arrendada, conferir a matrícula depois de plantar é tarde", tinha 23/23.
