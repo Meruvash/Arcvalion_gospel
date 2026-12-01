@@ -140,3 +140,17 @@ Lição completa sobre perdão: https://opaladino.com.br/discipulado/perdoar/
 | 3 | 1:22 a 2:17 | "Venderam o próprio irmão por 20 barras de prata" |
 
 Cada Short leva, no comentário, o link para o vídeo completo.
+
+### Shorts prontos (`shorts/`)
+
+| Arquivo | Duração | Título do Short | Descrição do Short |
+|---|---|---|---|
+| `short1_copo.mp4` | 33 s | Quem colocou o copo no saco do caçula? #JoséDoEgito | A história completa de José do Egito em desenho está no canal. #HistóriaBíblica #Shorts |
+| `short2_eu_sou_jose.mp4` | 32 s | 22 anos depois, ele disse: "Eu sou José" #JoséDoEgito | José perdoa os irmãos. História completa no canal. #HistóriaBíblica #Shorts |
+| `short3_vendido.mp4` | 56 s | Venderam o próprio irmão por 20 barras de prata #JoséDoEgito | José foi vendido pelos irmãos (Gênesis 37). História completa no canal. #HistóriaBíblica #Shorts |
+
+**Ao publicar cada Short:** no app do YouTube, use "Vídeo relacionado" para ligar o Short ao vídeo completo. Assim
+aparece um link clicável em cima do Short. Fixe também um comentário com o link do vídeo completo.
+
+**Ritmo:** um Short por dia, começando no dia em que o vídeo completo sai: primeiro o 1, depois o 3, depois o 2. O
+"Eu sou José" vai por último, para não entregar o final logo de cara.
