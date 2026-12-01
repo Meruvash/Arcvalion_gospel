@@ -28,6 +28,7 @@ conflito, vale o `CLAUDE.md` e, depois, a regra com a data mais recente.
 | "Papel atrasado" (CCIR, v1) | reprovado pelo editor | Gente gerada por IA saiu deformada. Daí o **crivo de qualidade** e a regra de não gerar gente |
 | "Multa ambiental prescreve?" (23/11) | o editor notou que a **animação** atraiu mais que as imagens de IA | Daí a **direção artística** (pintura completa, de obra de arte) |
 | "O vizinho fechou a estrada?" (25/11) | **sucesso** (editor, 26/11) | Modelo atual: dúvida do Google com o mito na boca do vizinho, lei a favor do produtor, 100% pintura em código, cada movimento com função e uma cena espacial (mapa) quando a mensagem pede |
+| "O vizinho mudou a cerca?" (30/11) | **5.000 visualizações** (editor, 01/12) | Confirma o modelo da servidão: dúvida do Google, a favor do produtor, 100% pintura em código, mapa só onde a mensagem é espacial, estações passando para MEDIR um prazo |
 
 Os números e as análises completas estão em `PADRAO_CASEIRO.md`, seções 1 e 5.1.
 
