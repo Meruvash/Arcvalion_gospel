@@ -1,0 +1,191 @@
+{
+ "slug": "stf-adpf-1375-uniao-estavel-relacao-paralela-casamento-antes-1988-ibdfam-toffoli",
+ "data": "2026-12-01",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "STF vai julgar se relação paralela ao casamento antes de 1988 pode virar união estável",
+ "lide": "O Instituto Brasileiro de Direito das Famílias e Sucessões (IBDFAM) pediu ao STF que derrube decisões que reconhecem como união estável relações iniciadas antes da Constituição de 1988, paralelas a um casamento que na época era indissolúvel. A ação, ADPF 1375, foi distribuída ao ministro Dias Toffoli, informou o STF na segunda-feira (30).",
+ "por_que_importa": "O caso mexe com heranças já divididas há décadas. Se uma relação fora do casamento puder ser reconhecida depois, filhos e viúvas podem ver a partilha reaberta. Está em jogo também o valor jurídico do casamento monogâmico.",
+ "numeros": [
+  [
+   "1375",
+   "é o número da ADPF, relatada por Dias Toffoli",
+   "STF, 30/11/2026"
+  ],
+  [
+   "1947",
+   "é o ano do casamento no caso usado como exemplo pelo IBDFAM",
+   "STF, 30/11/2026"
+  ],
+  [
+   "1968",
+   "é o ano em que começou a relação paralela reconhecida depois pelo TJ-RS",
+   "STF, 30/11/2026"
+  ]
+ ],
+ "corpo": [
+  "No exemplo citado, a esposa se separou de fato, mas o casal seguiu formalmente casado até a morte dela, em 1988, e os bens foram partilhados entre as filhas. Anos depois, a outra mulher pediu a anulação da partilha, e o Tribunal de Justiça do Rio Grande do Sul reconheceu a relação como união estável. Para o IBDFAM, o tribunal aplicou regras posteriores a um casamento que era válido e indissolúvel.",
+  "Toffoli adotou o rito que permite ao Plenário julgar direto o mérito, sem liminar, e pediu informações ao TJ-RS, ao STJ, à AGU e à PGR. Em 2021, no Tema 526, o STF já negou pensão a quem manteve união paralela a um casamento."
+ ],
+ "no_brasil": "Por enquanto nada muda: o STF ainda vai ouvir os órgãos e julgar a ação no Plenário, sem data marcada. A decisão final valerá para processos sobre relações paralelas ao casamento iniciadas antes de 1988 e pode afetar partilhas de herança já feitas.",
+ "critica": [
+  {
+   "fonte": "Tese fixada pelo STF no Tema 526, segundo o IBDFAM",
+   "texto": "o concubinato não se equipara, para fins de proteção estatal, às uniões afetivas resultantes do casamento e da união estável",
+   "citacao": true,
+   "url": "https://ibdfam.org.br/noticias/8757"
+  },
+  {
+   "fonte": "Voto vencido de Edson Fachin no Tema 526, segundo o IBDFAM",
+   "texto": "Fachin defendeu reconhecer efeitos à viúva e à companheira concomitantes quando houver boa-fé, posição que ficou isolada no Plenário.",
+   "citacao": false,
+   "url": "https://ibdfam.org.br/noticias/8757"
+  }
+ ],
+ "para_quem": [
+  "Viúvas, filhos e herdeiros de casamentos antigos",
+  "Pastores e conselheiros que acompanham famílias em conflito por herança",
+  "Advogados públicos e juízes de família"
+ ],
+ "nao_e_para": [
+  "Não há decisão ainda: a ação só foi distribuída e o relator pediu informações",
+  "Vale para relações iniciadas antes de 1988, não para uniões atuais",
+  "Não há data de julgamento"
+ ],
+ "veredito": "O casamento tem de valer. Reabrir partilhas encerradas para premiar uma relação paralela é injusto com quem cumpriu o compromisso até o fim. O STF já disse em 2021 que concubinato não é casamento; deve manter a coerência.",
+ "versiculo": {
+  "texto": "Venerado seja entre todos o matrimônio e o leito sem mácula; porém aos que se dão à prostituição e aos adúlteros Deus os julgará.",
+  "referencia": "Hebreus 13.4",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "STF: STF recebe ação contra reconhecimento de relações extraconjugais anteriores a 1988 (30/11/2026)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-recebe-acao-contra-reconhecimento-de-relacoes-extraconjugais-anteriores-a-1988/",
+   "data": "30/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "IBDFAM: STF conclui julgamento e não reconhece efeitos previdenciários às famílias simultâneas (Tema 526)",
+   "url": "https://ibdfam.org.br/noticias/8757",
+   "data": "03/08/2021",
+   "tipo": "secundaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 63,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Valor jurídico do casamento monogâmico e partilha de herança diante de relações paralelas"
+  },
+  "origem": {
+   "nome": "STF",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-recebe-acao-contra-reconhecimento-de-relacoes-extraconjugais-anteriores-a-1988/"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 5,
+    "porque": "Ação recém-distribuída, sem decisão; o julgamento definirá a regra"
+   },
+   "afinidade": {
+    "pontos": 20,
+    "porque": "Casamento e família, tema central do público"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Divulgada pelo STF na segunda-feira, 30/11, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Notícia oficial do STF e precedente do Tema 526 lido na fonte"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Liga a nova ação ao precedente de 2021 e explica o efeito sobre heranças"
+   }
+  },
+  "publico": {
+   "pontos": 18,
+   "eixos": {
+    "valor": 7,
+    "viral": 6,
+    "cristao": 5
+   },
+   "criterios": [
+    "Documento primário: notícia oficial do STF (2)",
+    "Proximidade: nacional (2)",
+    "Personagens com nome: Dias Toffoli (1)",
+    "Utilidade: o que muda para herdeiros (2)",
+    "Tema que já mobiliza o público: casamento e herança (3)",
+    "Conflito claro: casamento e relação paralela (3)",
+    "Passagem bíblica que um pastor usaria: Hebreus 13.4 (2)",
+    "Gancho cristão direto: santidade do matrimônio (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "STF recebe ação contra reconhecimento de relações extraconjugais anteriores a 1988",
+  "nucleo": "A - Brasil",
+  "categoria": "Família / STF",
+  "coleta": "2026-12-01",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no STF; precedente conferido no IBDFAM",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "petição inicial (portal de processos do STF bloqueia robô)"
+  },
+  "duplicidade": {
+   "grupo": "ADPF 1375",
+   "itens": [
+    "STF 30/11"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber se relação extraconjugal antiga pode virar união estável",
+   "entidades": [
+    "ADPF 1375",
+    "STF",
+    "Dias Toffoli",
+    "IBDFAM",
+    "concubinato"
+   ],
+   "termos": [
+    "relação paralela ao casamento união estável",
+    "concubinato antes de 1988 herança",
+    "adpf 1375"
+   ],
+   "atualizacao": "manifestações da AGU e da PGR e julgamento"
+  }
+ },
+ "descricao_seo": "IBDFAM aciona o STF (ADPF 1375) contra decisões que reconhecem como união estável relações paralelas ao casamento iniciadas antes de 1988.",
+ "instituicao": "Supremo Tribunal Federal",
+ "editora": "Supremo Tribunal Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da notícia oficial do STF e do IBDFAM, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: partes do caso não nomeadas; deixa claro que não há decisão; voto divergente registrado; citação literal conferida no IBDFAM; opinião sobre a tese jurídica, sem atacar pessoa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/stf-adpf-1375-uniao-estavel-relacao-paralela-casamento-antes-1988-ibdfam-toffoli.jpg",
+  "credito": "Foto: Marcello Casal Jr./Agência Brasil",
+  "alt": "Estátua da Justiça diante do prédio do Supremo Tribunal Federal, em Brasília (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/kScZImAJx1yttMFiP8F9QAFDgb0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mca_abr_161019893.jpg?itok=HNZVWKoe",
+  "pagina": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-marca-para-11-de-dezembro-analise-de-sumula-sobre-pautas-bomba"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-01T02:27:25-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-01T02:27:25-03:00"
+}
