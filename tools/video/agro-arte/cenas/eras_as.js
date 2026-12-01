@@ -1,1 +1,1 @@
-window.SCENE_LIBS=['as_scenes.js'];window.PUNCH=0;window.ERAS=[{id:"as_mesa",dur:10},{id:"as_mapa",dur:12},{id:"as_galpao",dur:12}];
+window.SCENE_LIBS=['as_scenes.js'];window.PUNCH=0;window.AS_MAPA={meacao:2.2,heranca:7.6,todos:15.3};window.AS_CASA={luz:6.45};window.ERAS=[{id:"as_mesa",dur:10.5},{id:"as_mapa",dur:25.5},{id:"as_casa",dur:14},{id:"as_manha",dur:12},{id:"as_galpao",dur:12}];

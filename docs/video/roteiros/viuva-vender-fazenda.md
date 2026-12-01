@@ -1,4 +1,4 @@
-# "Seu pai morreu: sua mãe pode vender a fazenda?": meação, herança e inventário (roteiro v1, aguardando aprovação, 01/12/2026)
+# "Seu pai morreu: sua mãe pode vender a fazenda?": meação, herança e inventário (aprovado e entregue, 01/12/2026)
 
 Primeiro roteiro pela regra de 01/12/2026: **a pauta sai da pesquisa de tendência, não do rodízio** (`PAUTA_AGRO.md`, seção 0).
 Linha família e terra, a do "irmão vendeu sem avisar" (quase 9.000 visualizações), com personagem e ângulo novos.
@@ -131,3 +131,68 @@ virada na fala 7 (luz quente da casa, o outro lado); 9 e 10 baixas (manhã).
 
 Cartões: CC, art. 1.793, § 3º (fala 5) e art. 1.831 (fala 7); arts. 1.784, 1.791 e 1.829 e CPC, art. 610 no rodapé.
 Trilha: catira (a cerca usou agronejo).
+
+## Entrega (01/12/2026)
+- **Vídeo:** `viuva-vender-fazenda.mp4`, 1080×1080, 59,4 s, 13,8 Mbps (render a 16 Mbps, master só no áudio), áudio de 48 kHz.
+  Fica fora do repositório (`/home/user/webdoc-research/roteiros/`).
+- **Capa:** "SUA MÃE PODE VENDER A FAZENDA?" sobre a mesa com a escritura. Capas do Instagram em 9:16 e 4:5, com o carimbo
+  "NÃO ASSINA" e o subtítulo "meação, herança e inventário".
+- **Imagem:** 100% pintura em código, sem IA: `as_mesa`, `as_mapa`, `as_casa` e `as_manha` (`cenas/as_scenes.js`, tempos em
+  `cenas/eras_as.js`). Montagem em `montar_exemplo_viuva.py`.
+- **Voz:** narrador ElevenLabs; editor pelo `voz_editor_s_neutro.py` (candidata 7, nota de "S" 1,37). A transcrição juntou
+  "a meação" em "ameação" na fala 3; o `tempos.json` foi corrigido à mão (a fala está certa no áudio).
+- **Trilha:** catira (a cerca usou agronejo), 0 palavras na transcrição, −30 LUFS.
+
+### Crivo de qualidade, artístico e de motion
+- **Qualidade (H1–H7):** aprovado; não há gente. Avisos de nitidez só nas transições (34,2 e 47,2 s) e na cartela.
+- **Corrigido na revisão das folhas:**
+  - a casa tinha jabuticabas pretas "escorrendo" do tronco e a cadeira de balanço escondida atrás da árvore;
+  - o carimbo "SEM INVENTÁRIO, NÃO VENDE" tapava a legenda e subiu para o alto do mapa;
+  - o cartão do art. 1.793, § 3º, sai antes do carimbo entrar;
+  - o cartão do art. 1.831 ficava menos de 2 s e agora fica até "inventário" da fala 8.
+- **Crivo artístico (A1–A10):** a mesa e a casa são quadros completos, com luz de fim de tarde e sombras violeta; o fecho é a
+  mesma mesa de manhã (COMPARAR).
+- **Crivo de motion (M1–M8):** aproximação da caneta em "assina"; o papel vira o mapa (TRANSFORMAR); meação em "metade",
+  herdeiros em "outra metade", "de todos" em "todos"; carimbo em "inventário"; a luz da casa acende em "morar".
+- **`auditar_video.py`:** 6/7. O S2 marca as falas 2, 4 e 8, em que a mudança é o letreiro "MEAÇÃO", a divisão dos herdeiros
+  e a etiqueta "INVENTÁRIO EM CARTÓRIO", mudanças suaves por escolha da direção de motion.
+
+## Publicação
+**Título do YouTube:**
+> Seu pai morreu: sua mãe pode vender a fazenda? Meação, herança e inventário
+
+Alternativas:
+- Viúva pode vender imóvel sem inventário? O que diz o Código Civil
+- Herança de fazenda: a mãe pode vender sem os filhos assinarem?
+
+**Descrição do YouTube:**
+```
+Seu pai morreu e querem que a sua mãe venda a fazenda? Antes de assinar, entenda a diferença entre meação e herança.
+
+Casada em comunhão parcial, a viúva já é dona da metade dos bens comprados durante o casamento (Código Civil, arts. 1.658 e 1.660, I). Isso é meação, não herança. Na separação de bens não há meação. A outra metade passa desde logo aos herdeiros (art. 1.784): os filhos e, conforme o regime de bens, a própria viúva (art. 1.829, I).
+
+Até a partilha, a herança é indivisível e segue as regras do condomínio (art. 1.791, parágrafo único). E é ineficaz a venda de bem da herança por qualquer herdeiro sem autorização prévia do juiz (art. 1.793, § 3º). Por isso, sem inventário, nem a mãe sozinha nem um filho sozinho vende a fazenda inteira.
+
+Do outro lado, a viúva tem o direito real de habitação no imóvel que era a residência da família, qualquer que seja o regime de bens, desde que seja o único dessa natureza a inventariar (art. 1.831). E, se todos forem maiores, capazes e estiverem de acordo, o inventário e a partilha podem ser feitos por escritura pública, em cartório (CPC, art. 610, § 1º).
+
+Cada família tem um caso. Fontes: Código Civil, arts. 1.658, 1.660, 1.784, 1.791, 1.793, 1.829 e 1.831; CPC, art. 610 (Planalto).
+Pinturas e mapa feitos em código à maneira de Eliseu Visconti. Trilha original.
+
+#heranca #inventario #direitorural #produtorrural #Shorts
+```
+
+**Legenda do Instagram:**
+```
+Seu pai morreu e querem que a sua mãe venda a fazenda? Não assina nada ainda. ✋
+
+Metade do que o casal comprou junto já é da sua mãe: isso é a meação. A outra metade é herança, e até a partilha a fazenda é de todos. Sem inventário, nem a mãe sozinha nem um filho sozinho vende a fazenda inteira.
+
+E os filhos também não podem tirar a mãe de casa: a lei garante a ela o direito de morar no imóvel da família.
+
+Na sua família, alguém já tentou vender a terra antes do inventário? Conta aqui 👇
+
+Fontes: Código Civil, arts. 1.658, 1.660, 1.784, 1.791, 1.793, 1.829 e 1.831; CPC, art. 610.
+Pinturas feitas em código.
+
+#heranca #inventario #direitorural #produtorrural #agro #fazenda
+```

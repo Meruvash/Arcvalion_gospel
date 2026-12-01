@@ -23,7 +23,7 @@
   }
 
   // ======================= as_mesa =======================
-  SCENES['as_mesa'] = (() => {
+  const mesaF = (O) => (() => {
     let fundo, mesa, built = false;
     const JAN = [560, 110, 900, 560];                                   // janela: x0, y0, x1, y1
     const PAPEL = { x: 1130, y: 800, r: -.12 }, CANETA = { x: 1190, y: 850, r: -.62 };
@@ -37,7 +37,7 @@
       g.fillStyle = 'rgba(80,60,90,.18)'; g.fillRect(0, 620, W, 80);                                        // rodapé de sombra violeta
       // a paisagem: céu de fim de tarde, morro, pasto dourado, coqueiros e o curral
       const [x0, y0, x1, y1] = JAN; g.save(); g.beginPath(); g.rect(x0, y0, x1 - x0, y1 - y0); g.clip();
-      g.fillStyle = grad(g, 0, y0, 0, y1, [[0, '#8fb0d6'], [.45, '#f2d6a8'], [.62, '#f6c486'], [.63, '#8a9a6c'], [1, '#c8a450']]); g.fillRect(x0, y0, x1 - x0, y1 - y0);
+      g.fillStyle = grad(g, 0, y0, 0, y1, O.manha ? [[0, '#8ab4e0'], [.45, '#dfe8ee'], [.62, '#f4ead2'], [.63, '#98ac70'], [1, '#b8bc68']] : [[0, '#8fb0d6'], [.45, '#f2d6a8'], [.62, '#f6c486'], [.63, '#8a9a6c'], [1, '#c8a450']]); g.fillRect(x0, y0, x1 - x0, y1 - y0);
       g.fillStyle = '#7d8a74'; g.beginPath(); g.moveTo(x0, 400); for (let x = x0; x <= x1; x += 6) g.lineTo(x, 392 - 30 * P.fbm(x * .01, 3.3, 4)); g.lineTo(x1, 420); g.lineTo(x0, 420); g.fill();
       const r = rng(3); for (let i = 0; i < 300; i++) { const x = x0 + r() * (x1 - x0), y = 405 + r() * 160; ell(g, x, y, 3 + r() * 6, 1.5 + r() * 2, 0, rgba(mix([190, 160, 80], [236, 208, 130], r()), .8)); }
       for (const [x, s] of [[640, 1], [700, .8], [840, 1.1]]) { g.strokeStyle = '#5a4a34'; g.lineWidth = 4 * s; g.beginPath(); g.moveTo(x, 470); g.quadraticCurveTo(x + 6, 380, x - 4, 300 + (1 - s) * 60); g.stroke();
@@ -86,6 +86,14 @@
       mesa = pinc(mesa, 4201, { angle: (x, y) => Math.atan2(1080 - 640, (x - 960) * .3) - Math.PI / 2 + P.noise(x * .01, y * .01) * .4 });
       // por cima da pincelada, nítidos: o papel da dívida e a caneta (o foco)
       g = mesa.getContext('2d');
+      if (O.manha) {                                                       // de manhã: a escritura guardada na pasta, a caneta tampada
+        g.save(); g.translate(1110, 820); g.rotate(-.08); g.fillStyle = 'rgba(40,24,30,.35)'; g.fillRect(-176, -96, 360, 210);
+        g.fillStyle = '#b08a58'; g.fillRect(-190, -110, 360, 210); g.fillStyle = 'rgba(255,230,190,.3)'; g.fillRect(-190, -110, 360, 40);
+        g.strokeStyle = '#7a1e18'; g.lineWidth = 5; g.beginPath(); g.moveTo(-190, 0); g.lineTo(170, -10); g.stroke(); g.beginPath(); g.moveTo(-20, -110); g.lineTo(-10, 100); g.stroke();
+        g.restore();
+        g.save(); g.translate(1380, 900); g.rotate(-.2); g.fillStyle = 'rgba(40,24,30,.35)'; g.fillRect(-110, 10, 220, 8); g.fillStyle = '#1e1a1c'; g.beginPath(); g.roundRect(-110, -9, 220, 18, 9); g.fill();
+        g.fillStyle = '#c9a040'; g.fillRect(60, -10, 40, 20); g.fillRect(-80, -12, 50, 4); g.restore();
+      } else {
       g.save(); g.translate(PAPEL.x, PAPEL.y); g.rotate(PAPEL.r);
       g.fillStyle = 'rgba(40,24,30,.4)'; g.fillRect(-196, -128, 400, 270);
       g.fillStyle = '#e6d6aa'; g.fillRect(-210, -150, 390, 268); g.fillStyle = '#efe2bc'; g.fillRect(-200, -140, 390, 268);
@@ -101,6 +109,7 @@
       g.fillStyle = '#c9a040'; g.fillRect(60, -9, 8, 18); g.fillStyle = '#e0c060'; poly(g, [[70, -6], [104, 0], [70, 6]]); g.fill(); g.strokeStyle = '#7a5a18'; g.lineWidth = 1; g.beginPath(); g.moveTo(74, 0); g.lineTo(102, 0); g.stroke();
       g.fillStyle = '#c9a040'; g.fillRect(-120, -11, 60, 4);
       g.restore();
+      }
     }
     function draw(c, lt) {
       if (!built) { build(); built = true; }
@@ -112,17 +121,19 @@
       c.restore();
       c.drawImage(mesa, 0, 0);
       // o facho de luz no ar, com poeira dourada
-      c.save(); c.globalCompositeOperation = 'screen'; c.fillStyle = `rgba(255,220,160,${.07 + .015 * Math.sin(t * .7)})`; poly(c, [[x0, y0], [x1, y0], [1560, 1080], [760, 1080]]); c.fill();
+      c.save(); c.globalCompositeOperation = 'screen'; c.fillStyle = O.manha ? `rgba(255,248,226,${.05 + .01 * Math.sin(t * .7)})` : `rgba(255,220,160,${.07 + .015 * Math.sin(t * .7)})`; poly(c, [[x0, y0], [x1, y0], [1560, 1080], [760, 1080]]); c.fill();
       const rp = rng(41); for (let i = 0; i < 70; i++) { const u = rp(), v = ((rp() + t * (.01 + rp() * .02)) % 1), x = lerp(lerp(x0, 760, v), lerp(x1, 1560, v), u) + Math.sin(t * .6 + i) * 8, y = lerp(y0, 1080, v);
         c.fillStyle = `rgba(255,240,200,${.25 + .4 * rp()})`; c.fillRect(x, y, 2.5, 2.5); } c.restore();
       // vapor da caneca
       c.save(); c.globalCompositeOperation = 'screen'; for (let k = 0; k < 3; k++) { c.strokeStyle = `rgba(255,250,240,${.18 - k * .04})`; c.lineWidth = 6; c.beginPath();
         for (let y = 680; y > 520; y -= 6) { const x = 760 + k * 12 + Math.sin(y * .04 + t * 1.6 + k) * 10 * (680 - y) / 160; y === 680 ? c.moveTo(x, y) : c.lineTo(x, y); } c.stroke(); } c.restore();
       const vg = c.createRadialGradient(1100, 700, 260, 1100, 700, 900); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(30,20,40,.42)'); c.fillStyle = vg; c.fillRect(0, 0, W, H);
-      tela(c, 'canvas_asm', '#efe2c8');
+      tela(c, O.manha ? 'canvas_asm2' : 'canvas_asm', '#efe2c8');
     }
     return { draw };
   })();
+  SCENES['as_mesa'] = mesaF({});
+  SCENES['as_manha'] = mesaF({ manha: true });
 
   // ======================= as_mangueira =======================
   // O trator parado debaixo da mangueira, na beira do pasto, no fim da tarde. Os anos passam (MEDIR): capim alto,
@@ -304,6 +315,88 @@
       c.font = 'italic 700 20px Georgia, serif'; c.textAlign = 'center'; c.fillText('N', 0, -36); c.restore();
       const vg = c.createRadialGradient(960, 560, 340, 960, 560, 880); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(40,24,10,.34)'); c.fillStyle = vg; c.fillRect(0, 0, W, H);
       tela(c, 'canvas_asp', '#efe2c8');
+    }
+    return { draw };
+  })();
+  // ======================= as_casa: a casa da sede ao entardecer =======================
+  // Função: COMPARAR (o outro lado: a casa onde a mãe continua morando). Visconti dos jardins: canteiros floridos em toques
+  // de cor, a casa caiada com janelas azuis e varanda, a cadeira de balanço vazia, a jabuticabeira e o céu violeta e laranja.
+  // A luz da janela acende em "morar" (window.AS_CASA.luz).
+  SCENES['as_casa'] = (() => {
+    let ceu, terra, casa, frente, built = false;
+    const T = window.AS_CASA || { luz: 6.5 };
+    const SOL = [600, 560], HZc = 690;
+    const CX = 1080, CY = 700;                                          // pé da fachada (centro)
+    function build() {
+      ceu = P.canvas(); let g = ceu.getContext('2d');
+      g.fillStyle = grad(g, 0, 0, 0, 720, [[0, '#4a5a8a'], [.35, '#9a8aa8'], [.65, '#eab088'], [.85, '#f6c27c'], [1, '#f4a868']]); g.fillRect(0, 0, W, 720);
+      const halo = g.createRadialGradient(SOL[0], SOL[1], 10, SOL[0], SOL[1], 520); halo.addColorStop(0, 'rgba(255,236,196,.9)'); halo.addColorStop(1, 'rgba(255,200,140,0)'); g.fillStyle = halo; g.fillRect(0, 0, W, 720);
+      [[360, 180, .9, 1], [920, 130, 1.1, 2], [1500, 200, 1.0, 3]].forEach(([x, y, s, k]) => nuvem(g, x, y, s, 960 + k, [255, 214, 170], [110, 100, 150]));
+      ceu = pinc(ceu, 5001, { cell: 7, len: 18, wid: 9, angle: (x, y) => .05 + P.noise(x * .004, y * .004) * .45 });
+      terra = P.canvas(); g = terra.getContext('2d');
+      serra(g, 650, 70, .0018, 53, '#8a86a0'); serra(g, 676, 44, .0028, 59, '#6e7a6a');
+      const im = g.getImageData(0, 0, W, H), d = im.data;
+      for (let y = 640; y < H; y++) for (let x = 0; x < W; x++) { const hz = HZc - 10 * P.fbm(x * .003 + 59, 21.8, 5); if (y < hz) continue;
+        const i = (y * W + x) * 4, k = (y - hz) / (H - hz), n = P.fbm(x * .006, y * .014, 4);
+        let c = mix([150, 156, 90], [60, 82, 44], Math.pow(k, .7)); c = mix(c, [196, 176, 110], clamp(.3 + n, 0, 1) * (1 - k) * .4);
+        c = mix(c, [255, 200, 130], clamp(1 - Math.hypot(x - SOL[0], (y - HZc) * 2) / 1200, 0, 1) * .3);
+        d[i] = c[0]; d[i + 1] = c[1]; d[i + 2] = c[2]; d[i + 3] = 255; }
+      g.putImageData(im, 0, 0);
+      // caminho de terra até a varanda
+      g.fillStyle = 'rgba(196,150,104,.95)'; g.beginPath(); g.moveTo(880, 1080); g.bezierCurveTo(940, 900, 1060, 820, 1080, 720); g.lineTo(1120, 720); g.bezierCurveTo(1140, 830, 1100, 950, 1180, 1080); g.closePath(); g.fill();
+      terra = pinc(terra, 5101, { cell: 6, len: 13, angle: (x, y) => (y < HZc ? 0 : -0.2 + P.noise(x * .01, y * .01) * .6) });
+      // ---------- a casa ----------
+      casa = P.canvas(); g = casa.getContext('2d');
+      const X0c = CX - 330, X1c = CX + 330, YT = CY - 220;
+      ell(g, CX + 40, CY + 6, 420, 26, 0, 'rgba(60,40,70,.4)');
+      g.fillStyle = '#efe6d6'; g.fillRect(X0c, YT, X1c - X0c, 220);                                                         // parede caiada
+      g.fillStyle = 'rgba(140,110,150,.18)'; g.fillRect(X0c, YT, X1c - X0c, 220);                                           // sombra violeta (sol atrás, à esquerda)
+      g.fillStyle = 'rgba(255,210,160,.4)'; poly(g, [[X0c, YT], [X0c + 60, YT], [X0c + 20, CY], [X0c, CY]]); g.fill();         // luz rasante na quina
+      g.fillStyle = '#a24a2c'; poly(g, [[X0c - 50, YT + 10], [CX, YT - 150], [X1c + 50, YT + 10]]); g.fill();               // telhado de telha
+      g.fillStyle = '#c86a42'; poly(g, [[X0c - 50, YT + 10], [CX, YT - 150], [CX - 30, YT - 140], [X0c - 10, YT + 6]]); g.fill();
+      for (let k = 0; k < 16; k++) { g.strokeStyle = 'rgba(90,30,20,.45)'; g.lineWidth = 2; g.beginPath(); g.moveTo(X0c - 50 + k * 30, YT + 10); g.lineTo(CX - 10 + k * 2, YT - 146); g.stroke(); }
+      g.fillStyle = '#5a2a1c'; g.fillRect(X0c - 50, YT + 6, X1c - X0c + 100, 12);
+      // varanda: colunas, piso e a cadeira de balanço
+      g.fillStyle = 'rgba(70,50,60,.4)'; g.fillRect(X0c + 20, CY - 150, X1c - X0c - 40, 150);
+      for (let k = 0; k < 6; k++) { const x = X0c + 30 + k * 120; g.fillStyle = '#f4ece0'; g.fillRect(x, CY - 150, 18, 150); g.fillStyle = 'rgba(120,100,140,.35)'; g.fillRect(x + 10, CY - 150, 8, 150); }
+      g.fillStyle = '#efe6d6'; g.fillRect(X0c, CY - 160, X1c - X0c, 14);
+      g.fillStyle = '#8a6a4a'; g.fillRect(X0c, CY - 10, X1c - X0c, 14);
+      { const x = 985, y = CY - 12; g.strokeStyle = '#4a3020'; g.lineWidth = 5; g.beginPath(); g.moveTo(x - 40, y); g.quadraticCurveTo(x, y + 12, x + 40, y); g.stroke();   // cadeira de balanço vazia
+        g.beginPath(); g.moveTo(x - 26, y - 4); g.lineTo(x - 30, y - 50); g.lineTo(x + 20, y - 50); g.lineTo(x + 24, y - 4); g.stroke(); g.beginPath(); g.moveTo(x + 20, y - 50); g.lineTo(x + 30, y - 110); g.stroke(); g.beginPath(); g.moveTo(x - 30, y - 50); g.lineTo(x - 22, y - 110); g.lineTo(x + 30, y - 110); g.stroke();
+        for (let k = 0; k < 4; k++) { g.lineWidth = 2; g.beginPath(); g.moveTo(x - 22 + k * 15, y - 108); g.lineTo(x - 26 + k * 15, y - 52); g.stroke(); } }
+      // janelas e porta azuis (a janela da direita é a que acende)
+      for (const x of [CX - 180, CX + 150]) { g.fillStyle = '#e8dcc8'; g.fillRect(x - 6, CY - 136, 72, 96); g.fillStyle = '#2e5a72'; g.fillRect(x, CY - 130, 60, 84); g.fillStyle = 'rgba(200,230,240,.25)'; g.fillRect(x, CY - 130, 60, 10); }
+      g.fillStyle = '#e8dcc8'; g.fillRect(CX - 46, CY - 146, 92, 140); g.fillStyle = '#2e5a72'; g.fillRect(CX - 40, CY - 140, 80, 134); g.fillStyle = '#c9a040'; g.fillRect(CX + 26, CY - 76, 6, 6);
+      casa = pinc(casa, 5201, { cell: 4, len: 8, wid: 5, base: false });
+      // ---------- jabuticabeira à esquerda e o jardim florido em primeiro plano ----------
+      frente = P.canvas(); g = frente.getContext('2d'); const rf = rng(61);
+      g.strokeStyle = '#3a2e2a'; g.lineCap = 'round';
+      for (const [a, l, w] of [[-1.7, 360, 30], [-2.2, 300, 22], [-1.3, 280, 20]]) { g.lineWidth = w; g.beginPath(); g.moveTo(470, 1080); g.quadraticCurveTo(470 + Math.cos(a) * l * .4, 1080 + Math.sin(a) * l * .5, 470 + Math.cos(a) * l, 1080 + Math.sin(a) * l); g.stroke(); }
+      for (const cam of [0, 1, 2]) for (let i = 0; i < 900; i++) { const a = rf() * TAU, dd = Math.sqrt(rf()), x = 440 + Math.cos(a) * 250 * dd, y = 580 + Math.sin(a) * 190 * dd, lado = -Math.cos(a) * .7 - Math.sin(a) * .5;
+        if (cam === 0 && lado > .1) continue; if (cam === 2 && lado < .45) continue;
+        g.fillStyle = rgba([[24, 40, 30], [48, 74, 48], [170, 150, 90]][cam], .95); g.beginPath(); g.ellipse(x, y, 6 + rf() * 6, 4 + rf() * 3, rf() * 3, 0, TAU); g.fill(); }
+      for (let i = 0; i < 1600; i++) { const x = 380 + rf() * 1180, y = 900 + Math.pow(rf(), .7) * 180; if (y < 900 + 70 * P.fbm(x * .01, 3.3, 3) + 30 || (x > 860 && x < 1200 && y < 1030)) continue;
+        const cor = [[214, 60, 90], [240, 190, 60], [236, 236, 230], [170, 90, 190], [240, 120, 60]][(rf() * 5) | 0], s2 = 3 + (y - 900) * .05;
+        ell(g, x, y + 8, s2 * 1.6, s2 * .6, 0, 'rgba(40,70,40,.7)'); ell(g, x, y, s2, s2 * .8, 0, rgba(cor, .95)); }
+      frente = pinc(frente, 5301, { cell: 4, len: 8, wid: 5, passes: 2, base: false, angle: () => -.3 });
+    }
+    function draw(c, lt) {
+      if (!built) { build(); built = true; }
+      const t = Math.max(0, lt), luz = ez(clamp((t - T.luz) / .8, 0, 1));
+      c.save(); c.translate(-t * 2.5, 0); c.scale(1.03, 1.03); c.drawImage(ceu, 0, 0); c.restore();
+      c.drawImage(terra, 0, 0); c.drawImage(casa, 0, 0);
+      // a janela acesa: luz quente de lamparina, com o reflexo no chão da varanda
+      if (luz > 0) { const x = CX + 150, y = CY - 130; c.save(); c.globalAlpha = luz; c.fillStyle = '#ffd88a'; c.fillRect(x + 4, y + 4, 52, 76); c.fillStyle = 'rgba(255,240,200,.8)'; c.fillRect(x + 4, y + 4, 52, 18);
+        c.strokeStyle = '#2e5a72'; c.lineWidth = 4; c.beginPath(); c.moveTo(x + 30, y); c.lineTo(x + 30, y + 84); c.moveTo(x, y + 42); c.lineTo(x + 60, y + 42); c.stroke();
+        c.globalCompositeOperation = 'screen'; const gl = c.createRadialGradient(x + 30, y + 40, 10, x + 30, y + 40, 220); gl.addColorStop(0, `rgba(255,210,130,${.5 + .05 * Math.sin(t * 6)})`); gl.addColorStop(1, 'rgba(255,210,130,0)'); c.fillStyle = gl; c.fillRect(x - 220, y - 200, 500, 460);
+        c.fillStyle = 'rgba(255,214,140,.35)'; poly(c, [[x, y + 130], [x + 60, y + 130], [x + 120, y + 180], [x + 20, y + 180]]); c.fill(); c.restore(); }
+      c.save(); c.translate(470, 1080); c.rotate(Math.sin(t * .7) * .004); c.translate(-470, -1080); c.drawImage(frente, 0, 0); c.restore();
+      // vagalumes começando a piscar e andorinhas no céu
+      const rp = rng(73); c.save(); for (let i = 0; i < 26; i++) { const x = 420 + rp() * 1080 + Math.sin(t * .7 + i) * 20, y = 760 + rp() * 260 + Math.cos(t * .5 + i) * 10, a = Math.max(0, Math.sin(t * 2.2 + i * 1.7)) * clamp(t / 3, 0, 1);
+        c.fillStyle = `rgba(255,250,180,${.8 * a})`; c.beginPath(); c.arc(x, y, 2.6, 0, TAU); c.fill(); } c.restore();
+      c.save(); c.strokeStyle = 'rgba(40,30,40,.7)'; c.lineWidth = 2; for (let i = 0; i < 3; i++) { const x = 700 + ((t * 34 + i * 90) % 700), y = 260 + i * 18 + Math.sin(t * 2 + i) * 5, w = Math.sin(t * 9 + i) * 4; c.beginPath(); c.moveTo(x - 9, y - w); c.quadraticCurveTo(x - 4, y - 5, x, y); c.quadraticCurveTo(x + 4, y - 5, x + 9, y - w); c.stroke(); } c.restore();
+      const vg = c.createRadialGradient(1080, 600, 300, 1080, 600, 900); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(30,20,40,.4)'); c.fillStyle = vg; c.fillRect(0, 0, W, H);
+      tela(c, 'canvas_asc', '#efe2c8');
     }
     return { draw };
   })();
