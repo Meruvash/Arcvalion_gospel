@@ -20,3 +20,10 @@ A comparação lado a lado com o vídeo de referência não fica aqui: ela cont�
 - `2026-12-01_mescla_rosto_ref2_cenario_cartum.jpg`: teste da mescla pedida pelo editor. O rosto está no traço do
   "estilo referência v2" (sombra preta, pálpebra pesada, sardas, cabelo em mechas) e o cenário e o corpo no estilo
   cartum. Feito por `tools/video/novela-biblica/toon/mescla.py`.
+- `2026-12-01_mescla_v2_melhorada.jpg`: a mescla aprovada pelo editor, ajustada. Mudou:
+  - o cabelo, repartido de lado e sem a franja espetada;
+  - o colar egípcio, com contas e pingentes;
+  - as mãos, agora entrelaçadas, com o anel de sinete;
+  - a sombra de José na parede;
+  - feixes de luz da janela e poeira dourada;
+  - o feixe de trigo na mesa, que lembra o sonho de Gênesis 37:7.

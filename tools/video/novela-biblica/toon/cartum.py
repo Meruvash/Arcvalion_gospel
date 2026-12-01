@@ -272,7 +272,7 @@ def jose(t, cx=800, olhar=(-0.25, 0.42), cabeca=True):
     t.linha([(cx + 8, 366), (cx + 30, 408), (cx + 4, 418)], w=4, suave=False)
     t.linha([(cx - 30, 448), (cx + 4, 446), (cx + 30, 450)], w=4)
 
-def mesa_e_objetos(t, cx=780):
+def mesa_e_objetos(t, cx=780, maos=True):
     t.forma([(-20, 850), (W + 20, 836), (W + 20, H + 20), (-20, H + 20)], MADEIRA, suave=False,
             sombra=([(-20, 1016), (W + 20, 1006), (W + 20, H + 20), (-20, H + 20)], MADEIRA_S))
     t.linha([(-20, 1016), (W + 20, 1006)], w=OUTW)
@@ -292,8 +292,9 @@ def mesa_e_objetos(t, cx=780):
     for k in range(4):
         t.linha([(220 + k*70, 912), (260 + k*70, 910)], w=3, cor=(120, 90, 60))
     # mãos de José sobre a mesa (a direita com o anel de sinete do rei)
-    mao(t, cx - 210, 850, k=1)
-    mao(t, cx + 210, 850, k=-1, anel=True)
+    if maos:
+        mao(t, cx - 210, 850, k=1)
+        mao(t, cx + 210, 850, k=-1, anel=True)
 
 
 def acabamento(img):
