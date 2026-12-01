@@ -4,7 +4,7 @@
   "plano": "1",
   "quem": "administrador",
   "fala": "Por que roubaram o copo de prata do meu patrão?",
-  "dur": 2.53
+  "dur": 2.54
  },
  {
   "id": 2,
@@ -213,8 +213,8 @@
   "id": 31,
   "plano": "25",
   "quem": "narrador",
-  "fala": "Três dias depois, o copeiro voltou ao palácio. E esqueceu dele completamente. Dois anos se passaram.",
-  "dur": 6.23
+  "fala": "Mas o copeiro não lembrou de José. Esqueceu dele completamente. Dois anos se passaram.",
+  "dur": 5.15
  },
  {
   "id": 32,
@@ -523,5 +523,96 @@
   "quem": "narrador",
   "fala": "O copeiro esqueceu de José por dois anos. Pra você não esquecer da próxima história, segue o canal.",
   "dur": 4.84
+ },
+ {
+  "id": 76,
+  "plano": "7c",
+  "quem": "jose",
+  "fala": "Eu tive outro sonho. Desta vez o sol, a lua e onze estrelas se curvaram diante de mim.",
+  "dur": 5.6
+ },
+ {
+  "id": 77,
+  "plano": "7d",
+  "quem": "jaco",
+  "fala": "Por acaso a sua mãe, os seus irmãos e eu vamos nos ajoelhar diante de você e encostar o rosto no chão?",
+  "dur": 7.4
+ },
+ {
+  "id": 78,
+  "plano": "7e",
+  "quem": "narrador",
+  "fala": "Os irmãos tinham inveja dele. Mas o pai ficou pensando no caso.",
+  "dur": 3.78
+ },
+ {
+  "id": 79,
+  "plano": "24c",
+  "quem": "narrador",
+  "fala": "José explicou os dois sonhos: em três dias, o copeiro voltaria ao palácio, e o padeiro seria executado. E aconteceu exatamente o que José tinha dito.",
+  "dur": 9.34
+ },
+ {
+  "id": 80,
+  "plano": "30c",
+  "quem": "jose",
+  "fala": "Será bom que o senhor, ó rei, escolha um homem inteligente e sábio e o ponha para dirigir o país.",
+  "dur": 5.8
+ },
+ {
+  "id": 81,
+  "plano": "31b",
+  "quem": "narrador",
+  "fala": "Nos sete anos de fartura, José ajuntou tanto trigo, que desistiu de pesar. Parecia a areia da praia do mar.",
+  "dur": 6.64
+ },
+ {
+  "id": 82,
+  "plano": "31c",
+  "quem": "narrador",
+  "fala": "José teve dois filhos. No primeiro, pôs o nome de Manassés.",
+  "dur": 3.28
+ },
+ {
+  "id": 83,
+  "plano": "31d",
+  "quem": "jose",
+  "fala": "Deus me fez esquecer todos os meus sofrimentos e toda a família do meu pai.",
+  "dur": 4.64
+ },
+ {
+  "id": 84,
+  "plano": "35c",
+  "quem": "jose",
+  "fala": "Depois tragam aqui o seu irmão mais moço. Isso provará se vocês estão ou não dizendo a verdade.",
+  "dur": 5.35
+ },
+ {
+  "id": 85,
+  "plano": "38b",
+  "quem": "narrador",
+  "fala": "Quando pôde falar outra vez, José voltou e mandou amarrar Simeão na frente deles.",
+  "dur": 4.38
+ },
+ {
+  "id": 86,
+  "plano": "41c",
+  "quem": "narrador",
+  "fala": "Benjamim era o único irmão de José por parte de pai e de mãe.",
+  "dur": 3.7
+ },
+ {
+  "id": 87,
+  "plano": "54c",
+  "quem": "narrador",
+  "fala": "José foi encontrar o pai e chorou abraçado com ele por muito tempo.",
+  "dur": 4.14
+ },
+ {
+  "id": 88,
+  "plano": "54d",
+  "quem": "jaco",
+  "fala": "Já posso morrer, agora que já vi você e sei que está vivo!",
+  "dur": 3.92
  }
 ]

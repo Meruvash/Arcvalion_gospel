@@ -363,3 +363,31 @@ Vozes: **NARR** é o narrador (Marcio); **JOSÉ** é o mesmo ator jovem e adulto
 - **Render:** cerca de 35 a 40 min neste ambiente, com o `render_rapido.py`.
 - **Prévia:** primeiro, 3 quadros-chave (o copo saindo do saco, Judá falando, "Eu sou José") para o editor aprovar o
   visual antes do resto.
+
+
+## 10. Versão 2 (pedido do editor, 01/12/2026): cenas que explicam o que faltava
+
+O editor pediu cenas que explicassem detalhes que tinham ficado de fora. Elas entram no filme, que passa a ter cerca
+de 8 min 42 s. As falas entre aspas são da NTLH, letra por letra. Cada cena nova:
+- **O segundo sonho:** "Eu tive outro sonho. Desta vez o sol, a lua e onze estrelas se curvaram diante de mim." (37:9).
+  Jacó responde: "Por acaso a sua mãe, os seus irmãos e eu vamos nos ajoelhar diante de você e encostar o rosto no
+  chão?" (37:10). O narrador fecha: os irmãos tinham inveja, e o pai ficou pensando no caso (37:11).
+- **Os sonhos do copeiro e do padeiro se cumprem** (40:12-22), em narração, antes do esquecimento: "Mas o copeiro não
+  lembrou de José. Esqueceu dele completamente." (40:23).
+- **O conselho ao rei:** "Será bom que o senhor, ó rei, escolha um homem inteligente e sábio e o ponha para dirigir o
+  país." (41:33).
+- **Os sete anos de fartura:** o trigo como a areia da praia (41:49), em narração.
+- **Manassés:** "Deus me fez esquecer todos os meus sofrimentos e toda a família do meu pai." (41:51).
+- **A condição que traz Benjamim:** "Depois tragam aqui o seu irmão mais moço. Isso provará se vocês estão ou não
+  dizendo a verdade." (42:20).
+- **Simeão amarrado na frente dos irmãos** (42:24), em narração.
+- **Benjamim, o único irmão de José por parte de pai e de mãe** (43:29), em narração.
+- **O reencontro com o pai:** José chora abraçado com ele por muito tempo (46:29). Jacó diz: "Já posso morrer, agora
+  que já vi você e sei que está vivo!" (46:30).
+
+**Outras mudanças desta versão:**
+- **Voz do administrador:** a primeira voz do filme saiu com sotaque de Portugal, então troquei para o Paulo
+  (`Qrdut83w0Cr152Yb4Xn3`), brasileiro.
+- **Trilha nova:** em 4 partes, composta com o plano de composição do ElevenLabs. Cada trecho tem a duração exata da
+  sua parte do filme (`tools/video/novela-biblica/jose/gen_trilha.py`).
+- **Volume da trilha:** a trilha ficou mais presente. Ela abaixa para 40% quando há fala.

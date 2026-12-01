@@ -77,6 +77,31 @@ def bau_prata(t):
     t.forma([(1500, 980), (1500, 860), (1800, 860), (1800, 980)], (120, 70, 40), suave=False)
     barras_prata(t, 1660, 860, 15, 0.9)
 
+def montes_trigo(t):
+    for k, (x, w, h) in enumerate(((700, 260, 200), (1000, 320, 260), (1340, 280, 210), (1640, 240, 180))):
+        t.forma([(x - w/2, 1000), (x - w*0.3, 1000 - h*0.7), (x, 1000 - h), (x + w*0.3, 1000 - h*0.7), (x + w/2, 1000)], (232, 190, 90),
+                sombra=([(x, 1000 - h), (x + w*0.3, 1000 - h*0.7), (x + w/2, 1000), (x + 20, 1000)], (196, 150, 60)))
+        for q in range(8):
+            xx = x - w*0.35 + q*w*0.1
+            t.linha([(xx, 990 - h*0.2), (xx + 6, 980 - h*0.45)], w=2, cor=(176, 130, 50))
+
+def bebe(t, x, y):
+    """o primeiro filho de José, Manassés, enrolado em linho, no colo"""
+    t.forma([(x - 170, y + 40), (x - 150, y - 50), (x + 130, y - 80), (x + 190, y - 10), (x + 160, y + 60), (x - 100, y + 90)], (244, 236, 216),
+            sombra=([(x - 170, y + 40), (x + 160, y + 60), (x - 100, y + 90)], (204, 190, 160)))
+    t.elipse(x + 120, y - 60, 52, 48, (232, 150, 120), contorno=5)
+    t.linha([(x + 100, y - 62), (x + 112, y - 58)], w=3); t.linha([(x + 132, y - 62), (x + 144, y - 58)], w=3)
+    t.linha([(x + 110, y - 36), (x + 122, y - 32), (x + 134, y - 36)], w=3)
+    for k in range(3):
+        t.linha([(x - 120 + k*60, y - 30), (x - 90 + k*60, y + 70)], w=3)
+
+def corda(t, x, y, e=1.0):
+    """Simeão amarrado: voltas de corda sobre o peito e os braços"""
+    for k in range(3):
+        yy = y + k*70*e
+        t.linha([(x - 330*e, yy + 20*e), (x, yy + 40*e), (x + 330*e, yy + 20*e)], w=16*e, cor=CT.INK)
+        t.linha([(x - 330*e, yy + 20*e), (x, yy + 40*e), (x + 330*e, yy + 20*e)], w=10*e, cor=(196, 160, 100))
+
 def botao_seguir(t, a=1.0):
     t.d.rounded_rectangle([780*CT.S, 470*CT.S, 1140*CT.S, 590*CT.S], radius=60*CT.S, fill=(220, 40, 40, int(255*a)), outline=CT.INK, width=int(6*CT.S))
 
@@ -95,6 +120,9 @@ PLANOS = [
  dict(fundo='dota_vazio', falas=[7], pers=[per('irmao1', 1350, 260, 0.5, espelho=True), per('irmao2', 1650, 280, 0.5, espelho=True), per('jose17', 600, 150, 0.6, voz='jose', expr='riso')], cam=(1.0, 1.04)),
  dict(fundo='campo_sonho', falas=[8], pos=0.8, cam=(1.0, 1.15, (960, 600), (960, 640)), fx='brilho'),
  dict(fundo='dota_vazio', falas=[9], pers=[per('irmao1', 900, 60, 0.95, voz='irmao1', expr='riso', espelho=True)], cam=(1.0, 1.06)),
+ dict(fundo='ceu_sonho', falas=[76], pos=0.8, cam=(1.0, 1.12, (960, 540), (960, 500)), fx='brilho'),
+ dict(fundo='tenda', falas=[77], pers=[per('jose17', 1350, 200, 0.55, espelho=True, expr='medo'), per('jaco', 640, 110, 0.7, voz='jaco', gesto='aponta', expr='bravo')], cam=(1.0, 1.04)),
+ dict(fundo='tenda', falas=[78], pers=[per('irmao1', 560, 230, 0.5, expr='bravo'), per('irmao2', 860, 250, 0.48, expr='bravo'), per('jaco', 1400, 150, 0.6, espelho=True, expr='sereno', olhar=0.4)], cam=(1.0, 1.06)),
  dict(fundo='dota', falas=[10], pre=0.4, pers=[per('jose17', 260, 520, 0.22), per('irmao1', 1300, 160, 0.62, voz='irmao1', gesto='aponta', espelho=True, expr='bravo')], cam=(1.0, 1.04), sfx=[('vento', 0.0)]),
  dict(fundo='dota', falas=[11], pers=[per('irmao2', 960, 60, 0.95, voz='irmao2', expr='riso')], cam=(1.05, 1.0)),
  dict(fundo='dota', falas=[12], pers=[per('ruben', 900, 120, 0.7, voz='ruben', gesto='mostra')], cam=(1.0, 1.05)),
@@ -119,6 +147,7 @@ PLANOS = [
  dict(fundo='cadeia', falas=[28], pers=[per('copeiro', 1420, 200, 0.6, espelho=True, expr='neutro'), per('jose_esc', 680, 120, 0.66, voz='jose', gesto='mostra', expr='sereno')], cam=(1.0, 1.04)),
  dict(fundo='cadeia', falas=[29], pers=[per('jose_esc', 900, 60, 0.92, voz='jose', expr='triste')], cam=(1.0, 1.05)),
  dict(fundo='cadeia', falas=[30], pers=[per('jose_esc', 900, 40, 1.05, voz='jose', expr='triste', lagrima=True)], cam=(1.04, 1.1)),
+ dict(fundo='cadeia', falas=[79], pre=0.4, pers=[per('copeiro', 600, 200, 0.6, expr='riso'), per('copeiro', 1350, 220, 0.58, espelho=True, expr='medo', tiara=(90, 90, 160), roupa=((200, 190, 160), (160, 150, 120)))], cam=(1.0, 1.05)),
  dict(fundo='cadeia', falas=[31], pre=0.4, pos=1.4, ad=marcas_parede, pers=[per('jose_esc', 1200, 300, 0.5, expr='triste', olhos='fechados')], cam=(1.0, 1.1, (960, 540), (700, 430)), sfx=[('porta', 0.6)], cor=(0.85, 0.85, 0.95)),
  # ---- Ato 4, o palácio
  dict(fundo='nilo_vacas', falas=[32], pre=0.4, cam=(1.0, 1.1)),
@@ -127,8 +156,11 @@ PLANOS = [
  dict(fundo='cadeia', falas=[35], pre=0.2, pers=[per('jose', 960, 140, 0.62, colar=False, expr='sereno')], cam=(1.12, 1.0), sfx=[('passos_rapidos', 0.0)], cor=(1.08, 1.02, 0.95)),
  dict(fundo='trono', falas=[36], pers=[per('rei', 1450, 150, 0.56, espelho=True), per('jose', 640, 140, 0.62, voz='jose', colar=False, gesto='mostra', expr='sereno')], cam=(1.0, 1.04)),
  dict(fundo='fartura_fome', falas=[37], pre=0.3, cam=(1.0, 1.06)),
+ dict(fundo='trono', falas=[80], pers=[per('rei', 1450, 150, 0.56, espelho=True, expr='neutro'), per('jose', 640, 140, 0.62, voz='jose', colar=False, gesto='mostra', expr='sereno')], cam=(1.0, 1.05)),
  dict(fundo='trono', falas=[38], pers=[per('rei', 960, 60, 0.92, voz='rei', expr='sereno')], cam=(1.0, 1.05)),
  dict(fundo='trono', falas=[39], pos=1.2, pers=[per('jose', 640, 140, 0.62, expr='sereno'), per('rei', 1400, 130, 0.6, voz='rei', espelho=True, gesto='mostra')], cam=(1.0, 1.06), sfx=[('sting', 3.6)], fx='poeira'),
+ dict(fundo='armazem', falas=[81], pre=0.4, ad=montes_trigo, pers=[per('jose', 400, 300, 0.45, expr='riso')], cam=(1.0, 1.08)),
+ dict(fundo='salao', falas=[82, 83], pre=0.4, pos=1.2, ad=lambda t: bebe(t, 800, 800), pers=[per('jose', 800, 60, 0.7, voz='jose', expr='sereno', lagrima=True)], cam=(1.0, 1.08)),
  # ---- Ato 5, os sacos de trigo
  dict(fundo='armazem', falas=[40], pre=0.4, ad=lambda t: prostrados(t, 10, 1010, 300, 1700, 0.8), pers=[per('jose', 1500, 220, 0.42, espelho=True)], cam=(1.0, 1.08)),
  dict(fundo='campo_sonho', falas=[], pre=1.6, cam=(1.0, 1.1), fx='brilho', sfx=[('sting', 0.1)]),
@@ -136,14 +168,17 @@ PLANOS = [
  dict(fundo='salao', falas=[42], pers=[per('jose', 800, 60, 0.75, voz='jose', expr='bravo')], cam=(1.0, 1.05)),
  dict(fundo='salao', falas=[43], pers=[per('irmao_x1', 1300, 300, 0.45), per('juda_v', 760, 130, 0.66, voz='juda', gesto='mostra', expr='medo')], cam=(1.0, 1.04)),
  dict(fundo='salao', falas=[44], pos=0.6, pers=[per('jose', 800, 30, 1.0, voz='jose', expr='bravo')], cam=(1.06, 1.12), sfx=[('porta', 1.4)]),
+ dict(fundo='salao', falas=[84], pers=[per('jose', 800, 60, 0.75, voz='jose', gesto='aponta', expr='bravo')], cam=(1.0, 1.05)),
  dict(fundo='salao', falas=[45], pre=0.3, pers=[per('irmao_x3', 1500, 260, 0.48, espelho=True), per('ruben', 1150, 200, 0.55, espelho=True), per('irmao1', 640, 130, 0.64, voz='irmao1', expr='triste', idade=0.4)], cam=(1.0, 1.04)),
  dict(fundo='salao', falas=[46], pers=[per('jose', 300, 260, 0.45, expr='neutro', olhar=0.5), per('ruben', 1150, 120, 0.68, voz='ruben', espelho=True, expr='bravo', gesto='aponta')], cam=(1.0, 1.04)),
  dict(fundo='casa_egito_noite', falas=[47], pos=0.8, pers=[per('jose', 960, 120, 0.7, expr='triste', olhos='fechados')], cam=(1.0, 1.08)),
+ dict(fundo='salao', falas=[85], pre=0.3, pos=1.0, ad=lambda t: corda(t, 960, 700, 1.0), pers=[per('ruben', 500, 300, 0.48, expr='medo'), per('juda_v', 1450, 280, 0.5, espelho=True, expr='triste'), per('irmao1', 960, 150, 0.75, expr='medo', idade=0.4)], cam=(1.0, 1.06), sfx=[('porta', 0.4)]),
  dict(fundo='acampamento', falas=[48], pre=0.4, ad=lambda t: CN.saco(t, 960, 1020, 1.2, aberto=True), pers=[per('irmao2', 1450, 200, 0.6, voz='irmao2', espelho=True, expr='medo')], cam=(1.0, 1.05), sfx=[('prata', 0.4), ('fogo', 0.0)]),
  dict(fundo='acampamento', falas=[49], pers=[per('irmao1', 600, 140, 0.66, voz='irmao1', expr='medo', idade=0.4), per('ruben', 1350, 220, 0.55, espelho=True, expr='medo')], cam=(1.0, 1.05)),
  dict(fundo='tenda', falas=[50], pers=[per('benjamim', 1180, 260, 0.52, expr='triste'), per('jaco', 760, 130, 0.66, voz='jaco', expr='bravo')], cam=(1.0, 1.04)),
  dict(fundo='tenda', falas=[51], pers=[per('juda_v', 900, 110, 0.72, voz='juda', expr='sereno')], cam=(1.0, 1.06)),
  # ---- Ato 6, o banquete e o copo
+ dict(fundo='salao', falas=[86], pre=0.4, pers=[per('benjamim', 960, 80, 0.85, expr='neutro', olhar=0.3)], cam=(1.0, 1.06)),
  dict(fundo='salao', falas=[52], pre=0.4, pers=[per('benjamim', 1400, 240, 0.55, espelho=True, expr='medo'), per('jose', 640, 120, 0.68, voz='jose', expr='sereno', lagrima=True)], cam=(1.0, 1.05)),
  dict(fundo='casa_egito_noite', falas=[], pre=3.2, pers=[per('jose', 960, 120, 0.7, expr='triste', olhos='fechados', lagrima=True)], cam=(1.0, 1.06)),
  dict(fundo='salao', falas=[53], pre=0.3, pos=0.8, ad=mesa_banquete, pers=[per(n, 160 + i*172, 400 - i*4, 0.36) for i, n in enumerate(['ruben', 'irmao1', 'irmao_x0', 'irmao2', 'juda_v', 'irmao_x1', 'irmao_x2', 'irmao_x3', 'irmao_x4'])] + [per('benjamim', 1700, 380, 0.38, expr='riso', olhar=-0.6)], cam=(1.0, 1.1, (960, 540), (1300, 600)), sfx=[('riso', 5.0)]),
@@ -166,6 +201,7 @@ PLANOS = [
  # ---- Epílogo
  dict(fundo='canaa_fora', falas=[68], pre=0.3, pers=[per('irmao2', 1200, 150, 0.66, voz='irmao2', expr='riso', espelho=True)], cam=(1.0, 1.04)),
  dict(fundo='canaa_fora', falas=[69], pos=0.8, pers=[per('jaco', 800, 90, 0.82, voz='jaco', expr='riso', lagrima=True)], cam=(1.0, 1.08)),
+ dict(fundo='canaa_fora', falas=[87, 88], pre=0.6, pos=1.6, pers=[per('jaco', 1080, 140, 0.68, voz='jaco', espelho=True, expr='riso', lagrima=True, olhos='fechados'), per('jose', 820, 150, 0.66, expr='triste', lagrima=True, olhos='fechados')], cam=(1.0, 1.1), fx='poeira'),
  dict(fundo='tenda', falas=[70], pre=0.5, pers=[per('irmao1', 1400, 230, 0.5, espelho=True, expr='medo', idade=0.6), per('ruben', 560, 220, 0.52, expr='medo', idade=0.6), per('juda_v', 980, 170, 0.6, expr='medo', idade=0.7)], cam=(1.0, 1.05), cor=(0.8, 0.8, 0.9)),
  dict(fundo='salao', falas=[71], ad=lambda t: prostrados(t, 10, 1010, 180, 1740, 0.9), pers=[per('jose', 800, 60, 0.62, expr='triste', idade=0.3)], cam=(1.0, 1.05)),
  dict(fundo='salao', falas=[72], pers=[per('jose', 800, 30, 1.0, voz='jose', expr='triste', lagrima=True, idade=0.3)], cam=(1.0, 1.06)),
@@ -183,7 +219,7 @@ def linha_do_tempo():
         fl = []
         for k, fid in enumerate(p['falas']):
             fl.append((fid, round(t, 3))); t += FALAS[fid]['dur'] + (GAP if k < len(p['falas']) - 1 else 0)
-        t += p.get('pos', 1.4)
+        t += p.get('pos', 1.0)
         out.append(dict(i=i, ini=round(ini, 3), fim=round(t, 3), falas=fl))
     return out
 

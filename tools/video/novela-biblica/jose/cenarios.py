@@ -406,7 +406,35 @@ def cartela():
     brilho(t, 960, 540, 600, (120, 70, 30), 0.6)
     return t.final()
 
-CENAS = dict(estrada=estrada, salao=salao, tenda=tenda, campo_sonho=campo_sonho, dota=dota, poco_dentro=poco_dentro,
+def ceu_sonho():
+    """o segundo sonho: o sol, a lua e onze estrelas se curvando diante de José"""
+    t = Tela()
+    grad(t, [(16, 20, 54), (60, 50, 120), (180, 110, 120)], 0, H)
+    r = np.random.default_rng(9)
+    for k in range(140):
+        x, y, rr = r.uniform(0, W), r.uniform(0, H*0.7), r.uniform(1, 2.5)
+        t.elipse(x, y, rr, rr, (255, 250, 230), contorno=0)
+    brilho(t, 960, 600, 240, (255, 236, 170), 0.55)
+    def estrela(x, y, e, incl):
+        pts = []
+        for k in range(10):
+            a = incl + k*math.pi/5 - math.pi/2; rr = (40 if k % 2 == 0 else 17)*e
+            pts.append((x + rr*math.cos(a), y + rr*math.sin(a)))
+        t.forma(pts, (255, 226, 120), suave=False, contorno=4)
+    for k in range(11):
+        a = math.pi*(0.1 + 0.8*k/10)
+        estrela(960 - 640*math.cos(a), 760 - 420*math.sin(a), 1.0, 0.5 if k < 5 else -0.5)
+    t.elipse(480, 330, 90, 90, (255, 214, 100), contorno=6)                                 # o sol, inclinado
+    for k in range(12):
+        a = k*math.pi/6
+        t.linha([(480 + 110*math.cos(a), 330 + 110*math.sin(a)), (480 + 150*math.cos(a), 330 + 150*math.sin(a))], w=6, cor=(255, 214, 100))
+    t.elipse(1440, 330, 80, 80, (236, 236, 214), contorno=6)                                # a lua
+    t.elipse(1475, 310, 70, 72, (60, 50, 120), contorno=0)
+    t.forma([(-40, 900), (W + 40, 880), (W + 40, H + 40), (-40, H + 40)], (40, 34, 60), suave=False)
+    t.forma([(900, 900), (960, 700), (1020, 900)], (255, 236, 170), suave=False, contorno=5)   # o lugar de José, iluminado
+    return t.final()
+
+CENAS = dict(ceu_sonho=ceu_sonho, estrada=estrada, salao=salao, tenda=tenda, campo_sonho=campo_sonho, dota=dota, poco_dentro=poco_dentro,
              deserto=deserto, casa_egito=casa_egito, cadeia=cadeia, trono=trono, nilo_vacas=nilo_vacas, fartura_fome=fartura_fome,
              armazem=armazem, acampamento=acampamento, canaa_fora=canaa_fora, nilo_final=nilo_final, cartela=cartela)
 

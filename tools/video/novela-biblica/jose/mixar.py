@@ -23,24 +23,23 @@ for i, p in enumerate(F.PLANOS):
         if os.path.exists(arq):
             g = {'fogo': 0.35, 'vento': 0.35, 'camelos': 0.35, 'riso': 0.4, 'sting': 0.55}.get(nome, 0.6)
             poe(fx, le(arq), TL[i]['ini'] + off, g)
-# trilha: 3 partes, cada uma começa no início do seu ato, com fade de 2 s na emenda
-inicios = [0.0, TL[21]['ini'] - 1.0, TL[40]['ini'] - 1.0]
-fins = [TL[21]['ini'] + 1.0, TL[40]['ini'] + 1.0, TL[-1]['fim'] + 1.0]
-for k, (a, b) in enumerate(zip(inicios, fins)):
-    arq = f'{HERE}/trilha{k + 1}.mp3'
+# trilha: 4 partes (gen_trilha.py), cada uma composta com a duração exata do seu trecho; emenda com fade curto
+import gen_trilha as GT
+ini = 0.0
+for nome, secoes in GT.PARTES.items():
+    arq = f'{HERE}/{nome}.mp3'
     if not os.path.exists(arq): continue
-    m = le(arq); dur = int((b - a)*SR)
-    if len(m) < dur:                                        # se a música for mais curta, segura o fim em silêncio
-        m = np.concatenate([m, np.zeros((dur - len(m), 2), np.float32)])
-    m = m[:dur].copy(); fd = int(2.0*SR)
-    m[:fd] *= np.linspace(0, 1, fd)[:, None]; m[-fd:] *= np.linspace(1, 0, fd)[:, None]
-    poe(mus, m, a)
+    m = le(arq); fd = int(0.6*SR)
+    if ini > 0: m[:fd] *= np.linspace(0, 1, fd)[:, None]
+    m[-fd:] *= np.linspace(1, 0, fd)[:, None]
+    poe(mus, m, max(0, ini - 0.3))
+    ini += sum(s['duration_ms'] for s in secoes)/1000
 # abaixa a trilha quando há voz (envelope suave)
 env = np.abs(voz).max(axis=1)
 win = int(0.25*SR); cs = np.concatenate([[0], np.cumsum(env)])          # média móvel rápida (soma acumulada)
 env = np.interp(np.arange(N), np.arange(N - win + 1) + win//2, (cs[win:] - cs[:-win])/win)
-duck = 1 - 0.72*np.clip(env/0.05, 0, 1)
-mix = voz*1.0 + fx + mus*0.32*duck[:, None]
+duck = 1 - 0.6*np.clip(env/0.05, 0, 1)
+mix = voz*1.0 + fx + mus*0.55*duck[:, None]
 mix = np.clip(mix, -1, 1)
 import wave
 w = wave.open(f'{HERE}/filme_audio.wav', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)

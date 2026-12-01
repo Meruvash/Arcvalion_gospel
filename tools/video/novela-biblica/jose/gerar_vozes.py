@@ -12,7 +12,7 @@ VOZES = {  # voice_id, stability, style
     "jaco":          ("YNOujSUmHtgN6anjqXPf", 0.45, 0.35),  # Victor Power: sábio, dramático
     "mulher":        ("Eyspt3SYhZzXd1Jd3J8O", 0.40, 0.40),  # Bia: direta
     "copeiro":       ("7u8qsX4HQsSHJ0f8xsQZ", 0.45, 0.30),  # João Pedro: tímido, sem graça
-    "administrador": ("TY3h8ANhQUsJaa0Bga5F", 0.50, 0.25),  # Cassio Cruz: firme
+    "administrador": ("Qrdut83w0Cr152Yb4Xn3", 0.50, 0.25),  # Paulo: firme, brasileiro (o Cassio soava português de Portugal, editor 01/12)
     "rei":           ("7i7dgyCkKt4c16dLtwT3", 0.50, 0.25),  # David: grave, ressonante
 }
 falas = json.load(open(f"{HERE}/falas.json", encoding="utf-8"))
