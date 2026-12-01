@@ -218,7 +218,7 @@ def mao(t, hx, hy, k=1, anel=False):
     if anel:
         t.forma([(hx + 8*k, hy + 40), (hx + 32*k, hy + 40), (hx + 32*k, hy + 56), (hx + 8*k, hy + 56)], OURO, contorno=4, suave=False)
 
-def jose(t, cx=800, olhar=(-0.25, 0.42)):
+def jose(t, cx=800, olhar=(-0.25, 0.42), cabeca=True):
     # ombros e braços: túnica de linho com manga larga
     corpo = [(cx - 60, 548), (cx - 190, 590), (cx - 300, 650), (cx - 350, 760), (cx - 360, 900), (cx - 250, 900),
              (cx - 230, 860), (cx + 230, 860), (cx + 250, 900), (cx + 360, 900), (cx + 350, 760), (cx + 300, 650),
@@ -242,6 +242,8 @@ def jose(t, cx=800, olhar=(-0.25, 0.42)):
     t.linha([(cx - 40, 676), (cx, 692), (cx + 40, 676)], w=4)
     t.forma([(cx, 690), (cx + 26, 716), (cx, 750), (cx - 26, 716)], OURO, suave=False, contorno=4,
             sombra=([(cx, 690), (cx + 26, 716), (cx, 750)], OURO_S))
+    if not cabeca:                                   # a cabeça vem de outro estilo (mescla.py)
+        return
     # orelhas
     for k in (-1, 1):
         ex = cx + k*132

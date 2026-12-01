@@ -17,3 +17,6 @@ A comparação lado a lado com o vídeo de referência não fica aqui: ela cont�
 - `2026-12-01_cartum_jose_governador.jpg`: primeira prévia em 16:9 do José governador ("Eles não o reconheceram"),
   feita em código por `tools/video/novela-biblica/toon/cartum.py`. Os quadros da referência foram usados só para
   medir (contorno, paleta, olhos, legenda) e não ficam no repositório.
+- `2026-12-01_mescla_rosto_ref2_cenario_cartum.jpg`: teste da mescla pedida pelo editor. O rosto está no traço do
+  "estilo referência v2" (sombra preta, pálpebra pesada, sardas, cabelo em mechas) e o cenário e o corpo no estilo
+  cartum. Feito por `tools/video/novela-biblica/toon/mescla.py`.
