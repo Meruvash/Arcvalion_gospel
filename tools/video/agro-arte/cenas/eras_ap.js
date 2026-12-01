@@ -1,0 +1,1 @@
+window.SCENE_LIBS=['ap_scenes.js'];window.PUNCH=0;window.AP_MAPA={perde:4.49,extinto:5.59,novo:9.53};window.ERAS=[{id:"ap_lavoura",dur:12.3},{id:"ap_plantio",dur:15.5},{id:"ap_mapa",dur:13.8},{id:"ap_madura",dur:17.6}];
