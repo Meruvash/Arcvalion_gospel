@@ -7,10 +7,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 FONT = '/usr/share/fonts/opentype/inter/Inter-ExtraBold.otf'
 OURO = (255, 200, 40)
 SRC = os.path.join(HERE, 'os_7_sinais_completo.mp4')
-CORTES = [   # os 3 cortes do padrão do experimento: o gancho, o segredo do meio e a virada principal
-    ('short1_gancho', 0.0, 27.2, ['ELE ALIMENTOU', '5 MIL PESSOAS.', 'E FORAM EMBORA'], 2),
-    ('short2_foi_atras', 220.2, 264.2, ['EXPULSO', 'E SOZINHO.', 'E JESUS FOI ATRÁS'], 2),
-    ('short3_oitavo_sinal', 372.7, 452.1, ['SETE SINAIS.', 'E DEPOIS,', 'O OITAVO'], 2),
+CORTES = [   # os 3 cortes do padrão do experimento: a cena de abertura, o segredo do meio e a virada principal
+    ('short1_gancho', 0.0, 18.2, ['MORTO HAVIA', 'QUATRO DIAS.', 'TIREM A PEDRA!'], 2),
+    ('short2_foi_atras', 231.5, 275.6, ['EXPULSO', 'E SOZINHO.', 'E JESUS FOI ATRÁS'], 2),
+    ('short3_oitavo_sinal', 386.6, 466.1, ['SETE SINAIS.', 'E DEPOIS,', 'O OITAVO'], 2),
 ]
 def overlay(linhas, dourada, out):
     im = Image.new('RGBA', (1080, 1920), (0, 0, 0, 0)); d = ImageDraw.Draw(im)

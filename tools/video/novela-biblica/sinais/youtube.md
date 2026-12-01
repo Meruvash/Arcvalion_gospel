@@ -1,4 +1,4 @@
-# YouTube: "Os 7 sinais de Jesus contados por quem recebeu" (8 min 48 s)
+# YouTube: "Os 7 sinais de Jesus contados por quem recebeu" (9 min 5 s)
 
 É o vídeo 1 do experimento das big ideas (par PC), em `docs/video/EXPERIMENTO_BIG_IDEAS.md`. Tudo está pronto para
 copiar e colar.
@@ -36,7 +36,7 @@ milagre.
 
 **Alternativas,** para trocar se a taxa de cliques ficar abaixo de 4% nas primeiras 48 horas:
 1. Os 7 Milagres de Jesus no Evangelho de João (e o 8º que ninguém esperava) | Desenho Bíblico
-2. Ele alimentou 5 mil pessoas, e no dia seguinte foram embora | Os Milagres de Jesus em Desenho
+2. Morto havia 4 dias: "Lázaro, venha para fora!" | Os Milagres de Jesus em Desenho
 3. Os Milagres de Jesus em Desenho: da Água em Vinho à Ressurreição
 
 **Regra do experimento:** termo buscado mais emoção. A thumbnail "O 8º SINAL" completa o título, não repete.
@@ -44,7 +44,7 @@ milagre.
 ## Descrição
 
 ```
-Os milagres de Jesus em desenho, contados por quem recebeu cada um: os sete sinais do Evangelho de João, da água transformada em vinho em Caná à ressurreição de Lázaro. E, no fim, o oitavo sinal, que o próprio Jesus anunciou logo no começo.
+"Lázaro, venha para fora!" Os milagres de Jesus em desenho, contados por quem recebeu cada um: os sete sinais do Evangelho de João, da água transformada em vinho em Caná à ressurreição de Lázaro. E, no fim, o oitavo sinal, que o próprio Jesus anunciou logo no começo.
 
 Com o texto da Bíblia (NTLH): Jesus transforma água em vinho, a cura do filho do oficial, o paralítico do tanque de Betesda, a multiplicação dos pães, Jesus anda sobre as águas, a cura do cego de nascença, a ressurreição de Lázaro, a cruz, o túmulo vazio e Tomé: "Meu Senhor e meu Deus!"
 
@@ -52,22 +52,22 @@ Com o texto da Bíblia (NTLH): Jesus transforma água em vinho, a cura do filho 
 https://opaladino.com.br/discipulado/quem-e-jesus/
 
 ⏱️ Capítulos
-0:00 Ele alimentou 5 mil pessoas, e foram embora
-0:27 Jesus transforma água em vinho (Caná)
-1:01 A cura do filho do oficial
-1:30 O paralítico do tanque de Betesda
-1:53 A multiplicação dos pães
-2:20 Jesus anda sobre as águas
-2:34 Por que a multidão abandonou Jesus
-3:14 A cura do cego de nascença
-4:24 A ressurreição de Lázaro
-5:43 O plano para matar Jesus
-6:03 A cruz e o túmulo fechado
-6:35 O oitavo sinal: a ressurreição de Jesus
-6:57 Tomé e Jesus: "Meu Senhor e meu Deus!"
-7:32 Quem é Jesus?
-7:50 O que fazer com isso
-8:11 Por que João escreveu estes sinais
+0:00 "Lázaro, venha para fora!"
+0:36 Jesus transforma água em vinho (Caná)
+1:10 A cura do filho do oficial
+1:39 O paralítico do tanque de Betesda
+2:02 A multiplicação dos pães
+2:32 Jesus anda sobre as águas
+2:45 Por que a multidão abandonou Jesus
+3:30 A cura do cego de nascença
+4:36 A ressurreição de Lázaro
+5:58 O plano para matar Jesus
+6:18 A cruz e o túmulo fechado
+6:50 O oitavo sinal: a ressurreição de Jesus
+7:11 Tomé e Jesus: "Meu Senhor e meu Deus!"
+7:46 Quem é Jesus?
+8:05 O que fazer com isso
+8:26 Por que João escreveu estes sinais
 
 "Mas estes foram escritos para que vocês creiam que Jesus é o Messias, o Filho de Deus. E para que, crendo, tenham vida por meio dele." (João 20:31)
 
@@ -99,17 +99,17 @@ Lição completa: https://opaladino.com.br/discipulado/quem-e-jesus/
 - **Categoria:** Educação.
 - **Idioma:** Português (Brasil).
 - **Playlist:** "Novela Bíblica".
-- **Tela final:** nos últimos 20 s, a partir de 8:28. Use "Inscrever-se" e "Melhor para o espectador". A cartela da lição
-  fica 8 s na tela.
-- **Card:** aos 7:32 ("Quem é Jesus?"), para o link da lição.
+- **Tela final:** nos últimos 20 s, a partir de 8:45. Use "Inscrever-se" e "Melhor para o espectador". A cartela da lição
+  fica 11 s na tela.
+- **Card:** aos 7:46 ("Quem é Jesus?"), para o link da lição.
 
 ## Os 3 cortes (Shorts), um por dia a partir do dia do vídeo longo
 
 | Arquivo | Trecho | Duração | Título do Short |
 |---|---|---|---|
-| `short1_gancho.mp4` | 0:00 a 0:27 | 27 s | Ele alimentou 5 mil pessoas. No dia seguinte, foram embora #MilagresDeJesus |
-| `short2_foi_atras.mp4` | 3:40 a 4:24 | 44 s | Expulso e sozinho. E Jesus foi atrás dele #MilagresDeJesus |
-| `short3_oitavo_sinal.mp4` | 6:13 a 7:32 | 79 s | Sete sinais. E depois, o oitavo #MilagresDeJesus |
+| `short1_gancho.mp4` | 0:00 a 0:18 | 18 s | Morto havia 4 dias. "Tirem a pedra!" #MilagresDeJesus |
+| `short2_foi_atras.mp4` | 3:51 a 4:36 | 44 s | Expulso e sozinho. E Jesus foi atrás dele #MilagresDeJesus |
+| `short3_oitavo_sinal.mp4` | 6:27 a 7:46 | 80 s | Sete sinais. E depois, o oitavo #MilagresDeJesus |
 
 **Descrição de cada Short:** "Os 7 sinais de Jesus em desenho: a história completa está no canal. #DesenhoBíblico
 #Shorts"

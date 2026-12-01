@@ -60,12 +60,18 @@
    "rodada": null,
    "marcas": [
     "gancho",
-    "gancho_choque"
+    "cena"
    ],
-   "narr": "O diabo já citou a Bíblia para Jesus. E parou um versículo antes da parte que fala em esmagar cobras.",
-   "cit": [],
-   "pausa": 0.4,
-   "imagem": "Uma sombra (nunca um rosto) segurando um rolo aberto; a mão tapa a linha de baixo.",
+   "narr": "",
+   "cit": [
+    [
+     "Mateus 4:6",
+     "Deus mandará que os seus anjos cuidem de você. Eles vão segurá-lo com as suas mãos, para que nem mesmo os seus pés sejam feridos nas pedras.",
+     "acusador"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Abre no alto do templo, vento forte, a cidade lá embaixo. Uma sombra (nunca um rosto) ao lado de Jesus, segurando um rolo; a mão tapa a linha de baixo.",
    "abre": [
     "versiculo"
    ],
@@ -76,15 +82,11 @@
    "marcas": [
     "gancho"
    ],
-   "narr": "Que versículo foi esse? Por que a Bíblia chama ele de acusador? O que ele quer que você pense de você? E quantas vezes pareceu que ele tinha vencido?",
+   "narr": "O diabo citando a Bíblia para Jesus. E parando um versículo antes da parte que fala em esmagar cobras.",
    "cit": [],
-   "pausa": 0.3,
-   "imagem": "Silhuetas em sequência rápida: a árvore, Jó nas cinzas, o deserto, a cruz; as perguntas na tela, uma por vez.",
-   "abre": [
-    "acusador",
-    "pensar",
-    "quantas"
-   ],
+   "pausa": 0.6,
+   "imagem": "Close do rolo; a mão escura cobre o versículo seguinte.",
+   "abre": [],
    "fecha": []
   },
   {
@@ -93,11 +95,15 @@
     "gancho",
     "promessa"
    ],
-   "narr": "Hoje, com a Bíblia aberta, você vai ver todas elas.",
+   "narr": "Não foi a primeira vez que pareceu que ele ia vencer. A Bíblia o chama de acusador, e ele tem um jeito de falar com você também. Hoje, você vai ver todas essas vezes.",
    "cit": [],
    "pausa": 0.8,
-   "imagem": "Título: \"TODAS AS VEZES QUE ELE ACHOU QUE TINHA VENCIDO\".",
-   "abre": [],
+   "imagem": "Silhuetas rápidas: a árvore, Jó nas cinzas, a cruz. Título: \"TODAS AS VEZES QUE ELE ACHOU QUE TINHA VENCIDO\".",
+   "abre": [
+    "acusador",
+    "pensar",
+    "quantas"
+   ],
    "fecha": []
   },
   {
@@ -189,7 +195,136 @@
    "marcas": [
     "rodada_inicio"
    ],
-   "narr": "Segunda vez: um rei. E quando o rei erra, em quem ele põe a culpa?",
+   "narr": "Segunda vez: diante do próprio Deus.",
+   "cit": [
+    [
+     "Jó 1:8",
+     "Você notou o meu servo Jó? No mundo inteiro não há ninguém tão bom e honesto como ele.",
+     "deus"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Corte celestial em luz; uma sombra entre os anjos.",
+   "abre": [],
+   "fecha": []
+  },
+  {
+   "rodada": 2,
+   "marcas": [],
+   "narr": "E aqui ele faz o que faz um acusador: põe em dúvida o motivo de quem ama a Deus.",
+   "cit": [
+    [
+     "Jó 1:9",
+     "Será que não é por interesse próprio que Jó te teme?",
+     "acusador"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "A sombra fala, apontando para Jó lá embaixo; nenhum rosto.",
+   "abre": [],
+   "fecha": [
+    "acusador"
+   ]
+  },
+  {
+   "rodada": 2,
+   "marcas": [],
+   "narr": "Mas repare na resposta de Deus.",
+   "cit": [
+    [
+     "Jó 1:12",
+     "Faça o que quiser com tudo o que Jó tem, mas não faça nenhum mal a ele mesmo.",
+     "deus"
+    ]
+   ],
+   "pausa": 0.4,
+   "imagem": "Uma linha de luz no chão que a sombra não atravessa.",
+   "abre": [],
+   "fecha": []
+  },
+  {
+   "rodada": 2,
+   "marcas": [
+    "vitoria_aparente"
+   ],
+   "narr": "Num só dia, Jó perdeu os bens e os filhos. Parecia vitória.",
+   "cit": [],
+   "pausa": 0.8,
+   "imagem": "Jó sozinho nas cinzas, roupas rasgadas.",
+   "abre": [],
+   "fecha": []
+  },
+  {
+   "rodada": 2,
+   "marcas": [],
+   "narr": "Mas Jó disse:",
+   "cit": [
+    [
+     "Jó 1:21",
+     "O Senhor deu, o Senhor tirou; louvado seja o seu nome!",
+     "jo"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Jó ajoelhado, rosto no chão, adorando.",
+   "abre": [],
+   "fecha": []
+  },
+  {
+   "rodada": 2,
+   "marcas": [],
+   "narr": "O acusador voltou e pediu mais.",
+   "cit": [
+    [
+     "Jó 2:5",
+     "Agora, se estenderes a mão e ferires o corpo dele, verás como ele, sem nenhum respeito, te amaldiçoará.",
+     "acusador"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Jó coberto de feridas; a mulher ao lado.",
+   "abre": [],
+   "fecha": []
+  },
+  {
+   "rodada": 2,
+   "marcas": [
+    "virada"
+   ],
+   "narr": "",
+   "cit": [
+    [
+     "Jó 2:10",
+     "Assim, apesar de tudo, Jó não pecou, nem disse uma só palavra contra Deus.",
+     "narrador"
+    ]
+   ],
+   "pausa": 0.6,
+   "imagem": "Jó olhando para o céu.",
+   "abre": [],
+   "fecha": []
+  },
+  {
+   "rodada": 2,
+   "marcas": [
+    "re_gancho",
+    "licao"
+   ],
+   "narr": "Repare: o acusador não fez nada sem licença. O poder de Deus sobre Satanás e seus demônios é total e absoluto, como diz a Declaração de Fé das Assembleias de Deus. E essa palavra, licença, vai voltar.",
+   "cit": [],
+   "pausa": 0.8,
+   "imagem": "Close da palavra \"licença\" escrita num rolo.",
+   "abre": [
+    "licenca"
+   ],
+   "fecha": []
+  },
+  {
+   "rodada": 3,
+   "marcas": [
+    "rodada_inicio"
+   ],
+   "narr": "Terceira vez: um rei. E quando o rei erra, em quem ele põe a culpa?",
    "cit": [
     [
      "1 Crônicas 21:1",
@@ -205,7 +340,7 @@
    "fecha": []
   },
   {
-   "rodada": 2,
+   "rodada": 3,
    "marcas": [
     "virada",
     "licao"
@@ -226,7 +361,7 @@
    ]
   },
   {
-   "rodada": 2,
+   "rodada": 3,
    "marcas": [
     "re_gancho"
    ],
@@ -235,161 +370,6 @@
    "pausa": 0.6,
    "imagem": "Transição para um tribunal escuro.",
    "abre": [],
-   "fecha": []
-  },
-  {
-   "rodada": 3,
-   "marcas": [
-    "rodada_inicio"
-   ],
-   "narr": "Terceira vez: diante do próprio Deus.",
-   "cit": [
-    [
-     "Jó 1:8",
-     "Você notou o meu servo Jó? No mundo inteiro não há ninguém tão bom e honesto como ele.",
-     "deus"
-    ]
-   ],
-   "pausa": 0.6,
-   "imagem": "Corte celestial em luz; uma sombra entre os anjos.",
-   "abre": [],
-   "fecha": []
-  },
-  {
-   "rodada": 3,
-   "marcas": [],
-   "narr": "",
-   "cit": [
-    [
-     "Jó 1:9",
-     "Será que não é por interesse próprio que Jó te teme?",
-     "acusador"
-    ]
-   ],
-   "pausa": 0.6,
-   "imagem": "A sombra fala; nenhum rosto.",
-   "abre": [],
-   "fecha": []
-  },
-  {
-   "rodada": 3,
-   "marcas": [],
-   "narr": "É isso que faz um acusador: ele põe em dúvida o motivo de quem ama a Deus.",
-   "cit": [],
-   "pausa": 0.3,
-   "imagem": "A sombra aponta para Jó lá embaixo.",
-   "abre": [],
-   "fecha": [
-    "acusador"
-   ]
-  },
-  {
-   "rodada": 3,
-   "marcas": [],
-   "narr": "Mas repare na resposta de Deus.",
-   "cit": [
-    [
-     "Jó 1:12",
-     "Faça o que quiser com tudo o que Jó tem, mas não faça nenhum mal a ele mesmo.",
-     "deus"
-    ]
-   ],
-   "pausa": 0.4,
-   "imagem": "Uma linha de luz no chão que a sombra não atravessa.",
-   "abre": [],
-   "fecha": []
-  },
-  {
-   "rodada": 3,
-   "marcas": [
-    "vitoria_aparente"
-   ],
-   "narr": "Num só dia, Jó perdeu os bens e os filhos. Parecia vitória.",
-   "cit": [],
-   "pausa": 0.8,
-   "imagem": "Jó sozinho nas cinzas, roupas rasgadas.",
-   "abre": [],
-   "fecha": []
-  },
-  {
-   "rodada": 3,
-   "marcas": [],
-   "narr": "Mas Jó disse:",
-   "cit": [
-    [
-     "Jó 1:21",
-     "O Senhor deu, o Senhor tirou; louvado seja o seu nome!",
-     "jo"
-    ]
-   ],
-   "pausa": 0.6,
-   "imagem": "Jó ajoelhado, rosto no chão, adorando.",
-   "abre": [],
-   "fecha": []
-  },
-  {
-   "rodada": 3,
-   "marcas": [],
-   "narr": "O acusador voltou e pediu mais.",
-   "cit": [
-    [
-     "Jó 2:5",
-     "Agora, se estenderes a mão e ferires o corpo dele, verás como ele, sem nenhum respeito, te amaldiçoará.",
-     "acusador"
-    ]
-   ],
-   "pausa": 0.6,
-   "imagem": "Jó coberto de feridas; a mulher ao lado.",
-   "abre": [],
-   "fecha": []
-  },
-  {
-   "rodada": 3,
-   "marcas": [],
-   "narr": "Até a mulher de Jó disse:",
-   "cit": [
-    [
-     "Jó 2:9",
-     "Amaldiçoe a Deus e morra!",
-     "mulher"
-    ]
-   ],
-   "pausa": 0.4,
-   "imagem": "A mulher de Jó, de costas, saindo.",
-   "abre": [],
-   "fecha": []
-  },
-  {
-   "rodada": 3,
-   "marcas": [
-    "virada"
-   ],
-   "narr": "",
-   "cit": [
-    [
-     "Jó 2:10",
-     "Assim, apesar de tudo, Jó não pecou, nem disse uma só palavra contra Deus.",
-     "narrador"
-    ]
-   ],
-   "pausa": 0.6,
-   "imagem": "Jó olhando para o céu.",
-   "abre": [],
-   "fecha": []
-  },
-  {
-   "rodada": 3,
-   "marcas": [
-    "re_gancho",
-    "licao"
-   ],
-   "narr": "Repare: o acusador não fez nada sem licença. O poder de Deus sobre Satanás e seus demônios é total e absoluto, como diz a Declaração de Fé das Assembleias de Deus. E essa palavra, licença, vai voltar.",
-   "cit": [],
-   "pausa": 0.8,
-   "imagem": "Close da palavra \"licença\" escrita num rolo.",
-   "abre": [
-    "licenca"
-   ],
    "fecha": []
   },
   {

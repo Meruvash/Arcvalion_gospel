@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageEnhance
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import filme as F
-import elenco_sinais as EL, cenarios_sinais as CN
+import personagens as EL, cenarios_sinais as CN
 import cartum as CT
 W2, H2 = 2560, 1440
 FONT = F.FONT

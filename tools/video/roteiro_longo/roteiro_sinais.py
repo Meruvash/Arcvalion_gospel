@@ -1,6 +1,7 @@
 """Experimento das big ideas, vídeo 1 (par PC: outro ponto de vista + catálogo), em formato longo, com profundidade da
 lição "Quem é Jesus Cristo?". "Os 7 sinais de Jesus contados por quem recebeu" (Evangelho de João).
-Versão 2 (01/12/2026): ganchos e loops abertos e fechados (metas L20 a L26 do padrão matemático).
+Versão 3 (01/12/2026): abre com uma cena (pedido do editor: "começa o vídeo sempre por uma cena interessante"), sem a
+sequência de perguntas; mantém os loops abertos e fechados (metas L20 a L26 do padrão matemático).
 Citações: NTLH, lidas no BibleGateway em 01/12/2026 e conferidas por conferir_ntlh.py.
 Trechos da lição: conteudo/discipulado/quem-e-jesus/aluno.md."""
 import json, os
@@ -9,10 +10,11 @@ def b(rodada, marcas, narr='', cit=(), pausa=0.6, imagem='', abre=(), fecha=()):
     B.append(dict(rodada=rodada, marcas=list(marcas), narr=narr, cit=[list(c) for c in cit], pausa=pausa, imagem=imagem,
                   abre=list(abre), fecha=list(fecha)))
 LOOPS = {
-    'multidao': dict(tipo='gancho', pergunta='Por que muitos abandonaram Jesus depois de comer o pão?'),
-    'primeiro': dict(tipo='gancho', pergunta='Quem viu o primeiro sinal antes de todo mundo?'),
-    'oitavo':   dict(tipo='gancho', pergunta='Qual é o oitavo sinal, anunciado logo no começo?'),
+    'lazaro':   dict(tipo='gancho', pergunta='O que saiu daquele túmulo, e por que isso levou Jesus à morte?'),
+    'primeiro': dict(tipo='gancho', pergunta='Um casamento sem vinho: o que isso tem a ver com tudo?'),
+    'oitavo':   dict(tipo='gancho', pergunta='Que oitavo sinal é esse, maior que todos?'),
     'joao':     dict(tipo='gancho', pergunta='Por que João escolheu justamente esses sinais?'),
+    'multidao': dict(tipo='medio',  pergunta='O dia seguinte ao milagre dos pães: o que aconteceu?'),
     'hora':     dict(tipo='longo',  pergunta='"Ainda não chegou a minha hora." Que hora é essa?'),
     'oficial':  dict(tipo='micro',  pergunta='Jesus nem foi até a casa. O menino ia viver?'),
     'tanque':   dict(tipo='micro',  pergunta='Por que, em 38 anos, ele nunca entrou no tanque?'),
@@ -26,13 +28,13 @@ LOOPS = {
     'tome':     dict(tipo='micro',  pergunta='Tomé só ia crer vendo. Ele viu?'),
     'fazer':    dict(tipo='micro',  pergunta='E o que eu faço com isso?'),
 }
-# ---------- gancho (afirmação de choque, 4 perguntas que viram loops, promessa)
-b(None, ['gancho', 'gancho_choque'], 'Jesus deu comida a cinco mil pessoas. No dia seguinte, muitos o abandonaram.', pausa=0.3,
-  imagem='Cestos cheios de pão; corte seco para a mesma colina vazia, gente descendo de costas.', abre=['multidao'])
-b(None, ['gancho'], 'Por que eles foram embora? Quem viu o primeiro sinal antes de todo mundo? Qual é o oitavo sinal, que Jesus anunciou logo no começo? E por que João escolheu justamente esses?', pausa=0.3,
-  imagem='Sete potes de pedra se acendendo um por um; o oitavo fica escuro.', abre=['primeiro', 'oitavo', 'joao'])
-b(None, ['gancho', 'promessa'], 'Hoje: os sete sinais de João, contados por quem recebeu. E, no fim, o oitavo.', pausa=0.8,
-  imagem='Título: "OS 7 SINAIS".')
+# ---------- abertura em cena (no meio da ação, no túmulo de Lázaro; a cena volta inteira na 7ª rodada)
+b(None, ['gancho', 'cena'], '', [('João 11:39', 'Tirem a pedra!', 'jesus'), ('João 11:39', 'Senhor, ele está cheirando mal, pois já faz quatro dias que foi sepultado!', 'marta')], pausa=0.4,
+  imagem='Abre no túmulo de pedra, fim de tarde. Jesus diante da pedra; Marta segura o braço dele. Homens hesitam com as mãos na pedra.', abre=['lazaro'])
+b(None, ['gancho', 'cena'], 'A pedra rola.', [('João 11:43', 'Lázaro, venha para fora!', 'jesus')], pausa=1.6,
+  imagem='A pedra rola; a boca do túmulo, escura. Algo se mexe lá dentro. Corte seco para o preto.')
+b(None, ['gancho', 'promessa'], 'Esse foi o sétimo sinal. E foi ele que levou Jesus à morte. O Evangelho de João conta sete, cada um visto por quem recebeu. E um oitavo, maior que todos. Para entender, é preciso voltar ao primeiro: um casamento sem vinho.', pausa=0.8,
+  imagem='Sete potes de pedra se acendem um a um; o oitavo fica escuro. Título: "OS 7 SINAIS".', abre=['oitavo', 'primeiro', 'joao'])
 # ---------- 1 Caná (planta o loop longo da "hora")
 b(1, ['rodada_inicio'], 'Primeiro sinal: um casamento em Caná.', [('João 2:3', 'O vinho acabou.', 'maria'), ('João 2:4', 'Ainda não chegou a minha hora.', 'jesus')],
   imagem='Festa de casamento; potes vazios; Maria fala baixo com Jesus.', abre=['hora'])
@@ -60,8 +62,8 @@ b(3, ['re_gancho'], 'Ninguém em trinta e oito anos. Até Jesus.', pausa=0.4, im
 b(4, ['rodada_inicio'], 'Quarto sinal: cinco mil pessoas com fome, e o lanche de um menino.', [('João 6:9', 'Está aqui um menino que tem cinco pães de cevada e dois peixinhos. Mas o que é isso para tanta gente?', 'andre')],
   imagem='Um menino estende uma cesta pequena.', abre=['lanche'])
 b(4, ['virada'], '', [('João 6:11', 'E todos comeram à vontade.', 'narrador')], imagem='Cestos cheios passando de mão em mão.', fecha=['lanche'])
-b(4, ['re_gancho'], 'E a multidão quis mais do que pão.', [('João 6:15', 'Jesus ficou sabendo que queriam levá-lo à força para o fazerem rei; então voltou sozinho para o monte.', 'narrador')],
-  imagem='A multidão tenta levantar Jesus nos ombros; ele se afasta.')
+b(4, ['re_gancho'], 'E a multidão quis mais do que pão. No dia seguinte, ia acontecer o contrário.', [('João 6:15', 'Jesus ficou sabendo que queriam levá-lo à força para o fazerem rei; então voltou sozinho para o monte.', 'narrador')],
+  imagem='A multidão tenta levantar Jesus nos ombros; ele se afasta.', abre=['multidao'])
 # ---------- 5 sobre as águas e a multidão que vai embora (fecha o loop do gancho)
 b(5, ['rodada_inicio'], 'Quinto sinal, na mesma noite. Os discípulos estão no meio do lago, e alguém vem andando em cima da água.', [('João 6:19', 'E ficaram com muito medo.', 'narrador')],
   imagem='Barco no lago escuro; uma silhueta caminhando sobre as ondas.', abre=['lago'])
@@ -81,7 +83,7 @@ b(6, ['riso'], 'O único que enxergava na sala era o que tinha nascido cego. Ago
   imagem='Os líderes de olhos fechados, braços cruzados; o homem sozinho na rua.', abre=['expulso'])
 b(6, ['virada', 're_gancho', 'segredo_meio'], 'E aí vem o detalhe que quase ninguém percebe:', [('João 9:35', 'Jesus ficou sabendo que tinham expulsado o homem da sinagoga. Foi procurá-lo', 'narrador'), ('João 9:38', 'Eu creio, Senhor!', 'cego')],
   imagem='Jesus encontra o homem na rua; ele se ajoelha.', fecha=['expulso'])
-b(6, ['re_gancho'], 'O sétimo sinal seria o maior de todos. E o mais perigoso.', pausa=0.6, imagem='Uma casa em Betânia; mulheres de luto.', abre=['perigoso'])
+b(6, ['re_gancho'], 'E chegamos ao túmulo do começo do vídeo. O sétimo sinal seria o maior de todos. E o mais perigoso.', pausa=0.6, imagem='Uma casa em Betânia; mulheres de luto.', abre=['perigoso'])
 # ---------- 7 Lázaro (pilar)
 b(7, ['rodada_inicio'], 'Sétimo sinal: Lázaro, o amigo de Jesus, estava doente. E Jesus esperou. Por quê?', [('João 11:6', 'Porém quando soube que Lázaro estava doente, ainda ficou dois dias onde estava.', 'narrador')],
   imagem='Jesus parado; um mensageiro esperando resposta.', abre=['esperou'])
@@ -95,12 +97,12 @@ b(7, ['licao'], 'E então, o versículo mais curto da Bíblia.', [('João 11:35'
 b(7, ['re_gancho'], 'Jesus sentiu fome, cansaço e sede, e chorou diante do túmulo de um amigo. Não era Deus fingindo ser homem.', pausa=0.6, imagem='A multidão olhando Jesus.')
 b(7, ['virada'], '', [('João 11:41', 'Então tiraram a pedra.', 'narrador'), ('João 11:43', 'Lázaro, venha para fora!', 'jesus'), ('João 11:44', 'E o morto saiu.', 'narrador')], pausa=1.0, imagem='Lázaro sai do túmulo enfaixado.', fecha=['pedra'])
 b(7, ['re_gancho'], 'E aqui está o perigo: esse milagre decidiu a morte de Jesus.', [('João 11:53', 'Então, daquele dia em diante, os líderes judeus fizeram planos para matar Jesus.', 'narrador')],
-  imagem='Os líderes reunidos à luz de lamparinas.', fecha=['perigoso'])
+  imagem='Os líderes reunidos à luz de lamparinas.', fecha=['perigoso', 'lazaro'])
 # ---------- 8 a hora, a cruz e o oitavo sinal
 b(8, ['rodada_inicio', 'rima'], 'Lembra da hora que ainda não tinha chegado, lá em Caná?', [('João 13:1', 'Jesus sabia que tinha chegado a hora de deixar este mundo e ir para o Pai.', 'narrador')],
   imagem='Volta rápida à ampulheta de Caná, agora sem areia em cima.', fecha=['hora'])
-b(8, [], 'Ele deu vida a Lázaro, e isso custou a vida dele.', [('João 19:30', 'Tudo está completado! Então baixou a cabeça e morreu.', 'jesus')], pausa=1.0, imagem='A cruz contra o céu escuro.')
-b(8, ['falsa_vitoria'], 'Sete sinais. E agora, um túmulo fechado. Parecia o fim. Sexta-feira. Sábado. O silêncio mais longo da história.', pausa=3.5,
+b(8, ['falsa_vitoria'], 'Ele deu vida a Lázaro, e isso custou a vida dele.', [('João 19:30', 'Tudo está completado! Então baixou a cabeça e morreu.', 'jesus')], pausa=1.0, imagem='A cruz contra o céu escuro.')
+b(8, [], 'Sete sinais. E agora, um túmulo fechado. Parecia o fim. Sexta-feira. Sábado. O silêncio mais longo da história.', pausa=3.5,
   imagem='A pedra rolando e fechando o túmulo.')
 b(8, ['rima', 're_gancho'], 'Mas lá no começo, depois de Caná, pediram uma prova a Jesus. Ele tinha respondido:', [('João 2:19', 'Derrubem este Templo, e eu o construirei de novo em três dias!', 'jesus')],
   imagem='Volta rápida à cena do Templo, no capítulo 2.')
@@ -119,7 +121,7 @@ b(None, ['sentenca'], 'E por que esses sinais? O próprio João responde.', [('J
   imagem='Os oito potes de pedra acesos.', fecha=['joao'])
 b(None, ['convite'], 'Os empregados de Caná viram primeiro, porque estavam perto. Fica perto: segue o canal para a próxima história. E responde aqui embaixo: quem você diz que Jesus é?', pausa=1.0,
   imagem='Botão "Seguir"; os empregados de Caná sorrindo.')
-b(None, [], '', pausa=8.0, imagem='Tela final (8 s): cartela da lição "Quem é Jesus Cristo?" · opaladino.com.br/discipulado/quem-e-jesus.')
+b(None, [], '', pausa=11.0, imagem='Tela final (11 s): cartela da lição "Quem é Jesus Cristo?" · opaladino.com.br/discipulado/quem-e-jesus.')
 ROT = dict(titulo='Os 7 sinais de Jesus contados por quem recebeu', par='PC', licao='https://opaladino.com.br/discipulado/quem-e-jesus/', loops=LOOPS, batidas=B)
 if __name__ == '__main__':
     base = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', 'docs', 'video', 'roteiros', 'os-7-sinais-de-jesus')

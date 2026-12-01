@@ -48,8 +48,11 @@ dos vídeos de cada tipo que viralizou (Virality Score 18 ou mais):
 | pergunta | 7.930 | 21,1% |
 | promessa de ensinar | 10.879 | 16,0% |
 
-**O que M6 mostra:** a pergunta é o gancho mais usado, mas rende menos que a afirmação de choque e a comparação. Por isso
-o gancho começa com uma afirmação (L26), e as perguntas vêm logo depois (L2). O tipo "suspense" (cliffhanger) teve a
+**O que M6 mostra:** a pergunta é o gancho mais usado, mas rende menos que a afirmação de choque e a comparação.
+
+**Decisão do editor (01/12/2026):** "começa o vídeo sempre por uma cena interessante". A abertura com 4 perguntas
+seguidas foi reprovada. Agora o vídeo abre no meio de uma cena forte, com personagem falando (L2 e L26). Os loops do
+gancho são abertos por afirmação do narrador logo depois da cena, não por série de perguntas. O tipo "suspense" (cliffhanger) teve a
 taxa mais alta, 33%, mas em só 25 vídeos: é amostra fraca. O limite: são dados de vídeos curtos.
 
 **O que a pesquisa não achou.** Sobre "loops abertos" não existe estudo controlado. O que circula é conselho de criador,
@@ -93,8 +96,8 @@ paga, nem pergunta que põe pensamento na cabeça de personagem.
 
 | Código | Meta | Valor | Origem | Peso |
 |---|---|---|---|---|
-| L1 | Gancho até 0,03T, ou até 30 s em vídeo de menos de 15 min | sim | M3 | obrigatória |
-| L2 | Perguntas no gancho | 4 ou mais, uma a cada 15 s ou menos | M3 | 1,0 |
+| L1 | Gancho até 0,03T, ou até 45 s em vídeo de menos de 15 min | sim | M3; editor (01/12/2026) | obrigatória |
+| L2 | O gancho é uma cena: personagem falando, no meio da ação, e no máximo 1 pergunta do narrador | sim | decisão do editor, 01/12/2026 (a série de perguntas do vídeo 1 foi reprovada: "extremamente desinteressante") | 1,0 |
 | L3 | Promessa explícita no gancho ("hoje você vai ver…") | sim | M3 | 1,0 |
 | L4 | Número de rodadas (ciclos ataque → vitória aparente → virada) | 8 a 16 | M1, M3 | 1,0 |
 | L5 | Rajada: rodadas que começam antes de 0,20T | 3 ou mais | M1 (4 em 10% num vídeo de 1 h), ajustado para 10 min | 0,8 |
@@ -119,7 +122,7 @@ paga, nem pergunta que põe pensamento na cabeça de personagem.
 | L23 | Abertura adicional: nunca ficar com zero loops abertos | sempre 1 ou mais, do fim do gancho até 0,90T | M3; M5 | 1,0 |
 | L24 | Loop novo com frequência; micro-loop curto | maior intervalo sem loop novo de até 120 s; micro-loop fechado em até 60 s | M3 ajustado para 10 min; M5 | 0,8 |
 | L25 | Carga: loops grandes (do gancho, longos e médios) abertos ao mesmo tempo | 5 ou menos | M3 (até 4 ou 5); limite da memória de trabalho, de cerca de 4 itens | 0,6 |
-| L26 | Primeira frase do gancho é afirmação de choque ou contraste, não pergunta | sim | M3; M6 | 0,6 |
+| L26 | O vídeo abre direto na cena, com fala de personagem, sem narração antes | sim | editor (01/12/2026); M6 (pergunta rende menos que choque) | 0,6 |
 
 - **Nota:** soma dos pesos das metas cumpridas, dividida pela soma dos pesos (sem contar as obrigatórias). Aprova com
   0,85 ou mais e com todas as obrigatórias.

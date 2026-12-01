@@ -2,7 +2,7 @@
 Entrada: roteiro em JSON com 'batidas'. Cada batida tem:
   rodada (int ou null), marcas (lista), narr (texto do narrador), cit (lista de [referência, texto, voz]), pausa (s).
 Marcas reconhecidas: gancho, promessa, rodada_inicio, vitoria_aparente, virada, re_gancho, segredo_meio, falsa_vitoria,
-virada_principal, pico, sentenca, convite, rima, riso, licao, aplicacao, gancho_choque.
+virada_principal, pico, sentenca, convite, rima, riso, licao, aplicacao, cena.
 Loops (metas L20 a L26): o roteiro tem 'loops' = {id: {tipo, pergunta}}, com tipo gancho (aberto no gancho), longo
 (plantado no corpo e pago bem depois), medio ou micro (aberto e fechado na mesma rodada, em até 60 s). Cada batida pode
 ter 'abre' e 'fecha' (listas de ids). O loop abre no começo da batida e fecha no fim dela.
@@ -31,9 +31,10 @@ def auditar(rot):
     def r(cod, ok, peso, info): res.append((cod, bool(ok), peso, info))
     g = [x for x in b if 'gancho' in x.get('marcas', [])]
     gfim = max(x['t0'] + x['dur'] for x in g) if g else 0
-    r('L1', g and gfim <= max(30, 0.03*T), 'obrig', f'gancho termina em {gfim:.0f} s')
+    r('L1', g and gfim <= max(45, 0.03*T), 'obrig', f'gancho termina em {gfim:.0f} s')
     q = sum((x.get('narr') or '').count('?') for x in g)
-    r('L2', q >= 4 and gfim/max(q, 1) <= 15, 1.0, f'{q} perguntas no gancho ({gfim/max(q, 1):.0f} s por pergunta)')
+    cena = [x for x in g if 'cena' in x.get('marcas', []) and x.get('cit')]
+    r('L2', cena and q <= 1, 1.0, f'abertura em cena: {len(cena)} batidas com fala de personagem; {q} perguntas do narrador no gancho')
     r('L3', pos('promessa') and pos('promessa')[0] <= gfim/T + 0.01, 1.0, 'promessa no gancho' if pos('promessa') else 'sem promessa')
     rodadas = sorted({x['rodada'] for x in b if x.get('rodada')})
     r('L4', 8 <= len(rodadas) <= 16, 1.0, f'{len(rodadas)} rodadas')
@@ -87,8 +88,8 @@ def auditar(rot):
     mx = max(len(abertos(t, ('gancho', 'longo', 'medio'))) for t in range(int(T)))
     r('L25', mx <= 5, 0.6, f'no máximo {mx} loops grandes abertos ao mesmo tempo')
     p0 = b[0]
-    r('L26', 'gancho_choque' in p0.get('marcas', []) and '?' not in (p0.get('narr') or ''), 0.6,
-      'a primeira frase é afirmação de choque ou contraste' if '?' not in (p0.get('narr') or '') else 'a primeira frase é pergunta')
+    r('L26', 'cena' in p0.get('marcas', []) and p0.get('cit') and not (p0.get('narr') or '').strip(), 0.6,
+      'o vídeo abre direto na cena, com personagem falando' if 'cena' in p0.get('marcas', []) else 'a primeira batida não é cena')
     pesos = [p for _, _, p, _ in res if p != 'obrig']
     nota = sum(p for _, ok, p, _ in res if ok and p != 'obrig')/sum(pesos)
     obrig = all(ok for _, ok, p, _ in res if p == 'obrig')

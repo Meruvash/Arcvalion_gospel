@@ -1,6 +1,6 @@
 """Roteiro "Todas as vezes que o diabo achou que tinha vencido": as 5 big ideas num vídeo só, no padrão matemático.
 Gera docs/video/roteiros/todas-as-vezes-que-o-diabo-achou-que-venceu.json (lido pelo auditar_longo.py) e o .md legível.
-Versão 2 (01/12/2026): ganchos e loops abertos e fechados (metas L20 a L26) e profundidade da lição "O Diabo existe?"
+Versão 3 (01/12/2026): abre com a cena do alto do templo, sem a série de perguntas. Versão 2: ganchos e loops abertos e fechados (metas L20 a L26) e profundidade da lição "O Diabo existe?"
 (meta L19; trechos de conteudo/discipulado/o-diabo-existe/aluno.md).
 Citações: NTLH, lidas no BibleGateway em 01/12/2026 e conferidas por conferir_ntlh.py."""
 import json, os
@@ -23,34 +23,32 @@ LOOPS = {
     'sem_perdao': dict(tipo='micro', pergunta='Existe mesmo um pecado sem perdão? E eu cometi?'),
     'furioso':   dict(tipo='micro',  pergunta='E onde está o acusador agora?'),
 }
-# ---------- gancho (afirmação de choque, 4 perguntas que viram loops, promessa)
-b(None, ['gancho', 'gancho_choque'], 'O diabo já citou a Bíblia para Jesus. E parou um versículo antes da parte que fala em esmagar cobras.', pausa=0.4,
-  imagem='Uma sombra (nunca um rosto) segurando um rolo aberto; a mão tapa a linha de baixo.', abre=['versiculo'])
-b(None, ['gancho'], 'Que versículo foi esse? Por que a Bíblia chama ele de acusador? O que ele quer que você pense de você? E quantas vezes pareceu que ele tinha vencido?', pausa=0.3,
-  imagem='Silhuetas em sequência rápida: a árvore, Jó nas cinzas, o deserto, a cruz; as perguntas na tela, uma por vez.', abre=['acusador', 'pensar', 'quantas'])
-b(None, ['gancho', 'promessa'], 'Hoje, com a Bíblia aberta, você vai ver todas elas.', pausa=0.8,
-  imagem='Título: "TODAS AS VEZES QUE ELE ACHOU QUE TINHA VENCIDO".')
+# ---------- abertura em cena (regra do editor, 01/12/2026: "começa o vídeo sempre por uma cena interessante")
+b(None, ['gancho', 'cena'], '', [('Mateus 4:6', 'Deus mandará que os seus anjos cuidem de você. Eles vão segurá-lo com as suas mãos, para que nem mesmo os seus pés sejam feridos nas pedras.', 'acusador')], pausa=0.6,
+  imagem='Abre no alto do templo, vento forte, a cidade lá embaixo. Uma sombra (nunca um rosto) ao lado de Jesus, segurando um rolo; a mão tapa a linha de baixo.', abre=['versiculo'])
+b(None, ['gancho'], 'O diabo citando a Bíblia para Jesus. E parando um versículo antes da parte que fala em esmagar cobras.', pausa=0.6,
+  imagem='Close do rolo; a mão escura cobre o versículo seguinte.')
+b(None, ['gancho', 'promessa'], 'Não foi a primeira vez que pareceu que ele ia vencer. A Bíblia o chama de acusador, e ele tem um jeito de falar com você também. Hoje, você vai ver todas essas vezes.', pausa=0.8,
+  imagem='Silhuetas rápidas: a árvore, Jó nas cinzas, a cruz. Título: "TODAS AS VEZES QUE ELE ACHOU QUE TINHA VENCIDO".', abre=['acusador', 'pensar', 'quantas'])
 # ---------- rodada 1: o jardim
 b(1, ['rodada_inicio'], 'Primeira vez: um jardim. A cobra faz uma pergunta.', [('Gênesis 3:1', 'É verdade que Deus mandou que vocês não comessem as frutas de nenhuma árvore do jardim?', 'cobra')], imagem='Éden pintado; a cobra enrolada na árvore.')
 b(1, ['vitoria_aparente'], 'Depois, uma mentira.', [('Gênesis 3:4', 'Vocês não morrerão coisa nenhuma!', 'cobra')], pausa=0.3, imagem='A fruta na mão de Eva; Adão ao lado.')
 b(1, [], 'Eles comeram. Parecia vitória.', pausa=0.8, imagem='A cobra se afasta, satisfeita.')
 b(1, ['virada'], 'Mas ali mesmo, Deus fez uma promessa à cobra.', [('Gênesis 3:15', 'Esta esmagará a sua cabeça, e você picará o calcanhar da descendência dela.', 'deus')], imagem='Luz forte sobre o jardim; a cobra recua.', abre=['calcanhar'])
 b(1, ['re_gancho'], 'Guarde isto: um calcanhar ferido e uma cabeça esmagada. No fim da Bíblia, Apocalipse diz quem era a cobra.', [('Apocalipse 12:9', 'Ele é aquela velha cobra, chamada Diabo ou Satanás', 'narrador')], imagem='Cartela "Gênesis 3:15" ligada por uma linha a "Apocalipse 12:9".')
-# ---------- rodada 2: Davi
-b(2, ['rodada_inicio'], 'Segunda vez: um rei. E quando o rei erra, em quem ele põe a culpa?', [('1 Crônicas 21:1', 'Satanás quis criar problemas para o povo de Israel e por isso levou Davi a fazer uma contagem do povo.', 'narrador')], imagem='Davi diante de um rolo com números; soldados em fila.', abre=['davi'])
-b(2, ['virada', 'licao'], 'Davi não disse "foi o diabo". Caiu de joelhos e disse "eu pequei".', [('1 Crônicas 21:8', 'Ó Deus, eu cometi um pecado terrível quando mandei contar o povo. Por favor, perdoa-me!', 'davi')], imagem='Davi ajoelhado, coroa no chão.', fecha=['davi'])
-b(2, ['re_gancho'], 'Agora, outra arma: a acusação.', pausa=0.6, imagem='Transição para um tribunal escuro.')
-# ---------- rodada 3: Jó (ordem dos livros na Bíblia)
-b(3, ['rodada_inicio'], 'Terceira vez: diante do próprio Deus.', [('Jó 1:8', 'Você notou o meu servo Jó? No mundo inteiro não há ninguém tão bom e honesto como ele.', 'deus')], imagem='Corte celestial em luz; uma sombra entre os anjos.')
-b(3, [], '', [('Jó 1:9', 'Será que não é por interesse próprio que Jó te teme?', 'acusador')], imagem='A sombra fala; nenhum rosto.')
-b(3, [], 'É isso que faz um acusador: ele põe em dúvida o motivo de quem ama a Deus.', pausa=0.3, imagem='A sombra aponta para Jó lá embaixo.', fecha=['acusador'])
-b(3, [], 'Mas repare na resposta de Deus.', [('Jó 1:12', 'Faça o que quiser com tudo o que Jó tem, mas não faça nenhum mal a ele mesmo.', 'deus')], pausa=0.4, imagem='Uma linha de luz no chão que a sombra não atravessa.')
-b(3, ['vitoria_aparente'], 'Num só dia, Jó perdeu os bens e os filhos. Parecia vitória.', pausa=0.8, imagem='Jó sozinho nas cinzas, roupas rasgadas.')
-b(3, [], 'Mas Jó disse:', [('Jó 1:21', 'O Senhor deu, o Senhor tirou; louvado seja o seu nome!', 'jo')], imagem='Jó ajoelhado, rosto no chão, adorando.')
-b(3, [], 'O acusador voltou e pediu mais.', [('Jó 2:5', 'Agora, se estenderes a mão e ferires o corpo dele, verás como ele, sem nenhum respeito, te amaldiçoará.', 'acusador')], imagem='Jó coberto de feridas; a mulher ao lado.')
-b(3, [], 'Até a mulher de Jó disse:', [('Jó 2:9', 'Amaldiçoe a Deus e morra!', 'mulher')], pausa=0.4, imagem='A mulher de Jó, de costas, saindo.')
-b(3, ['virada'], '', [('Jó 2:10', 'Assim, apesar de tudo, Jó não pecou, nem disse uma só palavra contra Deus.', 'narrador')], imagem='Jó olhando para o céu.')
-b(3, ['re_gancho', 'licao'], 'Repare: o acusador não fez nada sem licença. O poder de Deus sobre Satanás e seus demônios é total e absoluto, como diz a Declaração de Fé das Assembleias de Deus. E essa palavra, licença, vai voltar.', pausa=0.8, imagem='Close da palavra "licença" escrita num rolo.', abre=['licenca'])
+# ---------- rodada 2: Jó (antes de Davi, para o loop do acusador fechar cedo)
+b(2, ['rodada_inicio'], 'Segunda vez: diante do próprio Deus.', [('Jó 1:8', 'Você notou o meu servo Jó? No mundo inteiro não há ninguém tão bom e honesto como ele.', 'deus')], imagem='Corte celestial em luz; uma sombra entre os anjos.')
+b(2, [], 'E aqui ele faz o que faz um acusador: põe em dúvida o motivo de quem ama a Deus.', [('Jó 1:9', 'Será que não é por interesse próprio que Jó te teme?', 'acusador')], imagem='A sombra fala, apontando para Jó lá embaixo; nenhum rosto.', fecha=['acusador'])
+b(2, [], 'Mas repare na resposta de Deus.', [('Jó 1:12', 'Faça o que quiser com tudo o que Jó tem, mas não faça nenhum mal a ele mesmo.', 'deus')], pausa=0.4, imagem='Uma linha de luz no chão que a sombra não atravessa.')
+b(2, ['vitoria_aparente'], 'Num só dia, Jó perdeu os bens e os filhos. Parecia vitória.', pausa=0.8, imagem='Jó sozinho nas cinzas, roupas rasgadas.')
+b(2, [], 'Mas Jó disse:', [('Jó 1:21', 'O Senhor deu, o Senhor tirou; louvado seja o seu nome!', 'jo')], imagem='Jó ajoelhado, rosto no chão, adorando.')
+b(2, [], 'O acusador voltou e pediu mais.', [('Jó 2:5', 'Agora, se estenderes a mão e ferires o corpo dele, verás como ele, sem nenhum respeito, te amaldiçoará.', 'acusador')], imagem='Jó coberto de feridas; a mulher ao lado.')
+b(2, ['virada'], '', [('Jó 2:10', 'Assim, apesar de tudo, Jó não pecou, nem disse uma só palavra contra Deus.', 'narrador')], imagem='Jó olhando para o céu.')
+b(2, ['re_gancho', 'licao'], 'Repare: o acusador não fez nada sem licença. O poder de Deus sobre Satanás e seus demônios é total e absoluto, como diz a Declaração de Fé das Assembleias de Deus. E essa palavra, licença, vai voltar.', pausa=0.8, imagem='Close da palavra "licença" escrita num rolo.', abre=['licenca'])
+# ---------- rodada 3: Davi
+b(3, ['rodada_inicio'], 'Terceira vez: um rei. E quando o rei erra, em quem ele põe a culpa?', [('1 Crônicas 21:1', 'Satanás quis criar problemas para o povo de Israel e por isso levou Davi a fazer uma contagem do povo.', 'narrador')], imagem='Davi diante de um rolo com números; soldados em fila.', abre=['davi'])
+b(3, ['virada', 'licao'], 'Davi não disse "foi o diabo". Caiu de joelhos e disse "eu pequei".', [('1 Crônicas 21:8', 'Ó Deus, eu cometi um pecado terrível quando mandei contar o povo. Por favor, perdoa-me!', 'davi')], imagem='Davi ajoelhado, coroa no chão.', fecha=['davi'])
+b(3, ['re_gancho'], 'Agora, outra arma: a acusação.', pausa=0.6, imagem='Transição para um tribunal escuro.')
 # ---------- rodada 4: Zacarias
 b(4, ['rodada_inicio'], 'Quarta vez: um tribunal.', [('Zacarias 3:1', 'Satanás estava à direita de Josué, pronto para acusá-lo.', 'narrador')], imagem='Josué, o Grande Sacerdote, de pé, com roupas sujas; a sombra ao lado.')
 b(4, ['vitoria_aparente'], 'E o acusador tinha razão: as roupas de Josué estavam sujas. E agora?', pausa=0.6, imagem='Close das roupas manchadas.', abre=['roupas'])

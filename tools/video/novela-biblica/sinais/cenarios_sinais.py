@@ -300,7 +300,7 @@ CENAS = dict(potes0=lambda: potes_titulo(0), potes7=lambda: potes_titulo(7), pot
              cestos=cestos_cheios, lago_noite=lago_noite, sinagoga=sinagoga, rua=rua, betania=betania,
              tumulo=lambda: tumulo('fechado'), tumulo_aberto=lambda: tumulo('aberto'), tumulo_noite=lambda: tumulo('fechado', 'escuro'),
              tumulo_aurora=lambda: tumulo('aberto', 'aurora'), conselho=conselho, cruz=cruz, templo=templo, sala=sala_fechada,
-             hoje=quarto_hoje, cartela=cartela)
+             hoje=quarto_hoje, cartela=cartela, preto=lambda: Image.new('RGBA', (W, H), (0, 0, 0, 255)))
 
 def ficha():
     nomes = list(CENAS); cols = 5
