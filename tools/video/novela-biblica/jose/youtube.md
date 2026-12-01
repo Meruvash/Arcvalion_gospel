@@ -149,8 +149,15 @@ Cada Short leva, no comentário, o link para o vídeo completo.
 | `short2_eu_sou_jose.mp4` | 32 s | 22 anos depois, ele disse: "Eu sou José" #JoséDoEgito | José perdoa os irmãos. História completa no canal. #HistóriaBíblica #Shorts |
 | `short3_vendido.mp4` | 56 s | Venderam o próprio irmão por 20 barras de prata #JoséDoEgito | José foi vendido pelos irmãos (Gênesis 37). História completa no canal. #HistóriaBíblica #Shorts |
 
-**Ao publicar cada Short:** no app do YouTube, use "Vídeo relacionado" para ligar o Short ao vídeo completo. Assim
-aparece um link clicável em cima do Short. Fixe também um comentário com o link do vídeo completo.
+**Ao publicar cada Short:** o botão vermelho desenhado no vídeo é só imagem e não é clicável. O link de verdade vem do
+campo **"Vídeo relacionado"**, que só aparece depois que o vídeo completo estiver público. Como preencher:
+- **No app do YouTube:** depois de escolher o vídeo e o título, toque em "Vídeo relacionado" e escolha o vídeo
+  completo do José;
+- **No YouTube Studio (computador):** em Conteúdo, aba Shorts, abra o Short, procure "Vídeo relacionado" em Detalhes
+  e salve.
+
+O link aparece em cima do título do Short, e um toque leva ao vídeo completo. Links escritos na descrição ou nos
+comentários de Shorts não ficam clicáveis; o "Vídeo relacionado" é o único jeito.
 
 **Ritmo:** um Short por dia, começando no dia em que o vídeo completo sai: primeiro o 1, depois o 3, depois o 2. O
 "Eu sou José" vai por último, para não entregar o final logo de cara.
