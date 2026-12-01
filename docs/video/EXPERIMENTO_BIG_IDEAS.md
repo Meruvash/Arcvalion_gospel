@@ -58,7 +58,7 @@ continua justa.
 **O que fica igual em todos**, para só a ideia mudar:
 - a duração (de 8 a 10 min);
 - o mesmo narrador e o mesmo visual;
-- o gancho de até 30 s;
+- o gancho de até 30 s, que começa com uma afirmação de choque, e os mesmos padrões de loop (metas L20 a L26);
 - o convite no fim;
 - a nota 0,85 ou mais no verificador;
 - o mesmo dia da semana e a mesma hora de publicação;

@@ -2,7 +2,10 @@
 Entrada: roteiro em JSON com 'batidas'. Cada batida tem:
   rodada (int ou null), marcas (lista), narr (texto do narrador), cit (lista de [referência, texto, voz]), pausa (s).
 Marcas reconhecidas: gancho, promessa, rodada_inicio, vitoria_aparente, virada, re_gancho, segredo_meio, falsa_vitoria,
-virada_principal, pico, sentenca, convite, rima, riso, licao, aplicacao.
+virada_principal, pico, sentenca, convite, rima, riso, licao, aplicacao, gancho_choque.
+Loops (metas L20 a L26): o roteiro tem 'loops' = {id: {tipo, pergunta}}, com tipo gancho (aberto no gancho), longo
+(plantado no corpo e pago bem depois), medio ou micro (aberto e fechado na mesma rodada, em até 60 s). Cada batida pode
+ter 'abre' e 'fecha' (listas de ids). O loop abre no começo da batida e fecha no fim dela.
 O tempo de cada batida sai das palavras (narração a NARR_WPS palavras/s, citação a CIT_WPS) mais a pausa.
 Uso: python3 auditar_longo.py roteiro.json"""
 import json, re, sys, statistics
@@ -15,6 +18,12 @@ def tempos(b):
         d = pal(x.get('narr'))/NARR_WPS + sum(pal(c[1])/CIT_WPS + 0.4 for c in x.get('cit', [])) + x.get('pausa', 0.6)
         x['dur'] = d; t += d
     return t
+def loops(b):
+    ab, fe = {}, {}
+    for x in b:
+        for l in x.get('abre', []): ab.setdefault(l, x['t0'])
+        for l in x.get('fecha', []): fe[l] = x['t0'] + x['dur']
+    return ab, fe
 def auditar(rot):
     b = rot['batidas']; T = tempos(b)
     pos = lambda m: [x['t0']/T for x in b if m in x.get('marcas', [])]
@@ -58,6 +67,28 @@ def auditar(rot):
     ri = pos('riso'); r('L18', ri and 0.35 <= ri[0] <= 0.75, 0.4, f'riso a {ri[0]:.2f}' if ri else 'sem riso')
     li = pos('licao'); ap = pos('aplicacao')
     r('L19', len(li) >= 3 and ap and 0.85 <= ap[0] <= 0.95, 0.8, f'{len(li)} pontos da lição; aplicação a {ap[0]:.2f}' if ap else f'{len(li)} pontos da lição; sem aplicação')
+    # ---------- loops abertos e fechados (docs/video/PADRAO_MATEMATICO_ROTEIRO.md, seção 2)
+    LO = rot.get('loops', {}); ab, fe = loops(b)
+    pend = sorted({l for l in LO if l not in ab or l not in fe or fe[l] <= ab[l]} | {l for l in set(ab) | set(fe) if l not in LO})
+    r('L20', LO and not pend, 'obrig', f'{len(LO)} loops; abertos sem fechar ou sem cadastro: {", ".join(pend) or "nenhum"}')
+    fg = sorted(fe.get(l, 0)/T for l in LO if LO[l]['tipo'] == 'gancho')
+    r('L21', len(fg) >= 3 and any(f <= 0.20 for f in fg) and any(0.40 <= f <= 0.80 for f in fg) and any(f >= 0.85 for f in fg), 1.0,
+      f'{len(fg)} loops abertos no gancho, fechados em ' + ', '.join(f'{f:.2f}' for f in fg))
+    lg = [(l, (fe[l] - ab[l])/T) for l in LO if LO[l]['tipo'] == 'longo' and l in ab and l in fe and ab[l] >= gfim]
+    r('L22', any(v >= 0.25 for _, v in lg), 0.8, 'loops longos: ' + (', '.join(f'{l} ({v:.2f}T)' for l, v in lg) or 'nenhum'))
+    abertos = lambda t, tipos: [l for l in LO if l in ab and l in fe and ab[l] <= t < fe[l] and LO[l]['tipo'] in tipos]
+    TODOS = ('gancho', 'longo', 'medio', 'micro')
+    vaz = [t for t in range(int(gfim) + 1, int(0.9*T)) if not abertos(t, TODOS)]
+    r('L23', not vaz, 1.0, 'sempre há loop aberto entre o fim do gancho e 0,90T' if not vaz else f'{len(vaz)} s sem loop aberto (o primeiro em {vaz[0]} s)')
+    aa = sorted(t for t in ab.values() if gfim <= t <= 0.9*T)
+    gap_ab = max(b2 - a for a, b2 in zip([gfim] + aa, aa + [0.9*T]))
+    mlong = [l for l in LO if LO[l]['tipo'] == 'micro' and l in ab and l in fe and fe[l] - ab[l] > 60]
+    r('L24', gap_ab <= 120 and not mlong, 0.8, f'maior intervalo sem loop novo: {gap_ab:.0f} s; micro-loops com mais de 60 s: {mlong or "nenhum"}')
+    mx = max(len(abertos(t, ('gancho', 'longo', 'medio'))) for t in range(int(T)))
+    r('L25', mx <= 5, 0.6, f'no máximo {mx} loops grandes abertos ao mesmo tempo')
+    p0 = b[0]
+    r('L26', 'gancho_choque' in p0.get('marcas', []) and '?' not in (p0.get('narr') or ''), 0.6,
+      'a primeira frase é afirmação de choque ou contraste' if '?' not in (p0.get('narr') or '') else 'a primeira frase é pergunta')
     pesos = [p for _, _, p, _ in res if p != 'obrig']
     nota = sum(p for _, ok, p, _ in res if ok and p != 'obrig')/sum(pesos)
     obrig = all(ok for _, ok, p, _ in res if p == 'obrig')

@@ -10,10 +10,18 @@ for x in rot['batidas']:
     voz = []
     if x['narr']: voz.append('NARR: ' + x['narr'])
     for ref, txt, quem in x['cit']: voz.append(f'{quem.upper()}: "{txt}" ({ref})')
-    m = ', '.join(x['marcas'])
+    m = ', '.join(x['marcas'] + [f'**abre** {l}' for l in x.get('abre', [])] + [f'**fecha** {l}' for l in x.get('fecha', [])])
     L.append(f"| {fmt(x['t0'])} | {x['rodada'] or ''} | {m} | {x['imagem']} | {' · '.join(voz) or '—'} |")
+ab, fe = A.loops(rot['batidas'])
+LP = '\n'.join(f"| {l} | {d['tipo']} | {d['pergunta']} | {fmt(ab.get(l, 0))} | {fmt(fe.get(l, 0))} |" for l, d in sorted(rot.get('loops', {}).items(), key=lambda kv: ab.get(kv[0], 0)))
 aud = '\n'.join(f"- {'OK' if ok else 'FALHA'} {cod}: {info}" for cod, ok, p, info in res)
-print(f"""## Roteiro (tempos estimados pelas palavras; a voz decide o tempo final)
+print(f"""## Loops abertos e fechados
+
+| Loop | Tipo | Pergunta que fica na cabeça | Abre | Fecha |
+|---|---|---|---|---|
+""" + LP + f"""
+
+## Roteiro (tempos estimados pelas palavras; a voz decide o tempo final)
 
 | Tempo | Rodada | Marcas | Imagem | Voz |
 |---|---|---|---|---|

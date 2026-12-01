@@ -1,26 +1,91 @@
 {
  "titulo": "Todas as vezes que o diabo achou que tinha vencido",
  "licao": "https://opaladino.com.br/discipulado/o-diabo-existe/",
+ "loops": {
+  "versiculo": {
+   "tipo": "gancho",
+   "pergunta": "Que versículo o diabo pulou?"
+  },
+  "acusador": {
+   "tipo": "gancho",
+   "pergunta": "Por que a Bíblia chama ele de acusador?"
+  },
+  "pensar": {
+   "tipo": "gancho",
+   "pergunta": "O que ele quer que você pense de você?"
+  },
+  "quantas": {
+   "tipo": "gancho",
+   "pergunta": "Quantas vezes pareceu que ele tinha vencido?"
+  },
+  "calcanhar": {
+   "tipo": "longo",
+   "pergunta": "Um calcanhar ferido e uma cabeça esmagada: quando?"
+  },
+  "licenca": {
+   "tipo": "longo",
+   "pergunta": "\"Licença\": onde essa palavra volta?"
+  },
+  "davi": {
+   "tipo": "micro",
+   "pergunta": "O rei vai pôr a culpa em quem?"
+  },
+  "roupas": {
+   "tipo": "micro",
+   "pergunta": "As roupas estavam sujas mesmo. E agora?"
+  },
+  "crianca": {
+   "tipo": "micro",
+   "pergunta": "A criança vai escapar?"
+  },
+  "pao": {
+   "tipo": "micro",
+   "pergunta": "Com fome de quarenta dias, Jesus vai fazer o pão?"
+  },
+  "mesa": {
+   "tipo": "medio",
+   "pergunta": "Quem, naquela mesa, não voltaria?"
+  },
+  "sem_perdao": {
+   "tipo": "micro",
+   "pergunta": "Existe mesmo um pecado sem perdão? E eu cometi?"
+  },
+  "furioso": {
+   "tipo": "micro",
+   "pergunta": "E onde está o acusador agora?"
+  }
+ },
  "batidas": [
   {
    "rodada": null,
    "marcas": [
-    "gancho"
+    "gancho",
+    "gancho_choque"
    ],
-   "narr": "Ele tentou no jardim, com Jó e no deserto. Na cruz, achou que tinha vencido.",
+   "narr": "O diabo já citou a Bíblia para Jesus. E parou um versículo antes da parte que fala em esmagar cobras.",
    "cit": [],
-   "pausa": 0.5,
-   "imagem": "Silhuetas em sequência rápida: a árvore, Jó sentado nas cinzas, o deserto, a cruz contra o céu escuro."
+   "pausa": 0.4,
+   "imagem": "Uma sombra (nunca um rosto) segurando um rolo aberto; a mão tapa a linha de baixo.",
+   "abre": [
+    "versiculo"
+   ],
+   "fecha": []
   },
   {
    "rodada": null,
    "marcas": [
     "gancho"
    ],
-   "narr": "Quantas vezes ele achou que tinha ganhado? Por que a Bíblia chama ele de acusador? O que ele quer que você pense de você? E por que, no fim, ele está furioso?",
+   "narr": "Que versículo foi esse? Por que a Bíblia chama ele de acusador? O que ele quer que você pense de você? E quantas vezes pareceu que ele tinha vencido?",
    "cit": [],
    "pausa": 0.3,
-   "imagem": "Uma sombra de olhos vermelhos (nunca um rosto) sobre um livro aberto; quatro perguntas na tela, uma por vez."
+   "imagem": "Silhuetas em sequência rápida: a árvore, Jó nas cinzas, o deserto, a cruz; as perguntas na tela, uma por vez.",
+   "abre": [
+    "acusador",
+    "pensar",
+    "quantas"
+   ],
+   "fecha": []
   },
   {
    "rodada": null,
@@ -28,10 +93,12 @@
     "gancho",
     "promessa"
    ],
-   "narr": "Hoje, com a Bíblia aberta, você vai ver todas as vezes que o inimigo achou que tinha vencido.",
+   "narr": "Hoje, com a Bíblia aberta, você vai ver todas elas.",
    "cit": [],
-   "pausa": 1.0,
-   "imagem": "Título: \"TODAS AS VEZES QUE ELE ACHOU QUE TINHA VENCIDO\"."
+   "pausa": 0.8,
+   "imagem": "Título: \"TODAS AS VEZES QUE ELE ACHOU QUE TINHA VENCIDO\".",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 1,
@@ -47,7 +114,9 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Éden pintado; a cobra enrolada na árvore."
+   "imagem": "Éden pintado; a cobra enrolada na árvore.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 1,
@@ -63,7 +132,9 @@
     ]
    ],
    "pausa": 0.3,
-   "imagem": "A fruta na mão de Eva; Adão ao lado."
+   "imagem": "A fruta na mão de Eva; Adão ao lado.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 1,
@@ -71,7 +142,9 @@
    "narr": "Eles comeram. Parecia vitória.",
    "cit": [],
    "pausa": 0.8,
-   "imagem": "A cobra se afasta, satisfeita."
+   "imagem": "A cobra se afasta, satisfeita.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 1,
@@ -87,7 +160,11 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Luz forte sobre o jardim; a cobra recua."
+   "imagem": "Luz forte sobre o jardim; a cobra recua.",
+   "abre": [
+    "calcanhar"
+   ],
+   "fecha": []
   },
   {
    "rodada": 1,
@@ -103,14 +180,16 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Cartela \"Gênesis 3:15\" ligada por uma linha a \"Apocalipse 12:9\"."
+   "imagem": "Cartela \"Gênesis 3:15\" ligada por uma linha a \"Apocalipse 12:9\".",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 2,
    "marcas": [
     "rodada_inicio"
    ],
-   "narr": "Segunda vez: um rei.",
+   "narr": "Segunda vez: um rei. E quando o rei erra, em quem ele põe a culpa?",
    "cit": [
     [
      "1 Crônicas 21:1",
@@ -119,14 +198,19 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Davi diante de um rolo com números; soldados em fila."
+   "imagem": "Davi diante de um rolo com números; soldados em fila.",
+   "abre": [
+    "davi"
+   ],
+   "fecha": []
   },
   {
    "rodada": 2,
    "marcas": [
-    "virada"
+    "virada",
+    "licao"
    ],
-   "narr": "Mas Davi caiu de joelhos.",
+   "narr": "Davi não disse \"foi o diabo\". Caiu de joelhos e disse \"eu pequei\".",
    "cit": [
     [
      "1 Crônicas 21:8",
@@ -135,17 +219,23 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Davi ajoelhado, coroa no chão."
+   "imagem": "Davi ajoelhado, coroa no chão.",
+   "abre": [],
+   "fecha": [
+    "davi"
+   ]
   },
   {
    "rodada": 2,
    "marcas": [
     "re_gancho"
    ],
-   "narr": "Até aqui, a arma era a tentação. Agora vem outra: a acusação.",
+   "narr": "Agora, outra arma: a acusação.",
    "cit": [],
    "pausa": 0.6,
-   "imagem": "Transição para um tribunal escuro."
+   "imagem": "Transição para um tribunal escuro.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 3,
@@ -161,7 +251,9 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Corte celestial em luz; uma sombra entre os anjos."
+   "imagem": "Corte celestial em luz; uma sombra entre os anjos.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 3,
@@ -175,7 +267,37 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "A sombra fala; nenhum rosto."
+   "imagem": "A sombra fala; nenhum rosto.",
+   "abre": [],
+   "fecha": []
+  },
+  {
+   "rodada": 3,
+   "marcas": [],
+   "narr": "É isso que faz um acusador: ele põe em dúvida o motivo de quem ama a Deus.",
+   "cit": [],
+   "pausa": 0.3,
+   "imagem": "A sombra aponta para Jó lá embaixo.",
+   "abre": [],
+   "fecha": [
+    "acusador"
+   ]
+  },
+  {
+   "rodada": 3,
+   "marcas": [],
+   "narr": "Mas repare na resposta de Deus.",
+   "cit": [
+    [
+     "Jó 1:12",
+     "Faça o que quiser com tudo o que Jó tem, mas não faça nenhum mal a ele mesmo.",
+     "deus"
+    ]
+   ],
+   "pausa": 0.4,
+   "imagem": "Uma linha de luz no chão que a sombra não atravessa.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 3,
@@ -185,7 +307,9 @@
    "narr": "Num só dia, Jó perdeu os bens e os filhos. Parecia vitória.",
    "cit": [],
    "pausa": 0.8,
-   "imagem": "Jó sozinho nas cinzas, roupas rasgadas."
+   "imagem": "Jó sozinho nas cinzas, roupas rasgadas.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 3,
@@ -199,7 +323,9 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Jó ajoelhado, rosto no chão, adorando."
+   "imagem": "Jó ajoelhado, rosto no chão, adorando.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 3,
@@ -213,7 +339,9 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Jó coberto de feridas; a mulher ao lado."
+   "imagem": "Jó coberto de feridas; a mulher ao lado.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 3,
@@ -227,7 +355,9 @@
     ]
    ],
    "pausa": 0.4,
-   "imagem": "A mulher de Jó, de costas, saindo."
+   "imagem": "A mulher de Jó, de costas, saindo.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 3,
@@ -243,17 +373,24 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Jó olhando para o céu."
+   "imagem": "Jó olhando para o céu.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 3,
    "marcas": [
-    "re_gancho"
+    "re_gancho",
+    "licao"
    ],
-   "narr": "Repare num detalhe: o acusador não fez nada sem licença. Essa palavra vai voltar.",
+   "narr": "Repare: o acusador não fez nada sem licença. O poder de Deus sobre Satanás e seus demônios é total e absoluto, como diz a Declaração de Fé das Assembleias de Deus. E essa palavra, licença, vai voltar.",
    "cit": [],
    "pausa": 0.8,
-   "imagem": "Close da palavra \"licença\" escrita num rolo."
+   "imagem": "Close da palavra \"licença\" escrita num rolo.",
+   "abre": [
+    "licenca"
+   ],
+   "fecha": []
   },
   {
    "rodada": 4,
@@ -269,17 +406,23 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Josué, o Grande Sacerdote, de pé, com roupas sujas; a sombra ao lado."
+   "imagem": "Josué, o Grande Sacerdote, de pé, com roupas sujas; a sombra ao lado.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 4,
    "marcas": [
     "vitoria_aparente"
    ],
-   "narr": "E o acusador tinha razão: as roupas de Josué estavam sujas.",
+   "narr": "E o acusador tinha razão: as roupas de Josué estavam sujas. E agora?",
    "cit": [],
    "pausa": 0.6,
-   "imagem": "Close das roupas manchadas."
+   "imagem": "Close das roupas manchadas.",
+   "abre": [
+    "roupas"
+   ],
+   "fecha": []
   },
   {
    "rodada": 4,
@@ -300,7 +443,11 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "O Anjo do Senhor manda trocar as roupas; Josué de branco."
+   "imagem": "O Anjo do Senhor manda trocar as roupas; Josué de branco.",
+   "abre": [],
+   "fecha": [
+    "roupas"
+   ]
   },
   {
    "rodada": 4,
@@ -310,7 +457,9 @@
    "narr": "Josué não disse uma palavra. E mesmo assim, o acusador perdeu. Mas a próxima vez seria pessoal.",
    "cit": [],
    "pausa": 0.8,
-   "imagem": "A sombra recua; escurece."
+   "imagem": "A sombra recua; escurece.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 5,
@@ -326,7 +475,11 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Um dragão vermelho de sete cabeças diante de uma mulher, em pintura de vitral."
+   "imagem": "Um dragão vermelho de sete cabeças diante de uma mulher, em pintura de vitral.",
+   "abre": [
+    "crianca"
+   ],
+   "fecha": []
   },
   {
    "rodada": 5,
@@ -340,7 +493,9 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Belém à noite; soldados de Herodes nas ruas."
+   "imagem": "Belém à noite; soldados de Herodes nas ruas.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 5,
@@ -356,7 +511,11 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "José, Maria e o menino num jumento, sob as estrelas."
+   "imagem": "José, Maria e o menino num jumento, sob as estrelas.",
+   "abre": [],
+   "fecha": [
+    "crianca"
+   ]
   },
   {
    "rodada": 5,
@@ -366,7 +525,9 @@
    "narr": "O menino cresceu. E aí veio o encontro cara a cara.",
    "cit": [],
    "pausa": 0.6,
-   "imagem": "Deserto ao amanhecer."
+   "imagem": "Deserto ao amanhecer.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 6,
@@ -382,7 +543,11 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Jesus magro, sentado numa pedra; a sombra ao lado."
+   "imagem": "Jesus magro, sentado numa pedra; a sombra ao lado.",
+   "abre": [
+    "pao"
+   ],
+   "fecha": []
   },
   {
    "rodada": 6,
@@ -396,7 +561,11 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Close de Jesus, calmo."
+   "imagem": "Close de Jesus, calmo.",
+   "abre": [],
+   "fecha": [
+    "pao"
+   ]
   },
   {
    "rodada": 6,
@@ -410,7 +579,9 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "No alto do templo; a sombra segura um rolo."
+   "imagem": "No alto do templo; a sombra segura um rolo.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 6,
@@ -427,7 +598,11 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "O rolo se abre sozinho no versículo 13; a sombra fecha o rolo depressa."
+   "imagem": "O rolo se abre sozinho no versículo 13; a sombra fecha o rolo depressa.",
+   "abre": [],
+   "fecha": [
+    "versiculo"
+   ]
   },
   {
    "rodada": 6,
@@ -437,7 +612,9 @@
    "narr": "O diabo conhece a Bíblia. Só não gosta do versículo treze.",
    "cit": [],
    "pausa": 0.8,
-   "imagem": "A sombra esconde o rolo atrás das costas."
+   "imagem": "A sombra esconde o rolo atrás das costas.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 6,
@@ -451,7 +628,9 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Jesus de pé, vento no manto."
+   "imagem": "Jesus de pé, vento no manto.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 6,
@@ -467,7 +646,9 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Do alto do monte, reinos e cidades douradas lá embaixo."
+   "imagem": "Do alto do monte, reinos e cidades douradas lá embaixo.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 6,
@@ -488,17 +669,22 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "A sombra se desfaz; anjos chegam com luz."
+   "imagem": "A sombra se desfaz; anjos chegam com luz.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 6,
    "marcas": [
-    "re_gancho"
+    "re_gancho",
+    "licao"
    ],
-   "narr": "Três frases da Escritura venceram três ofertas. Então o inimigo mudou de alvo: os amigos de Jesus.",
+   "narr": "Três frases da Escritura venceram três ofertas. Jesus não discutiu com o diabo: respondeu com a Bíblia. Então o inimigo mudou de alvo: os amigos de Jesus.",
    "cit": [],
    "pausa": 0.6,
-   "imagem": "A mesa da última ceia, vista de longe."
+   "imagem": "A mesa da última ceia, vista de longe.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 7,
@@ -515,7 +701,11 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Jesus olhando para Pedro à mesa."
+   "imagem": "Jesus olhando para Pedro à mesa.",
+   "abre": [],
+   "fecha": [
+    "licenca"
+   ]
   },
   {
    "rodada": 7,
@@ -531,7 +721,9 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Close de Pedro, olhos molhados."
+   "imagem": "Close de Pedro, olhos molhados.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 7,
@@ -541,7 +733,11 @@
    "narr": "Pedro caiu naquela noite e voltou. Mas alguém naquela mesa não voltaria.",
    "cit": [],
    "pausa": 0.6,
-   "imagem": "Judas pega o pão."
+   "imagem": "Judas pega o pão.",
+   "abre": [
+    "mesa"
+   ],
+   "fecha": []
   },
   {
    "rodada": 8,
@@ -557,7 +753,11 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Judas sai para a noite; a porta se fecha."
+   "imagem": "Judas sai para a noite; a porta se fecha.",
+   "abre": [],
+   "fecha": [
+    "mesa"
+   ]
   },
   {
    "rodada": 8,
@@ -565,7 +765,9 @@
    "narr": "Prenderam Jesus. Bateram nele. Os amigos fugiram. Pregaram Jesus numa cruz, e o céu escureceu.",
    "cit": [],
    "pausa": 1.0,
-   "imagem": "Sequência curta: o beijo, os soldados, a cruz contra o céu escuro."
+   "imagem": "Sequência curta: o beijo, os soldados, a cruz contra o céu escuro.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 8,
@@ -575,7 +777,9 @@
    "narr": "Jesus morreu. Pela primeira vez, parecia que o inimigo tinha vencido de verdade.",
    "cit": [],
    "pausa": 2.0,
-   "imagem": "Silêncio; o corpo é descido; o túmulo é fechado."
+   "imagem": "Silêncio; o corpo é descido; o túmulo é fechado.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 8,
@@ -585,14 +789,16 @@
    "narr": "Lembra da promessa do jardim? Um calcanhar ferido.",
    "cit": [],
    "pausa": 1.0,
-   "imagem": "Volta rápida à cena do jardim: Gênesis 3:15."
+   "imagem": "Volta rápida à cena do jardim: Gênesis 3:15.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 8,
    "marcas": [
     "virada_principal"
    ],
-   "narr": "Era só o calcanhar.",
+   "narr": "Era só o calcanhar. E a cabeça da cobra foi esmagada.",
    "cit": [
     [
      "Colossenses 2:15",
@@ -601,7 +807,11 @@
     ]
    ],
    "pausa": 0.8,
-   "imagem": "O túmulo aberto, luz saindo; correntes caindo."
+   "imagem": "O túmulo aberto, luz saindo; correntes caindo.",
+   "abre": [],
+   "fecha": [
+    "calcanhar"
+   ]
   },
   {
    "rodada": 8,
@@ -620,7 +830,9 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Mulheres diante do túmulo vazio ao amanhecer."
+   "imagem": "Mulheres diante do túmulo vazio ao amanhecer.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 8,
@@ -630,7 +842,9 @@
    "narr": "Então, que arma sobrou? Só uma: a acusação.",
    "cit": [],
    "pausa": 0.6,
-   "imagem": "A sombra, menor, sussurrando ao ouvido de uma pessoa de hoje."
+   "imagem": "A sombra, menor, sussurrando ao ouvido de uma pessoa de hoje.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 9,
@@ -646,17 +860,25 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "Uma pessoa de hoje acordada de madrugada, celular na mão."
+   "imagem": "Uma pessoa de hoje acordada de madrugada, celular na mão.",
+   "abre": [
+    "sem_perdao"
+   ],
+   "fecha": []
   },
   {
    "rodada": 9,
    "marcas": [
     "vitoria_aparente"
    ],
-   "narr": "É aqui que o acusador gosta de parar a leitura.",
+   "narr": "É aqui que o acusador gosta de parar a leitura. É isso que ele quer que você pense: que para você não tem perdão.",
    "cit": [],
    "pausa": 0.6,
-   "imagem": "A mão da sombra fechando a Bíblia."
+   "imagem": "A mão da sombra fechando a Bíblia.",
+   "abre": [],
+   "fecha": [
+    "pensar"
+   ]
   },
   {
    "rodada": 9,
@@ -677,7 +899,11 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "A Bíblia se abre de novo; luz no texto."
+   "imagem": "A Bíblia se abre de novo; luz no texto.",
+   "abre": [],
+   "fecha": [
+    "sem_perdao"
+   ]
   },
   {
    "rodada": 9,
@@ -687,7 +913,11 @@
    "narr": "E o acusador, onde está agora?",
    "cit": [],
    "pausa": 0.6,
-   "imagem": "Céu de tempestade."
+   "imagem": "Céu de tempestade.",
+   "abre": [
+    "furioso"
+   ],
+   "fecha": []
   },
   {
    "rodada": 10,
@@ -699,7 +929,7 @@
    "cit": [
     [
      "Apocalipse 12:10",
-     "Agora chegou a salvação de Deus! Pois o acusador dos nossos irmãos, que estava diante de Deus para acusá-los dia e noite, foi jogado fora do céu.",
+     "Agora chegou a salvação de Deus! … Pois o acusador dos nossos irmãos, que estava diante de Deus para acusá-los dia e noite, foi jogado fora do céu.",
      "voz"
     ],
     [
@@ -709,7 +939,9 @@
     ]
    ],
    "pausa": 1.0,
-   "imagem": "Miguel e os anjos; o dragão caindo do céu."
+   "imagem": "Miguel e os anjos; o dragão caindo do céu.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": 10,
@@ -725,7 +957,11 @@
     ]
    ],
    "pausa": 0.6,
-   "imagem": "O dragão ruge sobre o mar."
+   "imagem": "O dragão ruge sobre o mar.",
+   "abre": [],
+   "fecha": [
+    "furioso"
+   ]
   },
   {
    "rodada": 10,
@@ -746,35 +982,86 @@
     ]
    ],
    "pausa": 1.0,
-   "imagem": "O anjo com a chave e a corrente; o abismo se fecha."
+   "imagem": "O anjo com a chave e a corrente; o abismo se fecha.",
+   "abre": [],
+   "fecha": []
+  },
+  {
+   "rodada": null,
+   "marcas": [
+    "licao",
+    "aplicacao"
+   ],
+   "narr": "Então, o que fazer? Sem medo e sem descuido.",
+   "cit": [
+    [
+     "1 João 4:4",
+     "Porque o Espírito que está em vocês é mais forte do que o espírito que está naqueles que pertencem ao mundo.",
+     "narrador"
+    ],
+    [
+     "Tiago 4:7",
+     "obedeçam a Deus e enfrentem o Diabo, que ele fugirá de vocês.",
+     "narrador"
+    ],
+    [
+     "Tiago 4:8",
+     "Cheguem perto de Deus, e ele chegará perto de vocês.",
+     "narrador"
+    ]
+   ],
+   "pausa": 0.4,
+   "imagem": "Pessoa de hoje fecha o celular e abre a Bíblia.",
+   "abre": [],
+   "fecha": []
+  },
+  {
+   "rodada": null,
+   "marcas": [
+    "re_gancho"
+   ],
+   "narr": "Na prática: leia a Bíblia, ore todos os dias e fique perto da igreja. E quando errar, não diga \"foi o diabo\": confesse a Deus e mude.",
+   "cit": [],
+   "pausa": 0.6,
+   "imagem": "A mesma pessoa orando; depois, chegando à igreja.",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": null,
    "marcas": [
     "sentenca"
    ],
-   "narr": "No jardim, com Jó, no deserto e na cruz, ele achou que tinha vencido. Em todas as vezes, Deus já tinha a resposta pronta.",
+   "narr": "Dez vezes, do jardim ao Apocalipse, pareceu que ele tinha vencido. Em todas, Deus já tinha a resposta pronta.",
    "cit": [],
-   "pausa": 1.0,
-   "imagem": "As cenas anteriores em mosaico, cada uma com a luz voltando."
+   "pausa": 1.5,
+   "imagem": "As cenas anteriores em mosaico, cada uma com a luz voltando.",
+   "abre": [],
+   "fecha": [
+    "quantas"
+   ]
   },
   {
    "rodada": null,
    "marcas": [
     "convite"
    ],
-   "narr": "E você? Que acusação ainda fala mais alto na sua cabeça do que a cruz? O acusador fala dia e noite. Aqui, toda semana, a gente abre a Bíblia para ouvir outra voz. Segue o canal.",
+   "narr": "E você? Que acusação ainda fala mais alto na sua cabeça do que a cruz? Escreve aqui embaixo. E segue o canal: toda semana a gente abre a Bíblia para ouvir outra voz.",
    "cit": [],
    "pausa": 1.0,
-   "imagem": "Pessoa de hoje fecha o celular e abre a Bíblia; botão \"Seguir\"."
+   "imagem": "Botão \"Seguir\".",
+   "abre": [],
+   "fecha": []
   },
   {
    "rodada": null,
    "marcas": [],
    "narr": "",
    "cit": [],
-   "pausa": 5.0,
-   "imagem": "Cartela: lição \"O Diabo existe?\" · opaladino.com.br/discipulado/o-diabo-existe."
+   "pausa": 8.0,
+   "imagem": "Tela final (8 s): cartela da lição \"O Diabo existe?\" · opaladino.com.br/discipulado/o-diabo-existe.",
+   "abre": [],
+   "fecha": []
   }
  ]
 }
