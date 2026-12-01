@@ -136,6 +136,27 @@ como recomendação.
 6. **Uma variável nova por vídeo.** Formato novo (editor no canto, imagem real, outra trilha) só entra num vídeo que,
    fora isso, siga o padrão ouro, e a mudança é anotada em `PAUTAS_USADAS.md`.
 
+## 5.2.1 O que mudou entre a cerca (5.000) e a viúva (flopou), 01/12/2026
+Comparação feita depois de o editor dizer que "Seu pai morreu: sua mãe pode vender a fazenda?" flopou completamente.
+
+| Item | Servidão e cerca (deram certo) | Viúva (flopou) |
+|---|---|---|
+| Abertura | Paisagem externa, viva, com o objeto da briga no foco (porteira trancada, cerca entrando na terra) | Interior bege, com um **papel** no foco: a "escritura de venda" (parece documento, contra a regra da abertura bonita) |
+| Quem é o adversário | Alguém de fora, concreto: o vizinho | Vago ("querem que") e, na virada, **os próprios filhos** contra a mãe: divide o público |
+| Tom da fala 1 | Indignação ("fechou a estrada", "mudou a cerca") | Luto ("Seu pai morreu") |
+| O que está em jogo | A terra, visível no chão | Uma fração ideal da herança, abstrata |
+| Mapa | 11 s, só onde a mensagem é espacial | **24 s** de mapa (falas 3 a 6), 40% do vídeo num diagrama |
+| Pintura | Paisagistas brasileiros (Parreiras, Batista da Costa), ar livre | Visconti de interior; só a casa e o mapa no exterior |
+| Pesquisa | Dúvida do Google com conflito de vizinho | Dúvida do Google forte, mas de família enlutada |
+
+**Regras que saem daí** (valem até haver números que digam o contrário):
+1. **Abertura sempre ao ar livre**, em paisagem viva, com o objeto da disputa no foco. Nada de papel, mesa ou interior na
+   abertura.
+2. **Adversário de fora e concreto** (vizinho, comprador, banco, invasor). Nunca colocar a família contra a família.
+3. **Fala 1 com indignação, não com luto.** Morte e herança só se o conflito for com alguém de fora.
+4. **Mapa até 12 s.** Explicação abstrata (frações, metades) não segura o olho por mais tempo.
+5. **Pedir ao editor a retenção dos 3 primeiros segundos e o tempo médio** de cada vídeo, para confirmar estas hipóteses.
+
 ## 5.3 Gancho variado (pedido do editor, 22/11/2026)
 
 "Todo dia 'Você sabia' vai enjoar." No Virlo, em 22/11/2026 e em vídeos em português, a abertura de ensinar
