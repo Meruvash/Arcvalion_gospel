@@ -138,3 +138,17 @@ Coleta em `docs/video/pesquisa/autocomplete_2026-11-30.json`: 30 começos de bus
   outro público; ficam para depois.
 - **Regra nova (pedido do editor, 30/11):** todo vídeo tem um convite ao canal, sutil e tirado do tema da história, no
   fim, depois da pergunta final.
+
+## 8. Pesquisa para o vídeo longo de 8 minutos (01/12/2026, `docs/video/pesquisa/autocomplete_2026-12-01_longos.json`)
+
+Pedido do editor: tema mais emocionante, mais procurado e já validado por vídeos longos no YouTube. Coleta: autocomplete
+do YouTube e do Google para 17 histórias, Virlo (vídeos mais vistos) e busca na web por canais de histórias bíblicas.
+A página de busca do YouTube não foi lida (proibida no robots.txt), e a busca na web não trouxe contagem de
+visualizações: a validação é a procura ("completa", "narrado", "filme") e a quantidade de vídeos longos já feitos.
+- **José do Egito:** a mais forte. O YouTube sugere "completo", "narrado por Cid Moreira", "em desenho", e "jose historia
+  biblica completa (animada)" aparece até na busca genérica por "história bíblica completa". Há vários vídeos longos e
+  playlists só dele. Arco de traição a perdão; lição publicada: perdoar. **Recomendada.**
+- **Jó:** "completa", "narrada por Cid Moreira", pregações e músicas. Lição: por-que-deus-permite-o-sofrimento.
+- **Sansão e Dalila:** "completa", "superbook", "infantil". Lições: arrepender-se, deus-me-aceita-de-volta.
+- **Davi e Golias, Moisés, Daniel, Ester:** muita procura, mas com mais ruído (nomes de pessoas, novelas da TV).
+- Os vídeos curtos (dez leprosos) ficam pausados enquanto o editor decide o longo.
