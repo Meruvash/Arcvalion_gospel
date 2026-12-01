@@ -35,42 +35,80 @@ Tudo pronto para copiar e colar. Os arquivos ficam em `tools/video/novela-biblic
   personagens do filme como referência. O texto foi posto em código, para os acentos saírem certos.
 - **Versões sem IA:** as 3 feitas em código (`thumb_A`, `thumb_B` e `thumb_C`) ficam como reserva.
 
+## SEO (versão 3, 01/12/2026): o que fazer para o vídeo ser encontrado
+
+**Por que o vídeo não chega em ninguém.** Tag pesa pouco: o próprio YouTube diz que ela tem papel mínimo na
+descoberta e serve sobretudo para erros de digitação. O que decide são estes quatro pontos:
+1. **Título com o termo que as pessoas buscam.** O título que eu tinha recomendado ("Venderam o próprio irmão…") não
+   tinha "José do Egito". Por isso o vídeo não aparecia na busca, que é por onde um canal pequeno começa.
+2. **Descrição com as buscas nas 2 primeiras linhas, e capítulos com as palavras buscadas.** Cada capítulo pode
+   aparecer na busca do Google.
+3. **Taxa de cliques e retenção nas primeiras 48 horas**, que decidem se o YouTube mostra o vídeo a mais gente.
+4. **Shorts que levam ao vídeo longo.**
+
+**O que as pessoas buscam.** Autocomplete do YouTube e do Google, coletado em 01/12/2026 e salvo em
+`docs/video/pesquisa/autocomplete_2026-12-01_seo_jose.json`:
+- "história de josé do egito" (completo, em desenho, resumida, narrado por Cid Moreira);
+- "josé do egito desenho" (animado, completo, dublado);
+- "josé foi vendido pelos irmãos";
+- "josé do egito perdoa os irmãos";
+- "josé e seus irmãos";
+- "josé governador do egito";
+- "josé do egito animação";
+- "história bíblica em desenho";
+- "josé reencontra benjamin".
+
+### Título (troque pelo novo; ele junta a busca e a emoção)
+
+**JOSÉ DO EGITO em desenho: vendido pelos irmãos, 22 anos depois eles se ajoelharam diante dele**
+
+Alternativas:
+1. A História de José do Egito Completa em Desenho | Vendido pelos Irmãos
+2. José do Egito: Vendido pelos Irmãos, Ele Virou Governador (História Completa)
+3. José do Egito Perdoa os Irmãos | História Bíblica em Desenho
+
+A thumbnail "ELES NÃO SABIAM" continua: ela não repete o título, completa.
+
 ## Descrição
 
 ```
-Os irmãos venderam José por vinte barras de prata. Vinte e dois anos depois, a fome levou esses mesmos homens ao Egito, e eles se ajoelharam diante do governador sem saber quem ele era.
+A história de José do Egito completa em desenho: José foi vendido pelos irmãos por vinte barras de prata, virou escravo, foi preso injustamente e se tornou governador do Egito. Vinte e dois anos depois, a fome levou os irmãos até ele, e eles se ajoelharam sem saber quem ele era.
 
-A história de José do Egito, do poço ao palácio, contada com o texto da Bíblia (Gênesis 37 a 50): os sonhos, a túnica, a venda, a mentira da mulher de Potifar, a cadeia, o copeiro que esqueceu, o sonho do rei, o copo de prata no saco do caçula, a fala de Judá e o "Eu sou José".
+Gênesis 37 a 50, com o texto da Bíblia (NTLH): os sonhos de José, a túnica, José vendido pelos irmãos, a mulher de Potifar, José na prisão, o copeiro e o padeiro, os sonhos do faraó, José governador do Egito, o copo de prata no saco de Benjamim, a fala de Judá, José se revela ("Eu sou José") e José perdoa os irmãos.
 
 📖 Lição do Discipulado: O que significa perdoar?
 https://opaladino.com.br/discipulado/perdoar/
 
 ⏱️ Capítulos
-0:00 O copo de prata
-0:33 O sonhador
-2:17 A segunda mentira
-2:42 Esquecido na cadeia
-3:29 Do cárcere ao trono
-4:36 Eles não o reconheceram
-5:55 O banquete e o copo
-6:35 Judá
-7:11 Eu sou José
-7:41 O mal em bem
+0:00 O copo de prata no saco do caçula
+0:33 Os sonhos de José e a inveja dos irmãos
+1:22 José é vendido pelos irmãos
+2:17 José e a mulher de Potifar
+2:42 José na prisão: o copeiro e o padeiro
+3:29 José explica o sonho do faraó
+4:12 José, governador do Egito
+4:36 Os irmãos de José no Egito
+5:55 José reencontra Benjamim e o copo de prata
+6:35 Judá se oferece no lugar de Benjamim
+7:11 "Eu sou José": José se revela aos irmãos
+7:41 José perdoa os irmãos: Deus mudou o mal em bem
 
 "É verdade que vocês planejaram aquela maldade contra mim, mas Deus mudou o mal em bem." (Gênesis 50:20)
 
 Texto bíblico: Nova Tradução na Linguagem de Hoje (NTLH), Sociedade Bíblica do Brasil. As falas entre aspas são da Bíblia; a narração e as imagens são dramatização. Animação desenhada em código; a imagem de capa foi feita com auxílio de inteligência artificial a partir dos personagens do filme.
 
-🔔 Inscreva-se para ver a próxima história da Bíblia.
+🔔 Inscreva-se para ver a próxima história da Bíblia em desenho.
 
-#JoséDoEgito #HistóriaBíblica #Perdão
+#JoséDoEgito #HistóriaBíblica #DesenhoBíblico
 ```
 
-## Tags (campo "Tags" do Studio, separadas por vírgula)
+## Tags (campo "Tags" do Studio; colar como está, 467 caracteres, dentro do limite de 500)
 
 ```
-josé do egito, história de josé do egito, josé do egito completo, história de josé, josé e seus irmãos, josé do egito desenho, história bíblica, histórias da bíblia, gênesis 37, gênesis 50, perdão, perdoar, deus mudou o mal em bem, animação bíblica, bíblia animada, josé governador do egito, judá, benjamim, jacó
+josé do egito, história de josé do egito, josé do egito desenho, josé do egito completo, história de josé do egito completo, josé do egito desenho animado, josé foi vendido pelos irmãos, josé vendido pelos irmãos, josé do egito perdoa os irmãos, josé e seus irmãos, josé governador do egito, josé do egito animação, história bíblica em desenho, desenho bíblico, história de josé, jose do egito, josé reencontra benjamin, gênesis 37, perdão bíblia, histórias da bíblia
 ```
+
+`jose do egito`, sem acento, fica de propósito: muita gente digita assim.
 
 ## Comentário fixado (poste depois de publicar e fixe)
 
