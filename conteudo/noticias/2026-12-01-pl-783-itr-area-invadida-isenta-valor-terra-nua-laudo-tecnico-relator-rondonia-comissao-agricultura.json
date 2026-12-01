@@ -1,0 +1,206 @@
+{
+ "slug": "pl-783-itr-area-invadida-isenta-valor-terra-nua-laudo-tecnico-relator-rondonia-comissao-agricultura",
+ "data": "2026-12-01",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "ITR: projeto livra área invadida do imposto e exige laudo para prefeitura fixar valor da terra",
+ "lide": "A Comissão de Agricultura da Câmara pôs na pauta desta quarta-feira (2) o parecer do deputado Lucio Mosquini (PL-RO) ao PL 783/2023, que muda a lei do ITR. O substitutivo diz que não há imposto sobre imóvel rural invadido, comprovado por boletim de ocorrência, e obriga prefeituras a basear o valor da terra nua em laudo técnico, com consulta pública de 30 dias.",
+ "por_que_importa": "O valor da terra nua fixado pela prefeitura é a base do ITR e tem gerado autuações e briga com a Receita. O texto põe regras técnicas e prazo de contestação antes de o valor mudar, e garante que o produtor não pague imposto sobre terra que perdeu para invasão.",
+ "numeros": [
+  [
+   "30 dias",
+   "de consulta pública dos estudos de valor da terra nua no Portal da Transparência do município, antes do envio à Receita Federal",
+   "PRL 4 CAPADR ao PL 783/2023, art. 14-E"
+  ],
+  [
+   "89%",
+   "dos imóveis rurais do país (5.852.339) têm até 4 módulos fiscais, segundo dados do SNCR/Incra citados pelo relator",
+   "PRL 4 CAPADR, voto do relator"
+  ],
+  [
+   "8 itens",
+   "mínimos que o laudo do município terá de trazer, entre eles responsável técnico, ART, metodologia e fontes de pesquisa",
+   "PRL 4 CAPADR, art. 14-A"
+  ],
+  [
+   "3 comissões",
+   "analisam o texto de forma conclusiva antes do Senado: Agricultura, Finanças e Tributação e Constituição e Justiça",
+   "Câmara dos Deputados, tramitação do PL 783/2023"
+  ]
+ ],
+ "corpo": [
+  "O projeto original, do deputado Marcos Pollon (PL-MS), tornava imunes ao ITR os imóveis de até 4 módulos fiscais e reduzia alíquotas. O relator retirou essas partes por causa da perda de arrecadação de municípios e União sem estimativa de impacto, exigida pelo art. 113 do ADCT, e reescreveu o texto com foco no valor da terra nua.",
+  "Pelo substitutivo, o VTN não se confunde com o valor de mercado: ficam fora benfeitorias, construções, lavouras, pastagens cultivadas, florestas plantadas e irrigação. O contribuinte pode usar laudo com ART na autoavaliação, e a Receita ou o município só podem rever o valor declarado com laudo técnico, notificação prévia e direito de defesa. A área ocupada por energia solar passa a ser não tributável, e as áreas ambientais podem ser comprovadas pelo CAR ou por laudo.",
+  "O texto também trata do ganho de capital na venda de imóvel rural, para que seja apurado pelo VTN dos anos de compra e venda, e proíbe o município conveniado de fiscalizar declarações de ITR de anos anteriores ao convênio com a Receita."
+ ],
+ "no_brasil": "Em novembro, o STJ manteve a recusa de um laudo de valor da terra nua e a cobrança com base no sistema de preços da Receita (SIPT) em Mato Grosso do Sul, caso noticiado aqui. O parecer cita decisões do STJ que afastaram o ITR em imóveis invadidos, como o REsp 963.499/PR.",
+ "critica": [
+  {
+   "fonte": "Deputado Lucio Mosquini (PL-RO), relator, no parecer",
+   "texto": "É patente que as informações produzidas pelas prefeituras carecem de conteúdo e densidade técnica para responder sobre preço do valor de terra nua dos imóveis rurais que abriga em seu território, gerando muitas vezes prejuízo aos produtores.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162095"
+  },
+  {
+   "fonte": "Parecer do relator, sobre o custo",
+   "texto": "O próprio relator recusou a isenção ampla do projeto original por causar perda de receita para municípios e União sem estimativa de impacto; prefeituras que arrecadam o ITR por convênio podem ver as novas exigências como limite à fiscalização.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162095"
+  }
+ ],
+ "para_quem": [
+  "Dono de imóvel invadido: se o texto virar lei, o boletim de ocorrência comunicado à Receita afasta o ITR enquanto durar a invasão; ao retomar a posse, será preciso avisar a Receita",
+  "Quem discorda do valor da terra nua do seu município: o texto daria 30 dias de consulta pública e exigiria laudo técnico para mudar o valor declarado",
+  "Produtor com usina solar na propriedade: a área ocupada pelas placas passaria a ser não tributável"
+ ],
+ "nao_e_para": [
+  "Não é lei: o parecer está na pauta, a votação pode não acontecer na quarta e o texto ainda passa por outras duas comissões e pelo Senado",
+  "Não isenta pequenos imóveis nem reduz alíquotas: essas partes do projeto original foram retiradas",
+  "Não muda o prazo nem a forma de declarar o ITR deste ano"
+ ],
+ "veredito": "A gente apoia: imposto sobre terra que o dono nem pode pisar é cobrança sem fato, e valor de terra tirado do nada vira multa para quem produz. Laudo, transparência e direito de defesa são o mínimo.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Lucio Mosquini e substitutivo ao PL 783/2023 (PRL 4 CAPADR)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162095",
+   "data": "13/07/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: PL 783/2023, texto original (Dep. Marcos Pollon)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2238878",
+   "data": "01/03/2023",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta da reunião deliberativa da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "01/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 61,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Mudanças no ITR: imóvel invadido sem imposto e laudo técnico obrigatório para o valor da terra nua; relator de Rondônia"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162095"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Atinge todo contribuinte do ITR e as prefeituras conveniadas; ainda depende de duas comissões e do Senado"
+   },
+   "afinidade": {
+    "pontos": 18,
+    "porque": "Tributos do campo (ITR), eixo da aba Agro; relator de Rondônia"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Parecer na pauta da comissão nesta quarta-feira (2/12)"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Parecer, substitutivo, projeto original e pauta oficial lidos na íntegra"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Mostramos o que o relator tirou do projeto original e cruzamos com a decisão do STJ sobre VTN já publicada"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer e substitutivo (2)",
+    "Ato de quem tem poder: comissão põe em pauta (2)",
+    "Proximidade: nacional, com relator de Rondônia (2)",
+    "Utilidade: o que muda no ITR (1)",
+    "Calendário: votação na quarta (1)",
+    "Personagem com nome: Lucio Mosquini e Marcos Pollon (1)",
+    "Número forte: 89% dos imóveis até 4 módulos (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PRL 4 CAPADR ao PL 783/2023: alterações na Lei 9.393/1996 (ITR) e na Lei 11.250/2005",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / ITR e valor da terra nua",
+  "coleta": "2026-12-01",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no parecer, no substitutivo e na pauta oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "se o item será votado na quarta; posição da Receita Federal e das prefeituras"
+  },
+  "duplicidade": {
+   "grupo": "ITR e valor da terra nua",
+   "itens": [
+    "PL 783/2023",
+    "PRL 4 CAPADR",
+    "pauta CAPADR 2/12"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-22-stj-itr-valor-terra-nua-laudo-recusado-sipt-receita-mato-grosso-do-sul"
+  },
+  "seo": {
+   "intencao": "saber se imóvel invadido paga ITR e como contestar o valor da terra nua",
+   "entidades": [
+    "PL 783/2023",
+    "ITR",
+    "valor da terra nua",
+    "Lucio Mosquini",
+    "Marcos Pollon",
+    "SIPT"
+   ],
+   "termos": [
+    "ITR imóvel invadido",
+    "valor da terra nua laudo prefeitura",
+    "projeto ITR VTN consulta pública"
+   ],
+   "atualizacao": "atualizar com o resultado da votação na CAPADR"
+  },
+  "agro": {
+   "demanda": "Produtor autuado por divergência no valor da terra nua ou cobrando ITR de imóvel invadido",
+   "prazo": "votação na CAPADR em 2/12/2026",
+   "quem": "Contribuintes do ITR, municípios conveniados com a Receita, donos de imóveis invadidos"
+  }
+ },
+ "descricao_seo": "PL 783/2023: imóvel invadido sem ITR, laudo técnico e consulta pública para o valor da terra nua; parecer de Lucio Mosquini na pauta de 2/12.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do parecer e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: dispositivos do substitutivo descritos como estão no texto; frase do relator citada literalmente; dado do SNCR atribuído ao relator; a nota diz que o texto não é lei e não acusa prefeitura específica. Menção ao movimento sem-terra evitada; invasão tratada como fato comprovado por boletim de ocorrência, nos termos do texto. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-783-itr-area-invadida-isenta-valor-terra-nua-laudo-tecnico-relator-rondonia-comissao-agricultura.jpg",
+  "credito": "Jan van Goyen, Estrada de areia com casa de fazenda (1627), The Metropolitan Museum of Art",
+  "alt": "Pintura holandesa do século XVII com uma casa de fazenda de telhado de palha à beira de uma estrada de areia, sob céu nublado",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DP147598.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/436555"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-01T14:58:33-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-01T14:58:33-03:00"
+}
