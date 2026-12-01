@@ -276,7 +276,7 @@ ELENCO = {
     'ruben':   dict(pele='clara', cabelo='longo', barba='media', cor_cabelo=(88, 52, 32), cor_cabelo_l=(130, 84, 56), veu=(60, 96, 150), roupa=((150, 150, 120), (110, 110, 86)), manto=AZUL, expr='triste', seed=9),
     'irmao1':  dict(pele='morena', cabelo='calvo', barba='curta', cor_cabelo=(30, 20, 16), roupa=((120, 80, 60), (86, 54, 40)), manto=VERDE, expr='bravo', sardas=20, seed=10),
     'irmao2':  dict(pele='clara', cabelo='cacheado', barba='curta', cor_cabelo=(60, 36, 24), cor_cabelo_l=(110, 70, 46), roupa=((170, 120, 60), (130, 86, 40)), expr='riso', seed=11),
-    'benjamim': dict(pele='clara', cabelo='pontas', cor_cabelo=(70, 44, 28), roupa=VERDE, expr='medo', sardas=60, seed=12),
+    'benjamim': dict(pele='morena', cabelo='longo', cor_cabelo=(124, 66, 34), cor_cabelo_l=(176, 108, 60), barba='curta', cor_barba=(124, 66, 34), iris=(86, 112, 64), roupa=VERDE, expr='medo', sardas=0, seed=12),  # diferente de José: cabelo comprido ruivo, barba curta, olhos verdes (editor, 01/12)
     'jaco':    dict(pele='clara', cabelo='grisalho_longo', barba='longa', cor_cabelo=(226, 222, 214), cor_cabelo_l=(255, 255, 255), cor_barba=(236, 232, 224), cor_sobrancelha=(200, 196, 190), veu=(214, 200, 170), faixa=(120, 70, 40), roupa=((120, 90, 70), (86, 62, 48)), manto=((90, 60, 46), (64, 42, 32)), expr='triste', idade=0.9, seed=13),
     'mulher':  dict(pele='morena', fem=True, cabelo='peruca', cor_cabelo=(20, 16, 18), cor_cabelo_l=(70, 60, 70), delineado=True, labio=(196, 60, 70), roupa=LINHO, colar=True, expr='bravo', sardas=0, seed=14),
     'copeiro': dict(pele='morena', cabelo='peruca', cor_cabelo=(24, 18, 16), tiara=(198, 58, 40), roupa=LINHO, cinto=(198, 58, 40), expr='medo', sardas=10, seed=15),
