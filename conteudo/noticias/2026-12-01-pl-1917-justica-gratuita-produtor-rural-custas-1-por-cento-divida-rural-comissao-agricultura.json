@@ -1,0 +1,206 @@
+{
+ "slug": "pl-1917-justica-gratuita-produtor-rural-custas-1-por-cento-divida-rural-comissao-agricultura",
+ "data": "2026-12-01",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Projeto facilita justiça gratuita ao produtor e limita custas a 1% em ações de dívida rural",
+ "lide": "Está na pauta da Comissão de Agricultura da Câmara desta quarta-feira (2) o parecer favorável ao PL 1917/2026, que cria regras para o produtor rural obter justiça gratuita em ações de prorrogação, renegociação e revisão de dívidas da atividade. Se o juiz negar a gratuidade total, as custas ficam limitadas a 1% do valor da causa e podem ser pagas no fim do processo.",
+ "por_que_importa": "Nessas ações, o valor da causa é o tamanho da dívida, e as custas acompanham. O texto manda o juiz olhar o dinheiro em caixa do produtor, e não só a terra que ele tem, antes de decidir se ele pode pagar para entrar na Justiça.",
+ "numeros": [
+  [
+   "1%",
+   "do valor da causa é o teto das custas quando o juiz negar a gratuidade integral, com pagamento no fim do processo ou parcelado",
+   "PL 1917/2026, art. 4º"
+  ],
+  [
+   "10%",
+   "da renda líquida anual: custas nesse patamar ou acima fazem presumir que o produtor não pode pagar",
+   "PL 1917/2026, art. 3º, III"
+  ],
+  [
+   "4",
+   "hipóteses de presunção de insuficiência de recursos, entre elas frustração de safra e emergência ou calamidade no município do imóvel",
+   "PL 1917/2026, art. 3º"
+  ],
+  [
+   "3",
+   "comissões analisam o texto de forma conclusiva: Agricultura, Finanças e Tributação e Constituição e Justiça",
+   "Câmara dos Deputados, tramitação do PL 1917/2026"
+  ]
+ ],
+ "corpo": [
+  "O projeto, do deputado Rodolfo Nogueira (PL-MS), vale para ações de prorrogação de prazos de crédito rural, renegociação de dívidas, revisão de cláusulas e embargos à execução de contratos de financiamento agropecuário. Pelo texto, as dívidas alcançadas não são só as bancárias: entram também as assumidas com fornecedores, cooperativas, revendas, tradings e as de Cédula de Produto Rural.",
+  "A insuficiência de recursos passa a ser presumida quando o produtor comprova frustração de safra ou dificuldade de comercialização, emergência ou calamidade no município, custas iguais ou maiores que 10% da renda líquida anual ou custas desproporcionais à sua liquidez. Ter patrimônio imobilizado, diz o texto, não descaracteriza por si só a falta de dinheiro.",
+  "O relator, deputado Alceu Moreira (MDB-RS), votou pela aprovação sem mudanças. O parecer foi apresentado em 22 de outubro e não recebeu emendas na comissão."
+ ],
+ "no_brasil": "Hoje a gratuidade da justiça segue os artigos 98 a 102 do Código de Processo Civil, que já permitem ao juiz conceder o benefício só em parte ou parcelar as despesas. O direito ao alongamento da dívida rural está na Súmula 298 do STJ, na Lei 8.171/1991 e no Manual de Crédito Rural, como lembra o parecer.",
+ "critica": [
+  {
+   "fonte": "Deputado Alceu Moreira (MDB-RS), relator, no parecer",
+   "texto": "O produtor rural é \"rico em terra e pobre em caixa\". Ter 500 hectares não significa ter R$ 20 mil para pagar custas de uma ação de R$ 2 milhões.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3186205"
+  },
+  {
+   "fonte": "Texto do projeto, sobre o limite do benefício",
+   "texto": "O projeto não dispensa a prova: as presunções valem 'salvo prova inequívoca e robusta em contrário', e o banco ou credor pode contestar a gratuidade no processo, como já prevê o Código de Processo Civil.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3116222"
+  }
+ ],
+ "para_quem": [
+  "Produtor que quer pedir na Justiça a prorrogação ou a revisão de dívida rural e esbarra no valor das custas: se o texto virar lei, frustração de safra, decreto de emergência ou custas acima de 10% da renda passam a pesar a seu favor",
+  "Quem deve a revenda, cooperativa, trading ou tem CPR: o texto alcança também essas dívidas, não só as bancárias",
+  "Enquanto não for lei: continuam valendo as regras atuais do Código de Processo Civil sobre gratuidade e parcelamento de custas"
+ ],
+ "nao_e_para": [
+  "Não é lei: o parecer está na pauta, a votação pode não acontecer na quarta e o projeto ainda passa por outras duas comissões e pelo Senado",
+  "Não perdoa dívida nem garante a vitória na ação: trata só do custo de entrar na Justiça",
+  "A presunção pode ser derrubada por prova em contrário"
+ ],
+ "veredito": "A gente apoia: direito ao alongamento que só existe para quem tem caixa para pagar custas é direito pela metade. Olhar o fluxo de caixa, e não só os hectares, é justiça com quem planta.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Alceu Moreira ao PL 1917/2026",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3186205",
+   "data": "22/10/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: PL 1917/2026, texto e justificação (Dep. Rodolfo Nogueira)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3116222",
+   "data": "22/04/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta da reunião deliberativa da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "01/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 60,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Projeto que facilita a justiça gratuita ao produtor em ações de dívida rural, na pauta da Comissão de Agricultura"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3186205"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Reduz o custo de o produtor discutir a dívida na Justiça; ainda depende de duas comissões e do Senado"
+   },
+   "afinidade": {
+    "pontos": 19,
+    "porque": "Renegociação e prorrogação de dívida rural na Justiça, eixo da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Parecer na pauta da comissão nesta quarta-feira (2/12)"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Projeto, parecer e pauta oficial lidos na íntegra"
+   },
+   "originalidade": {
+    "pontos": 3,
+    "porque": "Listamos as quatro hipóteses de presunção e o alcance para dívidas fora dos bancos"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: projeto e parecer (2)",
+    "Ato de quem tem poder: comissão põe em pauta (2)",
+    "Proximidade: nacional (2)",
+    "Número forte: custas limitadas a 1% (1)",
+    "Utilidade: quando a gratuidade se presume (1)",
+    "Calendário: votação na quarta (1)",
+    "Personagem com nome: Rodolfo Nogueira e Alceu Moreira (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PRL 1 CAPADR ao PL 1917/2026: gratuidade da justiça a produtores rurais",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Dívida rural na Justiça",
+  "coleta": "2026-12-01",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no projeto, no parecer e na pauta oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "se o item será votado na quarta"
+  },
+  "duplicidade": {
+   "grupo": "Dívida rural na Justiça",
+   "itens": [
+    "PL 1917/2026",
+    "PRL 1 CAPADR",
+    "pauta CAPADR 2/12"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-12-prorrogacao-divida-rural-resolucao-cmn-5314-sumula-298-stj"
+  },
+  "seo": {
+   "intencao": "saber se o produtor rural pode ter justiça gratuita para renegociar dívida",
+   "entidades": [
+    "PL 1917/2026",
+    "justiça gratuita",
+    "Rodolfo Nogueira",
+    "Alceu Moreira",
+    "Súmula 298 do STJ",
+    "CPR"
+   ],
+   "termos": [
+    "justiça gratuita produtor rural",
+    "custas ação renegociação dívida rural",
+    "gratuidade da justiça produtor rural projeto"
+   ],
+   "atualizacao": "atualizar com o resultado da votação na CAPADR"
+  },
+  "agro": {
+   "demanda": "Produtor que precisa ir à Justiça para prorrogar ou revisar dívida rural e não tem caixa para as custas calculadas sobre o valor da dívida",
+   "prazo": "votação na CAPADR em 2/12/2026",
+   "quem": "Produtores rurais pessoas físicas e jurídicas com dívidas com bancos, cooperativas, revendas, tradings e CPR"
+  }
+ },
+ "descricao_seo": "PL 1917/2026 presume falta de recursos do produtor rural em ações de dívida e limita custas a 1% do valor da causa; comissão vota em 2/12.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do parecer e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: hipóteses e limites copiados do texto do projeto; frase do relator citada literalmente; a nota diz que o texto não é lei, não perdoa dívida e admite prova em contrário. A nota não orienta ação judicial específica, não indica profissional nem oferece serviço e não menciona a advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-1917-justica-gratuita-produtor-rural-custas-1-por-cento-divida-rural-comissao-agricultura.jpg",
+  "credito": "Foto: Thiago Cristino/Câmara dos Deputados (arquivo)",
+  "alt": "Deputado Alceu Moreira (MDB-RS), relator do projeto, fala em reunião na Câmara (foto de arquivo, 25/11/2026)",
+  "licenca": "Uso livre e gratuito com crédito no formato Nome do Fotógrafo/Câmara dos Deputados",
+  "origem": "https://www.camara.leg.br/midias/image/2026/11/img20261125163722658.jpg",
+  "pagina": "https://www.camara.leg.br/noticias/1324050-comissao-aprova-regra-contra-venda-casada-na-contratacao-de-credito-rural"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-01T14:56:16-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-01T14:56:16-03:00"
+}
