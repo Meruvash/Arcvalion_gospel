@@ -90,10 +90,10 @@
       g.fillStyle = 'rgba(40,24,30,.4)'; g.fillRect(-196, -128, 400, 270);
       g.fillStyle = '#e6d6aa'; g.fillRect(-210, -150, 390, 268); g.fillStyle = '#efe2bc'; g.fillRect(-200, -140, 390, 268);
       g.fillStyle = 'rgba(160,120,60,.25)'; for (const [x, y, r2] of [[-150, 80, 30], [130, -100, 22], [40, 60, 18]]) { g.beginPath(); g.arc(x, y, r2, 0, TAU); g.fill(); }   // manchas do tempo
-      g.fillStyle = '#4a3a2c'; g.font = '700 22px Georgia, serif'; g.fillText('CÉDULA RURAL', -150, -100);
+      g.fillStyle = '#4a3a2c'; g.font = '700 22px Georgia, serif'; g.fillText('ESCRITURA DE VENDA', -150, -100);
       g.fillStyle = 'rgba(70,60,50,.55)'; for (let k = 0; k < 7; k++) g.fillRect(-170, -76 + k * 20, 320 - (k % 3) * 40, 5);
       g.strokeStyle = '#3a2e24'; g.lineWidth = 2; g.beginPath(); g.moveTo(-20, 92); g.lineTo(160, 92); g.stroke();
-      g.fillStyle = '#3a2e24'; g.font = 'italic 16px Georgia, serif'; g.fillText('Emitente', 40, 112); g.font = '700 22px Georgia, serif'; g.fillText('X', -42, 92);
+      g.fillStyle = '#3a2e24'; g.font = 'italic 16px Georgia, serif'; g.fillText('Vendedora', 34, 112); g.font = '700 22px Georgia, serif'; g.fillText('X', -42, 92);
       g.restore();
       g.save(); g.translate(CANETA.x, CANETA.y); g.rotate(CANETA.r);
       g.fillStyle = 'rgba(40,24,30,.35)'; g.fillRect(-150, 10, 300, 10);
@@ -231,6 +231,79 @@
       c.save(); c.strokeStyle = 'rgba(50,40,40,.7)'; c.lineWidth = 2; for (let i = 0; i < 3; i++) { const x = 600 + ((t * 28 + i * 80) % 700), y = 300 + i * 14 + Math.sin(t * 2 + i) * 4, w = Math.sin(t * 8 + i) * 4; c.beginPath(); c.moveTo(x - 9, y - w); c.quadraticCurveTo(x - 4, y - 5, x, y); c.quadraticCurveTo(x + 4, y - 5, x + 9, y - w); c.stroke(); } c.restore();
       const vg = c.createRadialGradient(1050, 680, 300, 1050, 680, 900); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(30,20,30,.38)'); c.fillStyle = vg; c.fillRect(0, 0, W, H);
       tela(c, 'canvas_asg', '#efe2c8');
+    }
+    return { draw };
+  })();
+  // ======================= as_mapa: a fazenda vista de cima (meação × herança) =======================
+  // Função: MEDIR + TRANSFORMAR. A divisa da fazenda; a metade que já é da mãe (meação) acende em dourado; a outra metade
+  // se reparte entre os herdeiros; até a partilha, tudo vira um bloco só "DE TODOS". As divisões são tracejadas porque são
+  // partes ideais, não pedaços de chão.
+  SCENES['as_mapa'] = (() => {
+    let base, built = false;
+    const T = window.AS_MAPA || { meacao: 1.0, heranca: 3.5, todos: 6.5, carimbo: 9.0 };
+    const DIV = [[560, 170], [1080, 120], [1400, 260], [1440, 640], [1300, 960], [820, 990], [520, 760], [500, 420]];
+    const dentro = (pt, pol) => { let c = false; for (let i = 0, j = pol.length - 1; i < pol.length; j = i++) { const [xi, yi] = pol[i], [xj, yj] = pol[j]; if (((yi > pt[1]) !== (yj > pt[1])) && (pt[0] < (xj - xi) * (pt[1] - yi) / (yj - yi) + xi)) c = !c; } return c; };
+    const MEIO = y => 960 + (y - 560) * .08;                       // a linha da meação
+    const alt = (x, y) => .18 * P.fbm(x * .005, y * .005, 3) + .4 * Math.exp(-(((x - 1300) / 160) ** 2 + ((y - 230) / 120) ** 2));
+    const rioX = y => 1500 + 40 * Math.sin(y * .01);
+    function build() {
+      base = P.canvas(); const g = base.getContext('2d');
+      const im = g.createImageData(W, H), d = im.data, Lx = -.55, Ly = -.6, Lz = .6;
+      for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
+        const h = alt(x, y), hx = alt(x + 3, y) - h, hy = alt(x, y + 3) - h, nx = -hx * 70, ny = -hy * 70, nl = Math.hypot(nx, ny, 1), sh = clamp((nx * Lx + ny * Ly + Lz) / nl, 0, 1), n = P.fbm(x * .02, y * .02, 3);
+        let c;
+        if (dentro([x, y], DIV)) {
+          if (y > 600 && x < 1000) { c = [206, 180, 96]; if (Math.sin((x * .5 + y) * .2) > .4) c = [128, 148, 64]; }            // lavoura em linhas
+          else if (x > 1150) c = mix([108, 146, 70], [146, 176, 92], clamp(n + .5, 0, 1));                                   // pasto
+          else c = mix([132, 160, 80], [170, 186, 104], clamp(n + .5, 0, 1));
+        } else c = mix([150, 158, 120], [176, 176, 146], clamp(n + .5, 0, 1));                                                 // vizinhança, apagada
+        if (Math.abs(x - rioX(y)) < 30) c = mix([40, 70, 44], [74, 104, 60], clamp(n + .5, 0, 1));
+        if (h > .32) c = mix(c, [52, 80, 48], clamp((h - .32) * 6, 0, 1));
+        c = mix(mix(c, [80, 70, 100], .3), mix(c, [255, 236, 196], .22), sh);
+        const i = (y * W + x) * 4; d[i] = c[0]; d[i + 1] = c[1]; d[i + 2] = c[2]; d[i + 3] = 255;
+      }
+      g.putImageData(im, 0, 0);
+      g.lineCap = 'round'; g.strokeStyle = 'rgba(96,140,168,.98)'; g.lineWidth = 9; g.beginPath(); for (let y = 0; y <= H; y += 6) { const x = rioX(y); y ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke();
+      const r = rng(3); for (let i = 0; i < 14; i++) { const x = 1180 + r() * 220, y = 360 + r() * 500; if (!dentro([x, y], DIV)) continue; ell(g, x + 2, y + 2, 7, 4, .3, 'rgba(30,30,20,.3)'); ell(g, x, y, 7, 4, .3, '#f4f0e6'); }
+      for (let i = 0; i < 16; i++) { const a = r() * TAU, rr = r() * 60; ell(g, 760 + Math.cos(a) * rr, 380 + Math.sin(a) * rr * .6, 11, 11, 0, 'rgba(50,80,44,.95)'); }
+      g.strokeStyle = 'rgba(150,118,84,.85)'; g.lineWidth = 8; g.beginPath(); g.moveTo(820, 330); g.bezierCurveTo(900, 200, 700, 120, 640, 0); g.stroke();
+      const ra = rng(57);
+      for (let i = 0; i < 60; i++) { const x = 560 + ra() * 900, y = 160 + ra() * 820; if (!dentro([x, y], DIV) || (y > 600 && x < 1000)) continue; const s2 = 9 + ra() * 12; ell(g, x + 4, y + 4, s2, s2, 0, 'rgba(30,40,20,.35)'); ell(g, x, y, s2, s2, 0, rgba(mix([46, 78, 44], [90, 116, 62], ra()), 1)); ell(g, x - 3, y - 3, s2 * .5, s2 * .4, 0, 'rgba(255,240,200,.3)'); }   // árvores soltas no pasto
+      ell(g, 1120, 760, 70, 40, .3, 'rgba(90,130,160,.95)'); ell(g, 1112, 752, 50, 24, .3, 'rgba(200,226,240,.35)'); ell(g, 1120, 760, 82, 50, .3, 'rgba(0,0,0,0)');   // açude
+      g.strokeStyle = 'rgba(90,64,40,.9)'; g.lineWidth = 3; g.strokeRect(900, 380, 70, 50); for (let k = 0; k < 5; k++) { g.beginPath(); g.moveTo(900 + k * 17, 380); g.lineTo(900 + k * 17, 430); g.stroke(); }   // curral
+      g.strokeStyle = 'rgba(150,118,84,.8)'; g.lineWidth = 5; g.beginPath(); g.moveTo(860, 350); g.bezierCurveTo(980, 520, 1100, 600, 1120, 720); g.stroke(); g.beginPath(); g.moveTo(800, 360); g.bezierCurveTo(760, 520, 820, 640, 760, 900); g.stroke();   // carreadores
+      base = pinc(base, 4901, { cell: 5, len: 10, wid: 6, angle: (x, y) => -.4 + P.noise(x * .006, y * .006) * .6 });
+      { const g = base.getContext('2d');
+        g.save(); g.translate(820, 330); g.rotate(-.06); g.fillStyle = 'rgba(40,20,10,.35)'; g.fillRect(-36, -16, 80, 40); g.fillStyle = '#b8643a'; g.fillRect(-40, -22, 80, 38); g.fillStyle = 'rgba(255,220,180,.35)'; g.fillRect(-40, -22, 80, 16); g.restore();
+        g.fillStyle = '#efe2c4'; g.fillRect(872, 320, 30, 22);
+        g.strokeStyle = 'rgba(60,36,20,.9)'; g.lineWidth = 4; g.setLineDash([]); poly(g, DIV); g.stroke(); }
+    }
+    const rot = (c, txt, x, y, tam, cor, a = 1) => { if (a <= 0) return; c.save(); c.globalAlpha = a; c.font = `italic 700 ${tam}px Georgia, serif`; c.textAlign = 'center'; c.lineWidth = 7; c.strokeStyle = 'rgba(250,240,215,.92)'; c.strokeText(txt, x, y); c.fillStyle = cor; c.fillText(txt, x, y); c.restore(); };
+    const clipDiv = c => { c.beginPath(); poly(c, DIV); c.clip(); };
+    function draw(c, lt) {
+      if (!built) { build(); built = true; }
+      const t = Math.max(0, lt), um = ez(clamp((t - T.meacao) / 1.2, 0, 1)), uh = ez(clamp((t - T.heranca) / 1.2, 0, 1)), ut = ez(clamp((t - T.todos) / 1.0, 0, 1));
+      c.drawImage(base, 0, 0);
+      c.save(); c.globalCompositeOperation = 'multiply'; for (let i = 0; i < 2; i++) { const x = ((t * 18 + i * 900) % 2200) - 200, y = 400 + i * 380; const s2 = c.createRadialGradient(x, y, 10, x, y, 240); s2.addColorStop(0, 'rgba(70,80,110,.22)'); s2.addColorStop(1, 'rgba(70,80,110,0)'); c.fillStyle = s2; c.fillRect(0, 0, W, H); } c.restore();
+      // meação: a metade da esquerda (com a sede) acende em dourado
+      if (um > 0) { c.save(); clipDiv(c); c.beginPath(); c.moveTo(0, 0); for (let y = 0; y <= H; y += 10) c.lineTo(MEIO(y), y); c.lineTo(0, H); c.closePath(); c.fillStyle = `rgba(240,190,60,${.38 * um * (1 - .6 * ut)})`; c.fill(); c.restore();
+        c.save(); c.setLineDash([16, 10]); c.strokeStyle = `rgba(60,30,10,${um * (1 - ut)})`; c.lineWidth = 5; c.beginPath(); for (let y = 100; y <= lerp(100, 1000, um); y += 10) y === 100 ? c.moveTo(MEIO(y), y) : c.lineTo(MEIO(y), y); c.stroke(); c.restore(); }
+      // herança: a outra metade em três faixas de herdeiros
+      if (uh > 0) { const cores = [[120, 160, 210], [196, 120, 160], [120, 190, 150]];
+        for (let k = 0; k < 3; k++) { c.save(); clipDiv(c); c.beginPath(); const y0 = 120 + k * 290, y1 = y0 + 290; c.moveTo(MEIO(y0), y0); c.lineTo(1500, y0); c.lineTo(1500, y1); c.lineTo(MEIO(y1), y1); c.closePath();
+          c.fillStyle = rgba(cores[k], .34 * clamp(uh * 3 - k, 0, 1) * (1 - ut)); c.fill(); c.restore(); }
+        c.save(); clipDiv(c); c.setLineDash([12, 9]); c.strokeStyle = `rgba(40,30,60,${uh * (1 - ut)})`; c.lineWidth = 4; for (const y of [410, 700]) { c.beginPath(); c.moveTo(MEIO(y), y); c.lineTo(1500, y - 10); c.stroke(); } c.restore(); }
+      // até a partilha: tudo vira um bloco só, hachurado
+      if (ut > 0) { c.save(); clipDiv(c); c.strokeStyle = `rgba(150,40,20,${.45 * ut})`; c.lineWidth = 3; for (let k = -60; k < 60; k++) { c.beginPath(); c.moveTo(900 + k * 18, 0); c.lineTo(900 + k * 18 + 500, 1080); c.stroke(); } c.restore();
+        c.save(); c.strokeStyle = `rgba(150,40,20,${ut})`; c.lineWidth = 7; poly(c, DIV); c.stroke(); c.restore(); }
+      rot(c, 'SEDE', 820, 290, 28, '#4a2a14', clamp((t - .2) * 2, 0, 1) * (1 - ut));
+      rot(c, 'MEAÇÃO DA MÃE', 720, 560, 40, '#7a4a00', um * (1 - ut));
+      rot(c, 'HERDEIROS', 1210, 560, 38, '#2a2a4a', uh * (1 - ut));
+      rot(c, 'DE TODOS ATÉ A PARTILHA', 960, 570, 44, '#8a1a10', ut);
+      c.save(); c.translate(1420, 1010); c.globalAlpha = .9; c.fillStyle = '#5a3e26'; for (let k = 0; k < 4; k++) { c.beginPath(); c.moveTo(0, -30); c.lineTo(6, 0); c.lineTo(-6, 0); c.closePath(); c.fill(); c.rotate(Math.PI / 2); }
+      c.font = 'italic 700 20px Georgia, serif'; c.textAlign = 'center'; c.fillText('N', 0, -36); c.restore();
+      const vg = c.createRadialGradient(960, 560, 340, 960, 560, 880); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(40,24,10,.34)'); c.fillStyle = vg; c.fillRect(0, 0, W, H);
+      tela(c, 'canvas_asp', '#efe2c8');
     }
     return { draw };
   })();

@@ -1,0 +1,52 @@
+[
+ {
+  "id": 1,
+  "quem": "narrador",
+  "texto": "Seu pai morreu e querem que a sua mãe venda a sua fazenda? Não assina nada ainda. Do jeito errado, essa venda pode não valer."
+ },
+ {
+  "id": 2,
+  "quem": "narrador",
+  "texto": "A explicação está numa palavra: meação."
+ },
+ {
+  "id": 3,
+  "quem": "narrador",
+  "texto": "Casada em comunhão, a sua mãe já é dona da metade do que o casal comprou junto. Isso é a meação, não herança."
+ },
+ {
+  "id": 4,
+  "quem": "narrador",
+  "texto": "A lei diz: a outra metade passa na hora pros herdeiros, os filhos e, em muitos casos, a própria mãe."
+ },
+ {
+  "id": 5,
+  "quem": "narrador",
+  "texto": "Até a partilha, mesmo que demore anos, a fazenda é de todos, e vender bem da herança sem autorização do juiz não vale."
+ },
+ {
+  "id": 6,
+  "quem": "narrador",
+  "texto": "Ou seja: sem inventário, nem a mãe sozinha nem um filho sozinho vende a fazenda inteira."
+ },
+ {
+  "id": 7,
+  "quem": "narrador",
+  "texto": "Agora, cuidado com o outro lado: os filhos também não podem tirar a mãe de casa. A lei garante a ela o direito de morar no imóvel da família."
+ },
+ {
+  "id": 8,
+  "quem": "narrador",
+  "texto": "E se todos forem maiores e estiverem de acordo, o inventário pode sair em cartório."
+ },
+ {
+  "id": 9,
+  "quem": "narrador",
+  "texto": "Na sua família, alguém já tentou vender a terra antes do inventário?"
+ },
+ {
+  "id": 10,
+  "quem": "editor",
+  "texto": "Eu sou o Dr. Pelicioni, advogado. Em herança de fazenda, quem espera o inventário não perde a terra. Me segue pra proteger a sua terra."
+ }
+]
