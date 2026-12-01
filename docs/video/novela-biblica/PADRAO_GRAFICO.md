@@ -18,6 +18,36 @@ Consolidado em 30/11/2026 a partir da conversa em que nasceram o teste do Zaqueu
 | sempre | **Nenhuma imagem gerada por IA.** Tudo é desenhado em código. |
 | sempre | Elenco novo a cada história, sem copiar personagens de canal nenhum (estilo de referência: ZelvaStudio). |
 
+## 0.00 Padrão atual: "mescla" (aprovado pelo editor em 01/12/2026, primeiro uso no filme do José)
+
+Rosto no traço do "estilo referência v2" (§0.0) e cenário, corpo e roupa no estilo "cartum de contorno grosso". O
+cartum foi medido num vídeo de referência de curiosidades históricas que o editor mandou; nada dele fica no
+repositório.
+- **Rosto (ref2):**
+  - sombra preta sólida no queixo e no nariz;
+  - pálpebra pesada;
+  - sardas;
+  - lábio salmão;
+  - cabelo em mechas com fios. O José usa o cabelo "em pontas" (decisão do editor).
+- **Cenário e corpo (cartum):**
+  - contorno preto de 5 a 9 px;
+  - cor chapada com uma sombra recortada, e degradê só no céu e na luz;
+  - cenário cheio de detalhe;
+  - luz âmbar nos interiores.
+- **A ponte entre os dois:**
+  - o contorno do rosto engrossado para 5 a 6 px;
+  - a pele com a mesma luz âmbar do cenário (`elenco.quente`);
+  - sem o contorno de luz (rim) do ref2, que fazia o personagem parecer uma figurinha colada.
+- **Formato:** 16:9, 1920x1080. Legenda em blocos de até 4 palavras, branca com contorno preto e a palavra mais longa
+  em ouro.
+- **Código:**
+  - `tools/video/novela-biblica/toon/cartum.py`: o kit e o cenário do salão;
+  - `toon/mescla.py`: a prévia aprovada;
+  - `jose/elenco.py`: cabeça e corpo parametrizados, com sprites nos estados normal, boca aberta e piscando;
+  - `jose/cenarios.py`;
+  - `jose/filme.py`: a lista de planos, a câmera, a legenda e o render.
+- **Prévias aprovadas:** `previews/2026-12-01_mescla_v3_cabelo_anterior.jpg`.
+
 ## 0.0 Padrão atual: "estilo referência v2" (aprovado em 30/11/2026)
 
 **Decisão do editor:** "Ficou muito bom." e "vamos utilizar esse novo padrão". O traço foi estudado quadro a quadro no

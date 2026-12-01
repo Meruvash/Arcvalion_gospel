@@ -1,0 +1,527 @@
+[
+ {
+  "id": 1,
+  "plano": "1",
+  "quem": "administrador",
+  "fala": "Por que roubaram o copo de prata do meu patrão?",
+  "dur": 2.53
+ },
+ {
+  "id": 2,
+  "plano": "2",
+  "quem": "juda",
+  "fala": "Se o senhor encontrar o copo com algum de nós, ele será morto, e nós ficaremos seus escravos.",
+  "dur": 6.24
+ },
+ {
+  "id": 3,
+  "plano": "3",
+  "quem": "narrador",
+  "fala": "Do mais velho ao mais moço. E o copo estava no saco do caçula.",
+  "dur": 3.37
+ },
+ {
+  "id": 4,
+  "plano": "4",
+  "quem": "narrador",
+  "fala": "Onze irmãos com o rosto no chão. Nenhum deles sabe quem é esse governador.",
+  "dur": 4.36
+ },
+ {
+  "id": 5,
+  "plano": "5",
+  "quem": "narrador",
+  "fala": "Mas ele sabe muito bem quem eles são. Vinte e dois anos atrás, esses homens o venderam por vinte barras de prata.",
+  "dur": 6.33
+ },
+ {
+  "id": 6,
+  "plano": "6",
+  "quem": "narrador",
+  "fala": "Jacó amava José mais do que a todos os outros filhos. E mandou fazer para ele uma túnica longa. Os irmãos viram, e passaram a odiá-lo.",
+  "dur": 8.57
+ },
+ {
+  "id": 7,
+  "plano": "7a",
+  "quem": "jose",
+  "fala": "Sonhei que estávamos no campo amarrando feixes de trigo.",
+  "dur": 3.0
+ },
+ {
+  "id": 8,
+  "plano": "7b",
+  "quem": "jose",
+  "fala": "De repente, o meu feixe ficou de pé, e os feixes de vocês se colocaram em volta do meu e se curvavam diante dele.",
+  "dur": 6.77
+ },
+ {
+  "id": 9,
+  "plano": "8",
+  "quem": "irmao1",
+  "fala": "Quer dizer que você vai ser nosso rei e que vai mandar em nós?",
+  "dur": 3.21
+ },
+ {
+  "id": 10,
+  "plano": "9a",
+  "quem": "irmao1",
+  "fala": "Lá vem o sonhador! Venham, vamos matá-lo agora.",
+  "dur": 2.97
+ },
+ {
+  "id": 11,
+  "plano": "9b",
+  "quem": "irmao2",
+  "fala": "Assim, veremos no que vão dar os sonhos dele.",
+  "dur": 2.34
+ },
+ {
+  "id": 12,
+  "plano": "10",
+  "quem": "ruben",
+  "fala": "Não vamos matá-lo. Não derramem sangue.",
+  "dur": 2.41
+ },
+ {
+  "id": 13,
+  "plano": "11",
+  "quem": "narrador",
+  "fala": "Arrancaram a túnica. Jogaram José num poço seco. E sentaram-se para comer.",
+  "dur": 4.68
+ },
+ {
+  "id": 14,
+  "plano": "12a",
+  "quem": "juda",
+  "fala": "O que vamos ganhar se matarmos o nosso irmão?",
+  "dur": 2.92
+ },
+ {
+  "id": 15,
+  "plano": "12b",
+  "quem": "juda",
+  "fala": "Em vez de o matarmos, vamos vendê-lo a esses ismaelitas.",
+  "dur": 4.09
+ },
+ {
+  "id": 16,
+  "plano": "13",
+  "quem": "narrador",
+  "fala": "Vinte barras de prata.",
+  "dur": 1.29
+ },
+ {
+  "id": 17,
+  "plano": "14",
+  "quem": "ruben",
+  "fala": "O rapaz não está mais lá! E agora o que é que eu vou fazer?",
+  "dur": 3.29
+ },
+ {
+  "id": 18,
+  "plano": "15a",
+  "quem": "irmao2",
+  "fala": "Achamos isso aí. Será que é a túnica do seu filho?",
+  "dur": 2.78
+ },
+ {
+  "id": 19,
+  "plano": "15b",
+  "quem": "jaco",
+  "fala": "Sim, é a túnica do meu filho!",
+  "dur": 2.5
+ },
+ {
+  "id": 20,
+  "plano": "16",
+  "quem": "jaco",
+  "fala": "Vou ficar de luto por meu filho até que vá me encontrar com ele no mundo dos mortos.",
+  "dur": 6.02
+ },
+ {
+  "id": 21,
+  "plano": "17",
+  "quem": "narrador",
+  "fala": "No Egito, José foi vendido a Potifar, capitão da guarda. Mas o Senhor Deus estava com José.",
+  "dur": 5.66
+ },
+ {
+  "id": 22,
+  "plano": "18a",
+  "quem": "narrador",
+  "fala": "A mulher do seu dono começou a cobiçar José.",
+  "dur": 2.53
+ },
+ {
+  "id": 23,
+  "plano": "18b",
+  "quem": "jose",
+  "fala": "Como poderia eu fazer uma coisa tão imoral e pecar contra Deus?",
+  "dur": 3.46
+ },
+ {
+  "id": 24,
+  "plano": "19",
+  "quem": "narrador",
+  "fala": "Ele fugiu. E a capa ficou nas mãos dela.",
+  "dur": 2.55
+ },
+ {
+  "id": 25,
+  "plano": "20",
+  "quem": "mulher",
+  "fala": "Veja só de que jeito o seu escravo me tratou!",
+  "dur": 2.77
+ },
+ {
+  "id": 26,
+  "plano": "21",
+  "quem": "narrador",
+  "fala": "Duas vezes tiraram a roupa de José. Duas vezes contaram uma mentira com ela.",
+  "dur": 4.49
+ },
+ {
+  "id": 27,
+  "plano": "22",
+  "quem": "narrador",
+  "fala": "Mas o Senhor estava com ele. Na cadeia, José passou a cuidar de todos os presos, até de dois servidores do rei.",
+  "dur": 6.34
+ },
+ {
+  "id": 28,
+  "plano": "23",
+  "quem": "jose",
+  "fala": "É Deus quem dá à gente a capacidade de explicar os sonhos.",
+  "dur": 3.24
+ },
+ {
+  "id": 29,
+  "plano": "24a",
+  "quem": "jose",
+  "fala": "Lembre de mim e por favor tenha a bondade de falar a meu respeito com o rei.",
+  "dur": 4.53
+ },
+ {
+  "id": 30,
+  "plano": "24b",
+  "quem": "jose",
+  "fala": "Mesmo aqui no Egito não fiz nada para vir parar na cadeia.",
+  "dur": 3.11
+ },
+ {
+  "id": 31,
+  "plano": "25",
+  "quem": "narrador",
+  "fala": "Três dias depois, o copeiro voltou ao palácio. E esqueceu dele completamente. Dois anos se passaram.",
+  "dur": 6.23
+ },
+ {
+  "id": 32,
+  "plano": "26",
+  "quem": "narrador",
+  "fala": "O rei do Egito teve um sonho que ninguém sabia explicar.",
+  "dur": 3.05
+ },
+ {
+  "id": 33,
+  "plano": "27a",
+  "quem": "copeiro",
+  "fala": "Chegou a hora de confessar um erro que cometi.",
+  "dur": 2.51
+ },
+ {
+  "id": 34,
+  "plano": "27b",
+  "quem": "copeiro",
+  "fala": "E tudo deu certo, exatamente como ele havia falado.",
+  "dur": 2.85
+ },
+ {
+  "id": 35,
+  "plano": "28",
+  "quem": "narrador",
+  "fala": "Foram depressa tirá-lo da cadeia. Ele fez a barba, trocou de roupa e se apresentou ao rei.",
+  "dur": 4.94
+ },
+ {
+  "id": 36,
+  "plano": "29",
+  "quem": "jose",
+  "fala": "Isso não depende de mim. É Deus quem vai dar uma resposta para o bem do senhor, ó rei.",
+  "dur": 4.79
+ },
+ {
+  "id": 37,
+  "plano": "30a",
+  "quem": "narrador",
+  "fala": "Sete anos de fartura. Depois, sete anos de fome. E José disse como salvar o país.",
+  "dur": 4.92
+ },
+ {
+  "id": 38,
+  "plano": "30b",
+  "quem": "rei",
+  "fala": "Um homem em quem está o Espírito de Deus.",
+  "dur": 3.01
+ },
+ {
+  "id": 39,
+  "plano": "31",
+  "quem": "rei",
+  "fala": "Neste momento eu o ponho como governador de todo o Egito.",
+  "dur": 4.16
+ },
+ {
+  "id": 40,
+  "plano": "32",
+  "quem": "narrador",
+  "fala": "A fome chegou também a Canaã. E dez irmãos foram ao Egito comprar trigo. Ajoelharam-se diante do governador e encostaram o rosto no chão.",
+  "dur": 8.81
+ },
+ {
+  "id": 41,
+  "plano": "33",
+  "quem": "narrador",
+  "fala": "José reconheceu os seus irmãos. Mas eles não o reconheceram.",
+  "dur": 3.33
+ },
+ {
+  "id": 42,
+  "plano": "34",
+  "quem": "jose",
+  "fala": "Vocês são espiões que vieram para ver os pontos fracos do nosso país.",
+  "dur": 3.86
+ },
+ {
+  "id": 43,
+  "plano": "35a",
+  "quem": "juda",
+  "fala": "Nós não somos espiões, senhor! Somos gente honesta.",
+  "dur": 3.72
+ },
+ {
+  "id": 44,
+  "plano": "35b",
+  "quem": "jose",
+  "fala": "Não acredito.",
+  "dur": 1.16
+ },
+ {
+  "id": 45,
+  "plano": "37a",
+  "quem": "irmao1",
+  "fala": "Nós agora estamos sofrendo por causa daquilo que fizemos com o nosso irmão.",
+  "dur": 3.9
+ },
+ {
+  "id": 46,
+  "plano": "37b",
+  "quem": "ruben",
+  "fala": "Eu bem que disse que não maltratassem o rapaz.",
+  "dur": 2.41
+ },
+ {
+  "id": 47,
+  "plano": "38",
+  "quem": "narrador",
+  "fala": "Eles não sabiam que José entendia cada palavra. Ele saiu de perto e começou a chorar.",
+  "dur": 4.6
+ },
+ {
+  "id": 48,
+  "plano": "39a",
+  "quem": "irmao2",
+  "fala": "Vejam só! O meu dinheiro está aqui no meu saco de mantimentos!",
+  "dur": 3.13
+ },
+ {
+  "id": 49,
+  "plano": "39b",
+  "quem": "irmao1",
+  "fala": "O que será isso que Deus fez com a gente?",
+  "dur": 2.09
+ },
+ {
+  "id": 50,
+  "plano": "40a",
+  "quem": "jaco",
+  "fala": "Vocês querem que eu perca todos os meus filhos?",
+  "dur": 2.87
+ },
+ {
+  "id": 51,
+  "plano": "40b",
+  "quem": "juda",
+  "fala": "Eu fico responsável por Benjamim.",
+  "dur": 2.32
+ },
+ {
+  "id": 52,
+  "plano": "41a",
+  "quem": "jose",
+  "fala": "Que Deus o abençoe, meu filho!",
+  "dur": 1.62
+ },
+ {
+  "id": 53,
+  "plano": "42",
+  "quem": "narrador",
+  "fala": "Sentados por ordem de idade, do mais velho ao mais moço. E Benjamim ganhou cinco vezes mais comida do que os outros.",
+  "dur": 6.81
+ },
+ {
+  "id": 54,
+  "plano": "43",
+  "quem": "jose",
+  "fala": "Na boca do saco de mantimentos que pertence ao irmão mais moço, ponha o meu copo de prata.",
+  "dur": 4.94
+ },
+ {
+  "id": 55,
+  "plano": "44",
+  "quem": "narrador",
+  "fala": "Agora você sabe. José montou a mesma cena de vinte e dois anos atrás: o filho querido do pai, prata, e o caminho livre para voltar para casa sem ele.",
+  "dur": 9.68
+ },
+ {
+  "id": 56,
+  "plano": "45",
+  "quem": "jose",
+  "fala": "Só aquele que estava com o meu copo é que será meu escravo. Os outros podem voltar em paz para a casa do pai.",
+  "dur": 6.57
+ },
+ {
+  "id": 57,
+  "plano": "46a",
+  "quem": "juda",
+  "fala": "Senhor, me dê licença para lhe falar com franqueza. O nosso pai disse: Vocês sabem que a minha mulher Raquel me deu dois filhos. Um deles já me deixou; eu nunca mais o vi.",
+  "dur": 11.67
+ },
+ {
+  "id": 58,
+  "plano": "46b",
+  "quem": "juda",
+  "fala": "A vida dele está ligada com a vida do rapaz. Por isso agora eu peço ao senhor que me deixe ficar aqui como seu escravo em lugar do rapaz.",
+  "dur": 9.21
+ },
+ {
+  "id": 59,
+  "plano": "46c",
+  "quem": "juda",
+  "fala": "Como posso voltar para casa se o rapaz não for comigo? Eu não quero ver essa desgraça cair sobre o meu pai.",
+  "dur": 6.19
+ },
+ {
+  "id": 60,
+  "plano": "47",
+  "quem": "narrador",
+  "fala": "O mesmo Judá que, um dia, disse: vamos vendê-lo.",
+  "dur": 3.06
+ },
+ {
+  "id": 61,
+  "plano": "48",
+  "quem": "jose",
+  "fala": "Saiam todos daqui!",
+  "dur": 1.25
+ },
+ {
+  "id": 62,
+  "plano": "50",
+  "quem": "jose",
+  "fala": "Eu sou José. O meu pai ainda está vivo?",
+  "dur": 2.25
+ },
+ {
+  "id": 63,
+  "plano": "51a",
+  "quem": "jose",
+  "fala": "Cheguem mais perto de mim, por favor.",
+  "dur": 2.02
+ },
+ {
+  "id": 64,
+  "plano": "51b",
+  "quem": "jose",
+  "fala": "Eu sou o seu irmão José, aquele que vocês venderam.",
+  "dur": 3.19
+ },
+ {
+  "id": 65,
+  "plano": "51c",
+  "quem": "jose",
+  "fala": "Foi para salvar vidas que Deus me enviou na frente de vocês.",
+  "dur": 3.19
+ },
+ {
+  "id": 66,
+  "plano": "52",
+  "quem": "narrador",
+  "fala": "Ele, que foi vendido por vinte barras de prata, deu trezentas a Benjamim. E roupas novas a todos.",
+  "dur": 6.29
+ },
+ {
+  "id": 67,
+  "plano": "53",
+  "quem": "jose",
+  "fala": "Não briguem pelo caminho.",
+  "dur": 1.39
+ },
+ {
+  "id": 68,
+  "plano": "54a",
+  "quem": "irmao2",
+  "fala": "José está vivo!",
+  "dur": 1.24
+ },
+ {
+  "id": 69,
+  "plano": "54b",
+  "quem": "jaco",
+  "fala": "O meu filho José ainda está vivo. Quero vê-lo antes de eu morrer.",
+  "dur": 5.09
+ },
+ {
+  "id": 70,
+  "plano": "56a",
+  "quem": "narrador",
+  "fala": "Quando o pai morreu, os irmãos tiveram medo. Talvez agora viesse a vingança.",
+  "dur": 4.31
+ },
+ {
+  "id": 71,
+  "plano": "56b",
+  "quem": "juda",
+  "fala": "Aqui estamos; somos seus criados.",
+  "dur": 2.8
+ },
+ {
+  "id": 72,
+  "plano": "57a",
+  "quem": "jose",
+  "fala": "Não tenham medo. É verdade que vocês planejaram aquela maldade contra mim,",
+  "dur": 4.14
+ },
+ {
+  "id": 73,
+  "plano": "57b",
+  "quem": "jose",
+  "fala": "mas Deus mudou o mal em bem.",
+  "dur": 1.51
+ },
+ {
+  "id": 74,
+  "plano": "58",
+  "quem": "narrador",
+  "fala": "José não fingiu que não doeu. Ele chamou o mal de mal e mesmo assim perdoou. Tem alguém que você ainda não perdoou?",
+  "dur": 6.46
+ },
+ {
+  "id": 75,
+  "plano": "59",
+  "quem": "narrador",
+  "fala": "O copeiro esqueceu de José por dois anos. Pra você não esquecer da próxima história, segue o canal.",
+  "dur": 4.84
+ }
+]

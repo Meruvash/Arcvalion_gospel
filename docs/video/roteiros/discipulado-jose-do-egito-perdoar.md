@@ -10,6 +10,7 @@ Gênesis 50:20-21 na seção "Perdoar não é dizer que não foi nada").
 **Texto bíblico:** Gênesis 37, 39 a 46 e 50, NTLH, lido no BibleGateway (`version=NTLH`) em 01/12/2026. As falas entre
 aspas são letra por letra. Sem aspas, é narração nossa.
 **Duração:** cerca de 9 min; com os cortes de §6, 8 min (a voz decide o tempo final).
+**Produção (01/12/2026):** visual "mescla" aprovado pelo editor; código em `tools/video/novela-biblica/jose/` (vozes, elenco, cenários, filme, mixagem).
 **Decisão do editor (01/12/2026):** **8 minutos, horizontal 16:9** (1920x1080), com os cortes de §6. O visual será
 atualizado a partir de uma nova referência que o editor vai mandar; nada de ficha nem render antes disso.
 
