@@ -57,22 +57,16 @@ def jose_rosto(c, cx, top, s=1.0, olhar=-0.2):
     lo = [P(-36, ly + 4), P(0, ly + 2), P(36, ly + 4), P(20, ly + 22), P(-20, ly + 22)]
     fill(c, lo, R.LIP); L(c, lo[2:] + [lo[0]], 1.6)
     L(c, [P(-60, ly - 34), P(-48, ly - 8)], 1.4); L(c, [P(60, ly - 34), P(48, ly - 8)], 1.4)          # vincos do nariz à boca
-    # cabelo curto e escuro, repartido de lado e penteado para trás (barba feita e cabelo de corte egípcio)
-    cap = [P(-198, 330), P(-208, 200), P(-170, 70), P(-70, 6), P(60, 0), P(170, 46), P(210, 180), P(196, 330),
-           P(180, 236), P(150, 168), P(80, 132), P(-40, 128), P(-130, 150), P(-176, 220)]
-    fill(c, cap, R.HAIR_J)
-    for k, (tx, ty, w) in enumerate(((-196, 220, 70), (-180, 150, 80), (-140, 100, 80))):       # lado esquerdo, para trás
-        R.hair_clump(c, P(-70, 30 + k*8), P(tx, ty), w*s, R.HAIR_J, 4, bend=18, seed=70 + k)
-    for k, (tx, ty, w) in enumerate(((200, 230, 80), (190, 150, 90), (150, 96, 90), (90, 60, 80))):  # lado direito, para trás
-        R.hair_clump(c, P(-60, 26 + k*10), P(tx, ty), w*s, R.HAIR_J, 5, bend=-26, seed=80 + k)
-    R.hair_clump(c, P(-50, 40), P(110, 140), 70*s, R.HAIR_J, 4, bend=-20, seed=90)                 # topete que cai de lado
-    L(c, [P(-198, 330), P(-208, 200), P(-170, 70), P(-70, 6), P(60, 0), P(170, 46), P(210, 180), P(196, 330)], 5.5)
-    L(c, [P(196, 330), P(180, 236), P(150, 168), P(110, 140)], 3.0)
-    L(c, [P(-198, 330), P(-176, 220), P(-130, 150), P(-40, 128)], 3.0)
+    # cabelo curto, escuro, penteado para o lado em mechas
+    cap = [P(-196, 330), P(-204, 200), P(-160, 60), P(-60, 0), P(60, -4), P(170, 50), P(208, 190), P(194, 330),
+           P(176, 220), P(140, 150), P(40, 120), P(-60, 128), P(-150, 160), P(-178, 230)]
+    fill(c, cap, R.HAIR_J); L(c, cap, 5.5, closed=True)
+    for k in range(8):
+        x0 = -170 + k*46
+        R.hair_clump(c, P(x0, 20 + abs(x0)*0.15), P(x0 + 60, 150 + abs(x0 + 60)*0.2), 70*s, R.HAIR_J, 4, bend=-14, seed=60 + k)
     for k in range(5):
-        x0 = -40 + k*40
-        L(c, [P(x0, 36), P(x0 + 60, 70), P(x0 + 110, 120)], 1.6, col=R.HAIR_JL)
-    L(c, [P(-62, 20), P(-56, 60)], 2.0)                                                              # risca
+        x0 = -120 + k*55
+        L(c, [P(x0, 40), P(x0 + 40, 90), P(x0 + 70, 140)], 1.4, col=R.HAIR_JL)
 
 def luz_quente(fig):
     """a mesma luz âmbar do cenário sobre o rosto (sem o contorno de luz, que virava auréola de figurinha)"""

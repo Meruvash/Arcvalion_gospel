@@ -27,3 +27,4 @@ A comparação lado a lado com o vídeo de referência não fica aqui: ela cont�
   - a sombra de José na parede;
   - feixes de luz da janela e poeira dourada;
   - o feixe de trigo na mesa, que lembra o sonho de Gênesis 37:7.
+- `2026-12-01_mescla_v3_cabelo_anterior.jpg`: a mesma mescla ajustada, com o cabelo do primeiro teste (mechas para o lado, franja em pontas), a pedido do editor.
