@@ -1,0 +1,207 @@
+{
+ "slug": "pronaf-marajo-ccj-aprova-credito-especial-agricultura-familiar-para-pl-486-sancao",
+ "data": "2026-12-02",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Pronaf Marajó: Câmara aprova crédito especial para agricultor familiar e texto vai à sanção",
+ "lide": "A Comissão de Constituição e Justiça da Câmara aprovou o PL 486/2020, do Senado, que manda o poder público criar condições especiais de crédito rural e assistência técnica para agricultores familiares de 17 municípios do Marajó, no Pará, o Pronaf Marajó. Como tramitou de forma conclusiva e não foi alterado, o texto segue para sanção, salvo recurso ao Plenário.",
+ "por_que_importa": "É a primeira vez que o Pronaf ganharia, em lei, uma região com tratamento próprio por causa da desigualdade. O texto também põe a redução das desigualdades sociais e regionais entre os princípios da Política Nacional da Agricultura Familiar, o que pode servir de base para outras regiões pobres da Amazônia.",
+ "numeros": [
+  [
+   "17",
+   "municípios do Marajó entram no texto, de Afuá a Soure",
+   "PL 486/2020, art. 3º, § 1º"
+  ],
+  [
+   "2020",
+   "é o ano do projeto do senador Zequinha Marinho; o Senado o aprovou em 2022",
+   "PL 486/2020, autógrafo do Senado de 10/03/2022"
+  ],
+  [
+   "25/11",
+   "foi a data em que a CCJ aprovou o parecer do deputado Pedro Lupion (Republicanos-PR), publicado em 2/12",
+   "Câmara dos Deputados, tramitação do PL 486/2020"
+  ]
+ ],
+ "corpo": [
+  "Pelo texto, o poder público estabelecerá condições especiais, levando em conta as particularidades regionais, para as linhas de crédito rural e para a assistência técnica e extensão rural destinadas a agricultores e empreendimentos familiares do Marajó. Os demais instrumentos da política agrícola deverão prever condições diferenciadas sempre que possível e tecnicamente recomendável.",
+  "O projeto também acrescenta a redução das desigualdades sociais e regionais aos princípios da Lei 11.326/2006, a lei da agricultura familiar, que orienta o Pronaf.",
+  "Segundo a Agência Câmara, o relator na CCJ disse que o tratamento especial é aplicação da igualdade material, tratando os desiguais na medida de suas desigualdades. O texto não fixa juros, limites nem prazos: tudo isso dependerá de regulamentação e das regras do Plano Safra."
+ ],
+ "no_brasil": "O Marajó reúne alguns dos municípios com menor desenvolvimento humano do país. O Pronaf tem linhas por perfil de produtor e por finalidade, mas não por região; a lei abriria esse caminho para o arquipélago.",
+ "critica": [
+  {
+   "fonte": "Deputado Pedro Lupion (Republicanos-PR), relator na CCJ, segundo a Agência Câmara",
+   "texto": "Não se trata de violação ao princípio da isonomia, mas de sua correta aplicação, tratando os desiguais na medida de suas desigualdades para alcançar a igualdade real",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1324718-comissao-aprova-credito-e-assistencia-para-agricultura-familiar-na-regiao-do-marajo-pa"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "A lei manda criar condições especiais, mas não diz quais nem de onde sai o dinheiro; sem regulamentação e recursos no Plano Safra, o Pronaf Marajó pode ficar só no papel.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2147083"
+  }
+ ],
+ "para_quem": [
+  "Agricultor familiar dos 17 municípios do Marajó: depois da sanção e da regulamentação, deverá haver condições especiais de crédito do Pronaf e de assistência técnica; mantenha o CAF (cadastro da agricultura familiar) em dia",
+  "Agricultores familiares de outras regiões da Amazônia, como Rondônia: o novo princípio de redução das desigualdades regionais pode embasar pedidos de tratamento semelhante",
+  "Até a regulamentação: valem as linhas atuais do Pronaf"
+ ],
+ "nao_e_para": [
+  "Ainda não é lei: falta a sanção, e cabe recurso para votação no Plenário da Câmara",
+  "Não fixa juros, limites nem prazos: tudo depende de regulamento",
+  "Vale só para os 17 municípios do Marajó listados no texto"
+ ],
+ "veredito": "A gente aplaude: crédito com a cara da região é o que falta para quem vive longe de tudo e paga caro por tudo. Seis anos de tramitação para uma lei de três artigos mostram, porém, que o difícil vem agora: tirar o Pronaf Marajó do papel.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: PL 486/2020, autógrafo do Senado (Sen. Zequinha Marinho)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2147083",
+   "data": "10/03/2022",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: tramitação do PL 486/2020 (aprovação na CCJ em 25/11/2026)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2317628/tramitacoes",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Pedro Lupion na CCJ",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3132059",
+   "data": "19/05/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Câmara: Comissão aprova crédito e assistência para agricultura familiar na região do Marajó (PA)",
+   "url": "https://www.camara.leg.br/noticias/1324718-comissao-aprova-credito-e-assistencia-para-agricultura-familiar-na-regiao-do-marajo-pa",
+   "data": "01/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 55,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Lei que cria condições especiais de crédito rural do Pronaf para o Marajó, aprovada e enviada à sanção"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CCJ",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2317628/tramitacoes"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Crédito especial para agricultores familiares de 17 municípios; depende de sanção e regulamento"
+   },
+   "afinidade": {
+    "pontos": 16,
+    "porque": "Crédito rural do Pronaf, eixo da aba Agro; princípio novo pode alcançar a Amazônia"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Aprovação publicada em 2/12, texto segue para sanção"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Texto, tramitação oficial e parecer conferidos nos sistemas da Câmara"
+   },
+   "originalidade": {
+    "pontos": 3,
+    "porque": "Explicamos o que a lei fixa e o que fica para regulamento"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 4,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: autógrafo do Senado (2)",
+    "Ato de quem tem poder: aprovação conclusiva na CCJ (2)",
+    "Proximidade: Amazônia (2)",
+    "Utilidade: o que muda para o agricultor (1)",
+    "Calendário: sanção a seguir (1)",
+    "Personagem com nome: Pedro Lupion e Zequinha Marinho (1)",
+    "Duas fontes independentes: tramitação e Agência Câmara (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PL 486/2020: Pronaf Marajó e princípio de redução das desigualdades na Lei 11.326",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural e Pronaf",
+  "coleta": "2026-12-02",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no texto, na tramitação e na Agência Câmara",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "prazo exato para recurso ao Plenário"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural e Pronaf",
+   "itens": [
+    "PL 486/2020",
+    "CCJ 25/11",
+    "Agência Câmara 01/12"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-02-pl-894-pronaf-cacau-juros-1-por-cento-selo-verde-15-anos-comissao-agricultura"
+  },
+  "seo": {
+   "intencao": "saber o que é o Pronaf Marajó e quando vale",
+   "entidades": [
+    "Pronaf Marajó",
+    "PL 486/2020",
+    "Marajó",
+    "Pedro Lupion",
+    "Zequinha Marinho",
+    "agricultura familiar"
+   ],
+   "termos": [
+    "Pronaf Marajó",
+    "crédito agricultura familiar Marajó",
+    "PL 486/2020 sanção"
+   ],
+   "atualizacao": "atualizar com a sanção ou o recurso ao Plenário"
+  },
+  "agro": {
+   "demanda": "Agricultor familiar do Marajó sem crédito adaptado à realidade regional",
+   "prazo": "sanção presidencial, salvo recurso ao Plenário",
+   "quem": "Agricultores e empreendimentos familiares rurais de 17 municípios do Marajó (PA)"
+  }
+ },
+ "descricao_seo": "CCJ da Câmara aprova o PL 486/2020, que cria condições especiais de crédito rural do Pronaf para o Marajó; texto vai à sanção, salvo recurso.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, da tramitação e da reportagem da Agência Câmara, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: conteúdo copiado do autógrafo do Senado; frase do relator citada como publicada pela Agência Câmara; a nota diz que falta sanção e que cabe recurso; afirmação sobre IDH do Marajó feita de forma genérica. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pronaf-marajo-ccj-aprova-credito-especial-agricultura-familiar-para-pl-486-sancao.jpg",
+  "credito": "Théodore Rousseau, Um rio num prado (c. 1840), The Metropolitan Museum of Art",
+  "alt": "Pintura do século XIX com um rio cortando um prado entre árvores, com gado pastando ao fundo",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DP-15888-001.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/437518"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-02T02:42:17-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-02T02:42:17-03:00"
+}
