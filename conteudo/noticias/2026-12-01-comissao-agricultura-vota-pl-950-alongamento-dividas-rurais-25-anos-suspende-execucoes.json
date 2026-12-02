@@ -34,7 +34,7 @@
  "corpo": [
   "O projeto original, do deputado José Nelto (União-GO), previa a securitização das dívidas, com emissão de títulos lastreados nos créditos. O relator trocou o modelo: disse que a securitização, como a da Lei 9.138, de 1995, é mecanismo complexo que substitui direitos creditórios por títulos públicos federais, e propôs um alongamento direto das operações, com os prazos longos do texto original.",
   "No substitutivo, os juros ficam compatíveis com o porte e a capacidade de pagamento do produtor, a serem definidos em regulamento. O regulamento também fixará quem pode aderir, levando em conta clima adverso, crise econômica do setor, capacidade de pagamento, localização e porte, além dos limites do programa. FNE, FNO, FCO, Funcafé e União ficam autorizados a assumir o custo, conforme a fonte de cada operação, observado o orçamento.",
-  "O texto suspende, até o fim do prazo de adesão, execuções extrajudiciais, judiciais e fiscais e as inscrições em cadastros de inadimplentes ligadas às dívidas abrangidas. O parecer foi apresentado em 29 de julho; o prazo para emendas ao substitutivo terminou em 1º de setembro sem nenhuma emenda."
+  "Atualização (2/12): o projeto foi retirado de pauta a pedido do relator e devolvido a ele para reexame, segundo a tramitação oficial da Câmara. Não há nova data de votação."
  ],
  "no_brasil": "A linha de renegociação regulamentada pelo CMN em julho aceitou contratações até 12 de novembro, e a MP 1.376, que reabre a renegociação para quem perdeu safras entre 2019 e 2025, foi aprovada pelo Congresso e aguarda sanção. Fora dessas regras, o produtor conta com a prorrogação prevista no Manual de Crédito Rural e na Súmula 298 do STJ.",
  "critica": [
@@ -212,8 +212,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-01T14:50:41-03:00",
+  "data": "2026-12-02T14:44:57-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-01T14:50:41-03:00"
+ "publicado_em": "2026-12-01T14:50:41-03:00",
+ "atualizado_em": "2026-12-02T14:44:57-03:00"
 }

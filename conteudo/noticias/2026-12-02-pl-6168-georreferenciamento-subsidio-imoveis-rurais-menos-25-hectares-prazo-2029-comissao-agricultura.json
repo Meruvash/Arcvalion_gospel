@@ -34,7 +34,7 @@
  "corpo": [
   "O projeto, do deputado Fabio Schiochet (União-SC), criava um programa, o Pronageo. O relator trocou por uma política nacional com diretrizes e autorização para o Executivo conceder subvenção, para evitar questionamento de que o Congresso estaria criando programa de governo. A essência, o apoio público ao custeio, foi mantida.",
   "Pelo substitutivo, um regulamento vai definir as modalidades de apoio, quem tem prioridade, os valores máximos, os padrões técnicos e o credenciamento de profissionais e empresas. O governo poderá firmar acordos com o Incra, universidades e entidades de assistência técnica para fazer e certificar os levantamentos, que deverão ser integrados ao CAR e ao Sigef.",
-  "Na mesma pauta está o PL 5020/2025, que prevê prioridade e simplificação na regularização fundiária de imóveis de até quatro módulos fiscais, com integração entre CAR, cadastro de imóveis rurais e sistemas fundiários da União."
+  "Atualização (2/12): o PL 6168 foi retirado de pauta a pedido do relator. Já o PL 5020, de regularização fundiária, teve o parecer aprovado na mesma reunião, segundo a pauta oficial. Na mesma pauta está o PL 5020/2025, que prevê prioridade e simplificação na regularização fundiária de imóveis de até quatro módulos fiscais, com integração entre CAR, cadastro de imóveis rurais e sistemas fundiários da União."
  ],
  "no_brasil": "O georreferenciamento certificado pelo Incra (Sigef) é exigido para registrar mudanças em imóveis rurais conforme prazos escalonados do Decreto 4.449/2002, que o Decreto 12.689/2025 unificou em 21 de outubro de 2029, segundo a justificação do projeto. Em Rondônia, a regularização fundiária é uma das maiores travas de acesso ao crédito.",
  "critica": [
@@ -85,6 +85,12 @@
    "nome": "Câmara dos Deputados: parecer do relator Tião Medeiros ao PL 5020/2025",
    "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3140581",
    "data": "01/06/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: resultado da reunião deliberativa da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "02/12/2026",
    "tipo": "primaria"
   }
  ],
@@ -205,8 +211,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-02T02:39:53-03:00",
+  "data": "2026-12-02T14:44:57-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-02T02:39:53-03:00"
+ "publicado_em": "2026-12-02T02:39:53-03:00",
+ "atualizado_em": "2026-12-02T14:44:57-03:00"
 }

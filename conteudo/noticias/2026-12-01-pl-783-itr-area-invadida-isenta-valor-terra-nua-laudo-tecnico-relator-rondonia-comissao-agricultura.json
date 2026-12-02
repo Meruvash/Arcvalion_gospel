@@ -34,7 +34,7 @@
  "corpo": [
   "O projeto original, do deputado Marcos Pollon (PL-MS), tornava imunes ao ITR os imóveis de até 4 módulos fiscais e reduzia alíquotas. O relator retirou essas partes por causa da perda de arrecadação de municípios e União sem estimativa de impacto, exigida pelo art. 113 do ADCT, e reescreveu o texto com foco no valor da terra nua.",
   "Pelo substitutivo, o VTN não se confunde com o valor de mercado: ficam fora benfeitorias, construções, lavouras, pastagens cultivadas, florestas plantadas e irrigação. O contribuinte pode usar laudo com ART na autoavaliação, e a Receita ou o município só podem rever o valor declarado com laudo técnico, notificação prévia e direito de defesa. A área ocupada por energia solar passa a ser não tributável, e as áreas ambientais podem ser comprovadas pelo CAR ou por laudo.",
-  "O texto também trata do ganho de capital na venda de imóvel rural, para que seja apurado pelo VTN dos anos de compra e venda, e proíbe o município conveniado de fiscalizar declarações de ITR de anos anteriores ao convênio com a Receita."
+  "Atualização (2/12): o projeto foi retirado de pauta a pedido do relator na reunião desta quarta-feira, segundo a pauta oficial. Não há nova data."
  ],
  "no_brasil": "Em novembro, o STJ manteve a recusa de um laudo de valor da terra nua e a cobrança com base no sistema de preços da Receita (SIPT) em Mato Grosso do Sul, caso noticiado aqui. O parecer cita decisões do STJ que afastaram o ITR em imóveis invadidos, como o REsp 963.499/PR.",
  "critica": [
@@ -199,8 +199,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-01T14:58:33-03:00",
+  "data": "2026-12-02T14:44:57-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-01T14:58:33-03:00"
+ "publicado_em": "2026-12-01T14:58:33-03:00",
+ "atualizado_em": "2026-12-02T14:44:57-03:00"
 }

@@ -34,7 +34,7 @@
  "corpo": [
   "O projeto, do deputado Cobalchini (MDB-SC), muda o decreto-lei que criou a Política de Garantia de Preços Mínimos, de 1966. No texto original, o preço mínimo do leite começaria em R$ 2,50 por litro. O relator tirou o valor da lei, por ficar defasado com a inflação e invadir a competência do Executivo, e pôs no lugar o custo médio nacional de produção como referência mínima obrigatória.",
   "Pelo substitutivo, os órgãos consultados têm papel técnico e consultivo, e a decisão continua com o Ministério da Agricultura e o Conselho Monetário Nacional. O governo poderá criar faixas regionais ou estaduais de preço mínimo conforme o custo local, desde que nenhuma fique abaixo do mínimo nacional. Um regulamento vai definir a metodologia do custo e a periodicidade das revisões.",
-  "O texto tramita de forma conclusiva e, depois da Agricultura, passa só pela Comissão de Constituição e Justiça. Não recebeu emendas na comissão."
+  "Atualização (2/12): o projeto foi retirado de pauta a pedido do relator na reunião desta quarta-feira, segundo a pauta oficial. Não há nova data. O texto tramita de forma conclusiva e, depois da Agricultura, passa só pela Comissão de Constituição e Justiça. Não recebeu emendas na comissão."
  ],
  "no_brasil": "Em dezembro de 2025, o preço de referência da política de preços mínimos era de R$ 1,88 por litro, enquanto o mercado pagava cerca de R$ 2,22, segundo a Conab à Agência Brasil. Na justificação, o autor cita a concorrência do leite subsidiado do Mercosul. Em Rondônia, a CPI do Leite da Assembleia mandou ao Cade, em novembro, dados que apontam concentração na compra do leite.",
  "critica": [
@@ -219,8 +219,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-02T02:29:55-03:00",
+  "data": "2026-12-02T14:44:57-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-02T02:29:55-03:00"
+ "publicado_em": "2026-12-02T02:29:55-03:00",
+ "atualizado_em": "2026-12-02T14:44:57-03:00"
 }
