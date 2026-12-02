@@ -1,0 +1,223 @@
+{
+ "slug": "pl-596-extingue-contribuicao-incra-0-2-folha-pagamento-comissao-agricultura",
+ "data": "2026-12-02",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Comissão de Agricultura vota fim da contribuição de 0,2% sobre a folha destinada ao Incra",
+ "lide": "Está na pauta da Comissão de Agricultura da Câmara desta quarta-feira (2) o parecer favorável ao PL 596/2026, que extingue a contribuição de 0,2% sobre a folha de pagamento das empresas destinada ao Incra. O relator, deputado Rodrigo da Zaeli (PL-MT), votou pela aprovação sem mudanças; o texto ainda passa por Finanças e Tributação e pela CCJ.",
+ "por_que_importa": "É um encargo cobrado sobre a folha que existe desde 1955 e encarece cada empregado registrado, inclusive no campo e na agroindústria, num momento em que a agropecuária fechou 10.359 vagas formais em outubro. O fim da cobrança mexe no custo do emprego e no caixa do Incra, que teria de ser financiado pelo orçamento.",
+ "numeros": [
+  [
+   "0,2%",
+   "é a alíquota da contribuição sobre a folha de salários das empresas destinada ao Incra",
+   "PL 596/2026 e parecer do relator"
+  ],
+  [
+   "1955",
+   "é o ano da lei que criou a contribuição, depois regulada pelo Decreto-Lei 1.146, de 1970",
+   "PL 596/2026, justificação"
+  ],
+  [
+   "2021",
+   "foi quando o STF validou a cobrança depois da Emenda 33, no Tema 495 (RE 630.898), como contribuição de intervenção no domínio econômico",
+   "STF, RE 630.898, tese publicada em 11/05/2021"
+  ],
+  [
+   "-10.359",
+   "foi o saldo de empregos com carteira assinada na agropecuária em outubro de 2026, segundo o Novo Caged",
+   "Agência Brasil, com dados do Ministério do Trabalho, 30/11/2026"
+  ]
+ ],
+ "corpo": [
+  "O projeto, do deputado Kim Kataguiri (União-SP), revoga o artigo do Decreto-Lei 1.146/1970 e os trechos da Lei 2.613/1955 que instituem a contribuição. As dívidas já constituídas até a lei entrar em vigor continuam cobráveis.",
+  "No parecer, o relator diz que a redução de encargos sobre a folha tem relevância direta para cadeias intensivas em mão de obra, como agricultura familiar, agroindústria e processamento primário. O autor afirma que a extinção não acaba com a reforma agrária, que poderia ser financiada por dotações da lei orçamentária, e sustenta que não se trata de renúncia de receita pela Lei de Responsabilidade Fiscal.",
+  "O texto tramita de forma conclusiva. O parecer foi apresentado em 14 de julho e o projeto não recebeu emendas na Comissão de Agricultura."
+ ],
+ "no_brasil": "Em 2021, o STF decidiu, por maioria, que a contribuição ao Incra continua válida depois da Emenda Constitucional 33, de 2001, e que a folha de salários pode ser sua base de cálculo, como contribuição de intervenção no domínio econômico. A extinção, portanto, depende de lei, e é isso que o projeto propõe.",
+ "critica": [
+  {
+   "fonte": "Deputado Rodrigo da Zaeli (PL-MT), relator, no parecer",
+   "texto": "a redução de encargos sobre a folha de pagamento possui relevância direta, especialmente em cadeias produtivas intensivas em mão de obra",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162585"
+  },
+  {
+   "fonte": "Deputado Kim Kataguiri (União-SP), autor, na justificação",
+   "texto": "a extinção da contribuição não implica a supressão das políticas públicas de reforma agrária ou de ordenamento fundiário",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3085189"
+  },
+  {
+   "fonte": "Contraponto",
+   "texto": "O próprio texto não estima quanto o Incra deixaria de receber, e a Comissão de Finanças e Tributação, próxima etapa, é a que analisa o impacto nas contas públicas.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162585"
+  }
+ ],
+ "para_quem": [
+  "Empregador rural e agroindústria com folha registrada: se virar lei, os 0,2% deixam de ser cobrados a partir de 1º de janeiro do ano seguinte; até lá, a contribuição segue devida",
+  "Quem tem dívida ou discussão judicial sobre a contribuição: o texto mantém cobráveis os créditos já constituídos",
+  "Produtor e assentado: a reforma agrária passaria a depender só do orçamento anual"
+ ],
+ "nao_e_para": [
+  "Não é lei: o parecer está na pauta e o texto ainda passa por Finanças e Tributação, pela CCJ e pelo Senado",
+  "Não perdoa contribuição atrasada: os créditos já constituídos continuam cobráveis",
+  "Não muda o Funrural nem outras contribuições do produtor rural"
+ ],
+ "veredito": "A gente apoia tirar peso da folha de quem emprega no campo: imposto sobre o emprego formal é imposto contra o emprego. Mas a conta precisa vir junto, para o fim do encargo não virar corte às cegas na regularização fundiária.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Rodrigo da Zaeli ao PL 596/2026",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162585",
+   "data": "14/07/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: PL 596/2026, texto e justificação (Dep. Kim Kataguiri)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3085189",
+   "data": "20/02/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta da reunião deliberativa da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Conjur: Contribuição de empresas ao Incra é constitucional, decide STF (RE 630.898, Tema 495)",
+   "url": "https://www.conjur.com.br/2021-abr-09/contribuicao-empresas-incra-constitucional-stf//?print=1",
+   "data": "09/04/2021",
+   "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Brasil: Caged, Brasil cria 3,2 mil empregos de carteira assinada em outubro",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
+   "data": "30/11/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 58,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Projeto que extingue a contribuição de 0,2% sobre a folha destinada ao Incra, tributo que pesa no emprego rural, na pauta da Comissão de Agricultura"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3162585"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Encargo sobre a folha de todas as empresas, inclusive rurais; ainda depende de duas comissões e do Senado"
+   },
+   "afinidade": {
+    "pontos": 16,
+    "porque": "Tributos do campo e custo do emprego rural, eixo da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Parecer na pauta da comissão nesta quarta-feira (2/12)"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Projeto, parecer e pauta oficial lidos na íntegra; decisão do STF conferida em reportagem com os votos"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Cruzamos o projeto com a decisão do STF que validou a contribuição em 2021"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: projeto e parecer (2)",
+    "Ato de quem tem poder: comissão põe em pauta (2)",
+    "Proximidade: nacional (2)",
+    "Utilidade: quando a cobrança acabaria (1)",
+    "Calendário: votação hoje (1)",
+    "Personagem com nome: Kim Kataguiri e Rodrigo da Zaeli (1)",
+    "Duas fontes independentes: parecer e decisão do STF (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PRL 1 CAPADR ao PL 596/2026: extingue a contribuição destinada ao INCRA",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Tributos do campo",
+  "coleta": "2026-12-02",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no projeto, no parecer e na pauta oficial; decisão do STF por reportagem com votos",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "se o item será votado hoje; arrecadação anual da contribuição"
+  },
+  "duplicidade": {
+   "grupo": "Tributos do campo",
+   "itens": [
+    "PL 596/2026",
+    "PRL 1 CAPADR",
+    "pauta CAPADR 2/12"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-01-plp-300-diferimento-ibs-cbs-venda-produto-agropecuario-audiencia-comissao-agricultura"
+  },
+  "seo": {
+   "intencao": "saber se a contribuição ao Incra vai acabar",
+   "entidades": [
+    "PL 596/2026",
+    "contribuição ao Incra",
+    "Kim Kataguiri",
+    "Rodrigo da Zaeli",
+    "Tema 495 STF"
+   ],
+   "termos": [
+    "fim contribuição Incra 0,2%",
+    "extinção contribuição Incra projeto",
+    "contribuição Incra folha de pagamento"
+   ],
+   "atualizacao": "atualizar com o resultado da votação na CAPADR"
+  },
+  "agro": {
+   "demanda": "Empregador rural e agroindústria que pagam 0,2% sobre a folha ao Incra",
+   "prazo": "votação na CAPADR em 2/12/2026; efeito em 1º de janeiro do ano seguinte à lei",
+   "quem": "Empresas e empregadores rurais com folha registrada"
+  }
+ },
+ "descricao_seo": "PL 596/2026 extingue a contribuição de 0,2% sobre a folha das empresas destinada ao Incra; relator na Comissão de Agricultura votou pela aprovação.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do parecer e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: conteúdo do projeto e do parecer citado literalmente; a decisão do STF é descrita pela tese do Tema 495 em reportagem com os votos; a nota diz que o texto não é lei e não perdoa débitos. Afirmação sobre o Funrural limita-se a dizer que o projeto não trata dele. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-596-extingue-contribuicao-incra-0-2-folha-pagamento-comissao-agricultura.jpg",
+  "credito": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil",
+  "alt": "Ministro do Trabalho, Luiz Marinho, apresenta os dados do Novo Caged de outubro, que mostraram perda de vagas formais na agropecuária, em Brasília (30/11/2026)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/rGt-OcCaDoZ3hgxPHLWCdwLZyJQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/30/img_9890.jpg?itok=PEOLn6wk",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-02T02:33:51-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-02T02:33:51-03:00"
+}
