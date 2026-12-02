@@ -1,0 +1,191 @@
+{
+ "slug": "stf-improbidade-culposa-ressarcimento-cofres-publicos-mantido-condenacoes-definitivas-tema-309",
+ "data": "2026-12-02",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "STF decide que fim da improbidade sem intenção não livra condenado de devolver dinheiro público",
+ "lide": "O STF decidiu, por maioria, que o fim da punição por improbidade administrativa sem intenção (culposa) não apaga a obrigação de devolver integralmente o dano aos cofres públicos. A Corte também manteve as sanções das condenações definitivas até 25 de outubro de 2021. O julgamento terminou em sessão virtual em 23/11 e foi divulgado pelo STF na segunda-feira (1º).",
+ "por_que_importa": "Dinheiro público desviado ou perdido por negligência é dinheiro de escola, posto de saúde e estrada. A decisão impede que mudanças na lei virem perdão de dívida para quem foi condenado e ainda não pagou.",
+ "numeros": [
+  [
+   "8 a 2",
+   "foi o placar: Moraes e mais sete ministros formaram a maioria; Toffoli e Gilmar Mendes ficaram vencidos",
+   "STF, 01/12/2026"
+  ],
+  [
+   "25/10/2021",
+   "é a data da Lei 14.230/2021, que passou a exigir dolo; condenações definitivas até ali ficam mantidas",
+   "STF, 01/12/2026"
+  ],
+  [
+   "Tema 309",
+   "é a repercussão geral do RE 656558, que em 2024 exigiu intenção para haver improbidade",
+   "STF, 01/12/2026"
+  ]
+ ],
+ "corpo": [
+  "Em 2024, o STF fixou que só há improbidade com intenção (dolo) e derrubou a punição por mera culpa. Nos embargos, o Ministério Público de São Paulo, a OAB e a União discutiram os efeitos práticos. O relator, Dias Toffoli, propôs parar de cobrar multas e ressarcimentos pendentes, acompanhado por Gilmar Mendes.",
+  "Prevaleceu o voto de Moraes: o ressarcimento não é punição, mas recomposição civil, e a conduta culposa segue como ilícito sujeito a indenização. Para ele, perdoar dívidas pendentes daria privilégio a quem não pagou em relação a quem cumpriu a decisão."
+ ],
+ "no_brasil": "Prefeituras, estados e a União podem continuar cobrando de ex-gestores e servidores condenados por improbidade culposa o valor do dano. As multas e outras sanções seguem valendo para condenações sem recurso até 25/10/2021.",
+ "critica": [
+  {
+   "fonte": "Voto do ministro Alexandre de Moraes, segundo o STF",
+   "texto": "O ressarcimento não é uma punição, mas uma recomposição civil para devolver o patrimônio público ao estado anterior ao dano.",
+   "citacao": false,
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-ressarcimento-e-punicoes-definitivas-por-improbidade-nao-intencional/"
+  },
+  {
+   "fonte": "Voto vencido do relator, Dias Toffoli, segundo o STF",
+   "texto": "Toffoli propôs manter só as situações consolidadas até 4/11/2024 e encerrar a cobrança de multas e ressarcimentos ainda em aberto nas condenações por culpa.",
+   "citacao": false,
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-ressarcimento-e-punicoes-definitivas-por-improbidade-nao-intencional/"
+  }
+ ],
+ "para_quem": [
+  "Contribuintes que pagam a conta do dano ao erário",
+  "Ex-prefeitos, gestores e servidores condenados por improbidade culposa",
+  "Procuradorias municipais e estaduais que cobram ressarcimento"
+ ],
+ "nao_e_para": [
+  "Não volta a punir improbidade culposa daqui para frente: continua exigido dolo",
+  "Não reabre condenações; trata de cobrança e efeitos",
+  "O acórdão ainda será publicado"
+ ],
+ "veredito": "Decisão correta. Errar com dinheiro público tem consequência, mesmo sem má-fé. Quem causou o prejuízo devolve, e quem já pagou não fica em desvantagem diante de quem esperou o perdão.",
+ "versiculo": {
+  "texto": "E, levantando-se Zaqueu, disse ao Senhor: Senhor, eis que eu dou aos pobres metade dos meus bens; e, se em alguma coisa tenho defraudado alguém, o restituo quadruplicado.",
+  "referencia": "Lucas 19.8",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "STF: STF mantém ressarcimento e punições definitivas por improbidade não intencional (01/12/2026)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-ressarcimento-e-punicoes-definitivas-por-improbidade-nao-intencional/",
+   "data": "01/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "STF: Confira os destaques do Plenário Virtual desta semana (13/11/2026)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-do-plenario-virtual-desta-semana-8/",
+   "data": "13/11/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 63,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Devolução de dinheiro público por condenados por improbidade e limites da reforma da lei"
+  },
+  "origem": {
+   "nome": "STF",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-ressarcimento-e-punicoes-definitivas-por-improbidade-nao-intencional/"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 25,
+    "porque": "Tese com repercussão geral já decidida, aplicável às cobranças em todo o país"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Uso do dinheiro público e combate à improbidade, com efeito indireto para as famílias"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Sessão encerrada em 23/11 e resultado divulgado em 01/12, dentro de 7 dias da divulgação"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Notícia oficial do STF com votos e pauta da sessão virtual"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Explica o que muda e o que não muda para cobranças pendentes"
+   }
+  },
+  "publico": {
+   "pontos": 14,
+   "eixos": {
+    "valor": 7,
+    "viral": 5,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: notícia oficial do STF (2)",
+    "Proximidade: nacional (2)",
+    "Personagens com nome: Moraes, Toffoli (1)",
+    "Utilidade: quem ainda pode ser cobrado (2)",
+    "Tema que já mobiliza o público: dinheiro público (3)",
+    "Conflito claro: perdão ou devolução (2)",
+    "Passagem bíblica que um pastor usaria: Lucas 19.8 (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "STF mantém ressarcimento e punições definitivas por improbidade não intencional",
+  "nucleo": "A - Brasil",
+  "categoria": "Política / STF",
+  "coleta": "2026-12-02",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no STF",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "acórdão não publicado"
+  },
+  "duplicidade": {
+   "grupo": "RE 656558 Tema 309 embargos",
+   "itens": [
+    "STF 01/12",
+    "STF 13/11"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber se condenado por improbidade culposa ainda tem de ressarcir",
+   "entidades": [
+    "STF",
+    "improbidade administrativa",
+    "Tema 309",
+    "Lei 14.230/2021",
+    "Alexandre de Moraes"
+   ],
+   "termos": [
+    "improbidade culposa ressarcimento stf",
+    "tema 309 embargos",
+    "lei 14.230 ressarcimento"
+   ],
+   "atualizacao": "publicação do acórdão"
+  }
+ },
+ "descricao_seo": "STF decide que o fim da improbidade culposa não livra condenado de ressarcir o erário e mantém sanções definitivas até 25/10/2021.",
+ "instituicao": "Supremo Tribunal Federal",
+ "editora": "Supremo Tribunal Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das notícias oficiais do STF, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: votos atribuídos conforme o STF; voto vencido registrado; nenhum condenado nomeado; opinião sobre a tese. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/stf-improbidade-culposa-ressarcimento-cofres-publicos-mantido-condenacoes-definitivas-tema-309.jpg",
+  "credito": "Foto: Valter Campanato/Agência Brasil",
+  "alt": "Ministro Flávio Dino, que votou com a maioria, em sessão do STF (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/VMe-Xwm0o9tRFDVsIvV3Q89I_1g=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/24/0d7a7271.jpg?itok=feW8gITg",
+  "pagina": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/dino-segue-moraes-e-vota-por-manter-passaportes-de-flavio-suspensos"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-02T02:29:01-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-02T02:29:01-03:00"
+}
