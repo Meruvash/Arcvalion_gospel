@@ -29,7 +29,7 @@
  "corpo": [
   "Em 31 de outubro, Dino havia mandado os estados da Amazônia Legal e do Pantanal informarem suas ações contra o fogo. Segundo o ministro, quase todos atenderam, mas Rondônia e Pará ficaram sem resposta depois do fim do prazo. A multa tem base nos artigos 139 e 536 do Código de Processo Civil.",
   "A cobrança ocorre na ADPF 743, ação da Rede Sustentabilidade de 2021 em que o STF reconheceu falhas estruturais nas políticas contra incêndios e desmatamento e passou a exigir relatórios periódicos da União e dos estados. Até a publicação, não localizamos manifestação do governo de Rondônia sobre a decisão.",
-  "Atualização (30/11): em nova decisão na ADPF 743, Dino mandou a União reforçar em cinco dias o combate ao fogo no Pará e no Maranhão, com Força Nacional e Forças Armadas se preciso. Rondônia deverá esclarecer se ainda há áreas que exigem mobilização e como garantirá a resposta antes da próxima estiagem, informou o STF."
+  "Atualização (30/11): em nova decisão na ADPF 743, Dino mandou a União reforçar em cinco dias o combate ao fogo no Pará e no Maranhão, com Força Nacional e Forças Armadas se preciso. Rondônia deverá esclarecer se ainda há áreas que exigem mobilização e como garantirá a resposta antes da próxima estiagem, informou o STF. Em 1º/12, Dino deu 15 dias úteis para a União e dez estados, Rondônia entre eles, relatarem multas, indenizações e desapropriações contra autores de incêndios intencionais."
  ],
  "no_brasil": "O prazo vence nesta semana. Se Rondônia entregar o relatório, não há multa; se não entregar, a cobrança diária começa a correr contra o Estado. O Pará vive a pior temporada de focos de calor para novembro em 17 anos, segundo dados do Inpe citados pelo Rondoniaovivo.",
  "critica": [
@@ -79,6 +79,12 @@
    "nome": "STF: STF determina reforço no combate a incêndios florestais no Pará e no Maranhão (30/11/2026)",
    "url": "https://noticias.stf.jus.br/postsnoticias/stf-determina-reforco-no-combate-a-incendios-florestais-no-para-e-no-maranhao/",
    "data": "30/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "STF: STF determina que União e estados informem medidas contra responsáveis por incêndios florestais (01/12/2026)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-determina-que-uniao-e-estados-informem-medidas-contra-responsaveis-por-incendios-florestais/",
+   "data": "01/12/2026",
    "tipo": "primaria"
   }
  ],
@@ -190,9 +196,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-01T02:30:31-03:00",
+  "data": "2026-12-02T02:31:01-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-11-30T02:28:34-03:00",
- "atualizado_em": "2026-12-01T02:30:31-03:00"
+ "atualizado_em": "2026-12-02T02:31:01-03:00"
 }
