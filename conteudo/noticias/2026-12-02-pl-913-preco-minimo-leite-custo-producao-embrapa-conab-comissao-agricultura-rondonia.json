@@ -1,0 +1,226 @@
+{
+ "slug": "pl-913-preco-minimo-leite-custo-producao-embrapa-conab-comissao-agricultura-rondonia",
+ "data": "2026-12-02",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Preço mínimo do leite atrelado ao custo de produção vai a voto na Comissão de Agricultura",
+ "lide": "A Comissão de Agricultura da Câmara tem na pauta desta quarta-feira (2), às 10h, o parecer favorável ao PL 913/2026, que obriga o governo a usar o custo médio nacional de produção do litro de leite como piso para o preço mínimo do produto. O substitutivo do relator, deputado Alceu Moreira (MDB-RS), exige consulta prévia de 30 dias a Embrapa, CNA, Conab e entidades do setor.",
+ "por_que_importa": "Preço mínimo abaixo do custo é garantia que não garante nada. Em Rondônia, o faturamento do leite deve cair 23,8% em 2026, e a produção do estado já encolheu um terço desde 2013. Amarrar o piso ao custo real é o mínimo que se espera de uma política de preço que leva esse nome.",
+ "numeros": [
+  [
+   "30 dias",
+   "de antecedência mínima da consulta obrigatória a Embrapa, CNA, Conab e entidades nacionais do leite antes de fixar ou rever o preço mínimo",
+   "PRL ao PL 913/2026, substitutivo, § 3º"
+  ],
+  [
+   "R$ 2,50",
+   "era o preço mínimo inicial por litro no projeto original; o relator retirou o valor fixo da lei",
+   "PL 913/2026 e parecer do relator"
+  ],
+  [
+   "R$ 1,25 x R$ 2,40",
+   "pago ao produtor e custo médio por litro em Santa Catarina, em fevereiro de 2026, segundo dados do Sindileite-SC citados pelo autor",
+   "PL 913/2026, justificação"
+  ],
+  [
+   "-23,8%",
+   "é a queda estimada do faturamento do leite em Rondônia em 2026",
+   "Mapa, VBP regional de outubro de 2026, em nota publicada aqui em 21/11"
+  ]
+ ],
+ "corpo": [
+  "O projeto, do deputado Cobalchini (MDB-SC), muda o decreto-lei que criou a Política de Garantia de Preços Mínimos, de 1966. No texto original, o preço mínimo do leite começaria em R$ 2,50 por litro. O relator tirou o valor da lei, por ficar defasado com a inflação e invadir a competência do Executivo, e pôs no lugar o custo médio nacional de produção como referência mínima obrigatória.",
+  "Pelo substitutivo, os órgãos consultados têm papel técnico e consultivo, e a decisão continua com o Ministério da Agricultura e o Conselho Monetário Nacional. O governo poderá criar faixas regionais ou estaduais de preço mínimo conforme o custo local, desde que nenhuma fique abaixo do mínimo nacional. Um regulamento vai definir a metodologia do custo e a periodicidade das revisões.",
+  "O texto tramita de forma conclusiva e, depois da Agricultura, passa só pela Comissão de Constituição e Justiça. Não recebeu emendas na comissão."
+ ],
+ "no_brasil": "Em dezembro de 2025, o preço de referência da política de preços mínimos era de R$ 1,88 por litro, enquanto o mercado pagava cerca de R$ 2,22, segundo a Conab à Agência Brasil. Na justificação, o autor cita a concorrência do leite subsidiado do Mercosul. Em Rondônia, a CPI do Leite da Assembleia mandou ao Cade, em novembro, dados que apontam concentração na compra do leite.",
+ "critica": [
+  {
+   "fonte": "Deputado Alceu Moreira (MDB-RS), relator, no parecer",
+   "texto": "A inserção de valores monetários nominais em diplomas legais é tecnicamente inadequada, pois torna a norma rapidamente obsoleta diante da inflação e das variações de mercado",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143007"
+  },
+  {
+   "fonte": "Deputado Cobalchini (MDB-SC), autor, na justificação",
+   "texto": "O setor leiteiro nacional atravessa momento de forte instabilidade.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3091768"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "O piso pelo custo vale para a formulação do preço mínimo, que é referência da política de garantia operada pela Conab; o projeto não obriga laticínios a pagar esse valor ao produtor.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143007"
+  }
+ ],
+ "para_quem": [
+  "Produtor de leite de Rondônia e de todo o país: se virar lei, o preço mínimo terá de partir do custo de produção apurado por Embrapa, CNA e Conab, com chance de faixa regional; acompanhe a votação de hoje",
+  "Cooperativas e sindicatos rurais: o texto prevê consulta a entidades nacionais do leite indicadas em regulamento, e é aí que o custo regional entra na conta",
+  "Quem vende abaixo do custo hoje: nada muda no preço pago pelo laticínio até a lei, o regulamento e as operações da Conab"
+ ],
+ "nao_e_para": [
+  "Não é lei: o parecer está na pauta e ainda passa pela CCJ e pelo Senado",
+  "Não fixa valor por litro: o R$ 2,50 do texto original foi retirado",
+  "Não é tabelamento: preço mínimo serve de referência para os instrumentos de apoio do governo, não obriga o comprador"
+ ],
+ "veredito": "Preço mínimo que fica abaixo do custo é só um número bonito no papel. A gente apoia amarrar o piso ao custo real, com conta feita por Embrapa e Conab e faixa regional. Agora falta o principal: orçamento para a Conab agir quando o preço despenca.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Alceu Moreira e substitutivo ao PL 913/2026",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143007",
+   "data": "09/06/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: PL 913/2026, texto e justificação (Dep. Cobalchini)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3091768",
+   "data": "03/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta da reunião deliberativa da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "O Paladino: VBP de Rondônia, leite cai 23,8% em 2026 (Mapa, VBP regional)",
+   "url": "https://opaladino.com.br/noticias/vbp-2026-rondonia-cafe-conilon-cai-28-leite-24-boi-sobe-ministerio-agricultura/",
+   "data": "21/11/2026",
+   "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Brasil: Conab compra 2,5 mil toneladas de leite em pó da agricultura familiar",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-12/conab-compra-25-mil-toneladas-de-leite-em-po-da-agricultura-familiar",
+   "data": "12/2025",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 63,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Preço mínimo do leite atrelado ao custo de produção, na pauta da Comissão de Agricultura; leite em crise em Rondônia"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143007"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Mexe na política de preço mínimo de toda a cadeia do leite; ainda depende da CCJ, do Senado e de regulamento"
+   },
+   "afinidade": {
+    "pontos": 18,
+    "porque": "Política agrícola e renda do produtor de leite, com forte peso em Rondônia"
+   },
+   "atualidade": {
+    "pontos": 14,
+    "porque": "Na pauta da comissão nesta quarta-feira (2/12), às 10h"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Parecer, substitutivo, projeto original e pauta oficial lidos na íntegra"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Cruzamos o projeto com a queda do leite em Rondônia e a CPI do Leite da Assembleia"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 7,
+    "viral": 4,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer e substitutivo (2)",
+    "Ato de quem tem poder: comissão põe em pauta (2)",
+    "Proximidade: nacional com dado de Rondônia (2)",
+    "Número forte: R$ 1,25 pago contra R$ 2,40 de custo (1)",
+    "Utilidade: o que muda para o produtor de leite (1)",
+    "Calendário: votação hoje (1)",
+    "Personagem com nome: Cobalchini e Alceu Moreira (1)",
+    "Duas fontes independentes: parecer e pauta oficial (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PRL ao PL 913/2026: critério técnico para o preço mínimo do leite",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Política de preços e leite",
+  "coleta": "2026-12-02",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no parecer, no substitutivo, no texto original e na pauta oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "se o item será votado hoje; dados do Sindileite-SC citados pelo autor"
+  },
+  "duplicidade": {
+   "grupo": "Leite",
+   "itens": [
+    "PL 913/2026",
+    "PRL CAPADR",
+    "pauta CAPADR 2/12"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-15-cpi-do-leite-alero-relatorio-final-proleite-cade-rondonia"
+  },
+  "seo": {
+   "intencao": "saber se vai haver preço mínimo do leite pelo custo de produção",
+   "entidades": [
+    "PL 913/2026",
+    "preço mínimo do leite",
+    "PGPM",
+    "Conab",
+    "Embrapa",
+    "Alceu Moreira",
+    "Cobalchini"
+   ],
+   "termos": [
+    "preço mínimo do leite projeto",
+    "preço mínimo leite custo de produção",
+    "PL 913 2026 leite"
+   ],
+   "atualizacao": "atualizar com o resultado da votação na CAPADR"
+  },
+  "agro": {
+   "demanda": "Produtor de leite que vende abaixo do custo e depende da política de preço mínimo",
+   "prazo": "votação na CAPADR em 2/12/2026",
+   "quem": "Produtores de leite, cooperativas e laticínios; Rondônia com queda de 23,8% no faturamento do leite"
+  }
+ },
+ "descricao_seo": "PL 913/2026 manda usar o custo médio de produção como piso do preço mínimo do leite, com consulta a Embrapa, CNA e Conab; comissão vota em 2/12.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do parecer e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: dispositivos do substitutivo descritos como estão; frases do relator e do autor citadas literalmente; dados do Sindileite-SC atribuídos ao autor; dado de Rondônia vem de nota nossa com fonte no Mapa. A nota diz que o texto não é lei nem tabelamento. A opinião mira a política, não pessoas. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-913-preco-minimo-leite-custo-producao-embrapa-conab-comissao-agricultura-rondonia.jpg",
+  "credito": "Foto: Marcello Casal Jr./Agência Brasil (arquivo)",
+  "alt": "Produtor faz a ordenha mecânica de vacas num curral (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/ZNCZLMeoe7jiawVD_rd6deelJRA=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/ordenha_de_vaca.jpg?itok=M8WAp5dH",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-09/producao-de-leite-bate-recorde-mesmo-com-reducao-de-vacas-ordenhadas"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-02T02:29:55-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-02T02:29:55-03:00"
+}
