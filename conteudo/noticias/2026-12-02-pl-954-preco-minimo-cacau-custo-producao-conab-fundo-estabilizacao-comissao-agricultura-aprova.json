@@ -1,0 +1,200 @@
+{
+ "slug": "pl-954-preco-minimo-cacau-custo-producao-conab-fundo-estabilizacao-comissao-agricultura-aprova",
+ "data": "2026-12-02",
+ "categoria": "chamada-agro",
+ "status": "revisao",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Comissão aprova preço mínimo do cacau pelo custo e compra pela Conab após 30 dias de queda",
+ "lide": "A Comissão de Agricultura da Câmara aprovou nesta quarta-feira (2) o PL 954/2026, que cria preço mínimo de garantia para a amêndoa de cacau calculado pelo custo de produção. Se o preço de mercado ficar abaixo do mínimo por mais de 30 dias seguidos, a Conab terá de comprar o excedente ou emprestar com juros de 1% ao ano.",
+ "por_que_importa": "O cacau passou de mais de US$ 12 mil a tonelada em 2024 para quedas de mais de 24% em menos de um mês em 2025, segundo o autor, e nunca teve preço mínimo, ao contrário do café. O texto tira da gaveta do governo a decisão de agir: a intervenção passa a ser obrigatória, desde que haja dinheiro no fundo.",
+ "numeros": [
+  [
+   "30 dias",
+   "seguidos de preço de mercado abaixo do mínimo obrigam a Conab a comprar (AGF) ou emprestar (EGF) aos produtores familiares",
+   "Substitutivo ao PL 954/2026, art. 3º"
+  ],
+  [
+   "1% ao ano",
+   "é o juro do empréstimo da Conab com a amêndoa como penhor, por até 12 meses; e o custo máximo do hedge cambial para exportadores",
+   "Substitutivo, arts. 3º e 7º"
+  ],
+  [
+   "20%",
+   "de variação nos custos de produção em um ano permite revisão extraordinária do preço mínimo",
+   "Substitutivo, art. 2º, § 3º"
+  ],
+  [
+   "31 de março",
+   "é a data-limite anual para a Conab publicar o relatório de custos, preços e intervenções",
+   "Substitutivo, art. 8º"
+  ]
+ ],
+ "corpo": [
+  "Pelo substitutivo do relator, deputado Albuquerque (Republicanos-RR), o preço mínimo será fixado todo ano pelo Executivo com base em parecer da Conab, que apurará entre produtores familiares o custo variável, o custo fixo e o custo de oportunidade da terra. O mínimo não poderá ficar abaixo do custo total de produção.",
+  "O texto cria o Fundo de Estabilização da Cacauicultura, com recursos do orçamento, contrapartidas dos estados produtores que aderirem e doações, gerido por conselho com governo, produtores e uma entidade ambiental. O fundo também bancaria hedge cambial pelo Banco do Brasil e pelo Banco da Amazônia para quem exporta direto.",
+  "Mas a compra e o empréstimo obrigatórios ficam condicionados a haver recursos no fundo ou fonte de custeio identificada. O projeto é do deputado Félix Mendonça Júnior (PDT-BA), o mesmo autor do Pronaf Cacau, aprovado na mesma reunião."
+ ],
+ "no_brasil": "A política de garantia de preços mínimos, de 1966, já cobre culturas como café, arroz, milho e trigo, operada pela Conab, segundo o parecer. O cacau é cultivado na Bahia, no Pará e também em Rondônia, onde é alternativa de renda para a agricultura familiar.",
+ "critica": [
+  {
+   "fonte": "Deputado Albuquerque (Republicanos-RR), relator, no parecer",
+   "texto": "A cacauicultura familiar brasileira carece, há décadas, de instrumento de proteção de renda equivalente ao disponível para o café, o arroz, o milho e o trigo.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169910"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "A obrigação da Conab depende de dinheiro no fundo ou de fonte de custeio; sem dotação no orçamento, a intervenção automática não sai do papel.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169910"
+  }
+ ],
+ "para_quem": [
+  "Produtor familiar de cacau, inclusive em Rondônia e no Pará: se virar lei, terá preço mínimo pelo custo e compra ou empréstimo da Conab quando o preço cair por mais de 30 dias",
+  "Cooperativas que exportam cacau: o texto prevê hedge cambial subsidiado de até 1% ao ano",
+  "Até a lei e o fundo terem dinheiro: não há preço mínimo do cacau em vigor"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa por Finanças e Tributação, pela CCJ e pelo Senado",
+  "A intervenção obrigatória vale para produtores familiares e depende de recursos no fundo",
+  "Não tabela o preço pago pela indústria: é garantia do governo, não obrigação do comprador"
+ ],
+ "veredito": "A gente comemora: cacau é de lavoura familiar e de preço doido, e o produtor merece a mesma proteção que o café tem há décadas. O texto acerta ao fazer a Conab agir sem esperar decisão política; agora precisa de dinheiro no fundo para valer.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: parecer às emendas e novo substitutivo do relator Albuquerque ao PL 954/2026",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169910",
+   "data": "10/08/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: PL 954/2026, texto e justificação (Dep. Félix Mendonça Júnior)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3092908",
+   "data": "04/03/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: resultado da reunião deliberativa da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 61,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Preço mínimo de garantia para o cacau com intervenção obrigatória da Conab, aprovado na Comissão de Agricultura"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Cria proteção de renda inédita para o cacau; ainda depende de duas comissões, Senado e recursos"
+   },
+   "afinidade": {
+    "pontos": 17,
+    "porque": "Política de preços e renda do produtor, eixo da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 16,
+    "porque": "Aprovado na reunião da Comissão de Agricultura desta quarta-feira (2/12), conforme o resultado oficial publicado nos dados abertos da Câmara"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Substitutivo final, texto original e resultado oficial da reunião conferidos"
+   },
+   "originalidade": {
+    "pontos": 3,
+    "porque": "Detalhamos o gatilho de 30 dias e a condição de recursos no fundo"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: substitutivo final (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Proximidade: nacional com Rondônia (2)",
+    "Número forte: 30 dias e juros de 1% (1)",
+    "Utilidade: quando a Conab age (1)",
+    "Personagem com nome: Félix Mendonça Júnior e Albuquerque (1)",
+    "Calendário: próximas comissões (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PES 1 CAPADR ao PL 954/2026: preço mínimo de garantia do cacau e Fundo de Estabilização da Cacauicultura",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Política de preços",
+  "coleta": "2026-12-02",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no substitutivo final, no texto original e no resultado oficial da reunião",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "dados de preço internacional citados pelo autor"
+  },
+  "duplicidade": {
+   "grupo": "Cacau",
+   "itens": [
+    "PL 954/2026",
+    "CAPADR 2/12"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-02-pl-894-pronaf-cacau-juros-1-por-cento-selo-verde-15-anos-comissao-agricultura"
+  },
+  "seo": {
+   "intencao": "saber se o cacau vai ter preço mínimo",
+   "entidades": [
+    "PL 954/2026",
+    "preço mínimo do cacau",
+    "Conab",
+    "Fundo de Estabilização da Cacauicultura",
+    "Albuquerque",
+    "Félix Mendonça Júnior"
+   ],
+   "termos": [
+    "preço mínimo do cacau",
+    "PL 954 2026 cacau",
+    "Conab compra cacau preço mínimo"
+   ],
+   "atualizacao": "atualizar com a tramitação na Comissão de Finanças e Tributação"
+  },
+  "agro": {
+   "demanda": "Produtor familiar de cacau exposto à queda abrupta de preço sem nenhum instrumento de garantia",
+   "prazo": "aprovado na CAPADR em 2/12/2026; segue para CFT e CCJ",
+   "quem": "Produtores familiares e cooperativas de cacau, inclusive em Rondônia e no Pará"
+  }
+ },
+ "descricao_seo": "Comissão de Agricultura aprova PL 954/2026: preço mínimo do cacau pelo custo de produção e compra da Conab após 30 dias de preço abaixo do mínimo.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do parecer e do resultado oficial, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: dispositivos do substitutivo final descritos como estão; frase do relator citada literalmente; dados de preço atribuídos ao autor; a nota diz que o texto não é lei e que a intervenção depende de recursos. Menção ao cultivo em Rondônia é genérica, sem número. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-954-preco-minimo-cacau-custo-producao-conab-fundo-estabilizacao-comissao-agricultura-aprova.jpg",
+  "credito": "Foto: Reprodução/TV Brasil, via Agência Brasil (arquivo)",
+  "alt": "Agricultor colhe frutos de cacau sob a sombra das árvores numa lavoura (imagem de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte (EBC)",
+  "origem": "https://imagens.ebc.com.br/VTANOIRjeYbOAtlyZrY6OK7QqQE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/plantacao_de_cacau.jpg?itok=KkChiMcz",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2022-11/cacau-da-bahia-ressurge-como-zona-cacaueira"
+ },
+ "publicado_em": "2026-12-02T17:47:36+00:00"
+}
