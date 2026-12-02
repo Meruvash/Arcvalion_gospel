@@ -2,11 +2,11 @@
  "slug": "pl-954-preco-minimo-cacau-custo-producao-conab-fundo-estabilizacao-comissao-agricultura-aprova",
  "data": "2026-12-02",
  "categoria": "chamada-agro",
- "status": "revisao",
+ "status": "publicado",
  "manchete": false,
  "opiniao_forte": false,
  "selo": "Boa notícia",
- "titulo": "Comissão aprova preço mínimo do cacau pelo custo e compra pela Conab após 30 dias de queda",
+ "titulo": "Comissão aprova preço mínimo do cacau pelo custo e compra da Conab na queda",
  "lide": "A Comissão de Agricultura da Câmara aprovou nesta quarta-feira (2) o PL 954/2026, que cria preço mínimo de garantia para a amêndoa de cacau calculado pelo custo de produção. Se o preço de mercado ficar abaixo do mínimo por mais de 30 dias seguidos, a Conab terá de comprar o excedente ou emprestar com juros de 1% ao ano.",
  "por_que_importa": "O cacau passou de mais de US$ 12 mil a tonelada em 2024 para quedas de mais de 24% em menos de um mês em 2025, segundo o autor, e nunca teve preço mínimo, ao contrário do café. O texto tira da gaveta do governo a decisão de agir: a intervenção passa a ser obrigatória, desde que haja dinheiro no fundo.",
  "numeros": [
@@ -196,5 +196,10 @@
   "origem": "https://imagens.ebc.com.br/VTANOIRjeYbOAtlyZrY6OK7QqQE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/plantacao_de_cacau.jpg?itok=KkChiMcz",
   "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2022-11/cacau-da-bahia-ressurge-como-zona-cacaueira"
  },
- "publicado_em": "2026-12-02T17:47:36+00:00"
+ "publicado_em": "2026-12-02T14:48:08-03:00",
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-02T14:48:08-03:00",
+  "modo": "automatica"
+ }
 }
