@@ -1,0 +1,212 @@
+{
+ "slug": "pl-6168-georreferenciamento-subsidio-imoveis-rurais-menos-25-hectares-prazo-2029-comissao-agricultura",
+ "data": "2026-12-02",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Projeto autoriza governo a pagar georreferenciamento de sítios com menos de 25 hectares",
+ "lide": "A Comissão de Agricultura da Câmara pode votar nesta quarta-feira (2) o PL 6168/2025, que cria uma política de apoio ao georreferenciamento de imóveis rurais com menos de 25 hectares e autoriza o governo a pagar, no todo ou em parte, o levantamento. O parecer do relator, deputado Pezenti (MDB-SC), já foi lido e teve pedido de vista encerrado em 18 de novembro.",
+ "por_que_importa": "Sem georreferenciamento certificado, o pequeno imóvel trava na hora de vender, desmembrar, registrar herança ou pegar crédito, e o levantamento pode custar quase o valor da terra. O prazo para os menores imóveis vai até 21 de outubro de 2029, mas a conta do topógrafo chega antes.",
+ "numeros": [
+  [
+   "25 hectares",
+   "é o limite de área dos imóveis que poderiam receber a subvenção",
+   "PRL ao PL 6168/2025, art. 2º do substitutivo"
+  ],
+  [
+   "21/10/2029",
+   "é o prazo final unificado do georreferenciamento obrigatório, pelo Decreto 12.689/2025, segundo o autor",
+   "PL 6168/2025, justificação, citada no parecer"
+  ],
+  [
+   "0",
+   "emendas apresentadas: o projeto já teve o parecer lido e a vista encerrada na comissão",
+   "Câmara dos Deputados, tramitação do PL 6168/2025"
+  ],
+  [
+   "3 comissões",
+   "analisam o texto de forma conclusiva antes do Senado: Agricultura, Finanças e Tributação e Constituição e Justiça",
+   "Câmara dos Deputados, tramitação"
+  ]
+ ],
+ "corpo": [
+  "O projeto, do deputado Fabio Schiochet (União-SC), criava um programa, o Pronageo. O relator trocou por uma política nacional com diretrizes e autorização para o Executivo conceder subvenção, para evitar questionamento de que o Congresso estaria criando programa de governo. A essência, o apoio público ao custeio, foi mantida.",
+  "Pelo substitutivo, um regulamento vai definir as modalidades de apoio, quem tem prioridade, os valores máximos, os padrões técnicos e o credenciamento de profissionais e empresas. O governo poderá firmar acordos com o Incra, universidades e entidades de assistência técnica para fazer e certificar os levantamentos, que deverão ser integrados ao CAR e ao Sigef.",
+  "Na mesma pauta está o PL 5020/2025, que prevê prioridade e simplificação na regularização fundiária de imóveis de até quatro módulos fiscais, com integração entre CAR, cadastro de imóveis rurais e sistemas fundiários da União."
+ ],
+ "no_brasil": "O georreferenciamento certificado pelo Incra (Sigef) é exigido para registrar mudanças em imóveis rurais conforme prazos escalonados do Decreto 4.449/2002, que o Decreto 12.689/2025 unificou em 21 de outubro de 2029, segundo a justificação do projeto. Em Rondônia, a regularização fundiária é uma das maiores travas de acesso ao crédito.",
+ "critica": [
+  {
+   "fonte": "Deputado Pezenti (MDB-SC), relator, no parecer",
+   "texto": "O elevado custo do levantamento georreferenciado, frequentemente desproporcional ao valor do próprio imóvel, constitui barreira concreta de acesso à regularização fundiária",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3142377"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "O substitutivo só autoriza a subvenção: não obriga o governo a pagar, não fixa valores e depende de dotação no orçamento e de regulamento.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3142377"
+  }
+ ],
+ "para_quem": [
+  "Dono ou posseiro de sítio com menos de 25 hectares que ainda não georreferenciou: se virar lei e for regulamentado, o governo poderá bancar parte ou todo o levantamento; o prazo final é 21/10/2029",
+  "Quem precisa vender, inventariar ou desmembrar antes disso: o georreferenciamento pode ser exigido já no cartório, conforme o caso",
+  "Prefeituras, sindicatos e Emater: o texto prevê acordos e mutirões com o Incra e a assistência técnica"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa por duas comissões e pelo Senado",
+  "Não garante dinheiro: é autorização, sem valor nem prazo para o governo começar a pagar",
+  "Não muda o prazo de 2029 nem dispensa a certificação no Sigef"
+ ],
+ "veredito": "A gente apoia: exigir do pequeno produtor um levantamento que custa quase o valor da terra é empurrá-lo para a informalidade. Mas autorização sem orçamento é promessa; o teste será o dinheiro aparecer antes de 2029.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Pezenti e substitutivo ao PL 6168/2025",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3142377",
+   "data": "03/06/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: PL 6168/2025, texto e justificação (Dep. Fabio Schiochet)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3059211",
+   "data": "03/12/2025",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta da reunião deliberativa da CAPADR de 2/12/2026 e tramitação do PL 6168/2025",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2592263/tramitacoes",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Tião Medeiros ao PL 5020/2025",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3140581",
+   "data": "01/06/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 58,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Subvenção ao georreferenciamento de pequenos imóveis rurais, com prazo final em 2029, na pauta da Comissão de Agricultura"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3142377"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Atinge pequenos imóveis rurais que precisam de certificação até 2029; depende de orçamento e regulamento"
+   },
+   "afinidade": {
+    "pontos": 16,
+    "porque": "Regularização fundiária ligada ao acesso a crédito rural, tema forte em Rondônia"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Na pauta da comissão nesta quarta-feira (2/12), com vista já encerrada"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Parecer, substitutivo, projeto original e tramitação lidos nos sistemas da Câmara"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Juntamos o prazo de 2029 ao projeto e ao PL 5020 da mesma pauta"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer e substitutivo (2)",
+    "Ato de quem tem poder: comissão põe em pauta (2)",
+    "Proximidade: nacional (2)",
+    "Utilidade: prazo de 2029 e quem pode ser atendido (1)",
+    "Calendário: votação hoje (1)",
+    "Personagem com nome: Pezenti e Fabio Schiochet (1)",
+    "Duas fontes independentes: parecer e tramitação (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PRL ao PL 6168/2025: Política Nacional de Apoio ao Georreferenciamento de Pequenos Imóveis Rurais",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Regularização fundiária",
+  "coleta": "2026-12-02",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no parecer, no substitutivo e na tramitação oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "texto do Decreto 12.689/2025 lido só como citado pelo autor (Planalto fora do ar); se o item será votado hoje"
+  },
+  "duplicidade": {
+   "grupo": "Regularização fundiária",
+   "itens": [
+    "PL 6168/2025",
+    "PL 5020/2025",
+    "pauta CAPADR 2/12"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-23-faixa-de-fronteira-imoveis-rurais-ratificacao-prazo-20-anos-comissao-camara-pl-674"
+  },
+  "seo": {
+   "intencao": "saber o prazo do georreferenciamento e se o governo vai pagar para pequenos imóveis",
+   "entidades": [
+    "georreferenciamento",
+    "PL 6168/2025",
+    "Pronageo",
+    "Sigef",
+    "Incra",
+    "Pezenti"
+   ],
+   "termos": [
+    "georreferenciamento pequeno imóvel prazo 2029",
+    "subsídio georreferenciamento 25 hectares",
+    "Pronageo projeto"
+   ],
+   "atualizacao": "atualizar com o resultado da votação na CAPADR"
+  },
+  "agro": {
+   "demanda": "Pequeno produtor que não consegue pagar o georreferenciamento exigido para registrar, vender ou financiar o imóvel",
+   "prazo": "votação na CAPADR em 2/12/2026; prazo final do georreferenciamento em 21/10/2029",
+   "quem": "Proprietários e posseiros de imóveis rurais com menos de 25 hectares"
+  }
+ },
+ "descricao_seo": "PL 6168/2025 autoriza o governo a subsidiar o georreferenciamento de imóveis rurais com menos de 25 hectares; prazo final é 21/10/2029.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do parecer e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: conteúdo do substitutivo descrito como está; frase do relator citada literalmente; prazo de 2029 atribuído à justificação do autor; a nota diz que o texto só autoriza e não garante dinheiro. Afirmação sobre exigência em cartório formulada com ressalva ('conforme o caso'). Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-6168-georreferenciamento-subsidio-imoveis-rurais-menos-25-hectares-prazo-2029-comissao-agricultura.jpg",
+  "credito": "Philips Koninck, Paisagem panorâmica com propriedade rural (c. 1649), The Metropolitan Museum of Art",
+  "alt": "Pintura holandesa do século XVII com vista panorâmica de campos, estradas e propriedades rurais sob céu de nuvens",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DP145898.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/436830"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-02T02:39:53-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-02T02:39:53-03:00"
+}
