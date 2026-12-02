@@ -28,7 +28,8 @@
  ],
  "corpo": [
   "A PEC, enviada pelo governo, põe o Sistema Único de Segurança Pública na Constituição, amplia a participação da União, permite a criação de polícias municipais e endurece as regras para chefes e integrantes de facções e milícias, com prisão em estabelecimento de segurança máxima, restrição à progressão de regime e confisco de bens. Como o texto é o mesmo aprovado pela Câmara, será promulgado pelo Congresso.",
-  "Pelo desmembramento votaram 38 senadores, entre eles 10 do PSD, 9 do PT, 7 do MDB e 7 do PSB. Contra, 36, entre eles 12 do PL, 7 do PP e 6 do Republicanos. O presidente do Senado, Davi Alcolumbre, prometeu dar celeridade às propostas paralelas e disse esperar um requerimento de calendário especial."
+  "Pelo desmembramento votaram 38 senadores, entre eles 10 do PSD, 9 do PT, 7 do MDB e 7 do PSB. Contra, 36, entre eles 12 do PL, 7 do PP e 6 do Republicanos. O presidente do Senado, Davi Alcolumbre, prometeu dar celeridade às propostas paralelas e disse esperar um requerimento de calendário especial.",
+  "Atualização (01/12): o Congresso marcou para quinta-feira (3), às 10h, a sessão solene de promulgação da PEC da Segurança Pública, conduzida por Davi Alcolumbre, informou a Agência Senado. Lula escolheu Geraldo Alckmin para o futuro Ministério da Segurança Pública."
  ],
  "no_brasil": "Os três senadores de Rondônia se dividiram: Confúcio Moura (MDB) votou pelo desmembramento; Marcos Rogério (PL) e Jaime Bagattoli (PL) votaram contra. Segundo a Agência Senado, a Câmara já criou em agosto uma comissão especial sobre a maioridade penal. Parte dos juristas considera o art. 228 da Constituição cláusula pétrea, como lembrou o relator.",
  "critica": [
@@ -84,6 +85,12 @@
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/senado-aprova-pec-da-seguranca-publica-sem-reducao-da-maioridade-penal",
    "data": "03/11/2026",
    "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Senado: Congresso Nacional vai promulgar PEC da Segurança Pública nesta quinta-feira (01/12/2026)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/01/congresso-nacional-vai-promulgar-pec-da-seguranca-publica-nesta-quinta-feira",
+   "data": "01/12/2026",
+   "tipo": "primaria"
   }
  ],
  "crivo": {
@@ -206,8 +213,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-04T02:26:16-03:00",
+  "data": "2026-12-02T02:30:10-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-11-04T02:26:16-03:00"
+ "publicado_em": "2026-11-04T02:26:16-03:00",
+ "atualizado_em": "2026-12-02T02:30:10-03:00"
 }
