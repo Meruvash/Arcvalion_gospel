@@ -1,0 +1,190 @@
+{
+ "slug": "stf-julga-recusa-tratamento-transfusao-sangue-contra-vontade-objecao-consciencia-adpf-618-642",
+ "data": "2026-12-02",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "STF julga nesta semana se médico pode fazer transfusão de sangue contra a vontade do paciente",
+ "lide": "O Plenário do STF tem na pauta desta quarta e quinta-feira (2 e 3) duas ações sobre recusa a tratamento médico: a ADPF 618, contra normas que obrigam médicos a fazer transfusão de sangue mesmo contra a vontade de pacientes adultos e capazes, e a ADPF 642, sobre a resolução do CFM que trata da recusa terapêutica e da objeção de consciência, informou o STF.",
+ "por_que_importa": "O caso toca o coração da liberdade de crença: até onde o Estado pode impor um tratamento a um adulto lúcido que o recusa por fé. Testemunhas de Jeová são o exemplo mais conhecido, mas a decisão vale para qualquer paciente e para o médico que tem objeção de consciência.",
+ "numeros": [
+  [
+   "618",
+   "é a ADPF contra normas do CFM e do Cremerj que obrigam a transfusão",
+   "STF, 01/12/2026"
+  ],
+  [
+   "642",
+   "é a ADPF sobre a resolução do CFM de recusa terapêutica e objeção de consciência",
+   "STF, 01/12/2026"
+  ],
+  [
+   "2 e 3/12",
+   "são as datas das sessões em que as ações estão pautadas",
+   "STF, 01/12/2026"
+  ]
+ ],
+ "corpo": [
+  "Segundo o STF, a norma do CFM questionada na ADPF 642 assegura ao paciente capaz, lúcido e consciente o direito de recusar tratamentos eletivos, desde que ciente das consequências, e trata também da objeção de consciência do médico. As duas ações estavam previstas para setembro e voltaram à pauta agora.",
+  "O tema já passou pelo Supremo em recursos com repercussão geral: no julgamento dos REs 979742 e 1212272, o STF definiu que a liberdade religiosa pode justificar que o poder público custeie tratamentos diferenciados e que fiéis podem recusar procedimentos contrários à sua crença, como Testemunhas de Jeová em relação à transfusão."
+ ],
+ "no_brasil": "Se o STF derrubar a obrigação, hospitais e médicos terão de respeitar a recusa expressa de adultos capazes, inclusive a feita antes do atendimento. O julgamento pode ser adiado ou interrompido por pedido de vista, como ocorre com frequência na pauta do Plenário.",
+ "critica": [
+  {
+   "fonte": "STF, sobre o precedente dos REs 979742 e 1212272",
+   "texto": "A decisão com repercussão geral reafirma a posição do Supremo de conciliar a liberdade religiosa com os direitos constitucionais à vida e à saúde.",
+   "citacao": true,
+   "url": "https://noticias.stf.jus.br/postsnoticias/ministro-barroso-e-a-constituicao-cidada-37-anos-de-direitos-na-pratica/"
+  },
+  {
+   "fonte": "Argumento das normas do CFM e do Cremerj, segundo o STF",
+   "texto": "As regras questionadas obrigam o médico a fazer a transfusão mesmo contra a vontade prévia do paciente adulto e capaz, priorizando a preservação da vida.",
+   "citacao": false,
+   "url": "https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/"
+  }
+ ],
+ "para_quem": [
+  "Pacientes que recusam tratamentos por convicção religiosa",
+  "Médicos, hospitais e capelães hospitalares",
+  "Igrejas e famílias que orientam membros em decisões de saúde"
+ ],
+ "nao_e_para": [
+  "Não há decisão ainda: as ações estão pautadas para 2 e 3/12",
+  "Trata de adultos capazes; o caso de crianças segue outras regras",
+  "O julgamento pode ser adiado ou suspenso por pedido de vista"
+ ],
+ "veredito": "Liberdade de consciência não é favor do Estado. Um adulto lúcido tem o direito de recusar um tratamento por fé, e o médico tem o direito de não agir contra a própria consciência. O STF deve manter a coerência com o que já decidiu.",
+ "versiculo": {
+  "texto": "Porém, respondendo Pedro e os apóstolos, disseram: Mais importa obedecer a Deus do que aos homens.",
+  "referencia": "Atos 5.29",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "STF: Confira os destaques da pauta do Plenário do STF para dezembro (01/12/2026)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/",
+   "data": "01/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "STF: Ministro Barroso e a Constituição Cidadã: 37 anos de direitos na prática (10/10/2025)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/ministro-barroso-e-a-constituicao-cidada-37-anos-de-direitos-na-pratica/",
+   "data": "10/10/2025",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 63,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "liberdade",
+   "porque": "Liberdade religiosa e de consciência diante de tratamento médico imposto"
+  },
+  "origem": {
+   "nome": "STF",
+   "url": "https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 5,
+    "porque": "ADPFs 618 e 642 pautadas no Plenário para 2 e 3/12; a decisão definirá a regra para hospitais e médicos de todo o país"
+   },
+   "afinidade": {
+    "pontos": 20,
+    "porque": "Liberdade de crença e objeção de consciência, tema central do público"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Julgamento marcado para 2 e 3/12, pauta divulgada em 01/12"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Pauta oficial do STF e precedente descrito pelo próprio Tribunal"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Liga a nova pauta ao que o STF já decidiu em repercussão geral"
+   }
+  },
+  "publico": {
+   "pontos": 18,
+   "eixos": {
+    "valor": 7,
+    "viral": 6,
+    "cristao": 5
+   },
+   "criterios": [
+    "Documento primário: pauta oficial do STF (2)",
+    "Proximidade: nacional (2)",
+    "Utilidade: o que pode mudar para paciente e médico (3)",
+    "Tema que já mobiliza o público: fé e medicina (3)",
+    "Conflito claro: liberdade de crença e dever de tratar (3)",
+    "Passagem bíblica que um pastor usaria: Atos 5.29 (2)",
+    "Gancho cristão direto: consciência diante de Deus (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Confira os destaques da pauta do Plenário do STF para dezembro",
+  "nucleo": "A - Brasil",
+  "categoria": "Liberdade religiosa / STF",
+  "coleta": "2026-12-02",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no STF",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "se o julgamento de fato começa nesta semana"
+  },
+  "duplicidade": {
+   "grupo": "ADPF 618 e 642",
+   "itens": [
+    "STF 01/12"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber se o médico pode fazer transfusão contra a vontade do paciente",
+   "entidades": [
+    "STF",
+    "ADPF 618",
+    "ADPF 642",
+    "CFM",
+    "Testemunhas de Jeová"
+   ],
+   "termos": [
+    "transfusão de sangue contra vontade stf",
+    "recusa terapêutica cfm stf",
+    "objeção de consciência médico"
+   ],
+   "atualizacao": "resultado do julgamento"
+  }
+ },
+ "descricao_seo": "STF pauta para 2 e 3/12 as ADPFs 618 e 642, sobre transfusão de sangue contra a vontade do paciente e objeção de consciência do médico.",
+ "instituicao": "Supremo Tribunal Federal",
+ "editora": "Supremo Tribunal Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das notícias oficiais do STF, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: deixa claro que não há decisão; precedente descrito nos termos do STF; o lado das normas do CFM registrado; nenhum grupo desqualificado. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/stf-julga-recusa-tratamento-transfusao-sangue-contra-vontade-objecao-consciencia-adpf-618-642.jpg",
+  "credito": "Foto: Marcello Casal Jr./Agência Brasil",
+  "alt": "Estátua da Justiça em frente ao Supremo Tribunal Federal (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/okB-tE75oY_7pPSoojizYhidhCo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/stf_1908200976.jpg?itok=sN9FfQfe",
+  "pagina": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/stf-mantem-indicacao-previa-de-valor-em-acoes-trabalhistas"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-02T02:26:25-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-02T02:26:25-03:00"
+}
