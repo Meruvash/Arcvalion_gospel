@@ -1,0 +1,206 @@
+{
+ "slug": "pl-894-pronaf-cacau-juros-1-por-cento-selo-verde-15-anos-comissao-agricultura",
+ "data": "2026-12-02",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Pronaf Cacau, com juros de 1% e 15 anos para pagar, vai a voto na Câmara",
+ "lide": "A Comissão de Agricultura da Câmara tem na pauta desta quarta-feira (2) o parecer favorável ao PL 894/2026, que cria o Pronaf Cacau, linha de crédito para agricultores familiares que plantam, beneficiam e vendem cacau. Pelo substitutivo do relator, deputado Albuquerque (Republicanos-RR), os juros seriam de 1% ao ano para quem tem o Selo Verde Cacau e de 2,5% para os demais.",
+ "por_que_importa": "Cacaueiro leva anos para produzir, e crédito de prazo curto não fecha a conta de quem quer plantar ou renovar a lavoura. O texto dá até 15 anos para pagar, 3 de carência e assistência técnica contra a vassoura-de-bruxa e a monilíase.",
+ "numeros": [
+  [
+   "1% e 2,5%",
+   "de juros ao ano: com Selo Verde Cacau Cabruca ou Amazônia, e para os demais produtores",
+   "PRL 1 CAPADR ao PL 894/2026, art. 6º-C"
+  ],
+  [
+   "R$ 400 mil",
+   "por ano e por beneficiário é o limite do investimento; R$ 80 mil no custeio e R$ 150 mil na comercialização",
+   "PRL 1 CAPADR, art. 6º-B"
+  ],
+  [
+   "15 anos",
+   "de prazo no investimento, com carência mínima de 3 anos; 2 anos no custeio e na comercialização",
+   "PRL 1 CAPADR, art. 6º-C"
+  ],
+  [
+   "15%",
+   "de bônus sobre as parcelas pagas em dia",
+   "PRL 1 CAPADR, art. 6º-C, IV"
+  ]
+ ],
+ "corpo": [
+  "O projeto, do deputado Félix Mendonça Júnior (PDT-BA), criava o Pronaf Cacau em lei própria. O relator levou a linha para dentro da Lei 15.223/2025, que deu status de lei ao Pronaf, mantendo prioridade para quem tem os selos verdes criados pela Lei 14.877/2024.",
+  "O investimento pode financiar implantação, renovação e recuperação de cacaueiros, inclusive no sistema cabruca e em agroflorestas, além de equipamentos de beneficiamento e estruturas de armazenagem e secagem. Para isso, o produtor terá de apresentar projeto técnico assinado por profissional habilitado, cujo custo pode entrar no financiamento.",
+  "O texto manda o poder público oferecer assistência técnica gratuita, com foco em manejo agroflorestal, controle da vassoura-de-bruxa e da monilíase, pós-colheita para cacau fino e obtenção dos selos. As despesas sairiam das dotações do Pronaf no orçamento."
+ ],
+ "no_brasil": "O projeto tramita de forma conclusiva e, depois da Agricultura, passa por Finanças e Tributação e pela CCJ. O autor também apresentou o PL 954/2026, que cria preço mínimo de garantia para o cacau e um fundo de estabilização, e que está na mesma pauta da comissão.",
+ "critica": [
+  {
+   "fonte": "Deputado Albuquerque (Republicanos-RR), relator, no parecer",
+   "texto": "A cacauicultura possui ciclo produtivo longo, elevada necessidade de investimento inicial e importante contribuição econômica, ambiental e social, especialmente nas regiões produtoras.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169228"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "Juros fixados em lei, de 1% e 2,5% ao ano, dependem de equalização paga pelo Tesouro; a Comissão de Finanças e Tributação, próxima etapa, vai olhar o custo, e o texto só diz que as despesas sairão das dotações do Pronaf.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169228"
+  }
+ ],
+ "para_quem": [
+  "Agricultor familiar que planta cacau, inclusive em Rondônia e na Amazônia: se virar lei, terá linha própria com juros de 1% ou 2,5% e até 15 anos para investir na lavoura",
+  "Quem tem ou busca o Selo Verde Cacau: dá prioridade e o juro menor",
+  "Até a lei e a regulamentação: valem as linhas atuais do Pronaf"
+ ],
+ "nao_e_para": [
+  "Não é lei: o parecer está na pauta e o texto ainda passa por outras duas comissões e pelo Senado",
+  "Não é para médio e grande produtor: é linha do Pronaf, para agricultor familiar",
+  "Investimento exige projeto técnico assinado por profissional habilitado"
+ ],
+ "veredito": "A gente apoia: lavoura de ciclo longo precisa de crédito de prazo longo, e premiar quem produz com selo verde é incentivo inteligente. Falta mostrar quanto custa a equalização e garantir que o dinheiro do Pronaf chegue ao cacau.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Albuquerque e substitutivo ao PL 894/2026 (PRL 1 CAPADR)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169228",
+   "data": "06/08/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: PL 894/2026, texto original (Dep. Félix Mendonça Júnior)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3091385",
+   "data": "03/03/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta da reunião deliberativa da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 57,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Nova linha de crédito do Pronaf para o cacau, com juros e prazos fixados no texto, na pauta da Comissão de Agricultura"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169228"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Crédito para agricultores familiares do cacau; ainda depende de duas comissões, Senado e regulamento"
+   },
+   "afinidade": {
+    "pontos": 17,
+    "porque": "Crédito rural do Pronaf, eixo da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Parecer na pauta da comissão nesta quarta-feira (2/12)"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Parecer, substitutivo e pauta oficial lidos na íntegra"
+   },
+   "originalidade": {
+    "pontos": 3,
+    "porque": "Detalhamos limites, juros, prazos e o que exige o investimento"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer e substitutivo (2)",
+    "Ato de quem tem poder: comissão põe em pauta (2)",
+    "Proximidade: nacional (2)",
+    "Número forte: juros de 1% ao ano (1)",
+    "Utilidade: condições da linha (1)",
+    "Calendário: votação hoje (1)",
+    "Personagem com nome: Félix Mendonça Júnior e Albuquerque (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PRL 1 CAPADR ao PL 894/2026: Pronaf Cacau",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural e Pronaf",
+  "coleta": "2026-12-02",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no parecer, no substitutivo e na pauta oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "se o item será votado hoje; custo da equalização"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural e Pronaf",
+   "itens": [
+    "PL 894/2026",
+    "PRL 1 CAPADR",
+    "pauta CAPADR 2/12"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-15-pronaf-2026-2027-caf-ativo-grupo-b-60-mil-regularizacao-fundiaria"
+  },
+  "seo": {
+   "intencao": "saber se vai haver linha de crédito do Pronaf para o cacau e em que condições",
+   "entidades": [
+    "Pronaf Cacau",
+    "PL 894/2026",
+    "Selo Verde Cacau",
+    "Albuquerque",
+    "Félix Mendonça Júnior",
+    "vassoura-de-bruxa"
+   ],
+   "termos": [
+    "Pronaf Cacau juros",
+    "linha de crédito cacau agricultura familiar",
+    "PL 894 2026"
+   ],
+   "atualizacao": "atualizar com o resultado da votação na CAPADR"
+  },
+  "agro": {
+   "demanda": "Agricultor familiar do cacau que precisa de crédito de longo prazo para implantar ou renovar a lavoura",
+   "prazo": "votação na CAPADR em 2/12/2026",
+   "quem": "Agricultores familiares produtores de cacau, inclusive na Amazônia"
+  }
+ },
+ "descricao_seo": "PL 894/2026 cria o Pronaf Cacau, com juros de 1% ou 2,5% ao ano, até 15 anos para investir e bônus de 15%; comissão vota em 2/12.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do parecer e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: valores, juros e prazos copiados do substitutivo; frase do relator citada literalmente; a nota diz que o texto não é lei e que a equalização depende do orçamento. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-894-pronaf-cacau-juros-1-por-cento-selo-verde-15-anos-comissao-agricultura.jpg",
+  "credito": "Foto: Agência Brasil (arquivo)",
+  "alt": "Frutos de cacau abertos sobre sementes secando ao sol (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/d41ZuHUCaTJcjwT0e7EVZFpXr0M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/947208-dlsr_-106.jpg?itok=DyS8rlT2",
+  "pagina": "https://agenciabrasil.ebc.com.br/geral/noticia/2021-08/mapa-decreta-emergencia-fitossanitaria-por-praga-em-lavoura-de-cacau"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-02T02:37:06-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-02T02:37:06-03:00"
+}
