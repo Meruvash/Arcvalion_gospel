@@ -33,7 +33,7 @@
  ],
  "corpo": [
   "Segundo a resolução, a liquidação de valores de responsabilidade das cooperativas de crédito deve ser feita pela própria cooperativa, se tiver Conta de Liquidação própria, ou pela instituição com conta Reservas Bancárias ou Conta de Liquidação com a qual tenha convênio. Se o lançamento não for confirmado na data do registro, o valor passa a ter juros de 12% ao ano.",
-  "A norma também ajusta as regras de pagamento das despesas do programa: o Banco Central paga por lançamento na conta de cada agente, pode impugnar pagamento de decisão manifestamente ilegal e cobrar de volta valores pagos indevidamente, com juros de 12% ao ano."
+  "A norma também ajusta as regras de pagamento das despesas do programa: o Banco Central paga por lançamento na conta de cada agente, pode impugnar pagamento de decisão manifestamente ilegal e cobrar de volta valores pagos indevidamente, com juros de 12% ao ano. Atualização (3/12): a Instrução Normativa BCB 791, de 1º de dezembro, regulamentou a regra: a cooperativa sem Conta de Liquidação própria deve apresentar ao Banco Central, antes de atuar no Proagro, convênio com outra instituição para usar a Conta de Liquidação ou a conta Reservas Bancárias dela. A norma vale a partir de 7 de dezembro."
  ],
  "no_brasil": "O Proagro, previsto na Lei 8.171/1991 citada na resolução, livra o produtor de obrigações do custeio rural em caso de perdas cobertas pelo programa. A resolução saiu na mesma reunião em que o CMN ampliou o envio de dados fiscais dos bancos ao Banco Central, segundo a Agência Brasil.",
  "critica": [
@@ -79,6 +79,12 @@
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/cmn-amplia-controle-sobre-recolhimentos-de-tributos-dos-bancos",
    "data": "19/11/2026",
    "tipo": "secundaria"
+  },
+  {
+   "nome": "Banco Central: Instrução Normativa BCB nº 791, de 1º de dezembro de 2026",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Instru%C3%A7%C3%A3o%20Normativa%20BCB&numero=791",
+   "data": "01/12/2026",
+   "tipo": "primaria"
   }
  ],
  "crivo": {
@@ -193,8 +199,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-20T02:29:43-03:00",
+  "data": "2026-12-03T02:29:50-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-11-20T02:29:43-03:00"
+ "publicado_em": "2026-11-20T02:29:43-03:00",
+ "atualizado_em": "2026-12-03T02:29:50-03:00"
 }
