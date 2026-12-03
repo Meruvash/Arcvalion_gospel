@@ -1,0 +1,199 @@
+{
+ "slug": "pl-1256-inseguranca-hidrica-metade-sul-rs-reservatorios-irrigacao-desmatamento-amazonia-comissao-aprova",
+ "data": "2026-12-03",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Comissão aprova programa de água para produtores da Metade Sul gaúcha e cita desmatamento amazônico",
+ "lide": "A Comissão de Agricultura da Câmara aprovou nesta quarta-feira (2) o PL 1256/2026, que reconhece a insegurança hídrica da Metade Sul do Rio Grande do Sul e cria um programa federal de reservatórios, açudes, cisternas e irrigação para agricultores familiares e pequenos pecuaristas da região. O relator, deputado Heitor Schuch (PSD-RS), aprovou o texto sem mudanças.",
+ "por_que_importa": "Estiagens seguidas derrubaram safras de soja e a renda de famílias rurais na Campanha Gaúcha. O texto também traz um artigo que interessa a produtores de outras regiões, inclusive da Amazônia: manda o governo considerar o efeito do desmatamento amazônico sobre as chuvas do Sul.",
+ "numeros": [
+  [
+   "5 grupos",
+   "formam o público prioritário: agricultores do Pronaf, pecuaristas familiares, pequenos produtores periurbanos, povos tradicionais e núcleos urbanos sem água",
+   "PL 1256/2026, art. 3º"
+  ],
+  [
+   "12 meses",
+   "é o prazo para atualizar o Plano Nacional de Segurança Hídrica depois de evento climático extremo",
+   "PL 1256/2026, art. 2º, § 2º"
+  ],
+  [
+   "74 milhões",
+   "de brasileiros poderão ter algum grau de insegurança hídrica até 2035, segundo o plano nacional citado pelos autores",
+   "PL 1256/2026, justificação"
+  ]
+ ],
+ "corpo": [
+  "O projeto, dos deputados Maria do Rosário (PT-RS), Afonso Hamm (PP-RS) e Márcio Biolchi (MDB-RS), prevê investimento federal em parceria com estado, municípios e universidades em reservatórios, tratamento e distribuição de água, irrigação e drenagem, além de capacitação e pesquisa de manejo de microbacias.",
+  "O texto incentiva as chamadas fazendas de água, com recomposição de vegetação nativa e conservação do solo, e os sistemas agroflorestais, com acesso prioritário ou diferenciado ao crédito rural, assistência técnica e pagamento por serviços ambientais. O financiamento sairia de parte do Fundo Social do pré-sal, conforme regulamento.",
+  "O artigo 7º reconhece a influência do desmatamento na Amazônia sobre as chuvas da Metade Sul, pelos chamados rios voadores, e diz que toda região com bioma essencial para a regulação das chuvas deverá ter instrumentos de prevenção e combate ao desmatamento, nos termos da Política Nacional sobre Mudança do Clima."
+ ],
+ "no_brasil": "O projeto tramita de forma conclusiva e ainda passa pelas comissões de Meio Ambiente, Integração Nacional, Minas e Energia, Finanças e Tributação e Constituição e Justiça, antes de seguir ao Senado.",
+ "critica": [
+  {
+   "fonte": "Deputado Heitor Schuch (PSD-RS), relator, no parecer",
+   "texto": "A segurança hídrica é pressuposto material da produção agropecuária, da organização econômica do espaço rural, da permanência das famílias no campo (...).",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207761"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "O programa é feito de diretrizes, sem valor nem prazo de obra, e depende de regulamento para usar o Fundo Social. O artigo sobre desmatamento amazônico amplia o alcance do texto para além do Rio Grande do Sul e deve gerar debate nas comissões seguintes.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3100365"
+  }
+ ],
+ "para_quem": [
+  "Agricultor familiar e pequeno pecuarista da Metade Sul do RS que sofre com estiagem: se virar lei, terá prioridade em obras de água, irrigação e crédito",
+  "Produtores da Amazônia, inclusive de Rondônia, que acompanham regras de combate ao desmatamento ligadas às chuvas",
+  "Até a lei: valem os programas atuais de cisternas, irrigação e as linhas do Pronaf"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa por cinco comissões e pelo Senado",
+  "Não traz valor de investimento nem cronograma de obras",
+  "Não muda, por si, regras de crédito rural: a prioridade depende de regulamento"
+ ],
+ "veredito": "Quem vive a seca da Campanha precisa de açude e irrigação, não de decreto de emergência a cada verão, e o programa aponta na direção certa. Faltam dinheiro e prazo, e o artigo sobre desmatamento na Amazônia merece debate próprio, sem virar carona.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: PL 1256/2026, íntegra (Dep. Maria do Rosário, Afonso Hamm e Márcio Biolchi)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3100365",
+   "data": "18/03/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Heitor Schuch ao PL 1256/2026 (PRL 2 CAPADR)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207761",
+   "data": "01/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta e resultado da reunião da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 51,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Programa federal de água e irrigação para produtores atingidos por estiagem, com prioridade no crédito rural"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207761"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 10,
+    "porque": "Foco regional no RS, sem valor previsto; o artigo do desmatamento alcança outras regiões"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Perdas por estiagem, irrigação e prioridade no crédito rural"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Parecer aprovado pela Comissão de Agricultura na reunião de 2/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Projeto, parecer e resultado da pauta oficial lidos na íntegra"
+   },
+   "originalidade": {
+    "pontos": 3,
+    "porque": "Destacamos o artigo sobre desmatamento amazônico, que vai além do RS"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: projeto e parecer (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Proximidade: Amazônia e Rondônia pelo artigo do desmatamento (1)",
+    "Número forte: 74 milhões em insegurança hídrica (1)",
+    "Personagem com nome: Heitor Schuch e autores (1)",
+    "Utilidade: quem tem prioridade (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PRL 2 CAPADR ao PL 1256/2026: PERSIH-SulRS",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Clima e água no campo",
+  "coleta": "2026-12-03",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no projeto, no parecer e na pauta oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data de votação nas próximas comissões"
+  },
+  "duplicidade": {
+   "grupo": "Clima e água no campo",
+   "itens": [
+    "PL 1256/2026",
+    "PRL 2 CAPADR"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-03-pl-6072-refis-rural-climatico-renegociacao-divida-rural-seca-enchente-uma-safra"
+  },
+  "seo": {
+   "intencao": "saber o que prevê o programa de segurança hídrica da Metade Sul do RS",
+   "entidades": [
+    "PL 1256/2026",
+    "PERSIH-SulRS",
+    "Metade Sul",
+    "Heitor Schuch",
+    "rios voadores",
+    "Fundo Social"
+   ],
+   "termos": [
+    "insegurança hídrica Metade Sul RS",
+    "programa irrigação Campanha Gaúcha",
+    "PL 1256 2026"
+   ],
+   "atualizacao": "atualizar com a votação na Comissão de Meio Ambiente"
+  },
+  "agro": {
+   "demanda": "Produtor com perdas recorrentes por estiagem que precisa de água, irrigação e crédito para se adaptar",
+   "prazo": "projeto em tramitação; sem prazo de votação",
+   "quem": "Agricultores familiares e pequenos pecuaristas da Metade Sul do RS; produtores da Amazônia pelo artigo 7º"
+  }
+ },
+ "descricao_seo": "Comissão aprova PL 1256/2026: programa de reservatórios e irrigação para a Metade Sul do RS, com artigo sobre desmatamento amazônico e chuvas.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do parecer e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: diretrizes e artigos copiados do projeto, aprovado sem mudança; o número de 74 milhões está atribuído ao plano citado pelos autores; frase do relator citada literalmente; a nota diz que o texto não é lei e não tem valor previsto. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-1256-inseguranca-hidrica-metade-sul-rs-reservatorios-irrigacao-desmatamento-amazonia-comissao-aprova.jpg",
+  "credito": "Foto: Emanuel Cavalcante/Embrapa Amapá (divulgação), via Agência Brasil (arquivo)",
+  "alt": "Agricultores colhem em fileiras de uma lavoura verde sob céu nublado (foto de arquivo, fora do Rio Grande do Sul)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/IcNkXrui15ReIjEN5fEKZDUFUrk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/agricultores_familiares_colhem_feijao-caupi_-_emanuel_cavalcante_-_embrapa_amapa.jpg?itok=Wl_9jGnf",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-05/produtores-afetados-por-estiagem-no-rs-podem-renegociar-credito-rural"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-03T02:56:15-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-03T02:56:15-03:00"
+}
