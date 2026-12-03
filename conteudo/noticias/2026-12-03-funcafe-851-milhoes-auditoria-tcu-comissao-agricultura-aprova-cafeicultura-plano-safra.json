@@ -1,0 +1,217 @@
+{
+ "slug": "funcafe-851-milhoes-auditoria-tcu-comissao-agricultura-aprova-cafeicultura-plano-safra",
+ "data": "2026-12-03",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Comissão pede ao TCU auditoria sobre R$ 851 milhões retirados do fundo do café",
+ "lide": "A Comissão de Agricultura da Câmara aprovou nesta quarta-feira (2) pedido de auditoria do Tribunal de Contas da União sobre R$ 851,5 milhões do Fundo de Defesa da Economia Cafeeira (Funcafé), destinados pelo Tesouro a outros fins em maio. O requerimento, do deputado Evair Vieira de Melo (Republicanos-ES), quer saber o impacto no crédito do Plano Safra 2026/2027.",
+ "por_que_importa": "O Funcafé é a principal fonte de crédito oficial do cafeicultor: financia custeio, colheita, estocagem e recuperação de cafezais. Segundo o requerimento, nota técnica do próprio Ministério da Agricultura afirma que a retirada inviabiliza o desembolso integral dos recursos contratados pelos bancos no início da safra.",
+ "numeros": [
+  [
+   "R$ 851,5 milhões",
+   "saíram do Funcafé por duas portarias do Tesouro, em 6 e 21 de maio de 2026, segundo o requerimento",
+   "REQ 135/2026, CAPADR"
+  ],
+  [
+   "R$ 7,368 bilhões",
+   "foram direcionados ao Funcafé para financiar a cafeicultura na safra 2026/2027",
+   "Ministério da Agricultura, 21/05/2026"
+  ],
+  [
+   "25%",
+   "do superávit financeiro do fundo em 2025, teto permitido pela Emenda Constitucional 136, corresponde ao total retirado, segundo o deputado",
+   "REQ 135/2026"
+  ],
+  [
+   "11% a 12%",
+   "do programa Move Brasil, que recebeu parte do dinheiro, tinham sido executados até agosto, segundo o requerimento",
+   "REQ 135/2026"
+  ]
+ ],
+ "corpo": [
+  "Segundo o requerimento, a Portaria STN/MF 1.260/2026 mandou R$ 291,8 milhões do Funcafé para o Fundo Clima, e a Portaria 1.464/2026 destinou outros R$ 559,7 milhões ao Ministério da Fazenda, com o BNDES como agente financeiro. O deputado afirma que nenhum dos atos passou pelo Conselho Deliberativo da Política do Café nem pelo Ministério da Agricultura.",
+  "O texto liga a segunda portaria ao Move Brasil, programa de financiamento de carros para taxistas e motoristas de aplicativo, citando a exposição de motivos da MP 1.362/2026, que abriu R$ 30 bilhões para o programa e perdeu a validade em setembro. Para o deputado, financiar veículos foge da finalidade da lei do Funcafé, voltada à produção, armazenagem, comércio e exportação de café.",
+  "O pedido também cita resposta do Tesouro segundo a qual os retornos dos financiamentos ficam na Conta Única e só voltam aos fundos de origem em 2031. Entidades do café, como o Conselho Nacional do Café, já tinham reclamado da retirada; a conta delas, de cerca de R$ 750 milhões, difere da apresentada no requerimento."
+ ],
+ "no_brasil": "Em Rondônia, onde a Conab registra lavouras só de café conilon, o crédito do Funcafé banca custeio, colheita e estocagem. Com a aprovação, o pedido segue ao TCU, que decide como e quando fazer a auditoria; o resultado volta à Câmara.",
+ "critica": [
+  {
+   "fonte": "Deputado Evair Vieira de Melo (Republicanos-ES), no REQ 135/2026",
+   "texto": "Trata-se de fato sem precedente nos quarenta anos de existência do Funcafé, instituído pelo Decreto-Lei nº 2.295, de 21 de novembro de 1986.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207078"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Segundo a exposição de motivos citada no requerimento, o governo afirma ter usado o superávit dos fundos em caráter excepcional e temporário, com base na Emenda Constitucional 136 e em portaria da Fazenda. A irregularidade ainda não foi apurada: quem decide é o TCU.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207078"
+  }
+ ],
+ "para_quem": [
+  "Cafeicultor que depende de crédito do Funcafé para custeio, colheita e estocagem, inclusive em Rondônia",
+  "Cooperativas e indústrias de café que usam capital de giro do fundo",
+  "Quem acompanha o uso de fundos públicos do agro fora da finalidade"
+ ],
+ "nao_e_para": [
+  "Não é decisão do TCU: a comissão aprovou o pedido, e a auditoria ainda vai acontecer",
+  "Não significa que falta crédito em todas as linhas: o requerimento fala em desembolso integral comprometido no início da safra",
+  "Os valores são os do requerimento; o setor cafeeiro divulgou conta diferente"
+ ],
+ "veredito": "Dinheiro do café é do café. Tirar quase R$ 1 bilhão de um fundo setorial sem ouvir o conselho que o administra, para financiar carro de aplicativo, merece explicação clara. A gente apoia a auditoria e quer ver a devolução com data.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: REQ 135/2026, solicitação de auditoria ao TCU sobre o Funcafé (Dep. Evair Vieira de Melo)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207078",
+   "data": "16/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta e resultado da reunião da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Ministério da Agricultura: Mapa direciona mais de R$ 7,3 bilhões do Funcafé para a safra 2026/2027",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-direciona-mais-de-r-7-3-bilhoes-do-funcafe-para-a-safra-2026-2027",
+   "data": "21/05/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Notícias Agrícolas: Governo retira cerca de 800 milhões do Funcafé e gera reação do setor",
+   "url": "https://www.noticiasagricolas.com.br/videos/agronegocio/426301-governo-retira-850-milhoes-do-funcafe-recurso-exclusivo-para-a-cafeicultura-e-gera-reacao-do-setor.html",
+   "data": "2026",
+   "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Gov: Produção de café é estimada em 67,6 milhões de sacas em 2026 (Conab)",
+   "url": "https://agenciagov.ebc.com.br/noticias/202609/producao-de-cafe-e-estimada-em-67-6-milhoes-de-sacas-influenciada-por-bienalidade-positiva-em-2026",
+   "data": "09/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 62,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Dinheiro do fundo que financia o crédito rural do café foi retirado, e a Comissão de Agricultura pediu auditoria ao TCU"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207078"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Mexe no crédito do Funcafé de R$ 7,4 bilhões da safra 2026/2027, que atende cafeicultores do país inteiro"
+   },
+   "afinidade": {
+    "pontos": 18,
+    "porque": "Crédito rural e Plano Safra do café, eixo da aba Agro, com lavouras de conilon em Rondônia"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Pedido aprovado pela Comissão de Agricultura na reunião de 2/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Requerimento lido na íntegra, resultado da pauta oficial e nota do Ministério da Agricultura; números atribuídos ao autor"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Ligamos a retirada ao Move Brasil com base no próprio documento e mostramos a divergência de valores"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 8,
+    "viral": 4,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: requerimento e pauta oficial (2)",
+    "Ato de quem tem poder: comissão pede auditoria ao TCU (2)",
+    "Proximidade: cafeicultura de conilon em Rondônia (2)",
+    "Número forte: R$ 851 milhões (2)",
+    "Conflito: dinheiro do café no financiamento de carros (2)",
+    "Personagem com nome: Evair Vieira de Melo (1)",
+    "Utilidade: crédito do Plano Safra do café (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "REQ 135/2026: auditoria do TCU sobre R$ 851.539.890,97 do Funcafé",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural e Plano Safra",
+  "coleta": "2026-12-03",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "aprovação conferida na pauta oficial; valores e documentos citados conferidos só no requerimento, atribuídos ao autor",
+   "contradicoes": "o Conselho Nacional do Café falou em cerca de R$ 750 milhões (R$ 295 milhões e R$ 455 milhões); o requerimento fala em R$ 851,5 milhões",
+   "sem_confirmacao": "texto das portarias no Diário Oficial (fora do ar na coleta) e resposta do Ministério da Fazenda"
+  },
+  "duplicidade": {
+   "grupo": "Funcafé",
+   "itens": [
+    "REQ 135/2026",
+    "Portarias STN/MF 1.260/2026 e 1.464/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-15-custeio-2026-27-pronamp-9-desconto-producao-certificada-funcafe"
+  },
+  "seo": {
+   "intencao": "saber o que aconteceu com o dinheiro do Funcafé e se falta crédito para o café",
+   "entidades": [
+    "Funcafé",
+    "TCU",
+    "Evair Vieira de Melo",
+    "Move Brasil",
+    "Portaria STN 1.464/2026",
+    "Plano Safra 2026/2027"
+   ],
+   "termos": [
+    "Funcafé dinheiro retirado",
+    "auditoria TCU Funcafé",
+    "crédito café Plano Safra 2026/2027"
+   ],
+   "atualizacao": "atualizar com a resposta do TCU, da Fazenda ou devolução dos recursos"
+  },
+  "agro": {
+   "demanda": "Cafeicultor ou cooperativa com crédito do Funcafé atrasado ou negado no início da safra",
+   "prazo": "safra 2026/2027 em curso (julho de 2026 a junho de 2027)",
+   "quem": "Cafeicultores, cooperativas e indústrias de café, inclusive produtores de conilon em Rondônia"
+  }
+ },
+ "descricao_seo": "Comissão de Agricultura pede ao TCU auditoria sobre R$ 851 milhões retirados do Funcafé, fundo do crédito do café, e o elo com o Move Brasil.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do requerimento, da pauta e da nota do ministério, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: toda acusação de irregularidade é atribuída ao requerimento do deputado, com o lado do governo pela exposição de motivos que o próprio documento cita; a nota diz que o TCU ainda não apurou e registra a divergência de valores do setor. Citação literal só da frase lida no requerimento. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/funcafe-851-milhoes-auditoria-tcu-comissao-agricultura-aprova-cafeicultura-plano-safra.jpg",
+  "credito": "Foto: Agência Brasil (arquivo)",
+  "alt": "Galhos de cafeeiro carregados de frutos vermelhos maduros (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/sTkm2F8YIN66Qs62kCsRzqyBHEc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vac_abr_10061916763_0.jpg?itok=at3IuYra",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2022-01/safra-de-cafe-deve-registrar-aumento-de-168-diz-conab"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-03T02:41:36-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-03T02:41:36-03:00"
+}

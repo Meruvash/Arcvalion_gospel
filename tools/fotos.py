@@ -127,6 +127,7 @@ class Cliente:
         self.ultimo[host] = time.time()
 
     def _pedir(self, url):
+        url = url.replace(" ", "%20")  # endereços de imagem com espaço no nome do arquivo
         req = urllib.request.Request(url, headers={"User-Agent": ua(), "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.6"})
         with urllib.request.urlopen(req, timeout=30) as r:
             return r.status, r.geturl(), r.read()
