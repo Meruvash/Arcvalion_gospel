@@ -1,0 +1,191 @@
+{
+ "slug": "camara-aprova-pl-4909-extincao-vinculo-filiacao-abandono-afetivo-violencia-fim-pensao-pais",
+ "data": "2026-12-03",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Câmara aprova projeto que deixa filho romper na Justiça o vínculo com pai violento",
+ "lide": "A Câmara dos Deputados aprovou o PL 4.909/2026, que permite a filhos e netos pedirem na Justiça a extinção do vínculo de filiação com pai, mãe ou avó que tenha praticado contra eles abandono afetivo grave, violência doméstica, abuso ou exploração sexual. A medida acaba com o dever de pagar pensão entre os dois. O texto vai ao Senado, informou a Agência Câmara.",
+ "por_que_importa": "Hoje um filho que sofreu maus-tratos na infância pode ser cobrado, décadas depois, a pagar pensão ao pai que o agrediu. O projeto põe fim a essa inversão, mas mexe num laço que a fé e o direito tratam como permanente, e por isso exige prova e decisão judicial.",
+ "numeros": [
+  [
+   "4.909/2026",
+   "é o número do projeto, da deputada Soraya Santos (PL-RJ)",
+   "Câmara dos Deputados, dados abertos"
+  ],
+  [
+   "02/12",
+   "é a data da aprovação no Plenário da Câmara; o texto segue ao Senado",
+   "Agência Câmara, 02/12/2026"
+  ],
+  [
+   "2",
+   "leis mudam: o Código Civil e a Lei de Registros Públicos",
+   "Câmara dos Deputados, dados abertos"
+  ]
+ ],
+ "corpo": [
+  "O pedido pode ser feito pelo filho adulto ou, se ele for menor ou incapaz, pelo Ministério Público, mesmo que os fatos tenham ocorrido na infância. A sentença é averbada no registro de nascimento, permite tirar o sobrenome do agressor e não afasta eventual responsabilidade civil ou criminal dele. O juiz precisa reconhecer indícios relevantes ou provas das condutas.",
+  "A relatora, deputada Amanda Gentil (PP-MA), aprovou o texto com emenda de redação. Segundo a autora, a proposta nasceu de casos de crianças maltratadas que depois são obrigadas a amparar quem as feriu."
+ ],
+ "no_brasil": "O projeto ainda precisa passar pelo Senado e ser sancionado. Até lá, a lei atual já permite a perda do poder familiar por decisão judicial, mas não prevê a extinção do vínculo nem o fim do dever de pensão do filho adulto para com o pai agressor.",
+ "critica": [
+  {
+   "fonte": "Deputada Soraya Santos (PL-RJ), autora, segundo a Agência Câmara",
+   "texto": "Não é razoável que aquele que cometeu falta grave contra o próprio filho possa, décadas depois, valer-se do Judiciário para cobrar dele uma obrigação alimentar se não honrou o dever de cuidado",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1325410-camara-aprova-possibilidade-de-extincao-do-vinculo-de-filiacao-em-casos-de-abandono-afetivo-ou-violencia-domestica"
+  },
+  {
+   "fonte": "Limite previsto no próprio texto, segundo a Agência Câmara",
+   "texto": "A extinção só vale contra o ascendente que praticou a conduta, depende de decisão judicial e exige indícios relevantes ou provas; não é automática.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/noticias/1325410-camara-aprova-possibilidade-de-extincao-do-vinculo-de-filiacao-em-casos-de-abandono-afetivo-ou-violencia-domestica"
+  }
+ ],
+ "para_quem": [
+  "Filhos adultos que sofreram violência ou abandono grave na infância",
+  "Mães e famílias que protegem crianças agredidas",
+  "Pastores e conselheiros que acompanham feridas familiares"
+ ],
+ "nao_e_para": [
+  "Não é lei ainda: falta o Senado e a sanção",
+  "Não é automático: depende de ação judicial e de prova",
+  "Não tira do filho o direito à herança"
+ ],
+ "veredito": "Vale acompanhar no Senado. Proteger a vítima da cobrança do agressor é justo. O cuidado é não transformar mágoa comum em ruptura legal: a lei deve exigir prova séria, e a porta do perdão e da reconciliação, que a fé ensina, continua aberta a quem quiser atravessá-la.",
+ "versiculo": {
+  "texto": "Porque, quando meu pai e minha mãe me desampararem, o SENHOR me recolherá.",
+  "referencia": "Salmos 27.10",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "Agência Câmara: Câmara aprova possibilidade de extinção do vínculo de filiação em casos de abandono afetivo ou violência doméstica (02/12/2026)",
+   "url": "https://www.camara.leg.br/noticias/1325410-camara-aprova-possibilidade-de-extincao-do-vinculo-de-filiacao-em-casos-de-abandono-afetivo-ou-violencia-domestica",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: PL 4.909/2026",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2642095",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 63,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Vínculo entre pais e filhos, pensão alimentícia e proteção de vítimas de violência familiar"
+  },
+  "origem": {
+   "nome": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1325410-camara-aprova-possibilidade-de-extincao-do-vinculo-de-filiacao-em-casos-de-abandono-afetivo-ou-violencia-domestica"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 5,
+    "porque": "Projeto aprovado no Plenário da Câmara; ainda depende do Senado e de sanção"
+   },
+   "afinidade": {
+    "pontos": 20,
+    "porque": "Família, filiação e violência doméstica, tema central do público"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Aprovado na quarta-feira, 02/12, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Matéria oficial da Câmara e projeto conferido nos dados abertos"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Explica o que acaba, o que fica preservado e o que o juiz exige"
+   }
+  },
+  "publico": {
+   "pontos": 18,
+   "eixos": {
+    "valor": 7,
+    "viral": 6,
+    "cristao": 5
+   },
+   "criterios": [
+    "Documento primário: dados abertos da Câmara (2)",
+    "Proximidade: nacional (2)",
+    "Personagens com nome: Soraya Santos, Amanda Gentil (1)",
+    "Utilidade: o que muda para filhos e pais (3)",
+    "Tema que já mobiliza o público: abandono e pensão a pais (3)",
+    "Conflito claro: dever de família e proteção da vítima (2)",
+    "Passagem bíblica que um pastor usaria: Salmos 27.10 (2)",
+    "Gancho cristão direto: família, perdão e justiça (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Câmara aprova possibilidade de extinção do vínculo de filiação em casos de abandono afetivo ou violência doméstica",
+  "nucleo": "A - Brasil",
+  "categoria": "Família / Congresso",
+  "coleta": "2026-12-03",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na Agência Câmara e nos dados abertos",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data de análise no Senado"
+  },
+  "duplicidade": {
+   "grupo": "PL 4.909/2026",
+   "itens": [
+    "Agência Câmara 02/12"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber se o filho pode romper o vínculo com o pai agressor e deixar de pagar pensão",
+   "entidades": [
+    "PL 4.909/2026",
+    "abandono afetivo",
+    "pensão alimentícia",
+    "Soraya Santos",
+    "Câmara dos Deputados"
+   ],
+   "termos": [
+    "extinção do vínculo de filiação",
+    "filho pagar pensão pai agressor",
+    "pl 4909/2026"
+   ],
+   "atualizacao": "votação no Senado"
+  }
+ },
+ "descricao_seo": "Câmara aprova o PL 4.909/2026: filho vítima de abandono grave ou violência pode pedir na Justiça o fim do vínculo e da pensão com o pai.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da matéria oficial e dos dados abertos da Câmara, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: deixa claro que é projeto, que depende de decisão judicial e prova; citação literal conferida na fonte; nenhum caso concreto ou pessoa acusada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/camara-aprova-pl-4909-extincao-vinculo-filiacao-abandono-afetivo-violencia-fim-pensao-pais.jpg",
+  "credito": "Foto: Kayo Magalhães/Câmara dos Deputados",
+  "alt": "Deputada Amanda Gentil, relatora, discursa no Plenário da Câmara",
+  "licenca": "Uso livre e gratuito com crédito no formato Nome do Fotógrafo/Câmara dos Deputados",
+  "origem": "https://www.camara.leg.br/midias/image/2026/12/img20261202220529054.jpg",
+  "pagina": "https://www.camara.leg.br/noticias/1325410-camara-aprova-possibilidade-de-extincao-do-vinculo-de-filiacao-em-casos-de-abandono-afetivo-ou-violencia-domestica"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-03T02:27:53-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-03T02:27:53-03:00"
+}
