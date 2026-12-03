@@ -1,0 +1,196 @@
+{
+ "slug": "plp-325-subvencao-biodiesel-selo-biocombustivel-social-agricultura-familiar-lupion",
+ "data": "2026-12-03",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Lupion propõe subvenção ao biodiesel e bônus para quem compra da agricultura familiar",
+ "lide": "O deputado Pedro Lupion (Republicanos-PR) apresentou na segunda-feira (1º) o PLP 325/2026, que cria subvenção de 5,10% sobre a receita das usinas de biodiesel e um adicional de até 2,40% para as que têm o Selo Biocombustível Social, dado a quem compra matéria-prima de agricultores familiares. O autor estima custo de R$ 250 milhões por mês.",
+ "por_que_importa": "Com a reforma tributária, o PIS e a Cofins dão lugar à CBS, e com eles some o crédito presumido que, segundo o autor, favorece hoje o biodiesel. A lei do IBS e da CBS previa alíquota menor para o biodiesel feito com matéria-prima da agricultura familiar; o projeto troca essa regra por pagamento direto às usinas.",
+ "numeros": [
+  [
+   "5,10%",
+   "da receita bruta da venda de biodiesel de produção própria, pagos como subvenção às usinas autorizadas pela ANP",
+   "PLP 325/2026, art. 2º"
+  ],
+  [
+   "1,45% e 2,40%",
+   "de adicional para quem tem o Selo Biocombustível Social; o maior vale para compras no Norte, no Nordeste e no Semiárido",
+   "PLP 325/2026, art. 3º"
+  ],
+  [
+   "R$ 250 milhões",
+   "por mês é o custo estimado pelo autor, pago com receitas de petróleo e gás",
+   "PLP 325/2026, justificativa e art. 8º"
+  ],
+  [
+   "70%",
+   "das alíquotas do diesel fóssil seria o teto do IBS e da CBS sobre biocombustíveis",
+   "PLP 325/2026, art. 5º"
+  ]
+ ],
+ "corpo": [
+  "As subvenções são apuradas por mês e podem ser recebidas em dinheiro, em até 30 dias, ou compensadas com IRPJ, CSLL e contribuições previdenciárias da própria empresa. O governo poderia aumentar os percentuais, mas não reduzi-los, e teria de reajustá-los se baixar impostos do diesel fóssil.",
+  "O texto revoga o trecho da Lei Complementar 214/2025 que previa alíquota diferenciada para o biodiesel feito com matéria-prima da agricultura familiar. Na justificativa, Lupion diz que a regra é inconstitucional, porque a Constituição só admite alíquota diferente por produto, e inaplicável, porque não há como separar no tanque o óleo que veio do pequeno produtor.",
+  "O adicional do Selo é proporcional ao que a usina gasta com a agricultura familiar e tem percentual maior para compras no Norte, no Nordeste e no Semiárido, onde, segundo o autor, organizar a produção familiar custa mais. O projeto afasta, para essas despesas, limites de leis fiscais recentes."
+ ],
+ "no_brasil": "O projeto acaba de ser apresentado e ainda não foi distribuído às comissões. Por ser lei complementar, precisa do voto da maioria absoluta na Câmara e no Senado.",
+ "critica": [
+  {
+   "fonte": "Deputado Pedro Lupion (Republicanos-PR), na justificativa do PLP 325/2026",
+   "texto": "Parte da renda gerada pelos combustíveis fósseis passa, assim, a financiar o combustível renovável que os substitui.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207788"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "O dinheiro vai para as usinas, não para o agricultor: o ganho do pequeno produtor depende de a usina manter ou ampliar compras com o Selo. E uma despesa de R$ 3 bilhões por ano que o governo não pode reduzir, com limites fiscais afastados, vai enfrentar resistência da Fazenda.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207788"
+  }
+ ],
+ "para_quem": [
+  "Agricultor familiar que vende soja, mamona ou outra oleaginosa a usinas com o Selo Biocombustível Social",
+  "Cooperativas que fornecem matéria-prima ao biodiesel, sobretudo no Norte e no Nordeste",
+  "Usinas de biodiesel, que receberiam a subvenção"
+ ],
+ "nao_e_para": [
+  "Não é lei: é projeto de lei complementar recém-apresentado",
+  "Não paga nada direto ao agricultor: a subvenção é das usinas",
+  "Não muda o crédito rural nem o Pronaf"
+ ],
+ "veredito": "A troca de uma alíquota que não funciona por um incentivo mensurável faz sentido. Mas o agricultor familiar só ganha se a usina repassar o benefício em compras, e o texto não amarra isso; e o custo de R$ 3 bilhões por ano pede mais transparência.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: PLP 325/2026, íntegra (Dep. Pedro Lupion)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207788",
+   "data": "01/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: ficha do PLP 325/2026",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660937",
+   "data": "01/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 53,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Incentivo às usinas que compram matéria-prima da agricultura familiar, em troca da regra da reforma tributária"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207788"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Mexe na demanda de oleaginosas da agricultura familiar e custa R$ 250 milhões por mês, mas acaba de ser apresentado"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Renda do agricultor familiar e tributação do agro, perto do eixo da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Apresentado em 1º/12/2026, antes da transição da reforma tributária em 2027"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Íntegra e ficha oficial nos dados abertos da Câmara lidas"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Explicamos a troca da alíquota diferenciada pela subvenção e quem recebe o dinheiro"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: íntegra do projeto (2)",
+    "Proximidade: nacional, com peso no Norte e no Nordeste (2)",
+    "Número forte: R$ 250 milhões por mês (1)",
+    "Personagem com nome: Pedro Lupion (1)",
+    "Utilidade: quem ganha com o Selo (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PLP 325/2026: incentivo ao biodiesel e à agricultura familiar",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Tributação e agricultura familiar",
+  "coleta": "2026-12-03",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na íntegra e nos dados abertos da Câmara",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "posição do governo e despacho às comissões; a estimativa de custo é do autor"
+  },
+  "duplicidade": {
+   "grupo": "Biodiesel e agricultura familiar",
+   "itens": [
+    "PLP 325/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-01-plp-300-diferimento-ibs-cbs-venda-produto-agropecuario-audiencia-comissao-agricultura"
+  },
+  "seo": {
+   "intencao": "saber o que muda para o biodiesel e o Selo Biocombustível Social com a reforma tributária",
+   "entidades": [
+    "PLP 325/2026",
+    "Pedro Lupion",
+    "Selo Biocombustível Social",
+    "biodiesel",
+    "Lei Complementar 214/2025",
+    "IBS e CBS"
+   ],
+   "termos": [
+    "subvenção biodiesel",
+    "Selo Biocombustível Social agricultura familiar",
+    "biodiesel reforma tributária"
+   ],
+   "atualizacao": "atualizar com despacho, relator ou posição do governo"
+  },
+  "agro": {
+   "demanda": "Agricultor familiar ou cooperativa que vende oleaginosas a usinas de biodiesel com o Selo",
+   "prazo": "projeto apresentado em 1º/12/2026; sem prazo de votação",
+   "quem": "Fornecedores da agricultura familiar e usinas de biodiesel"
+  }
+ },
+ "descricao_seo": "PLP 325/2026, de Pedro Lupion, cria subvenção de 5,10% ao biodiesel e adicional de até 2,40% para usinas que compram da agricultura familiar.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: percentuais, formas de pagamento e revogação copiados dos artigos; a tese de inconstitucionalidade e a estimativa de custo estão atribuídas ao autor; o custo anual de R$ 3 bilhões é a conta de 12 meses sobre a estimativa dele; frase citada literalmente da justificativa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/plp-325-subvencao-biodiesel-selo-biocombustivel-social-agricultura-familiar-lupion.jpg",
+  "credito": "Foto: Marcelo Camargo/Agência Brasil (arquivo)",
+  "alt": "Proveta com amostra de biodiesel ao lado de frascos em bancada de laboratório (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/mbday5GjCdUoWZdQEOn-WiqrZCo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/biodiesel.jpg?itok=ymYLZ_2y",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-03/cna-pede-aumento-do-biodiesel-no-diesel-para-conter-alta-de-precos"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-03T02:49:53-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-03T02:49:53-03:00"
+}
