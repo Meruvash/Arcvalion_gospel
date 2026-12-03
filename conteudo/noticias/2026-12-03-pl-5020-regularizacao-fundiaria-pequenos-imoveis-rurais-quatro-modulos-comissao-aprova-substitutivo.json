@@ -1,0 +1,198 @@
+{
+ "slug": "pl-5020-regularizacao-fundiaria-pequenos-imoveis-rurais-quatro-modulos-comissao-aprova-substitutivo",
+ "data": "2026-12-03",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Informativo",
+ "titulo": "Comissão aprova prioridade na titulação de pequenos imóveis rurais, mas tira título simplificado",
+ "lide": "A Comissão de Agricultura da Câmara aprovou nesta quarta-feira (2) o PL 5020/2025, que dá prioridade à regularização fundiária de imóveis rurais de até quatro módulos fiscais de agricultores familiares. O substitutivo do relator, deputado Tião Medeiros (PP-PR), retirou o Título de Domínio Rural Simplificado previsto no texto original.",
+ "por_que_importa": "Sem título da terra, o pequeno produtor tem dificuldade para dar garantia, tomar crédito rural e fazer a sucessão na família. O projeto original criava um caminho próprio e rápido de titulação; o texto aprovado aposta em prioridade e simplificação dentro das regras que já existem.",
+ "numeros": [
+  [
+   "4 módulos fiscais",
+   "é o limite de tamanho do imóvel alcançado pelo projeto",
+   "Substitutivo ao PL 5020/2025, art. 2º"
+  ],
+  [
+   "180 dias",
+   "era o prazo para o Incra analisar o pedido no texto original, retirado pelo relator",
+   "PL 5020/2025, relatório do PRL 1 CAPADR"
+  ],
+  [
+   "5 anos",
+   "de posse mansa e pacífica eram exigidos no texto original para pedir o título simplificado",
+   "PL 5020/2025, relatório do PRL 1 CAPADR"
+  ]
+ ],
+ "corpo": [
+  "O texto do deputado Luiz Fernando Vampiro (MDB-SC) valia para posses fora da Amazônia Legal e previa um título novo, com proibição de venda por dez anos, registrado em cartório. O relator afirmou que o modelo tinha inconsistências e que o problema não é a falta de instrumentos, mas a dificuldade prática de acessar os que já existem.",
+  "O substitutivo vale para ocupações em terras públicas federais, seguindo a Lei 11.952/2009, e para a titulação de assentados da reforma agrária. Manda a administração federal priorizar e simplificar esses processos e integrar o Cadastro Ambiental Rural, o Cadastro Nacional de Imóveis Rurais e os sistemas fundiários da União, para evitar sobreposição de áreas.",
+  "Quem tiver o imóvel regularizado passa a ter prioridade em crédito rural, assistência técnica, programas da agricultura familiar e adequação ambiental, conforme a legislação de cada política. A União poderá fazer convênios com estados, municípios e entidades para ajudar na regularização."
+ ],
+ "no_brasil": "O projeto tramita de forma conclusiva e segue para as comissões de Finanças e Tributação e de Constituição e Justiça. Se aprovado nelas sem recurso ao Plenário, vai ao Senado.",
+ "critica": [
+  {
+   "fonte": "Deputado Tião Medeiros (PP-PR), relator, no parecer",
+   "texto": "Entendemos que não se deve criar um novo regime dominial autônomo nem um título fundiário desvinculado da legislação existente.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3140581"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "O substitutivo não traz prazo para o governo responder nem dinheiro para pagar georreferenciamento: a prioridade fica sem data e depende de regulamento e de estrutura do Incra.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3140581"
+  }
+ ],
+ "para_quem": [
+  "Agricultor familiar que ocupa terra pública federal ou é assentado e ainda espera o título",
+  "Pequeno produtor que precisa do título para tomar crédito rural e fazer a sucessão",
+  "Até a lei: valem as regras atuais de regularização do Incra e da Lei 11.952/2009"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa por duas comissões e pelo Senado",
+  "Não cria mais título simplificado nem prazo de 180 dias, como no texto original",
+  "Não vale para imóvel acima de quatro módulos fiscais"
+ ],
+ "veredito": "Prioridade sem prazo é promessa fraca. O relator tem razão em não criar um título paralelo, mas o pequeno produtor precisa de data para a resposta e de ajuda para pagar o georreferenciamento, ou a fila do Incra continua igual.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Tião Medeiros e substitutivo ao PL 5020/2025 (PRL 1 CAPADR)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3140581",
+   "data": "01/06/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: PL 5020/2025, texto original (Dep. Luiz Fernando Vampiro)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3015217",
+   "data": "07/10/2025",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta e resultado da reunião da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Titulação de pequenos imóveis rurais, condição para o produtor dar garantia e tomar crédito rural"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3140581"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Alcança agricultores familiares sem título, mas o texto aprovado só dá prioridade, sem prazo"
+   },
+   "afinidade": {
+    "pontos": 14,
+    "porque": "Regularização da terra ligada ao acesso a crédito rural"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Parecer aprovado pela Comissão de Agricultura na reunião de 2/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 11,
+    "porque": "Parecer, substitutivo, texto original e resultado da pauta oficial lidos"
+   },
+   "originalidade": {
+    "pontos": 3,
+    "porque": "Mostramos o que o relator tirou do texto original"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer e substitutivo (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Proximidade: nacional (2)",
+    "Utilidade: quem ganha prioridade (1)",
+    "Personagem com nome: Tião Medeiros e Luiz Fernando Vampiro (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PRL 1 CAPADR ao PL 5020/2025: regularização fundiária de pequenos imóveis rurais",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Terra e regularização fundiária",
+  "coleta": "2026-12-03",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no parecer, no substitutivo e na pauta oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data de votação nas próximas comissões"
+  },
+  "duplicidade": {
+   "grupo": "Regularização fundiária rural",
+   "itens": [
+    "PL 5020/2025",
+    "PRL 1 CAPADR"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-02-pl-6168-georreferenciamento-subsidio-imoveis-rurais-menos-25-hectares-prazo-2029-comissao-agricultura"
+  },
+  "seo": {
+   "intencao": "saber se há lei para facilitar o título de pequena propriedade rural",
+   "entidades": [
+    "PL 5020/2025",
+    "regularização fundiária",
+    "Tião Medeiros",
+    "Luiz Fernando Vampiro",
+    "Incra",
+    "Lei 11.952/2009"
+   ],
+   "termos": [
+    "regularização fundiária pequeno imóvel rural",
+    "título de terra agricultor familiar",
+    "PL 5020 2025"
+   ],
+   "atualizacao": "atualizar com a votação em Finanças e Tributação"
+  },
+  "agro": {
+   "demanda": "Agricultor familiar ou assentado sem título que precisa regularizar a terra para tomar crédito e fazer sucessão",
+   "prazo": "projeto em tramitação; sem prazo de votação nas próximas comissões",
+   "quem": "Ocupantes de terras públicas federais e assentados com imóveis de até quatro módulos fiscais"
+  }
+ },
+ "descricao_seo": "Comissão de Agricultura aprova PL 5020/2025: prioridade na titulação de imóveis rurais de até 4 módulos fiscais, sem o título simplificado.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do parecer e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: regras do substitutivo copiadas dos artigos; o que era do texto original está identificado como retirado; frase do relator citada literalmente; a nota diz que o texto não é lei. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-5020-regularizacao-fundiaria-pequenos-imoveis-rurais-quatro-modulos-comissao-aprova-substitutivo.jpg",
+  "credito": "Foto: Agência Brasil (arquivo)",
+  "alt": "Agricultor de chapéu trabalha entre fileiras de palma e hortaliças em pequena lavoura (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/H7xfTNlhXRLPe3A-hvV39EkW3Mk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/produtor_rural_no_semiarido.jpg?itok=NkiSAqaV",
+  "pagina": "https://agenciabrasil.ebc.com.br/geral/noticia/2018-02/governo-concedeu-mais-de-26-mil-titulos-de-propriedades-para-reforma-agraria"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-03T02:46:51-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-03T02:46:51-03:00"
+}
