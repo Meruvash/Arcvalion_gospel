@@ -28,7 +28,8 @@
  ],
  "corpo": [
   "Aos 17 anos, uma em cada nove meninas brasileiras (10,8%) já vivia com cônjuge ou companheiro, quatro vezes mais que os meninos da mesma idade. Na Região Norte, a proporção chega a uma em cada seis; no Acre, a 21,9%. Entre os que vivem em união, 68,2% são pretos ou pardos e 84,5% moram em casas com renda de até um salário mínimo por pessoa.",
-  "Até agora o IBGE só tinha divulgado os dados da faixa de 10 a 14 anos. A Lei 13.811, de 2019, proíbe o casamento de quem tem menos de 16 anos, e o Código Penal trata como estupro de vulnerável a relação sexual com menor de 14 anos."
+  "Até agora o IBGE só tinha divulgado os dados da faixa de 10 a 14 anos. A Lei 13.811, de 2019, proíbe o casamento de quem tem menos de 16 anos, e o Código Penal trata como estupro de vulnerável a relação sexual com menor de 14 anos.",
+  "Atualização (02/12): a Comissão de Educação do Senado fez audiência pública sobre casamento infantil, com o relato de Maria Sônia de Jesus, que se casou aos 14 anos com um homem de 25 e deixou de estudar, informou a Agência Senado."
  ],
  "no_brasil": "O levantamento chega na mesma semana em que a Comissão de Direitos Humanos do Senado aprovou o PL 654/2026, que impede afastar a pena do estupro de vulnerável quando o réu forma família ou tem filho com a vítima. O texto ainda passa pela CCJ do Senado e pela Câmara.",
  "critica": [
@@ -73,6 +74,12 @@
    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/brasil-tem-387-mil-criancas-e-adolescentes-em-uniao-conjugal",
    "data": "27/11/2026",
    "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Senado: Casamento infantil: debate no Senado alerta para número de casos e violência contra meninas (02/12/2026)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/casamento-infantil-debate-no-senado-alerta-para-numero-de-casos-e-violencia-contra-meninas",
+   "data": "02/12/2026",
+   "tipo": "primaria"
   }
  ],
  "crivo": {
@@ -184,8 +191,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-29T02:27:23-03:00",
+  "data": "2026-12-03T02:28:57-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-11-29T02:27:23-03:00"
+ "publicado_em": "2026-11-29T02:27:23-03:00",
+ "atualizado_em": "2026-12-03T02:28:57-03:00"
 }
