@@ -1,0 +1,191 @@
+{
+ "slug": "senado-aprova-pl-4606-proibe-alterar-texto-biblia-sagrada-vai-sancao-isidorio",
+ "data": "2026-12-03",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Senado aprova projeto que proíbe alterar o texto da Bíblia; texto vai à sanção",
+ "lide": "O Plenário do Senado aprovou na quarta-feira (2) o PL 4.606/2019, que proíbe alterar, adaptar, editar, cortar ou acrescentar trechos ao texto de publicações apresentadas como Bíblia Sagrada. O projeto, do deputado Pastor Sargento Isidório (Avante-BA), segue para sanção presidencial, informou a Agência Senado.",
+ "por_que_importa": "Para o cristão, a Bíblia é a Palavra de Deus, não um texto para ser reescrito ao gosto de cada editora. O projeto protege o leitor de comprar como Bíblia algo que foi mutilado, sem impedir tradução, estudo ou interpretação.",
+ "numeros": [
+  [
+   "4.606/2019",
+   "é o número do projeto, apresentado na Câmara em 2019",
+   "Senado Federal, dados abertos"
+  ],
+  [
+   "02/12",
+   "é a data da aprovação final no Plenário do Senado",
+   "Agência Senado, 02/12/2026"
+  ],
+  [
+   "2",
+   "testamentos, Antigo e Novo, compõem a Bíblia protegida pelo texto",
+   "Agência Senado, 02/12/2026"
+  ]
+ ],
+ "corpo": [
+  "Segundo a Agência Senado, a tradução continua livre, desde que feita a partir de manuscritos reconhecidos pelas igrejas cristãs. O relator, Otto Alencar (PSD-BA), incluiu na CCJ uma emenda de redação para deixar claro que qualquer pessoa pode interpretar livremente a Bíblia e publicar versões comentadas, infantis, acadêmicas ou artísticas.",
+  "O tema dividiu o meio evangélico: em audiência na Comissão de Educação, em outubro de 2025, teólogos se opuseram por temer interferência do Estado na religião; em outro debate, em dezembro de 2025, pastores apoiaram o texto como proteção ao livro sagrado."
+ ],
+ "no_brasil": "O presidente tem 15 dias úteis para sancionar ou vetar. Se virar lei, editoras não poderão vender como Bíblia Sagrada uma edição com capítulos ou versículos alterados; bíblias comentadas, infantis e de estudo continuam permitidas.",
+ "critica": [
+  {
+   "fonte": "Senador Otto Alencar (PSD-BA), relator, segundo a Agência Senado",
+   "texto": "Reconhecemos a relevância histórica, cultural e religiosa da Bíblia Sagrada, em suas diferentes tradições cristãs, bem como a importância de preservar a integridade dos textos que fundamentam a fé de milhões de brasileiros",
+   "citacao": true,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-alteracoes-no-texto-da-biblia-segue-para-sancao"
+  },
+  {
+   "fonte": "Teólogos ouvidos na Comissão de Educação, segundo a Agência Senado",
+   "texto": "Um grupo de teólogos se posicionou contra a proposta por temer interferência do Estado em assuntos religiosos.",
+   "citacao": false,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-alteracoes-no-texto-da-biblia-segue-para-sancao"
+  }
+ ],
+ "para_quem": [
+  "Leitores e igrejas que compram e distribuem bíblias",
+  "Editoras e sociedades bíblicas",
+  "Pastores, professores de escola dominical e seminaristas"
+ ],
+ "nao_e_para": [
+  "Não é lei ainda: depende de sanção",
+  "Não proíbe novas traduções a partir de manuscritos reconhecidos",
+  "Não proíbe bíblias comentadas, infantis, acadêmicas ou artísticas"
+ ],
+ "veredito": "Projeto bem-vindo, com uma ressalva. Proteger o leitor de uma Bíblia adulterada é justo. Mas quem guarda a Palavra é a igreja, não o Estado: a lei deve servir de escudo ao fiel, nunca de pretexto para o governo dizer qual tradução vale.",
+ "versiculo": {
+  "texto": "Seca-se a erva, e caem as flores, mas a palavra de nosso Deus subsiste eternamente.",
+  "referencia": "Isaías 40.8",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "Agência Senado: Proibição de alterações no texto da Bíblia segue para sanção (02/12/2026)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-alteracoes-no-texto-da-biblia-segue-para-sancao",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos: PL 4.606/2019",
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?codigoMateria=155307",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 63,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "fe-e-igreja",
+   "porque": "Proteção legal da integridade do texto bíblico em publicações vendidas como Bíblia Sagrada"
+  },
+  "origem": {
+   "nome": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-alteracoes-no-texto-da-biblia-segue-para-sancao"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 5,
+    "porque": "Projeto aprovado no Congresso que ainda depende de sanção presidencial"
+   },
+   "afinidade": {
+    "pontos": 20,
+    "porque": "Bíblia e fé cristã, tema central do público"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Aprovado no Plenário do Senado na quarta-feira, 02/12, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Matéria oficial do Senado e situação conferida nos dados abertos"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Mostra o que o texto proíbe, o que continua livre e a divisão entre teólogos e pastores"
+   }
+  },
+  "publico": {
+   "pontos": 19,
+   "eixos": {
+    "valor": 7,
+    "viral": 7,
+    "cristao": 5
+   },
+   "criterios": [
+    "Documento primário: dados abertos do Senado (2)",
+    "Proximidade: nacional (2)",
+    "Personagens com nome: Pastor Sargento Isidório, Otto Alencar (1)",
+    "Tema que já mobiliza o público: Bíblia e Estado (4)",
+    "Conflito claro: proteção do texto e liberdade religiosa (3)",
+    "Utilidade: o que muda para editoras e leitores (2)",
+    "Passagem bíblica que um pastor usaria: Isaías 40.8 (2)",
+    "Gancho cristão direto: a Palavra de Deus (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Proibição de alterações no texto da Bíblia segue para sanção",
+  "nucleo": "A - Brasil",
+  "categoria": "Fé / Congresso",
+  "coleta": "2026-12-03",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na Agência Senado e nos dados abertos",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "redação final enviada à sanção"
+  },
+  "duplicidade": {
+   "grupo": "PL 4.606/2019",
+   "itens": [
+    "Agência Senado 02/12"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber se a lei proíbe alterar a Bíblia",
+   "entidades": [
+    "PL 4.606/2019",
+    "Bíblia Sagrada",
+    "Senado",
+    "Pastor Sargento Isidório",
+    "Otto Alencar"
+   ],
+   "termos": [
+    "lei proíbe alterar bíblia",
+    "pl 4606/2019",
+    "projeto bíblia sagrada senado"
+   ],
+   "atualizacao": "sanção ou veto"
+  }
+ },
+ "descricao_seo": "Senado aprova o PL 4.606/2019, que proíbe alterar o texto de publicações vendidas como Bíblia Sagrada; tradução e versões comentadas seguem livres.",
+ "instituicao": "Senado Federal",
+ "editora": "Senado Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da matéria oficial e dos dados abertos do Senado, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: deixa claro que depende de sanção e o que continua permitido; lado contrário dos teólogos registrado; citação literal do relator conferida na fonte; opinião sem atacar pessoa ou grupo. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/senado-aprova-pl-4606-proibe-alterar-texto-biblia-sagrada-vai-sancao-isidorio.jpg",
+  "credito": "Foto: Ton Molina/Agência Senado",
+  "alt": "Deputado Pastor Sargento Isidório cumprimenta o presidente do Senado, Davi Alcolumbre, no plenário",
+  "licenca": "Reprodução autorizada mediante citação da Agência Senado",
+  "origem": "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-alteracoes-no-texto-da-biblia-segue-para-sancao/20261202_05450t.jpg",
+  "pagina": "https://www12.senado.leg.br/noticias/materias/2026/12/02/proibicao-de-alteracoes-no-texto-da-biblia-segue-para-sancao"
+ },
+ "publicado_em": "2026-12-03T02:25:48-03:00",
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-03T02:25:48-03:00",
+  "modo": "automatica"
+ }
+}
