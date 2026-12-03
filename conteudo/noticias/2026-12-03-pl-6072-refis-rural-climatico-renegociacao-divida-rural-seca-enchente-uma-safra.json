@@ -1,0 +1,196 @@
+{
+ "slug": "pl-6072-refis-rural-climatico-renegociacao-divida-rural-seca-enchente-uma-safra",
+ "data": "2026-12-03",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Projeto cria Refis Rural Climático com renegociação permanente após uma só safra perdida",
+ "lide": "A deputada Renata Abreu (Podemos-SP) apresentou nesta quarta-feira (2) o PL 6072/2026, que cria o Refis Rural Climático, regime permanente de renegociação de dívidas de produtores que perderem renda por seca, enchente, geada, granizo ou outro evento climático. Pelo texto, basta o prejuízo em uma única safra, sem decreto de calamidade.",
+ "por_que_importa": "Hoje, a prorrogação do crédito rural por quebra de safra depende de regras do Manual de Crédito Rural e de programas extraordinários. O projeto transforma isso em direito previsto em lei, com prazo para o banco responder e suspensão da cobrança enquanto o pedido é analisado.",
+ "numeros": [
+  [
+   "12 anos",
+   "de prazo total de reembolso, com carência de até 3 anos, para operações contratadas depois da lei",
+   "PL 6072/2026, art. 7º, I"
+  ],
+  [
+   "30 dias",
+   "para o banco decidir, de forma fundamentada, o pedido de renegociação",
+   "PL 6072/2026, art. 6º"
+  ],
+  [
+   "120 dias",
+   "é o limite da suspensão de parcelas, cobrança extrajudicial e negativação durante a análise",
+   "PL 6072/2026, art. 8º"
+  ],
+  [
+   "1 safra",
+   "de prejuízo comprovado basta para pedir, sem percentual mínimo de perda nem decreto de calamidade",
+   "PL 6072/2026, art. 2º, §§ 1º e 2º"
+  ]
+ ],
+ "corpo": [
+  "O pedido vai ao credor com laudo técnico de profissional habilitado ou da assistência técnica pública, dados de receita e despesa e proposta de pagamento. O banco não pode exigir laudo feito só por profissional indicado por ele, e o agricultor familiar terá comprovação simplificada. Cabe pedido de reconsideração em 15 dias, julgado por outra instância.",
+  "Nas operações contratadas depois da lei, cumprir os requisitos dá direito à reprogramação, com encargos da operação original e vencimentos ajustados ao ciclo da produção. Para contratos antigos, o banco fica obrigado a receber, analisar e responder, mas mudar prazos e juros depende de acordo ou de direito já previsto em outra norma.",
+  "O texto inclui Cédulas de Produto Rural e dívidas com fornecedores de insumos, mas só por acordo entre as partes. Diz que não cria fundo, subvenção nem perdão de dívida e que o Conselho Monetário Nacional regulamenta a parte operacional, sem poder exigir número mínimo de safras atingidas."
+ ],
+ "no_brasil": "Na justificativa, a autora cita a Resolução CMN 5.314, de junho de 2026, que mudou as regras de prorrogação no Manual de Crédito Rural, mas manteve a decisão do banco por conveniência. O projeto acaba de ser apresentado, ainda sem despacho às comissões, e entra em vigor 90 dias após a publicação, se aprovado.",
+ "critica": [
+  {
+   "fonte": "Deputada Renata Abreu (Podemos-SP), na justificação do PL 6072/2026",
+   "texto": "A proposta não institui fundo público, despesa automática, equalização adicional ou perdão generalizado de dívidas.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3209026"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "Para quem já está endividado, o projeto garante resposta fundamentada, não renegociação obrigatória; e o banco segue livre para avaliar risco antes de conceder crédito novo, o que pode encarecer ou reduzir a oferta.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3209026"
+  }
+ ],
+ "para_quem": [
+  "Produtor e agricultor familiar que perdeu safra por clima: se virar lei, poderá pedir renegociação com prazo de resposta e cobrança suspensa",
+  "Cooperativas de produção, quanto às obrigações ligadas à produção dos cooperados",
+  "Até a lei: valem as regras de prorrogação do Manual de Crédito Rural e os programas em vigor"
+ ],
+ "nao_e_para": [
+  "Não é lei: o projeto foi apresentado e ainda passa pelas comissões, pelo Plenário e pelo Senado",
+  "Não perdoa dívida: descontos dependem de concordância do credor",
+  "Não cobre dívida tributária, trabalhista ou sem vínculo com a atividade rural"
+ ],
+ "veredito": "A gente apoia a ideia: quem perde a safra para o clima precisa de regra clara, prazo de resposta e trégua na cobrança, não de favor do gerente. O teste é a tramitação: sem custo previsto e com bancos contra, o texto pode ser esvaziado.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: PL 6072/2026, íntegra (Dep. Renata Abreu)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3209026",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: ficha do PL 6072/2026",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2661637",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 58,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Projeto de renegociação permanente de dívida rural por evento climático, com prazo de resposta e suspensão da cobrança"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3209026"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Alcança qualquer produtor com perda climática, mas o projeto acaba de ser apresentado"
+   },
+   "afinidade": {
+    "pontos": 18,
+    "porque": "Renegociação e prorrogação de dívida rural, núcleo da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Projeto apresentado em 2/12/2026, em meio à alta da inadimplência no crédito rural"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Íntegra do projeto e ficha oficial nos dados abertos da Câmara lidas"
+   },
+   "originalidade": {
+    "pontos": 3,
+    "porque": "Detalhamos requisitos, prazos e o que vale para contratos antigos"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: íntegra do projeto (2)",
+    "Proximidade: nacional (2)",
+    "Utilidade: requisitos e prazos para o produtor (2)",
+    "Número forte: 12 anos e 120 dias (1)",
+    "Personagem com nome: Renata Abreu (1)",
+    "Tema em alta: endividamento rural (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PL 6072/2026: Refis Rural Climático",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Dívida rural e renegociação",
+  "coleta": "2026-12-03",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na íntegra e nos dados abertos da Câmara",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "despacho às comissões e posição do governo e dos bancos"
+  },
+  "duplicidade": {
+   "grupo": "Dívida rural e renegociação",
+   "itens": [
+    "PL 6072/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-12-prorrogacao-divida-rural-resolucao"
+  },
+  "seo": {
+   "intencao": "saber se há lei para renegociar dívida rural depois de seca, enchente ou geada",
+   "entidades": [
+    "Refis Rural Climático",
+    "PL 6072/2026",
+    "Renata Abreu",
+    "Manual de Crédito Rural",
+    "Resolução CMN 5.314"
+   ],
+   "termos": [
+    "Refis Rural Climático",
+    "renegociação dívida rural seca",
+    "prorrogação crédito rural evento climático"
+   ],
+   "atualizacao": "atualizar com o despacho às comissões e a escolha do relator"
+  },
+  "agro": {
+   "demanda": "Produtor com perda de safra por clima que precisa prorrogar ou renegociar crédito rural e CPR",
+   "prazo": "projeto apresentado em 2/12/2026; sem prazo de votação",
+   "quem": "Produtores rurais, agricultores familiares e cooperativas de produção atingidos por eventos climáticos"
+  }
+ },
+ "descricao_seo": "PL 6072/2026 cria o Refis Rural Climático: renegociação de dívida rural após uma safra perdida, 30 dias para o banco responder e até 12 anos.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: prazos, requisitos e limites copiados dos artigos do projeto; a nota distingue operações novas (direito à reprogramação) de contratos antigos (só dever de análise e resposta), diz que o texto não é lei e que não perdoa dívida; frase da autora citada literalmente da justificação. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-6072-refis-rural-climatico-renegociacao-divida-rural-seca-enchente-uma-safra.jpg",
+  "credito": "Foto: Agência Brasil (arquivo)",
+  "alt": "Tronco seco exposto no leito de um rio com o nível de água baixo durante estiagem (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/-on17gXWND50awKJPpFwnWsbzjw=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/952435-04032015-_tng0375.jpg?itok=XNvbTg8E",
+  "pagina": "https://agenciabrasil.ebc.com.br/geral/noticia/2022-01/estiagem-no-sul-do-brasil-ameaca-agricultores"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-03T02:35:21-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-03T02:35:21-03:00"
+}
