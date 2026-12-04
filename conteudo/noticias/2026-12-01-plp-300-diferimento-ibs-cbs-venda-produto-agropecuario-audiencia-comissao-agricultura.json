@@ -34,7 +34,7 @@
  "corpo": [
   "Pelo texto, o diferimento é uma opção do fornecedor e vale para os produtos agropecuários, aquícolas, pesqueiros, florestais e extrativistas vegetais in natura listados no art. 137 da lei da reforma tributária, desde que a venda seja entre contribuintes do regime regular do IBS e da CBS. O segundo parágrafo garante que o diferimento não obriga o fornecedor a estornar nem anular os créditos que apropriou na compra dos insumos.",
   "Na justificação, o autor diz que, sem o diferimento, o comprador financia o crédito do imposto até compensá-lo, e esse custo volta ao produtor no preço. Também afirma que o produtor pode pagar o tributo antes de receber pela venda, porque a apuração é mensal e o pagamento vence no mês seguinte. Segundo o deputado, a medida não é renúncia de receita, e o regime do produtor não contribuinte, com crédito presumido, continua igual.",
-  "A audiência foi pedida pela deputada Coronel Fernanda (PL-MT), em requerimento aprovado em 18 de novembro. Foram convidados CNA, OCB, Acebra, Aprosoja-MT, Acrimat, Abiove, a União Nacional do Etanol de Milho e o assessor da Fazenda para a reforma tributária, João Pedro Nobre. Fazenda, CNA e OCB ainda aparecem como presença a confirmar."
+  "A audiência foi pedida pela deputada Coronel Fernanda (PL-MT) e ocorreu em 3 de dezembro. Atualização (4/12): segundo a Aprosoja-MT, em texto publicado pelo Agrolink, a entidade mostrou contratos que repassam o tributo ao vendedor, e a deputada pediu urgência para o projeto, com apoio da bancada do PL; o pedido precisa de 257 assinaturas."
  ],
  "no_brasil": "A Lei Complementar 214/2025 regulamentou o IBS e a CBS, os dois tributos que substituem PIS, Cofins, ICMS e ISS. O art. 137 dá redução de 60% nas alíquotas para produtos agropecuários in natura, e o art. 138 já permite adiar a cobrança na venda de insumos agropecuários, segundo a justificação do projeto. O ICMS dos estados usa o diferimento na produção primária há décadas.",
  "critica": [
@@ -92,6 +92,12 @@
    "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2652977/tramitacoes",
    "data": "01/12/2026",
    "tipo": "primaria"
+  },
+  {
+   "nome": "Agrolink: Aprosoja MT defende diferimento do IBS e da CBS para evitar impactos na atividade do produtor rural",
+   "url": "https://www.agrolink.com.br/noticias/aprosoja-mt-defende-diferimento-do-ibs-e-da-cbs-para-evitar-impactos-na-atividade-do-produtor-rural_521884.html",
+   "data": "03/12/2026",
+   "tipo": "secundaria"
   }
  ],
  "crivo": {
@@ -211,8 +217,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-01T02:30:10-03:00",
+  "data": "2026-12-04T02:34:26-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-01T02:30:10-03:00"
+ "publicado_em": "2026-12-01T02:30:10-03:00",
+ "atualizado_em": "2026-12-04T02:34:26-03:00"
 }
