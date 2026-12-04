@@ -1,0 +1,191 @@
+{
+ "slug": "fachin-arquiva-inquerito-4888-bolsonaro-declaracoes-pandemia-vacina-mascara-pgr",
+ "data": "2026-12-04",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": true,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "STF arquiva inquérito sobre falas de Bolsonaro na pandemia a pedido da PGR",
+ "lide": "O presidente do STF, Edson Fachin, arquivou na quinta-feira (3) o Inquérito 4888, que investigava declarações do ex-presidente Jair Bolsonaro, em outubro de 2021, sobre vacinas contra a covid-19 e o uso de máscaras. Fachin acolheu o pedido da Procuradoria-Geral da República, que não viu indícios mínimos de crime, informou o STF.",
+ "por_que_importa": "O caso foi aberto por pedido da CPI da Pandemia e virou símbolo da disputa sobre o que o presidente podia dizer em público. O arquivamento confirma que, sem prova de crime, a investigação não pode virar acusação, e só o Ministério Público pode denunciar.",
+ "numeros": [
+  [
+   "4888",
+   "é o número do inquérito arquivado",
+   "STF, 03/12/2026"
+  ],
+  [
+   "2021",
+   "é o ano das declarações, feitas em transmissão ao vivo nas redes sociais",
+   "STF, 03/12/2026"
+  ],
+  [
+   "2022",
+   "é o ano em que a PF concluiu a investigação e indiciou Bolsonaro e Mauro Cid",
+   "Agência Brasil, 03/12/2026"
+  ]
+ ],
+ "corpo": [
+  "O inquérito apurava possível disseminação de informação falsa, provocação de alarme e incitação ao crime, e incluía o ex-ajudante de ordens Mauro Cid. Segundo a Agência Brasil, a PF concluiu em 2022 que houve contravenção, mas a PGR entendeu que as provas não bastavam para uma denúncia e pediu o arquivamento.",
+  "Fachin lembrou que só o Ministério Público pode oferecer denúncia. O ministro ressalvou que a investigação pode ser reaberta se surgirem novas provas, como prevê o artigo 18 do Código de Processo Penal."
+ ],
+ "no_brasil": "Com o arquivamento, Bolsonaro e Mauro Cid deixam de ser investigados nesse caso. A decisão não afeta outros processos e inquéritos contra o ex-presidente no STF, que seguem em andamento.",
+ "critica": [
+  {
+   "fonte": "Relatório final da PF, segundo a Agência Brasil",
+   "texto": "capaz de produzir alarme junto aos espectadores que tiveram acesso ao conteúdo",
+   "citacao": true,
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-arquiva-inquerito-contra-bolsonaro-sobre-desinformacao-na-pandemia"
+  },
+  {
+   "fonte": "Procuradoria-Geral da República, segundo o STF",
+   "texto": "As provas reunidas não são suficientes para justificar uma denúncia contra o ex-presidente; por isso, o caso foi arquivado por falta de indícios mínimos de prática criminosa.",
+   "citacao": false,
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-arquiva-inquerito-sobre-declaracoes-do-ex-presidente-jair-bolsonaro-na-pandemia/"
+  }
+ ],
+ "para_quem": [
+  "Quem acompanha os processos contra o ex-presidente",
+  "Parlamentares e juristas que discutem liberdade de expressão de autoridades",
+  "Eleitores interessados no desfecho das investigações da CPI da Pandemia"
+ ],
+ "nao_e_para": [
+  "Não encerra outros inquéritos e ações contra Bolsonaro",
+  "Pode ser reaberto se surgirem novas provas",
+  "Não declara verdadeiras as falas investigadas: o arquivamento é por falta de indícios de crime"
+ ],
+ "veredito": "Vale acompanhar. Opinião errada não é crime, e quem decide se há denúncia é o Ministério Público. O arquivamento lembra que investigação sem prova não pode durar para sempre.",
+ "versiculo": {
+  "texto": "Uma só testemunha contra ninguém se levantará por qualquer iniquidade ou por qualquer pecado, seja qual for o pecado que pecasse; pela boca de duas ou três testemunhas, se estabelecerá o negócio.",
+  "referencia": "Deuteronômio 19.15",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "STF: STF arquiva inquérito sobre declarações do ex-presidente Jair Bolsonaro na pandemia (03/12/2026)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-arquiva-inquerito-sobre-declaracoes-do-ex-presidente-jair-bolsonaro-na-pandemia/",
+   "data": "03/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: STF arquiva inquérito contra Bolsonaro sobre desinformação na pandemia (03/12/2026)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-arquiva-inquerito-contra-bolsonaro-sobre-desinformacao-na-pandemia",
+   "data": "03/12/2026",
+   "tipo": "secundaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 70,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Arquivamento de inquérito contra o ex-presidente sobre falas na pandemia, a pedido da PGR"
+  },
+  "origem": {
+   "nome": "STF",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-arquiva-inquerito-sobre-declaracoes-do-ex-presidente-jair-bolsonaro-na-pandemia/"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 25,
+    "porque": "Decisão já tomada que encerra o Inquérito 4888 contra Bolsonaro e Mauro Cid"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Política nacional e limites da investigação sobre falas de autoridades, efeito indireto"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Decisão de quinta-feira, 03/12, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Notícia oficial do STF confirmada pela Agência Brasil"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Explica por que o caso foi arquivado e o que fica em aberto"
+   }
+  },
+  "publico": {
+   "pontos": 16,
+   "eixos": {
+    "valor": 6,
+    "viral": 7,
+    "cristao": 3
+   },
+   "criterios": [
+    "Documento primário: notícia oficial do STF (2)",
+    "Proximidade: nacional (2)",
+    "Personagens com nome: Bolsonaro, Fachin, Mauro Cid (2)",
+    "Tema que já mobiliza o público: pandemia e liberdade de expressão (4)",
+    "Conflito claro: investigação e falta de prova (3)",
+    "Passagem bíblica que um pastor usaria: Deuteronômio 19.15 (2)",
+    "Gancho cristão: justiça exige prova (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "STF arquiva inquérito sobre declarações do ex-presidente Jair Bolsonaro na pandemia",
+  "nucleo": "A - Brasil",
+  "categoria": "Política / STF",
+  "coleta": "2026-12-04",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no STF e na Agência Brasil",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "íntegra da decisão"
+  },
+  "duplicidade": {
+   "grupo": "Inq 4888",
+   "itens": [
+    "STF 03/12",
+    "Agência Brasil 03/12"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber se o inquérito de Bolsonaro sobre a pandemia foi arquivado",
+   "entidades": [
+    "Jair Bolsonaro",
+    "Edson Fachin",
+    "PGR",
+    "Inquérito 4888",
+    "Mauro Cid"
+   ],
+   "termos": [
+    "stf arquiva inquérito bolsonaro pandemia",
+    "inquérito 4888",
+    "bolsonaro vacina aids arquivado"
+   ],
+   "atualizacao": "eventual reabertura com novas provas"
+  }
+ },
+ "descricao_seo": "Fachin arquiva o Inquérito 4888 sobre falas de Bolsonaro na pandemia sobre vacinas e máscaras, a pedido da PGR, por falta de indícios de crime.",
+ "instituicao": "Supremo Tribunal Federal",
+ "editora": "Supremo Tribunal Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da notícia oficial do STF e da Agência Brasil, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: deixa claro que o arquivamento é por falta de indícios, que pode ser reaberto e que não valida as falas; relatório da PF citado literalmente da Agência Brasil; nenhuma acusação nova. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/fachin-arquiva-inquerito-4888-bolsonaro-declaracoes-pandemia-vacina-mascara-pgr.jpg",
+  "credito": "Foto: Fábio Rodrigues Pozzebom/Agência Brasil",
+  "alt": "Perfil do ex-presidente Jair Bolsonaro (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/EtetPT3gYvA5Xe9wrkd1vuAL3Mo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1026899-21.06.2016_dsc-4622.jpg?itok=_scgwbvJ",
+  "pagina": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-arquiva-inquerito-contra-bolsonaro-sobre-desinformacao-na-pandemia"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-04T02:25:07-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-04T02:25:07-03:00"
+}
