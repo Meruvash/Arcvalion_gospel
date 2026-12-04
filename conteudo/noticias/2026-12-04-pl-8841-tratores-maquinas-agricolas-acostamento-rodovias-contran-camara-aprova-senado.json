@@ -1,0 +1,199 @@
+{
+ "slug": "pl-8841-tratores-maquinas-agricolas-acostamento-rodovias-contran-camara-aprova-senado",
+ "data": "2026-12-04",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Câmara aprova tratores no acostamento e regra do Contran para máquina agrícola grande",
+ "lide": "A Câmara dos Deputados aprovou nesta quinta-feira (3) o PL 8841/2017, que muda o Código de Trânsito para autorizar tratores e máquinas que puxam implementos agrícolas a usar, quando necessário, parte da faixa e do acostamento das rodovias, sem invadir a contramão. O texto vai ao Senado.",
+ "por_que_importa": "Levar o trator de uma propriedade a outra, ou até a lavoura arrendada, muitas vezes exige trecho de rodovia. O projeto põe na lei onde a máquina pode andar e manda o Contran fazer norma própria para veículos agrícolas maiores que o limite comum de dimensões.",
+ "numeros": [
+  [
+   "Art. 29, XIV",
+   "do Código de Trânsito: tratores podem usar parte da faixa e do acostamento, sem invadir o sentido contrário",
+   "Subemenda substitutiva de Plenário ao PL 8841/2017"
+  ],
+  [
+   "Art. 99-A",
+   "novo: veículo agrícola acima das dimensões legais circula conforme norma específica do Contran",
+   "Subemenda substitutiva de Plenário ao PL 8841/2017"
+  ],
+  [
+   "9 anos",
+   "de tramitação: o projeto do deputado Alceu Moreira é de 2017",
+   "Câmara dos Deputados, dados abertos"
+  ]
+ ],
+ "corpo": [
+  "O projeto é do deputado Alceu Moreira (MDB-RS) e foi aprovado com o substitutivo do relator, deputado Tião Medeiros (PP-PR). Segundo a Agência Câmara, a menção a colheitadeiras foi retirada depois de análise técnica da Polícia Rodoviária Federal sobre o peso e o tamanho dessas máquinas.",
+  "O relator rejeitou emendas que proibiam a circulação de veículos de tração animal, por entender que a proibição sem transição teria impacto sobre quem depende deles. Também rejeitou a troca da proibição de invadir a contramão pela de invadir qualquer faixa adjacente.",
+  "O texto inclui temas sem ligação com o campo: a carteira de motorista passa a ser emitida sempre no papel, no formato da carteira de identidade, e também na versão digital; e atividades de apoio a leilões, além de leilões feitos só pela internet, deixam de ser exclusivas de leiloeiros oficiais."
+ ],
+ "no_brasil": "O texto segue para o Senado, onde pode ser alterado; se mudar, volta à Câmara. Se virar lei, a circulação dos veículos agrícolas maiores que o limite comum ainda dependerá de norma específica do Contran.",
+ "critica": [
+  {
+   "fonte": "Deputado Tião Medeiros (PP-PR), relator, no parecer às emendas de Plenário",
+   "texto": "A matéria demanda discussão mais ampla, consideradas as diferentes realidades do País e a disponibilidade de alternativas de transporte.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3209809"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "Trator lento no acostamento divide espaço com ciclista, pedestre e veículo parado; a segurança vai depender da regulamentação do Contran e de sinalização. E o projeto mistura trânsito agrícola com carteira de motorista e leiloeiros, temas que nada têm a ver um com o outro.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3209809"
+  }
+ ],
+ "para_quem": [
+  "Produtor e operador de máquina que precisa levar trator ou implemento pela rodovia entre propriedades",
+  "Prestador de serviço agrícola que roda com máquinas acima das dimensões comuns: dependerá de norma do Contran",
+  "Até a lei: valem as regras atuais do Código de Trânsito e do Contran"
+ ],
+ "nao_e_para": [
+  "Não é lei: o texto ainda passa pelo Senado",
+  "Colheitadeiras foram retiradas do texto da faixa e do acostamento",
+  "Não autoriza invadir a contramão"
+ ],
+ "veredito": "Faz sentido dar regra clara para quem precisa levar máquina pela estrada, em vez de deixar o produtor à mercê da interpretação de cada fiscal. Mas juntar CNH e leiloeiros no mesmo projeto é o tipo de colcha de retalhos que atrapalha a fiscalização da lei.",
+ "fontes": [
+  {
+   "nome": "Agência Câmara: Câmara aprova projeto que permite a circulação de tratores em acostamento de rodovias",
+   "url": "https://www.camara.leg.br/noticias/1325734-camara-aprova-projeto-que-permite-a-circulacao-de-tratores-em-acostamento-de-rodovias",
+   "data": "03/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: parecer às emendas de Plenário e subemenda substitutiva ao PL 8841/2017 (relator Tião Medeiros)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3209809",
+   "data": "03/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: tramitação do PL 8841/2017",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2155928/tramitacoes",
+   "data": "03/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 56,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Regra de trânsito para tratores e máquinas agrícolas nas rodovias, aprovada pelo Plenário da Câmara"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, Plenário",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3209809"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Alcança produtores e prestadores de serviço que deslocam máquinas; depende do Senado e do Contran"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Rotina do produtor rural, fora do núcleo de crédito e dívida"
+   },
+   "atualidade": {
+    "pontos": 14,
+    "porque": "Aprovado no Plenário da Câmara em 3/12/2026, com redação final"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Subemenda substitutiva, parecer, tramitação oficial e Agência Câmara lidos"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Mostramos o texto exato aprovado e o que foi rejeitado"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 4,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: subemenda e parecer (2)",
+    "Ato de quem tem poder: Plenário aprova (2)",
+    "Proximidade: nacional, rotina do campo (2)",
+    "Utilidade: o que pode e o que não pode na rodovia (2)",
+    "Personagem com nome: Alceu Moreira e Tião Medeiros (1)",
+    "Curiosidade: CNH volta ao papel (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Câmara aprova projeto que permite a circulação de tratores em acostamento de rodovias",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Máquinas e trânsito rural",
+  "coleta": "2026-12-04",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no parecer de Plenário, na subemenda e na tramitação",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data de análise no Senado"
+  },
+  "duplicidade": {
+   "grupo": "Trânsito de máquinas agrícolas",
+   "itens": [
+    "PL 8841/2017",
+    "PL 724/2003"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se trator pode andar no acostamento da rodovia",
+   "entidades": [
+    "PL 8841/2017",
+    "Código de Trânsito Brasileiro",
+    "Contran",
+    "Alceu Moreira",
+    "Tião Medeiros",
+    "CNH"
+   ],
+   "termos": [
+    "trator acostamento rodovia",
+    "máquina agrícola rodovia lei",
+    "PL 8841 2017"
+   ],
+   "atualizacao": "atualizar com a tramitação no Senado"
+  },
+  "agro": {
+   "demanda": "Produtor ou prestador multado ou com máquina apreendida ao circular com trator ou implemento em rodovia",
+   "prazo": "projeto no Senado; sem prazo",
+   "quem": "Produtores rurais, operadores de máquinas e prestadores de serviço agrícola"
+  }
+ },
+ "descricao_seo": "Câmara aprova PL 8841/2017: tratores podem usar acostamento e parte da faixa nas rodovias, e o Contran regula máquinas agrícolas grandes.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do parecer, da subemenda, da tramitação e da notícia oficial, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: artigos copiados da subemenda substitutiva aprovada; a retirada das colheitadeiras e a análise da PRF estão atribuídas à Agência Câmara; frase do relator citada literalmente do parecer; a nota diz que o texto ainda passa pelo Senado e não afirma como é a regra hoje. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-8841-tratores-maquinas-agricolas-acostamento-rodovias-contran-camara-aprova-senado.jpg",
+  "credito": "Foto: Fernando Frazão/Agência Brasil (arquivo)",
+  "alt": "Trator com barra de pulverização trabalha em lavoura colhida sob céu cinzento (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/JYCslV22urVLPMcOzIsARCv9C-8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/31/_d6a9557_0.jpg?itok=d5bJvINV",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-07/cmn-aprova-credito-de-r-10-bilhoes-para-inovacao-no-agronegocio"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-04T02:33:09-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-04T02:33:09-03:00"
+}
