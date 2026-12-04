@@ -28,7 +28,8 @@
  ],
  "corpo": [
   "Segundo nota do Planalto citada pela Agência Brasil, a PEC da Segurança integra as forças da União, dos estados e dos municípios, amplia e torna contínuo o financiamento do setor e prevê penas mais severas. O ministério deve coordenar a execução das políticas nacionais de segurança em articulação com estados e municípios.",
-  "Alckmin foi vereador e prefeito de Pindamonhangaba, deputado e governador de São Paulo. Deixou o PSDB e se filiou ao PSB para compor a chapa com Lula. Na nota, Davi reafirmou a disposição do Parlamento para o diálogo e a cooperação."
+  "Alckmin foi vereador e prefeito de Pindamonhangaba, deputado e governador de São Paulo. Deixou o PSDB e se filiou ao PSB para compor a chapa com Lula. Na nota, Davi reafirmou a disposição do Parlamento para o diálogo e a cooperação.",
+  "Atualização (03/12): a PEC foi promulgada como Emenda Constitucional 142, e Lula assinou a medida provisória que cria o ministério. A Polícia Federal, a Rodoviária Federal e a Penal Federal saem do Ministério da Justiça e passam à nova pasta; a Abin vai para o Ministério da Justiça, segundo a Agência Brasil."
  ],
  "no_brasil": "A pasta só passa a existir com o novo mandato, e a PEC da Segurança ainda precisa ser promulgada pelo Congresso. A estrutura, o orçamento e a divisão de tarefas com o Ministério da Justiça ainda não foram detalhados.",
  "critica": [
@@ -72,6 +73,12 @@
    "nome": "Agência Brasil: Alckmin vai comandar o Ministério da Segurança Pública (30/11/2026)",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/alckmin-vai-comandar-o-ministerio-da-seguranca-publica",
    "data": "30/11/2026",
+   "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Brasil: Ministério da Segurança Pública fica com PF e PRF; Abin vai para o MJ (03/12/2026)",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ministerio-da-seguranca-publica-fica-com-pf-e-prf-abin-vai-para-o-mj",
+   "data": "03/12/2026",
    "tipo": "secundaria"
   }
  ],
@@ -183,8 +190,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-01T02:29:11-03:00",
+  "data": "2026-12-04T02:29:08-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-01T02:29:11-03:00"
+ "publicado_em": "2026-12-01T02:29:11-03:00",
+ "atualizado_em": "2026-12-04T02:29:08-03:00"
 }
