@@ -4,11 +4,11 @@
  "categoria": "chamada-agro",
  "status": "publicado",
  "manchete": false,
- "opiniao_forte": false,
+ "opiniao_forte": true,
  "selo": "Boa notícia",
  "titulo": "Câmara aprova tratores no acostamento e regra do Contran para máquina agrícola grande",
  "lide": "A Câmara dos Deputados aprovou nesta quinta-feira (3) o PL 8841/2017, que muda o Código de Trânsito para autorizar tratores e máquinas que puxam implementos agrícolas a usar, quando necessário, parte da faixa e do acostamento das rodovias, sem invadir a contramão. O texto vai ao Senado.",
- "por_que_importa": "Levar o trator de uma propriedade a outra, ou até a lavoura arrendada, muitas vezes exige trecho de rodovia. O projeto põe na lei onde a máquina pode andar e manda o Contran fazer norma própria para veículos agrícolas maiores que o limite comum de dimensões.",
+ "por_que_importa": "Quem planta não pode depender do humor do fiscal para levar o trator até a lavoura. Mudar de uma propriedade a outra, ou chegar à área arrendada, muitas vezes exige trecho de rodovia; o projeto põe na lei onde a máquina pode andar e manda o Contran regular os veículos agrícolas maiores que o limite comum.",
  "numeros": [
   [
    "Art. 29, XIV",
@@ -192,8 +192,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-04T02:33:09-03:00",
+  "data": "2026-12-04T02:38:30-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-04T02:33:09-03:00"
+ "publicado_em": "2026-12-04T02:33:09-03:00",
+ "atualizado_em": "2026-12-04T02:38:30-03:00"
 }

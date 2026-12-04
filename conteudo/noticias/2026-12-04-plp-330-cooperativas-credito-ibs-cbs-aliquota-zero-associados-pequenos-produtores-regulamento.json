@@ -1,0 +1,204 @@
+{
+ "slug": "plp-330-cooperativas-credito-ibs-cbs-aliquota-zero-associados-pequenos-produtores-regulamento",
+ "data": "2026-12-04",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Projeto quer barrar IBS e CBS sobre serviços de cooperativa de crédito ao pequeno produtor",
+ "lide": "Os deputados Arnaldo Jardim (Cidadania-SP) e Sergio Souza (MDB-PR) apresentaram nesta quinta-feira (3) o PLP 330/2026, para garantir alíquota zero de IBS e CBS nos serviços financeiros das cooperativas de crédito a todos os associados. Segundo eles, o regulamento da CBS deixou de fora quem não está no regime regular, como pessoas físicas e pequenos produtores rurais.",
+ "por_que_importa": "Segundo os autores, a maioria dos associados das cooperativas de crédito é de pessoas físicas, microempreendedores e pequenos produtores rurais. Se o regulamento prevalecer, tarifas e serviços cobrados deles podem pagar os novos tributos na transição da reforma, enquanto associados do regime regular ficam com alíquota zero.",
+ "numeros": [
+  [
+   "Art. 271",
+   "da Lei Complementar 214/2025, que dá alíquota zero às operações entre cooperativa e associado, ganha redação nova no § 2º",
+   "PLP 330/2026, art. 1º"
+  ],
+  [
+   "Art. 392, II",
+   "do Regulamento da CBS (Decreto 12.955/2026) exclui do regime as operações com associados fora do regime regular, segundo os autores",
+   "PLP 330/2026, justificação"
+  ],
+  [
+   "0%",
+   "de IBS e CBS é o que o projeto quer garantir sobre serviços financeiros e tarifas cobrados de qualquer associado",
+   "PLP 330/2026, art. 1º"
+  ],
+  [
+   "17,8 milhões",
+   "de pessoas físicas estavam entre os 21,2 milhões de associados de cooperativas de crédito em 2025, segundo o Banco Central",
+   "Agência Brasil, 02/07/2026"
+  ]
+ ],
+ "corpo": [
+  "A lei da reforma tributária criou um regime opcional para cooperativas com alíquota zero nas operações com associados e diz que ele vale para serviços financeiros, inclusive tarifas e comissões. Segundo a justificação, o Decreto 12.955/2026 restringiu o benefício aos associados do regime regular e só ressalvou a venda de bens por cooperativa agropecuária.",
+  "Para os deputados, a regra do regulamento esvazia o regime justamente nesse público e restringe o que a lei não restringiu. Eles lembram que o parágrafo da lei fala em serviços prestados aos associados, sem a condição de estar no regime regular, e que ler de outro modo tornaria o dispositivo repetição inútil.",
+  "O texto não cria regime novo, segundo os deputados, e só explicita que o benefício alcança todo o quadro social. A justificação lembra que a própria lei já exclui da receita tributável as operações de crédito com recursos próprios, públicos, equalizados ou de fundos constitucionais, sem distinguir o associado."
+ ],
+ "no_brasil": "O projeto acaba de ser apresentado e ainda não foi distribuído às comissões. Por ser lei complementar, precisa do voto da maioria absoluta na Câmara e no Senado; enquanto isso, vale o regulamento da CBS.",
+ "critica": [
+  {
+   "fonte": "Deputados Arnaldo Jardim e Sergio Souza, na justificação do PLP 330/2026",
+   "texto": "A norma regulamentar passou, assim, a restringir o que a lei complementar não restringiu.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210047"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "O regime das cooperativas foi desenhado para não quebrar a cadeia de créditos do IBS e da CBS; a Receita e o Comitê Gestor podem sustentar que, sem associado contribuinte, não há crédito a preservar e a alíquota zero vira benefício novo. A posição do governo ainda não foi divulgada.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210047"
+  }
+ ],
+ "para_quem": [
+  "Pequeno produtor rural associado a cooperativa de crédito, que pode ver tarifas tributadas na transição da reforma",
+  "Cooperativas de crédito, que terão de decidir como cobrar e repassar os tributos",
+  "Até a lei: vale o regulamento da CBS em vigor"
+ ],
+ "nao_e_para": [
+  "Não é lei: o projeto acaba de ser apresentado",
+  "Não muda os juros do crédito rural nem as linhas do Plano Safra",
+  "Não trata de cooperativas de produção, só do ramo crédito"
+ ],
+ "veredito": "Os deputados têm razão no ponto central: a lei falou em todos os associados, e regulamento não pode estreitar lei. Cobrar tributo do pequeno produtor e isentar o associado empresa, dentro da mesma cooperativa, inverte a lógica do cooperativismo. O Congresso precisa corrigir antes de a cobrança começar.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: PLP 330/2026, íntegra (Dep. Arnaldo Jardim e Sergio Souza)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210047",
+   "data": "03/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: ficha do PLP 330/2026",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662080",
+   "data": "03/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Cooperativas de crédito superam R$ 1 trilhão em ativos",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-07/cooperativas-de-credito-superam-r-1-trilhao-em-ativos",
+   "data": "02/07/2026",
+   "tipo": "secundaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 55,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Tributação dos serviços de cooperativas de crédito, por onde passa o crédito de pequenos produtores rurais"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3210047"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Alcança associados de cooperativas de crédito fora do regime regular; projeto recém-apresentado"
+   },
+   "afinidade": {
+    "pontos": 14,
+    "porque": "Tributos do campo e crédito via cooperativas, perto do eixo da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Apresentado em 3/12/2026, reagindo ao regulamento da CBS editado neste ano"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Íntegra do projeto e ficha oficial lidas; leitura do regulamento atribuída aos autores"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Explicamos o conflito entre a lei e o regulamento e quem é afetado"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 7,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: íntegra do projeto (2)",
+    "Proximidade: associados de cooperativas de crédito em todo o país (2)",
+    "Conflito: regulamento contra a lei (2)",
+    "Personagem com nome: Arnaldo Jardim e Sergio Souza (1)",
+    "Utilidade: o que pode mudar nas tarifas (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PLP 330/2026: tratamento tributário das cooperativas de crédito",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Tributos e cooperativas",
+  "coleta": "2026-12-04",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "projeto e dados abertos conferidos; o texto do Decreto 12.955/2026 foi lido só na transcrição da justificação (Planalto fora do ar)",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "posição da Receita, do Comitê Gestor e do governo"
+  },
+  "duplicidade": {
+   "grupo": "Reforma tributária no agro",
+   "itens": [
+    "PLP 330/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-01-plp-300-diferimento-ibs-cbs-venda-produto-agropecuario-audiencia-comissao-agricultura"
+  },
+  "seo": {
+   "intencao": "saber se cooperativa de crédito vai cobrar IBS e CBS do associado",
+   "entidades": [
+    "PLP 330/2026",
+    "cooperativas de crédito",
+    "IBS",
+    "CBS",
+    "Lei Complementar 214/2025",
+    "Decreto 12.955/2026",
+    "Arnaldo Jardim",
+    "Sergio Souza"
+   ],
+   "termos": [
+    "cooperativa de crédito IBS CBS associado",
+    "tarifa cooperativa de crédito reforma tributária",
+    "PLP 330 2026"
+   ],
+   "atualizacao": "atualizar com despacho, relator ou mudança no regulamento"
+  },
+  "agro": {
+   "demanda": "Pequeno produtor associado a cooperativa de crédito que passar a pagar IBS e CBS sobre tarifas e serviços",
+   "prazo": "projeto apresentado em 3/12/2026; transição da CBS a partir de 2027",
+   "quem": "Associados de cooperativas de crédito fora do regime regular, como pessoas físicas e pequenos produtores rurais"
+  }
+ },
+ "descricao_seo": "PLP 330/2026 quer garantir alíquota zero de IBS e CBS nos serviços de cooperativas de crédito a todos os associados, inclusive pequenos produtores.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: a leitura do regulamento da CBS e os dados sobre o quadro social estão atribuídos aos autores; o outro lado é apresentado como argumento possível, sem atribuir fala a quem não falou, e a nota diz que a posição do governo não foi divulgada; frase citada literalmente da justificação. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/plp-330-cooperativas-credito-ibs-cbs-aliquota-zero-associados-pequenos-produtores-regulamento.jpg",
+  "credito": "Foto: José Cruz/Agência Brasil (arquivo)",
+  "alt": "Cédulas de 200 e 100 reais abertas em leque (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/Wzy0N04C3R-zfGZ0k4fQd_TxKDg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/real_moedadinheiro_jfcrz_abr_1701220046_1.jpg?itok=NbzJGgQz",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-07/cooperativas-de-credito-superam-r-1-trilhao-em-ativos"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-04T02:38:03-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-04T02:38:03-03:00"
+}
