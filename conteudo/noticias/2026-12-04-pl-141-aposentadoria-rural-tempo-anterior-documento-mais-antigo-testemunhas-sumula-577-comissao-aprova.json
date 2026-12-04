@@ -1,0 +1,199 @@
+{
+ "slug": "pl-141-aposentadoria-rural-tempo-anterior-documento-mais-antigo-testemunhas-sumula-577-comissao-aprova",
+ "data": "2026-12-04",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Comissão aprova contar tempo de roça anterior ao documento mais antigo na aposentadoria rural",
+ "lide": "A Comissão de Agricultura da Câmara aprovou o PL 141/2026, que põe na Lei de Benefícios da Previdência a regra que permite reconhecer o trabalho rural anterior ao documento mais antigo do segurado, com início de prova material confirmado por testemunhas. O texto já está na Comissão de Previdência, com relatoria da deputada Silvia Cristina (PP-RO).",
+ "por_que_importa": "Quem começou na roça ainda criança raramente tem papel daquela época, e o INSS costuma contar o tempo só a partir do primeiro documento. Os tribunais já aceitam estender esse período com testemunhas, pela Súmula 577 do STJ; o projeto leva a regra para a lei, o que vale também no pedido administrativo.",
+ "numeros": [
+  [
+   "Súmula 577",
+   "do STJ, que o projeto transforma em lei: tempo rural anterior ao documento mais antigo, com prova testemunhal convincente",
+   "PL 141/2026, justificação"
+  ],
+  [
+   "Art. 106",
+   "da Lei 8.213/1991, que lista os documentos da atividade rural, ganha parágrafo único",
+   "PL 141/2026, art. 1º"
+  ],
+  [
+   "2 comissões",
+   "ainda analisam o texto antes do Senado: Previdência e Constituição e Justiça",
+   "Agência Câmara, 03/12/2026"
+  ]
+ ],
+ "corpo": [
+  "Pelo texto, da deputada Laura Carneiro (PSD-RJ), existindo início de prova material, o exercício da atividade rural poderá ser reconhecido em período anterior ao documento mais antigo apresentado, desde que corroborado por prova testemunhal idônea, produzida sob o contraditório, na forma do regulamento.",
+  "A regra não acaba com a exigência de papel: continua valendo a Súmula 149 do STJ, que proíbe reconhecer tempo rural só com testemunhas. O que muda é o alcance do documento: um contrato de arrendamento, uma nota de produtor ou uma certidão podem servir de ponto de partida, e as testemunhas estendem o período para trás.",
+  "A relatora na Agricultura, deputada Marussa Boldrin (Republicanos-GO), recomendou a aprovação sem mudanças; o parecer foi aprovado em 11 de novembro, segundo a tramitação oficial, e divulgado pela Agência Câmara nesta quinta-feira (3). O projeto tramita de forma conclusiva: depois da Previdência, vai à Constituição e Justiça e ao Senado."
+ ],
+ "no_brasil": "A regra interessa a trabalhadores rurais e segurados especiais de todo o país. Na Comissão de Previdência, a relatora é a deputada Silvia Cristina (PP-RO), designada em 27 de novembro; o prazo de emendas corre desde 1º de dezembro. Até a lei, vale a súmula aplicada pelos tribunais.",
+ "critica": [
+  {
+   "fonte": "Deputada Marussa Boldrin (Republicanos-GO), relatora, no parecer, segundo a Agência Câmara",
+   "texto": "O fortalecimento da atividade agropecuária pressupõe o respeito aos direitos de todos aqueles que vivem e trabalham no campo.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1325750-comissao-aprova-projeto-que-permite-comprovar-trabalho-rural-anterior-ao-documento-mais-antigo"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "O projeto deixa ao regulamento a forma de colher a prova testemunhal. Sem regra clara para o pedido administrativo, o reconhecimento pode continuar dependendo de ação na Justiça.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077555"
+  }
+ ],
+ "para_quem": [
+  "Trabalhador rural e segurado especial que começou na roça antes do primeiro documento que tem",
+  "Quem teve aposentadoria rural negada por falta de prova do início do trabalho",
+  "Até a lei: vale a Súmula 577 do STJ, aplicada pelos tribunais"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa por duas comissões e pelo Senado",
+  "Não permite provar tempo rural só com testemunhas: é preciso início de prova material",
+  "Não muda idade mínima nem tempo de carência da aposentadoria rural"
+ ],
+ "veredito": "Projeto curto e justo. Transformar em lei o que o STJ já decide poupa o trabalhador do campo de ir à Justiça para provar que trabalhou antes do primeiro papel. Falta o regulamento garantir que a prova seja aceita já no pedido ao INSS.",
+ "fontes": [
+  {
+   "nome": "Agência Câmara: Comissão aprova projeto que permite comprovar trabalho rural anterior ao documento mais antigo",
+   "url": "https://www.camara.leg.br/noticias/1325750-comissao-aprova-projeto-que-permite-comprovar-trabalho-rural-anterior-ao-documento-mais-antigo",
+   "data": "03/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: PL 141/2026, íntegra (Dep. Laura Carneiro)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3077555",
+   "data": "02/02/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: ficha do PL 141/2026",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2600321",
+   "data": "03/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 55,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Prova do tempo de trabalho rural para a aposentadoria do trabalhador do campo e do segurado especial"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/noticias/1325750-comissao-aprova-projeto-que-permite-comprovar-trabalho-rural-anterior-ao-documento-mais-antigo"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Alcança segurados rurais que buscam aposentadoria; ainda faltam duas comissões e o Senado"
+   },
+   "afinidade": {
+    "pontos": 15,
+    "porque": "Previdência do produtor e do trabalhador rural, perto do eixo da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Aprovado em 11/11/2026 e divulgado pela Agência Câmara em 3/12/2026; relatora na Previdência designada em 27/11"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Íntegra do projeto, ficha oficial e notícia da Agência Câmara lidas"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Explicamos a relação com as Súmulas 577 e 149 do STJ e o que muda no pedido ao INSS"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: íntegra do projeto (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Proximidade: relatora de Rondônia na Comissão de Previdência (2)",
+    "Utilidade: como provar tempo rural (2)",
+    "Personagem com nome: Laura Carneiro e Marussa Boldrin (1)",
+    "Tema de interesse popular: aposentadoria (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Comissão aprova projeto que permite comprovar trabalho rural anterior ao documento mais antigo",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Previdência rural",
+  "coleta": "2026-12-04",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na íntegra, nos dados abertos e na Agência Câmara",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "texto da súmula lido só na justificação do projeto (portal do STJ bloqueia robô)"
+  },
+  "duplicidade": {
+   "grupo": "Previdência rural",
+   "itens": [
+    "PL 141/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber como provar tempo de trabalho rural sem documento antigo para se aposentar",
+   "entidades": [
+    "PL 141/2026",
+    "Súmula 577 do STJ",
+    "aposentadoria rural",
+    "segurado especial",
+    "Laura Carneiro",
+    "Marussa Boldrin",
+    "Silvia Cristina"
+   ],
+   "termos": [
+    "aposentadoria rural prova testemunhal",
+    "tempo rural anterior ao documento mais antigo",
+    "Súmula 577 STJ"
+   ],
+   "atualizacao": "atualizar com a votação na Comissão de Previdência"
+  },
+  "agro": {
+   "demanda": "Trabalhador rural ou segurado especial com aposentadoria negada por falta de documento do início do trabalho no campo",
+   "prazo": "projeto em tramitação; sem prazo de votação",
+   "quem": "Trabalhadores rurais, segurados especiais e suas famílias"
+  }
+ },
+ "descricao_seo": "Comissão aprova PL 141/2026: tempo de trabalho rural anterior ao documento mais antigo poderá contar na aposentadoria, com testemunhas.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, da notícia oficial e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: a regra é descrita como no texto (exige início de prova material e testemunhas sob contraditório, na forma do regulamento); o texto das Súmulas 577 e 149 foi lido na justificação do projeto; a frase da relatora foi lida na Agência Câmara; a nota diz que o texto não é lei. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-141-aposentadoria-rural-tempo-anterior-documento-mais-antigo-testemunhas-sumula-577-comissao-aprova.jpg",
+  "credito": "Foto: Fernando Frazão/Agência Brasil (arquivo)",
+  "alt": "Agricultor idoso arruma caixas de morangos colhidos ao lado da lavoura (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/LhGpKRcGkx1Ju0EzSumuWF-_Acc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1089301-vcapto_abr_2408172785_1.jpg?itok=aIQGg0Mp",
+  "pagina": "https://agenciabrasil.ebc.com.br/politica/noticia/2019-04/ipea-numero-de-aposentadorias-rurais-e-maior-que-populacao-declarada"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-04T02:27:31-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-04T02:27:31-03:00"
+}
