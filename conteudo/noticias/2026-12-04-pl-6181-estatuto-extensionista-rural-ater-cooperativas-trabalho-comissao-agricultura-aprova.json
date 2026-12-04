@@ -1,0 +1,208 @@
+{
+ "slug": "pl-6181-estatuto-extensionista-rural-ater-cooperativas-trabalho-comissao-agricultura-aprova",
+ "data": "2026-12-04",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Informativo",
+ "titulo": "Comissão aprova estatuto do extensionista rural e abre chamamentos de Ater a cooperativas",
+ "lide": "A Comissão de Agricultura da Câmara aprovou na quarta-feira (2) o PL 6181/2025, que cria o estatuto do extensionista rural, profissional da assistência técnica e extensão rural (Ater). Pelo texto final do relator, Evair Vieira de Melo (Republicanos-ES), extensionistas organizados em cooperativas de trabalho não podem ser barrados em credenciamentos e chamamentos públicos.",
+ "por_que_importa": "É o extensionista quem ajuda o pequeno produtor a fazer projeto, tomar crédito e acessar programas públicos; o próprio texto lista entre as atribuições facilitar o acesso às políticas de crédito, produção e comercialização. O estatuto define quem pode exercer a função, o que faz e o que o poder público deve garantir.",
+ "numeros": [
+  [
+   "18,2%",
+   "dos agricultores familiares tinham acesso a assistência técnica e extensão rural, segundo o Censo Agropecuário de 2017",
+   "Agência Brasil, 10/2020"
+  ],
+  [
+   "11 atribuições",
+   "do extensionista, entre elas facilitar o acesso do produtor a crédito e apoiar pequenas agroindústrias",
+   "Substitutivo ao PL 6181/2025, art. 4º"
+  ],
+  [
+   "2 requisitos",
+   "para atuar: formação técnica ou superior compatível e capacitação em Ater",
+   "Substitutivo ao PL 6181/2025, art. 3º"
+  ],
+  [
+   "6 direitos e 7 deveres",
+   "do extensionista estão listados no estatuto",
+   "Substitutivo ao PL 6181/2025, arts. 7º e 8º"
+  ]
+ ],
+ "corpo": [
+  "O projeto é do deputado Zé Silva (União-MG). O texto define o extensionista como o profissional que faz educação não formal e continuada no meio rural para melhorar gestão, produção, beneficiamento e comercialização, inclusive em artesanato e turismo rural, e exige habilitação própria para atividades privativas de profissões regulamentadas.",
+  "Na complementação de voto lida na reunião, o relator acrescentou que a Ater pode ser prestada por extensionistas reunidos em cooperativas de trabalho, vedada restrição à participação em credenciamento, contratação, chamamento público ou execução de políticas públicas por causa da forma societária.",
+  "Ao poder público, em cooperação entre União, estados e municípios, cabe apoiar formação continuada, estruturar os serviços de Ater, atualizar os referenciais técnicos nacionais e incentivar a criação da carreira de extensionista nos órgãos estaduais e municipais."
+ ],
+ "no_brasil": "O projeto tramita de forma conclusiva e segue para as comissões de Trabalho e de Constituição e Justiça antes do Senado. O estatuto não cria cargos nem fixa salário: a carreira nos estados e municípios depende de decisão de cada ente.",
+ "critica": [
+  {
+   "fonte": "Deputado Zé Silva (União-MG), na justificativa citada pelo relator",
+   "texto": "o devido reconhecimento profissional a uma atividade fundamental para o desenvolvimento rural brasileiro e para os serviços de Assistência Técnica e Extensão Rural",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143086"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "O estatuto lista direitos como condições dignas de trabalho e valorização profissional, mas não traz dinheiro: a presença de técnico no campo continua dependendo do orçamento dos órgãos de Ater, que o projeto não altera.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208229"
+  }
+ ],
+ "para_quem": [
+  "Pequeno produtor que depende de técnico de Ater para projeto de crédito e programas públicos",
+  "Extensionistas e cooperativas de trabalho que disputam chamamentos de Ater",
+  "Até a lei: vale a Política Nacional de Ater em vigor e as regras de cada edital"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa pelas comissões de Trabalho e de Constituição e Justiça e pelo Senado",
+  "Não cria cargos nem piso salarial",
+  "Não dispensa a habilitação legal exigida para atividades privativas de profissões regulamentadas"
+ ],
+ "veredito": "Reconhecer o extensionista é justo, e abrir os chamamentos às cooperativas amplia a oferta de técnico no interior. Mas o produtor só sente diferença se houver gente em campo, e isso depende de orçamento que o estatuto não traz.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: complementação de voto do relator Evair Vieira de Melo ao PL 6181/2025 (CVO 1 CAPADR)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208229",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: parecer do relator e substitutivo ao PL 6181/2025 (PRL 1 CAPADR)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143086",
+   "data": "2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta e resultado da reunião da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Ministério quer ampliar acesso do produtor rural à assistência técnica",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2020-10/ministerio-quer-amplia-acesso-do-produtor-rural-assistencia-tecnica",
+   "data": "10/2020",
+   "tipo": "secundaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Assistência técnica ao produtor, porta de entrada para o crédito rural e os programas públicos"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208229"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 10,
+    "porque": "Mexe na organização da Ater; efeito no produtor é indireto e depende de orçamento"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Ater ligada ao acesso a crédito e programas do agricultor"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Aprovado com complementação de voto pela Comissão de Agricultura em 2/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Parecer, complementação de voto e resultado da pauta oficial lidos"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Destacamos a mudança de última hora sobre cooperativas de trabalho"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer e complementação de voto (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Proximidade: nacional (2)",
+    "Personagem com nome: Zé Silva e Evair Vieira de Melo (1)",
+    "Utilidade: quem pode prestar Ater (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "CVO 1 CAPADR ao PL 6181/2025: estatuto do extensionista rural",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Assistência técnica e extensão rural",
+  "coleta": "2026-12-04",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no parecer, na complementação de voto e na pauta oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "próximas comissões e data de votação"
+  },
+  "duplicidade": {
+   "grupo": "Assistência técnica e extensão rural",
+   "itens": [
+    "PL 6181/2025"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que muda para extensionistas rurais e a assistência técnica ao produtor",
+   "entidades": [
+    "PL 6181/2025",
+    "extensionista rural",
+    "Ater",
+    "Zé Silva",
+    "Evair Vieira de Melo",
+    "cooperativas de trabalho"
+   ],
+   "termos": [
+    "estatuto do extensionista rural",
+    "Ater cooperativa de trabalho chamamento público",
+    "PL 6181 2025"
+   ],
+   "atualizacao": "atualizar com a votação na próxima comissão"
+  },
+  "agro": {
+   "demanda": "Produtor sem assistência técnica para projeto de crédito; cooperativa de extensionistas barrada em chamamento de Ater",
+   "prazo": "projeto em tramitação; sem prazo de votação",
+   "quem": "Extensionistas rurais, cooperativas de trabalho de Ater e produtores atendidos"
+  }
+ },
+ "descricao_seo": "Comissão aprova PL 6181/2025, estatuto do extensionista rural, e proíbe barrar cooperativas de trabalho em chamamentos públicos de Ater.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do parecer, da complementação de voto e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: atribuições, requisitos e a regra das cooperativas copiados do texto final da complementação de voto, comparado ao substitutivo anterior; trecho do autor citado literalmente como aparece no parecer; a nota diz que o texto não é lei nem cria cargos. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-6181-estatuto-extensionista-rural-ater-cooperativas-trabalho-comissao-agricultura-aprova.jpg",
+  "credito": "Foto: Marcelo Camargo/Agência Brasil (arquivo)",
+  "alt": "Extrativista sobe em palmeira para colher cachos de açaí (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/k6y1i58KH_vhLAVzs7ZJpRNK3LU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/10/agrofloresta-salvaterra-mc_abr_02102025-18_0.jpg?itok=Ka2eYZLi",
+  "pagina": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-04/governo-investe-r-132-milhoes-em-regularizacao-fundiaria-na-amazonia"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-04T02:48:14-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-04T02:48:14-03:00"
+}
