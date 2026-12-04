@@ -1,0 +1,190 @@
+{
+ "slug": "camara-aprova-pl-3965-15-de-outubro-feriado-escolar-dia-do-professor-senado",
+ "data": "2026-12-04",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Câmara aprova 15 de outubro como feriado escolar nacional do Dia do Professor",
+ "lide": "A Câmara dos Deputados aprovou o PL 3.965/2024, que torna o 15 de outubro feriado escolar em todo o país e Dia Nacional dos Professores, Professoras e Profissionais da Educação, com suspensão das atividades não essenciais nas escolas. O texto segue para o Senado, informou a Agência Câmara.",
+ "por_que_importa": "Muitas escolas já param no Dia do Professor, mas a regra varia de rede para rede. Se virar lei, o calendário escolar de todo o país terá esse dia sem aula, o que mexe com a rotina das famílias e com a autonomia de estados e municípios.",
+ "numeros": [
+  [
+   "3.965/2024",
+   "é o número do projeto, do deputado Tarcísio Motta (Psol-RJ)",
+   "Câmara dos Deputados, dados abertos"
+  ],
+  [
+   "1827",
+   "é o ano da primeira lei geral sobre o ensino elementar no Brasil, editada num 15 de outubro",
+   "Agência Câmara, 03/12/2026"
+  ],
+  [
+   "6 de agosto",
+   "será o Dia de Valorização dos Profissionais da Educação Não Docentes, sem suspensão de aulas",
+   "Agência Câmara, 03/12/2026"
+  ]
+ ],
+ "corpo": [
+  "O texto aprovado é o substitutivo da Comissão de Educação, relatado pela deputada Dandara (PT-MG). Segundo o autor, a proposta só dá base legal a um feriado escolar que já existe em quase todas as escolas e não vale para as demais atividades econômicas.",
+  "Marcel van Hattem (Novo-RS) criticou a suspensão das aulas por lei federal e defendeu que a decisão caiba às redes locais. Florentino Neto (PT-PI) disse que a data também reconhece porteiros, secretários e merendeiros."
+ ],
+ "no_brasil": "O projeto ainda precisa passar pelo Senado e ser sancionado. Até lá, cada rede de ensino continua decidindo se dá folga no Dia do Professor. O feriado, se aprovado, vale só para escolas, não para o comércio e os demais serviços.",
+ "critica": [
+  {
+   "fonte": "Deputado Marcel van Hattem (Novo-RS), segundo a Agência Câmara",
+   "texto": "Todo esse ecossistema que inclui os professores e os servidores de uma escola precisa estar sujeito a deliberações locais, e não a legislações federais",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1325853-camara-aprova-projeto-que-torna-feriado-escolar-o-dia-do-professor-comemorado-em-15-de-outubro"
+  },
+  {
+   "fonte": "Deputado Tarcísio Motta (Psol-RJ), autor, segundo a Agência Câmara",
+   "texto": "Apenas as escolas farão esse feriado, não é um feriado nacional para todas as atividades econômicas",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1325853-camara-aprova-projeto-que-torna-feriado-escolar-o-dia-do-professor-comemorado-em-15-de-outubro"
+  }
+ ],
+ "para_quem": [
+  "Pais que organizam a rotina dos filhos em dia sem aula",
+  "Professores e funcionários de escolas",
+  "Secretarias de educação que montam o calendário"
+ ],
+ "nao_e_para": [
+  "Não é lei ainda: falta o Senado e a sanção",
+  "Não é feriado para o comércio e os demais serviços",
+  "O dia dos profissionais não docentes não suspende aulas"
+ ],
+ "veredito": "Vale acompanhar no Senado. Honrar o professor é justo, mas calendário escolar é assunto de cada rede, perto das famílias. Lei federal para dar folga já praticada pelas escolas acrescenta pouco.",
+ "versiculo": {
+  "texto": "Meus irmãos, muitos de vós não sejam mestres, sabendo que receberemos mais duro juízo.",
+  "referencia": "Tiago 3.1",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "Agência Câmara: Câmara aprova projeto que torna feriado escolar o Dia do Professor comemorado em 15 de outubro (03/12/2026)",
+   "url": "https://www.camara.leg.br/noticias/1325853-camara-aprova-projeto-que-torna-feriado-escolar-o-dia-do-professor-comemorado-em-15-de-outubro",
+   "data": "03/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: PL 3.965/2024",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2462635",
+   "data": "03/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 60,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "educacao",
+   "porque": "Calendário escolar nacional e valorização do professor"
+  },
+  "origem": {
+   "nome": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1325853-camara-aprova-projeto-que-torna-feriado-escolar-o-dia-do-professor-comemorado-em-15-de-outubro"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 5,
+    "porque": "Projeto aprovado no Plenário da Câmara; depende do Senado e de sanção"
+   },
+   "afinidade": {
+    "pontos": 20,
+    "porque": "Escola e rotina das famílias, tema central do público"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Aprovado na quarta-feira, 03/12, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Matéria oficial da Câmara e projeto conferido nos dados abertos"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Mostra o que muda para escolas e famílias e o debate sobre autonomia local"
+   }
+  },
+  "publico": {
+   "pontos": 14,
+   "eixos": {
+    "valor": 6,
+    "viral": 6,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: dados abertos da Câmara (2)",
+    "Proximidade: nacional (2)",
+    "Personagens com nome: Tarcísio Motta, Van Hattem (1)",
+    "Utilidade: o que muda no calendário (3)",
+    "Conflito claro: lei federal e autonomia local (3)",
+    "Passagem bíblica que um pastor usaria: Tiago 3.1 (2)",
+    "Gancho cristão: o valor de quem ensina (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Câmara aprova projeto que torna feriado escolar o Dia do Professor comemorado em 15 de outubro",
+  "nucleo": "A - Brasil",
+  "categoria": "Educação / Congresso",
+  "coleta": "2026-12-04",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na Agência Câmara e nos dados abertos",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data de análise no Senado"
+  },
+  "duplicidade": {
+   "grupo": "PL 3.965/2024",
+   "itens": [
+    "Agência Câmara 03/12"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber se 15 de outubro será feriado escolar",
+   "entidades": [
+    "PL 3.965/2024",
+    "Dia do Professor",
+    "Câmara dos Deputados",
+    "Tarcísio Motta",
+    "feriado escolar"
+   ],
+   "termos": [
+    "dia do professor feriado escolar",
+    "15 de outubro feriado escolas",
+    "pl 3965/2024"
+   ],
+   "atualizacao": "votação no Senado"
+  }
+ },
+ "descricao_seo": "Câmara aprova o PL 3.965/2024: 15 de outubro vira feriado escolar nacional do Dia do Professor; texto vai ao Senado.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da matéria oficial e dos dados abertos da Câmara, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: os dois lados com fala literal conferida na fonte; deixa claro que é projeto; opinião sobre a medida, sem atacar pessoa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/camara-aprova-pl-3965-15-de-outubro-feriado-escolar-dia-do-professor-senado.jpg",
+  "credito": "Foto: Tomaz Silva/Agência Brasil",
+  "alt": "Estudante escreve no caderno em sala de aula (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/QZQ835TsvnmXDTj2_3fhakTij68=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/06/toms6058.jpg?itok=ZuwU3poA",
+  "pagina": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/licenciaturas-crescem-e-somam-17-milhao-de-matriculas-em-2025"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-04T02:28:00-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-04T02:28:00-03:00"
+}
