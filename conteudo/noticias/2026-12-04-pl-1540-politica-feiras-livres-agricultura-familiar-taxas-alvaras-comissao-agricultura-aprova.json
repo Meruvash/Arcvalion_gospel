@@ -1,0 +1,198 @@
+{
+ "slug": "pl-1540-politica-feiras-livres-agricultura-familiar-taxas-alvaras-comissao-agricultura-aprova",
+ "data": "2026-12-04",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Comissão aprova política nacional de feiras livres para agricultor familiar vender direto",
+ "lide": "A Comissão de Agricultura da Câmara aprovou na quarta-feira (2) o PL 1540/2026, que cria a Política Nacional de Estímulo à Comercialização em Feiras Livres por Agricultores Familiares e Pequenos Produtores Rurais. O texto permite à União apoiar municípios que simplifiquem licenças e reduzam taxas para quem vende na feira.",
+ "por_que_importa": "Na feira, o pequeno produtor vende direto ao consumidor; segundo o relator, ela reduz etapas de intermediação e fortalece os mercados locais. O projeto liga a feira a programas de compra pública, como o PAA e a merenda escolar, e abre caminho para apoio federal às prefeituras que simplificarem licenças e taxas.",
+ "numeros": [
+  [
+   "6 medidas",
+   "podem ser apoiadas pela União: licenças simplificadas, redução de taxas, infraestrutura, assistência técnica, divulgação e logística",
+   "Substitutivo ao PL 1540/2026, art. 6º"
+  ],
+  [
+   "60 dias",
+   "após a publicação é o prazo para a lei entrar em vigor",
+   "Substitutivo ao PL 1540/2026, art. 8º"
+  ],
+  [
+   "2 comissões",
+   "analisam o projeto: Agricultura, já aprovado, e Constituição e Justiça",
+   "Parecer do relator, PRL 1 CAPADR"
+  ]
+ ],
+ "corpo": [
+  "O projeto é do deputado Gustinho Ribeiro (PP-SE), e o substitutivo, do relator Heitor Schuch (PSD-RS). A política vale para agricultores familiares identificados pelo Cadastro Nacional da Agricultura Familiar e para pequenos produtores definidos em regulamento, individualmente ou por cooperativa e associação.",
+  "Entre os instrumentos estão capacitação em formação de preço e segurança dos alimentos, apoio à estruturação de feiras, melhoria do transporte e do armazenamento e articulação com o Programa de Aquisição de Alimentos e o Programa Nacional de Alimentação Escolar.",
+  "O relator reescreveu o texto para respeitar a autonomia de estados e municípios: o apoio depende de adesão voluntária, de recursos no orçamento e de convênio, e a redução de taxas só vale se a lei local permitir. Produtos orgânicos, processados e de origem animal seguem as regras de inspeção, rotulagem e certificação."
+ ],
+ "no_brasil": "O projeto tramita de forma conclusiva e segue para a Comissão de Constituição e Justiça. Se aprovado lá sem recurso ao Plenário, vai ao Senado. Feiras livres já aparecem como instrumento na Política Nacional de Abastecimento Alimentar e na lei de agricultura urbana, lembra o relator.",
+ "critica": [
+  {
+   "fonte": "Deputado Heitor Schuch (PSD-RS), relator, no parecer",
+   "texto": "As feiras livres desempenham papel relevante na comercialização direta de produtos agrícolas.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169653"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "A política é feita de autorizações e diretrizes, sem dinheiro garantido: tudo depende de orçamento, de convênio e da vontade de cada prefeitura, que continua dona das taxas e das licenças.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169653"
+  }
+ ],
+ "para_quem": [
+  "Agricultor familiar e pequeno produtor que vende em feira livre, com CAF em dia",
+  "Prefeituras que queiram apoio federal para simplificar licenças e melhorar feiras",
+  "Até a lei: valem as regras de cada município para bancas, taxas e alvarás"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa pela CCJ e pelo Senado",
+  "Não dispensa inspeção sanitária nem rotulagem de produtos processados e de origem animal",
+  "Não obriga prefeitura a reduzir taxa"
+ ],
+ "veredito": "Bom princípio: feira é renda na mão do pequeno produtor e comida fresca na mesa da cidade. Mas política sem orçamento vira cartaz; o teste é se a União vai pôr dinheiro em convênio com prefeituras do interior, não só nas capitais.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Heitor Schuch e substitutivo ao PL 1540/2026 (PRL 1 CAPADR)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169653",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: PL 1540/2026, texto original (Dep. Gustinho Ribeiro)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3107130",
+   "data": "31/03/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta e resultado da reunião da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Política nacional de comercialização direta do agricultor familiar em feiras livres"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169653"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 10,
+    "porque": "Alcança agricultores familiares que vendem em feira, mas só cria diretrizes e autorizações"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Renda e comercialização do agricultor familiar, perto do eixo da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Parecer aprovado pela Comissão de Agricultura em 2/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Parecer, substitutivo, texto original e resultado da pauta oficial lidos"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Mostramos o que o relator mudou para respeitar a autonomia dos municípios"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer e substitutivo (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Proximidade: feiras de todo o país (2)",
+    "Utilidade: o que muda para quem vende na feira (1)",
+    "Personagem com nome: Gustinho Ribeiro e Heitor Schuch (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PRL 1 CAPADR ao PL 1540/2026: política de feiras livres",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Comercialização da agricultura familiar",
+  "coleta": "2026-12-04",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no parecer, no substitutivo e na pauta oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data de votação na CCJ"
+  },
+  "duplicidade": {
+   "grupo": "Comercialização da agricultura familiar",
+   "itens": [
+    "PL 1540/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que muda para quem vende em feira livre",
+   "entidades": [
+    "PL 1540/2026",
+    "feiras livres",
+    "agricultura familiar",
+    "Heitor Schuch",
+    "Gustinho Ribeiro",
+    "PAA",
+    "PNAE"
+   ],
+   "termos": [
+    "política nacional feiras livres",
+    "agricultor familiar feira taxa alvará",
+    "PL 1540 2026"
+   ],
+   "atualizacao": "atualizar com a votação na CCJ"
+  },
+  "agro": {
+   "demanda": "Agricultor familiar com dificuldade de licença, taxa ou estrutura para vender em feira",
+   "prazo": "projeto em tramitação; sem prazo de votação",
+   "quem": "Agricultores familiares, pequenos produtores rurais e prefeituras"
+  }
+ },
+ "descricao_seo": "Comissão aprova PL 1540/2026: política nacional de feiras livres para agricultor familiar, com apoio a prefeituras que simplifiquem licenças e taxas.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do parecer e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: instrumentos e condições copiados do substitutivo; frase do relator citada literalmente do parecer; a nota diz que o texto não é lei, que o apoio depende de orçamento e de adesão e que a taxa continua sendo do município. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-1540-politica-feiras-livres-agricultura-familiar-taxas-alvaras-comissao-agricultura-aprova.jpg",
+  "credito": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil (arquivo)",
+  "alt": "Abóboras e verduras em caixas plásticas numa banca de feira (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/wXHBQYCcVUWj22yqZhuwZo84gTk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/15/pzzb7529.jpg?itok=gWxMlTAe",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/projeto-destina-recursos-agricultura-familiar-no-semiarido-da-bahia"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-04T02:43:15-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-04T02:43:15-03:00"
+}

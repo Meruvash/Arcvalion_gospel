@@ -33,8 +33,8 @@
  ],
  "corpo": [
   "Segundo o relatório, o relator escolheu as programações com mais sugestões e maior repercussão para o setor. Para o seguro rural, o deputado Daniel Agrobom (PSD-GO) havia sugerido R$ 2,9 bilhões, e o próprio Pezenti, R$ 1 bilhão. Os dados abertos da Câmara registram a aprovação das emendas nos termos do relatório, na reunião de 18 de novembro.",
-  "Na mesma reunião, a comissão aprovou emendas de texto ao projeto da Lei de Diretrizes Orçamentárias de 2027 e uma meta para ampliar o acesso do produtor aos instrumentos de mitigação de riscos climáticos. As emendas seguem para a Comissão Mista de Orçamento, que decide o que entra no texto final.",
-  "Atualização (30/11): a Comissão Mista de Orçamento aprovou em 26/11 o relatório preliminar do Orçamento de 2027 (PLN 24/2026). A senadora Tereza Cristina (PP-MS) lembrou que o seguro rural virou despesa obrigatória e que o valor previsto, de R$ 1 bilhão, não cobre a necessidade. O relator, senador Eduardo Braga (MDB-AM), disse que não podia mudar o valor no relatório preliminar, por limitação legislativa, mas se comprometeu a resolver o seguro rural no relatório geral, com votação do Orçamento prevista para 17 de dezembro, segundo a Rádio Senado."
+  "Na mesma reunião, a comissão aprovou emendas à LDO de 2027; tudo segue para a Comissão Mista de Orçamento, que decide o texto final.",
+  "Atualização (30/11): a Comissão Mista aprovou em 26/11 o relatório preliminar. Tereza Cristina (PP-MS) disse que o R$ 1 bilhão previsto não cobre a necessidade, e o relator-geral, Eduardo Braga (MDB-AM), prometeu resolver o seguro no relatório final, segundo a Rádio Senado. Atualização (4/12): a comissão aprovou em 3/12 o relatório setorial de Agricultura, do deputado Gabriel Nunes (PSD-BA), com R$ 21,7 bilhões para o setor e 333 emendas que somam R$ 1,4 bilhão; o relator criticou a baixa execução do seguro rural em 2026 e defendeu novos aportes, segundo a Agência Senado."
  ],
  "no_brasil": "O Congresso tem até dezembro para votar o Orçamento de 2027. Na véspera, a CNA disse à Comissão Mista de Orçamento que o seguro rural precisaria de R$ 4 bilhões por ano, segundo a Agência Câmara. A Lei 15.526, de 2026, tornou obrigatória a subvenção ao prêmio, e o ajuste fiscal em análise na Câmara permite contingenciar despesas obrigatórias com teto.",
  "critica": [
@@ -85,6 +85,12 @@
    "nome": "Rádio Senado: CMO aprova relatório preliminar do orçamento para 2027",
    "url": "https://www12.senado.leg.br/radio/1/noticia/2026/11/26/cmo-aprova-relatorio-preliminar-do-orcamento-para-2027",
    "data": "26/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Senado: CMO aprova 16 relatórios setoriais do Orçamento de 2027",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/03/cmo-aprova-16-relatorios-setoriais-do-orcamento-de-2027",
+   "data": "03/12/2026",
    "tipo": "primaria"
   }
  ],
@@ -205,9 +211,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-30T14:50:56-03:00",
+  "data": "2026-12-04T02:43:15-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-11-19T15:00:39-03:00",
- "atualizado_em": "2026-11-30T14:50:56-03:00"
+ "atualizado_em": "2026-12-04T02:43:15-03:00"
 }
