@@ -32,7 +32,7 @@
  ],
  "corpo": [
   "Por finalidade, segundo os dados divulgados, R$ 13,28 bilhões vieram de custeio, R$ 12,65 bilhões de operações da MP 1.314/2025, R$ 1,15 bilhão de investimento e o restante de renegociações anteriores e comercialização. Entre os bancos, depois do Banco do Brasil vieram Sicredi (R$ 5 bilhões), Banrisul (R$ 3,3 bilhões), Caixa (R$ 2,7 bilhões) e Banco da Amazônia (R$ 1,8 bilhão).",
-  "O Rio Grande do Sul concentrou R$ 9,4 bilhões, em cerca de 43 mil contratos, seguido de Minas Gerais (R$ 2,5 bilhões), Mato Grosso (R$ 2,2 bilhões), Goiás (R$ 2 bilhões) e São Paulo (R$ 1,9 bilhão). Das fontes equalizadas, as LCAs responderam por R$ 12,58 bilhões."
+  "O Rio Grande do Sul concentrou R$ 9,4 bilhões, em cerca de 43 mil contratos, seguido de Minas Gerais (R$ 2,5 bilhões), Mato Grosso (R$ 2,2 bilhões), Goiás (R$ 2 bilhões) e São Paulo (R$ 1,9 bilhão). Das fontes equalizadas, as LCAs responderam por R$ 12,58 bilhões. Atualização (5/12): o governo avalia vetar trechos incluídos pelo Congresso, entre eles a renegociação de dívidas fora do crédito rural, com revendas e cerealistas, o laudo coletivo de perdas, o percentual menor de perda nas áreas da Sudam, Sudene e Sudeco e o adiamento de 30 dias para quem está em dia, segundo a Folhapress, publicada pelo Jornal de Brasília. O prazo para a sanção vai até 7 de dezembro."
  ],
  "no_brasil": "O Congresso converteu a MP em projeto de lei, aprovado pelo Senado em 11 de novembro e enviado à sanção. Pelo texto, segundo a Agência Senado, o prazo para contratar as novas operações passa a contar da regulamentação da futura lei. Segundo o Broadcast, interlocutores dizem que a equipe econômica deve recomendar veto integral; o governo não se manifestou publicamente.",
  "critica": [
@@ -78,6 +78,12 @@
    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/11/renegociacao-de-dividas-rurais-e-aprovada-pelo-senado-e-vai-a-sancao-presidencial",
    "data": "11/11/2026",
    "tipo": "primaria"
+  },
+  {
+   "nome": "Jornal de Brasília (Folhapress): Governo avalia vetar trechos da renegociação de dívidas do agro que ampliam alcance da medida",
+   "url": "https://jornaldebrasilia.com.br/noticias/economia/governo-avalia-vetar-trechos-da-renegociacao-de-dividas-do-agro-que-ampliam-alcance-da-medida/",
+   "data": "12/2026",
+   "tipo": "secundaria"
   }
  ],
  "crivo": {
@@ -197,8 +203,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-18T14:58:25-03:00",
+  "data": "2026-12-05T02:25:11-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-11-18T14:58:25-03:00"
+ "publicado_em": "2026-11-18T14:58:25-03:00",
+ "atualizado_em": "2026-12-05T02:25:11-03:00"
 }
