@@ -1,0 +1,191 @@
+{
+ "slug": "pl-436-pesca-artesanal-unidades-conservacao-uso-sustentavel-reservas-extrativistas-comissao-aprova",
+ "data": "2026-12-05",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Comissão aprova pesca artesanal autorizada em lei nas reservas de uso sustentável",
+ "lide": "A Comissão de Agricultura da Câmara aprovou na quarta-feira (2) o PL 436/2026, que põe na Lei do Sistema Nacional de Unidades de Conservação a permissão para a pesca artesanal nas unidades de uso sustentável, como reservas extrativistas, com registro no Ministério da Pesca e autorização do órgão gestor. O texto exclui as reservas particulares.",
+ "por_que_importa": "Para o relator, o projeto elimina divergências sobre a pesca nessas áreas e dá segurança jurídica a comunidades que pescavam ali antes de a área virar unidade de conservação. O texto também garante voz às entidades locais na definição de quantos podem pescar.",
+ "numeros": [
+  [
+   "20%",
+   "dos membros das comunidades envolvidas é o acesso mínimo que o plano de manejo deve garantir",
+   "Substitutivo ao PL 436/2026, art. 21-A, § 1º"
+  ],
+  [
+   "3 condições",
+   "para pescar: registro de pescador artesanal, residência no município da unidade ou vizinho e cadastro no órgão gestor",
+   "Substitutivo ao PL 436/2026, art. 21-A"
+  ],
+  [
+   "5 anos",
+   "de residência mínima, exigidos no texto original, foram retirados pelo relator",
+   "Parecer do relator, PRL 1 CAPADR"
+  ]
+ ],
+ "corpo": [
+  "O projeto é do deputado Albuquerque (Republicanos-RR), e o substitutivo, do relator Raimundo Costa (PSD-BA). A autorização é individual e intransferível, respeita o limite do plano de manejo, pode ser suspensa por descumprimento das normas ambientais e não gera direito adquirido: pode ser revista conforme o monitoramento dos peixes.",
+  "O relator incluiu a possibilidade de pesca esportiva em unidades de proteção integral quando houver população tradicional, termo de compromisso ou dupla afetação, como já prevê portaria do Ministério do Meio Ambiente de 2020, e retirou o prazo de 180 dias para o plano de manejo, que contaria desde 2000.",
+  "O substitutivo também muda o artigo 57 da lei para dizer que a ocupação tradicional das terras indígenas é compatível com a proteção ambiental e que, havendo sobreposição com unidade de conservação, a gestão será compartilhada, como decidiu o Supremo no tema 1.031 e na ADI 7.582, segundo o parecer."
+ ],
+ "no_brasil": "O projeto tramita de forma conclusiva e segue para as comissões de Meio Ambiente e de Constituição e Justiça antes do Senado. Na Amazônia, inclusive em Rondônia, reservas extrativistas e de desenvolvimento sustentável são unidades de uso sustentável alcançadas pela regra.",
+ "critica": [
+  {
+   "fonte": "Deputado Albuquerque (Republicanos-RR), na justificativa citada pelo relator",
+   "texto": "compatibilizar a conservação ambiental com a justiça social e o reconhecimento dos direitos das comunidades tradicionais de pescadores artesanais",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3116206"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "Tudo depende do plano de manejo de cada unidade: sem ele, o limite de pescadores e de captura fica indefinido. E o artigo sobre terras indígenas amplia o projeto para um tema que deve gerar debate na Comissão de Meio Ambiente.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3116206"
+  }
+ ],
+ "para_quem": [
+  "Pescador artesanal registrado que mora no município de uma reserva extrativista ou de desenvolvimento sustentável",
+  "Entidades de pescadores, que passam a ser ouvidas na definição do limite de autorizações",
+  "Até a lei: valem o plano de manejo e as regras de cada unidade"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa por duas comissões e pelo Senado",
+  "Não vale para reservas particulares do patrimônio natural",
+  "Não libera pesca sem registro, cadastro e autorização do órgão gestor"
+ ],
+ "veredito": "Faz justiça a quem pescava ali antes de a área virar reserva: regra em lei vale mais que interpretação caso a caso. O ponto fraco é amarrar tudo ao plano de manejo, que precisa existir e ser atualizado para a autorização sair.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Raimundo Costa e substitutivo ao PL 436/2026 (PRL 1 CAPADR)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3116206",
+   "data": "2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta e resultado da reunião da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Direito de pesca do pescador artesanal, produtor rural da Amazônia e do litoral, nas reservas de uso sustentável"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3116206"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Alcança comunidades pesqueiras em reservas de uso sustentável; depende de plano de manejo"
+   },
+   "afinidade": {
+    "pontos": 11,
+    "porque": "Atividade produtiva rural tradicional, fora do núcleo de crédito"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Parecer aprovado pela Comissão de Agricultura em 2/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Parecer, substitutivo e resultado da pauta oficial lidos"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Mostramos o que o relator mudou, inclusive o artigo sobre terras indígenas"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer e substitutivo (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Proximidade: reservas extrativistas da Amazônia (2)",
+    "Utilidade: condições para pescar (1)",
+    "Personagem com nome: Albuquerque e Raimundo Costa (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PRL 1 CAPADR ao PL 436/2026: pesca artesanal em unidades de conservação",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Pesca artesanal",
+  "coleta": "2026-12-05",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no parecer, no substitutivo e na pauta oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data de votação nas próximas comissões"
+  },
+  "duplicidade": {
+   "grupo": "Pesca artesanal",
+   "itens": [
+    "PL 436/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se pescador artesanal pode pescar em reserva extrativista",
+   "entidades": [
+    "PL 436/2026",
+    "pesca artesanal",
+    "unidades de conservação",
+    "reserva extrativista",
+    "Albuquerque",
+    "Raimundo Costa"
+   ],
+   "termos": [
+    "pesca artesanal unidade de conservação",
+    "pescador artesanal reserva extrativista lei",
+    "PL 436 2026"
+   ],
+   "atualizacao": "atualizar com a votação na Comissão de Meio Ambiente"
+  },
+  "agro": {
+   "demanda": "Pescador artesanal impedido de pescar ou autuado em unidade de conservação de uso sustentável",
+   "prazo": "projeto em tramitação; sem prazo de votação",
+   "quem": "Pescadores artesanais e comunidades tradicionais em reservas de uso sustentável"
+  }
+ },
+ "descricao_seo": "Comissão aprova PL 436/2026: pesca artesanal permitida em lei nas unidades de conservação de uso sustentável, com registro e autorização.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do parecer, do substitutivo e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: condições e parágrafos copiados do substitutivo; a referência ao STF está atribuída ao parecer; trecho do autor citado literalmente como aparece no parecer; a nota diz que o texto não é lei. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-436-pesca-artesanal-unidades-conservacao-uso-sustentavel-reservas-extrativistas-comissao-aprova.jpg",
+  "credito": "Foto: Tânia Rêgo/Agência Brasil (arquivo)",
+  "alt": "Pescador em pequeno barco com currais de pesca ao fundo, na Baía de Guanabara (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/JOHWy1FPyR9mgNEW8YCFTchSJNs=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/trbr4814.jpg?itok=7bFfSOzB",
+  "pagina": "https://agenciabrasil.ebc.com.br/foto/2023-04/curral-de-pesca-e-pescador-na-baia-de-guanabara-1682069294"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-05T02:31:31-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-05T02:31:31-03:00"
+}
