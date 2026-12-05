@@ -1,0 +1,191 @@
+{
+ "slug": "lei-15566-proibe-mamadeiras-bicos-chupetas-bisfenol-a-bpa-junho-2027",
+ "data": "2026-12-05",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": true,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Nova lei proíbe vender mamadeiras, bicos e chupetas com bisfenol-A a partir de 2027",
+ "lide": "Foi publicada no Diário Oficial de sexta-feira (4) a Lei 15.566/2026, que proíbe a venda e a distribuição gratuita de mamadeiras, bicos e chupetas com bisfenol-A (BPA) na composição. A lei foi sancionada sem vetos e entra em vigor 180 dias depois da publicação, em junho de 2027, informou a Agência Senado.",
+ "por_que_importa": "O BPA é usado em plásticos resistentes e pode se soltar quando o recipiente entra em contato com leite ou água muito quentes. Bebê é o consumidor mais frágil que existe, e a lei tira das prateleiras um risco que os pais nem sempre conseguem enxergar no rótulo.",
+ "numeros": [
+  [
+   "15.566/2026",
+   "é o número da lei, publicada em 4 de dezembro",
+   "Agência Senado, 04/12/2026"
+  ],
+  [
+   "180 dias",
+   "é o prazo até a lei valer, em junho de 2027",
+   "Agência Senado, 04/12/2026"
+  ],
+  [
+   "2010",
+   "é o ano em que o projeto foi apresentado no Senado (PLS 159/2010)",
+   "Agência Senado, 04/12/2026"
+  ]
+ ],
+ "corpo": [
+  "A nova norma altera a Lei 11.265, de 2006, que regula a venda de alimentos e produtos para lactentes e crianças de primeira infância. Segundo a Agência Senado, o BPA é associado a maior risco de câncer e a outros problemas de saúde quando se desprende em contato com alimentos e bebidas muito quentes.",
+  "O projeto foi apresentado pelo então senador Gim Argello (DF) e passou pelas duas Casas antes de ir à sanção, que ocorreu sem vetos, segundo as agências do Senado e da Câmara."
+ ],
+ "no_brasil": "Até junho de 2027, a proibição ainda não vale. Depois disso, lojas, farmácias e programas públicos não poderão vender nem distribuir mamadeiras, bicos e chupetas com BPA. Pais podem conferir desde já se a embalagem informa que o produto é livre de bisfenol-A.",
+ "critica": [
+  {
+   "fonte": "Agência Senado, sobre o risco descrito na lei",
+   "texto": "Em contato com alimentos e bebidas muito quentes, pode haver a liberação do BPA, substância associada a um maior risco de câncer e a outros problemas de saúde.",
+   "citacao": true,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/lei-proibe-mamadeiras-bicos-e-chupetas-com-bisfenol-a-na-composicao"
+  },
+  {
+   "fonte": "Ponto de atenção, segundo as agências do Senado e da Câmara",
+   "texto": "A lei só passa a valer em junho de 2027; até lá, cabe às famílias conferir a informação do fabricante na embalagem.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/noticias/1326035-lei-proibe-mamadeiras-bicos-e-chupetas-com-bisfenol-a-na-composicao"
+  }
+ ],
+ "para_quem": [
+  "Pais e mães de bebês e crianças pequenas",
+  "Lojas, farmácias e fabricantes de produtos infantis",
+  "Programas públicos que distribuem kits para recém-nascidos"
+ ],
+ "nao_e_para": [
+  "A proibição só vale a partir de junho de 2027",
+  "Trata de mamadeiras, bicos e chupetas, não de toda embalagem plástica",
+  "Os detalhes vêm das agências do Congresso; a regulamentação e a fiscalização ainda não foram detalhadas"
+ ],
+ "veredito": "Lei certa, ainda que tardia: o projeto levou 16 anos para sair do papel. Cuidar dos pequenos é dever de todos, e o Estado acerta quando protege o bebê de um risco invisível. Pais não precisam esperar 2027: dá para escolher hoje produtos sem BPA.",
+ "versiculo": {
+  "texto": "Se, vós, pois, sendo maus, sabeis dar boas coisas aos vossos filhos, quanto mais vosso Pai, que está nos céus, dará bens aos que lhe pedirem?",
+  "referencia": "Mateus 7.11",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "Agência Senado: Lei proíbe mamadeiras, bicos e chupetas com bisfenol-A na composição (04/12/2026)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/lei-proibe-mamadeiras-bicos-e-chupetas-com-bisfenol-a-na-composicao",
+   "data": "04/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Câmara: Lei proíbe mamadeiras, bicos e chupetas com bisfenol-A na composição (04/12/2026)",
+   "url": "https://www.camara.leg.br/noticias/1326035-lei-proibe-mamadeiras-bicos-e-chupetas-com-bisfenol-a-na-composicao",
+   "data": "04/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 70,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Proteção da saúde de bebês: proibição de mamadeiras, bicos e chupetas com bisfenol-A"
+  },
+  "origem": {
+   "nome": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/lei-proibe-mamadeiras-bicos-e-chupetas-com-bisfenol-a-na-composicao"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "Lei publicada com efeito concreto sobre produtos para bebês a partir de junho de 2027"
+   },
+   "afinidade": {
+    "pontos": 20,
+    "porque": "Cuidado com os filhos pequenos, tema central do público"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Lei publicada na sexta-feira, 04/12, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Matérias oficiais do Senado e da Câmara sobre a lei publicada"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Explica quando vale e o que os pais podem fazer desde já"
+   }
+  },
+  "publico": {
+   "pontos": 18,
+   "eixos": {
+    "valor": 8,
+    "viral": 6,
+    "cristao": 4
+   },
+   "criterios": [
+    "Documento primário: matérias oficiais do Congresso sobre a lei (2)",
+    "Proximidade: nacional (2)",
+    "Utilidade: o que os pais podem fazer hoje (4)",
+    "Tema que já mobiliza o público: saúde dos bebês (3)",
+    "Conflito claro: indústria e proteção da criança (1)",
+    "Passagem bíblica que um pastor usaria: Mateus 7.11 (2)",
+    "Gancho cristão direto: cuidado com os filhos (4)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Lei proíbe mamadeiras, bicos e chupetas com bisfenol-A na composição",
+  "nucleo": "A - Brasil",
+  "categoria": "Família / saúde infantil",
+  "coleta": "2026-12-05",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido nas agências do Senado e da Câmara",
+   "contradicoes": "as agências divergem sobre o mês da última votação; o texto não cita essa data",
+   "sem_confirmacao": "texto integral no Diário Oficial (Planalto bloqueia robô)"
+  },
+  "duplicidade": {
+   "grupo": "Lei 15.566/2026",
+   "itens": [
+    "Agência Senado 04/12",
+    "Agência Câmara 04/12"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber se mamadeira com bisfenol-A foi proibida",
+   "entidades": [
+    "Lei 15.566/2026",
+    "bisfenol-A",
+    "BPA",
+    "mamadeiras",
+    "Lei 11.265/2006"
+   ],
+   "termos": [
+    "lei proíbe mamadeira bisfenol",
+    "chupeta bpa proibida",
+    "lei 15566"
+   ],
+   "atualizacao": "entrada em vigor em junho de 2027"
+  }
+ },
+ "descricao_seo": "Lei 15.566/2026 proíbe a venda de mamadeiras, bicos e chupetas com bisfenol-A (BPA); a regra vale a partir de junho de 2027.",
+ "instituicao": "Congresso Nacional",
+ "editora": "Senado Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das matérias oficiais do Senado e da Câmara, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: risco do BPA atribuído à Agência Senado com citação literal; deixa claro quando a lei vale; nenhuma marca ou fabricante citado. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/lei-15566-proibe-mamadeiras-bicos-chupetas-bisfenol-a-bpa-junho-2027.jpg",
+  "credito": "Foto: Valter Campanato/Agência Brasil",
+  "alt": "Bebê sendo amamentado no colo da mãe (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/C5pNOoi9Gm64Cb0muO2kG4fS9Hc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1035475-rj_vac_1541.jpg?itok=a4X641OP",
+  "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-07/amamentacao-reduz-risco-de-doenca-cardiaca-na-mae"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-05T02:26:22-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-05T02:26:22-03:00"
+}
