@@ -1,0 +1,190 @@
+{
+ "slug": "lei-15565-ferias-escolares-copa-feminina-2027-ajuste-opcional-redes-ensino",
+ "data": "2026-12-05",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Lei deixa de obrigar escolas a mudar as férias de julho por causa da Copa feminina",
+ "lide": "Foi publicada na sexta-feira (4) a Lei 15.565/2026, que torna opcional o ajuste do calendário escolar à Copa do Mundo Feminina, marcada para 24 de junho a 25 de julho de 2027 no Brasil. A regra anterior obrigava as redes a encaixar as férias do primeiro semestre em todo o período dos jogos, informou a Agência Senado.",
+ "por_que_importa": "As férias de julho mexem com a rotina, o trabalho e as viagens de milhões de famílias. Com a mudança, cada rede de ensino decide se acompanha a Copa ou mantém o calendário de sempre, o que pesa sobretudo em estados sem jogos, como Rondônia.",
+ "numeros": [
+  [
+   "15.565/2026",
+   "é o número da lei, publicada em 4 de dezembro",
+   "Agência Senado, 04/12/2026"
+  ],
+  [
+   "200 dias",
+   "de efetivo trabalho escolar continuam obrigatórios, como manda a LDB",
+   "Agência Senado, 04/12/2026"
+  ],
+  [
+   "8",
+   "cidades recebem jogos; cerca de três quartos das matrículas estão fora delas, segundo a relatora",
+   "Agência Senado, 04/12/2026"
+  ]
+ ],
+ "corpo": [
+  "A nova lei altera a Lei 15.421, de 2026, que tratava das medidas para a Copa. Agora, as redes podem organizar as férias, tanto quanto possível, de acordo com o período da competição, mas sem obrigação. O texto nasceu do PL 3.481/2026, da deputada Any Ortiz (PP-RS), relatado no Senado por Professora Dorinha Seabra (União-TO).",
+  "Os jogos serão em Belo Horizonte, Brasília, Fortaleza, Porto Alegre, Recife, Rio de Janeiro, Salvador e São Paulo, com abertura e final no Maracanã. Segundo a relatora, a regra única atrapalharia sobretudo os estados que não recebem partidas."
+ ],
+ "no_brasil": "A lei já vale. Cada secretaria estadual e municipal de educação, e cada escola particular dentro das regras do seu sistema, vai definir o calendário de 2027. Pais devem acompanhar o calendário que a rede do filho divulgar para o próximo ano.",
+ "critica": [
+  {
+   "fonte": "Senadora Professora Dorinha Seabra (União-TO), relatora, segundo a Agência Senado",
+   "texto": "Pelo Censo Escolar de 2025, cerca de três quartos das matrículas da educação básica estão fora das cidades-sede e de suas regiões metropolitanas.",
+   "citacao": true,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/lei-flexibiliza-ferias-escolares-durante-copa-feminina-de-futebol"
+  },
+  {
+   "fonte": "Regra anterior, segundo a Agência Senado",
+   "texto": "A Lei 15.421 obrigava os sistemas de ensino a incluir todo o período da Copa nas férias do primeiro semestre de 2027; a mudança torna isso só uma possibilidade.",
+   "citacao": false,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/lei-flexibiliza-ferias-escolares-durante-copa-feminina-de-futebol"
+  }
+ ],
+ "para_quem": [
+  "Pais que planejam as férias de julho de 2027",
+  "Secretarias de educação e direções de escola",
+  "Famílias de estados sem jogos da Copa"
+ ],
+ "nao_e_para": [
+  "Não reduz os 200 dias letivos nem a carga horária mínima",
+  "Não proíbe as redes de ajustar as férias à Copa",
+  "Cada rede ainda vai divulgar seu calendário de 2027"
+ ],
+ "veredito": "Decisão sensata. Calendário escolar se resolve perto das famílias, e não faz sentido mudar as férias de uma criança em Porto Velho por causa de jogos em São Paulo.",
+ "versiculo": {
+  "texto": "tempo de chorar e tempo de rir; tempo de prantear e tempo de saltar",
+  "referencia": "Eclesiastes 3.4",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "Agência Senado: Lei flexibiliza férias escolares durante Copa Feminina de Futebol (04/12/2026)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/lei-flexibiliza-ferias-escolares-durante-copa-feminina-de-futebol",
+   "data": "04/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: PL 3.481/2026",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2637279",
+   "data": "04/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 70,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "educacao",
+   "porque": "Calendário escolar e férias de julho de 2027 diante da Copa do Mundo Feminina"
+  },
+  "origem": {
+   "nome": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/04/lei-flexibiliza-ferias-escolares-durante-copa-feminina-de-futebol"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "Lei publicada que muda a obrigação das redes de ensino para o calendário de 2027"
+   },
+   "afinidade": {
+    "pontos": 20,
+    "porque": "Escola e rotina das famílias, tema central do público"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Lei publicada na sexta-feira, 04/12, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Matéria oficial do Senado e projeto conferido nos dados abertos da Câmara"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Mostra o efeito para estados sem jogos, como Rondônia"
+   }
+  },
+  "publico": {
+   "pontos": 15,
+   "eixos": {
+    "valor": 7,
+    "viral": 6,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: dados abertos da Câmara (2)",
+    "Proximidade: nacional, com efeito em Rondônia (3)",
+    "Personagens com nome: Any Ortiz, Professora Dorinha (1)",
+    "Utilidade: o que muda nas férias de 2027 (4)",
+    "Conflito claro: regra nacional e autonomia local (2)",
+    "Passagem bíblica que um pastor usaria: Eclesiastes 3.4 (2)",
+    "Gancho cristão: tempo certo para cada coisa (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Lei flexibiliza férias escolares durante Copa Feminina de Futebol",
+  "nucleo": "A - Brasil",
+  "categoria": "Educação / calendário escolar",
+  "coleta": "2026-12-05",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na Agência Senado e nos dados abertos da Câmara",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "texto integral no Diário Oficial (Planalto bloqueia robô)"
+  },
+  "duplicidade": {
+   "grupo": "Lei 15.565/2026",
+   "itens": [
+    "Agência Senado 04/12"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber se as férias escolares de julho vão mudar por causa da Copa feminina",
+   "entidades": [
+    "Lei 15.565/2026",
+    "Copa do Mundo Feminina",
+    "férias escolares",
+    "LDB",
+    "Professora Dorinha"
+   ],
+   "termos": [
+    "férias escolares copa feminina 2027",
+    "lei 15565",
+    "calendário escolar 2027 copa"
+   ],
+   "atualizacao": "calendários das redes para 2027"
+  }
+ },
+ "descricao_seo": "Lei 15.565/2026 torna opcional ajustar as férias escolares à Copa do Mundo Feminina de 2027; 200 dias letivos continuam obrigatórios.",
+ "instituicao": "Congresso Nacional",
+ "editora": "Senado Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da matéria oficial do Senado e dos dados abertos da Câmara, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: fatos atribuídos à Agência Senado; citação literal da relatora conferida; opinião sobre a regra, sem atacar pessoa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/lei-15565-ferias-escolares-copa-feminina-2027-ajuste-opcional-redes-ensino.jpg",
+  "credito": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil",
+  "alt": "Professor fala a alunos do ensino médio em sala de aula (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/rHDnTGUIwl5hvd6TUaDsYRtyNvE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/07/pzzb7257.jpg?itok=b1IwZrdX",
+  "pagina": "https://agenciabrasil.ebc.com.br/educacao/noticia/2026-11/stf-estados-e-municipios-sao-obrigados-pagar-piso-dos-professores"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-05T02:30:10-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-05T02:30:10-03:00"
+}
