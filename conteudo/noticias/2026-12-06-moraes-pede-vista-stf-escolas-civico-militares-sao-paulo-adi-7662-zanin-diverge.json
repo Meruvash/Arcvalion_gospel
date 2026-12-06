@@ -1,0 +1,198 @@
+{
+ "slug": "moraes-pede-vista-stf-escolas-civico-militares-sao-paulo-adi-7662-zanin-diverge",
+ "data": "2026-12-06",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Moraes pede vista e suspende julgamento do STF sobre escolas cívico-militares de São Paulo",
+ "lide": "O ministro Alexandre de Moraes pediu vista no sábado (5) e suspendeu o julgamento virtual da ADI 7662, em que o PSOL questiona a lei paulista que criou o Programa Escola Cívico-Militar. O relator, Gilmar Mendes, votou pela validade da lei; Cristiano Zanin abriu divergência, informou a Agência Brasil.",
+ "por_que_importa": "O modelo cívico-militar põe policiais militares da reserva nas escolas para cuidar de disciplina e atividades extracurriculares, e muitas famílias o procuram por segurança e ordem. O que o STF decidir sobre São Paulo deve orientar casos parecidos em outros estados.",
+ "numeros": [
+  [
+   "7662",
+   "é o número da ADI do PSOL contra a lei paulista, relatada por Gilmar Mendes",
+   "STF, 04/12/2026"
+  ],
+  [
+   "1.398/2024",
+   "é a lei complementar de São Paulo que criou o programa",
+   "STF, 15/09/2025"
+  ],
+  [
+   "2024",
+   "foi o ano em que Gilmar Mendes cassou a decisão do TJ-SP que suspendia o programa",
+   "STF, 15/09/2025"
+  ]
+ ],
+ "corpo": [
+  "Segundo o STF, o programa está em vigor por liminar: em 2024, Gilmar Mendes cassou decisão do Tribunal de Justiça de São Paulo que suspendia a implantação do modelo, e o Plenário referendou a decisão por unanimidade em setembro de 2025, sem julgar o mérito. A ADI 7675, sobre a mesma lei, também está em análise.",
+  "Zanin votou contra a lei e disse que disciplinas de formação cívica devem ser dadas por professores, não por militares. Com a vista de Moraes, o julgamento fica parado até ele devolver o processo."
+ ],
+ "no_brasil": "Enquanto o STF não conclui o julgamento, as escolas cívico-militares de São Paulo seguem funcionando com base na liminar. A decisão final pode servir de referência para programas semelhantes de outros estados, inclusive os que já foram questionados no Supremo.",
+ "critica": [
+  {
+   "fonte": "Ministro Cristiano Zanin, no voto divergente, segundo a Agência Brasil",
+   "texto": "É incompatível com a Constituição a execução de atividades extracurriculares que exaltem o militarismo, as forças de segurança pública e suas instituições, especialmente por símbolos e hinos típicos das organizações militares",
+   "citacao": true,
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar"
+  },
+  {
+   "fonte": "Ministro Gilmar Mendes, relator, segundo a Agência Brasil",
+   "texto": "O relator votou pela validade da lei paulista que cria o programa e permite o ingresso de policiais militares da reserva nas escolas estaduais.",
+   "citacao": false,
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar"
+  }
+ ],
+ "para_quem": [
+  "Pais de alunos de escolas estaduais de São Paulo",
+  "Governos que mantêm ou planejam escolas cívico-militares",
+  "Professores e policiais militares da reserva"
+ ],
+ "nao_e_para": [
+  "Não há decisão final: o julgamento foi suspenso por pedido de vista",
+  "O programa paulista segue em vigor pela liminar",
+  "A ação trata da lei de São Paulo, não de todos os estados"
+ ],
+ "veredito": "Disciplina não é ameaça à Constituição. Pais que escolhem uma escola com ordem e respeito não estão errados, e o STF deveria respeitar a escolha do estado e das famílias em vez de tratar hino e farda como problema.",
+ "versiculo": {
+  "texto": "Pega-te à correção e não a largues; guarda-a, porque ela é a tua vida.",
+  "referencia": "Provérbios 4.13",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "STF: Confira os destaques do Plenário Virtual desta semana (04/12/2026)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-do-plenario-virtual-desta-semana-11/",
+   "data": "04/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "STF: Mantida liminar que liberou escolas cívico-militares no Estado de São Paulo (15/09/2025)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-liminar-que-liberou-escolas-civico-militares-no-estado-de-sao-paulo/",
+   "data": "15/09/2025",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Moraes pede vista em julgamento sobre escolas cívico-militares em SP (05/12/2026)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar",
+   "data": "05/12/2026",
+   "tipo": "secundaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 63,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "educacao",
+   "porque": "Validade do modelo de escola cívico-militar e direito de escolha das famílias"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 5,
+    "porque": "Julgamento suspenso por vista, sem decisão de mérito"
+   },
+   "afinidade": {
+    "pontos": 20,
+    "porque": "Escola, disciplina e escolha das famílias, tema central do público"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Pedido de vista no sábado, 05/12, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Notícias oficiais do STF sobre o caso e a liminar, confirmadas pela Agência Brasil"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Corrige o quadro: o programa está em vigor por liminar do STF"
+   }
+  },
+  "publico": {
+   "pontos": 18,
+   "eixos": {
+    "valor": 7,
+    "viral": 7,
+    "cristao": 4
+   },
+   "criterios": [
+    "Documento primário: notícias oficiais do STF (2)",
+    "Proximidade: nacional (2)",
+    "Personagens com nome: Moraes, Gilmar Mendes, Zanin (1)",
+    "Tema que já mobiliza o público: escola cívico-militar (4)",
+    "Conflito claro: disciplina militar e modelo pedagógico (3)",
+    "Utilidade: o que vale até o fim do julgamento (2)",
+    "Passagem bíblica que um pastor usaria: Provérbios 4.13 (2)",
+    "Gancho cristão: correção e disciplina (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Moraes pede vista em julgamento sobre escolas cívico-militares em SP",
+  "nucleo": "A - Brasil",
+  "categoria": "Educação / STF",
+  "coleta": "2026-12-06",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no STF e na Agência Brasil",
+   "contradicoes": "a Agência Brasil diz que a lei segue suspensa pelo TJ-SP; o STF informou em 2024 e 2025 que a suspensão foi cassada e a lei está em vigor por liminar; seguimos o STF",
+   "sem_confirmacao": "data de devolução da vista"
+  },
+  "duplicidade": {
+   "grupo": "ADI 7662",
+   "itens": [
+    "Agência Brasil 05/12",
+    "STF 04/12"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber se as escolas cívico-militares de São Paulo foram derrubadas pelo STF",
+   "entidades": [
+    "ADI 7662",
+    "escola cívico-militar",
+    "STF",
+    "Alexandre de Moraes",
+    "Gilmar Mendes"
+   ],
+   "termos": [
+    "stf escola cívico-militar são paulo",
+    "adi 7662",
+    "moraes vista escola cívico-militar"
+   ],
+   "atualizacao": "devolução da vista e retomada do julgamento"
+  }
+ },
+ "descricao_seo": "Moraes pede vista e suspende o julgamento da ADI 7662 sobre as escolas cívico-militares de São Paulo; programa segue em vigor por liminar.",
+ "instituicao": "Supremo Tribunal Federal",
+ "editora": "Supremo Tribunal Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das notícias oficiais do STF e da Agência Brasil, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: votos atribuídos às fontes; citação literal de Zanin conferida na Agência Brasil; divergência entre fontes resolvida pela notícia oficial do STF e registrada; opinião critica tese, não pessoa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/moraes-pede-vista-stf-escolas-civico-militares-sao-paulo-adi-7662-zanin-diverge.jpg",
+  "credito": "Foto: Marcelo Camargo/Agência Brasil",
+  "alt": "Pés de alunos e de um policial militar fardado caminhando no pátio de uma escola (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/Bdb__dxU4vMaK13VzIAK19MBVIg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcmgo_abr_110220193064df.jpg?itok=scWc2Q-R",
+  "pagina": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-06T02:25:37-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-06T02:25:37-03:00"
+}
