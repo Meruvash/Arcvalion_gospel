@@ -1,0 +1,200 @@
+{
+ "slug": "stf-adi-8056-agrotoxicos-justica-do-trabalho-competencia-srb-abrapa-croplife-zanin",
+ "data": "2026-12-06",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Entidades do agro pedem ao STF que Justiça do Trabalho não suspenda registro de agrotóxico",
+ "lide": "A Sociedade Rural Brasileira, a Associação Brasileira dos Produtores de Algodão (Abrapa) e a CropLife Brasil acionaram o Supremo para limitar decisões da Justiça do Trabalho que interfiram no registro e na autorização de uso de agrotóxicos. A ADI 8056, divulgada pelo STF na sexta-feira (4), foi distribuída ao ministro Cristiano Zanin.",
+ "por_que_importa": "Se um juiz do trabalho suspende o registro de um defensivo em ação do Ministério Público do Trabalho, o produto pode sair do mercado para todos os produtores, e não só para uma empresa. As entidades querem que o Supremo diga até onde vai a competência trabalhista e que esse tipo de disputa fique com a Justiça Federal.",
+ "numeros": [
+  [
+   "ADI 8056",
+   "das entidades do agro, distribuída ao ministro Cristiano Zanin",
+   "STF, 04/12/2026"
+  ],
+  [
+   "ADI 8046",
+   "da Confederação Nacional da Indústria, sobre o mesmo tema e com o mesmo relator",
+   "STF, 16/11/2026"
+  ],
+  [
+   "3 ações",
+   "civis públicas já tiveram a competência da Justiça do Trabalho mantida, além de uma decisão provisória que interfere em atos regulatórios, segundo as entidades",
+   "STF, 04/12/2026"
+  ]
+ ],
+ "corpo": [
+  "Segundo o STF, as associações afirmam que ações do Ministério Público do Trabalho contra o uso de produtos químicos têm levado juízes trabalhistas a interferir em decisões de órgãos reguladores, como a União e a Anvisa. Para elas, a regulação desses produtos não tem natureza trabalhista, e definir os limites entre os ramos do Judiciário é necessário para garantir segurança jurídica.",
+  "Na ADI 8046, a CNI pede que o Supremo impeça a Justiça do Trabalho de suspender ou anular, em todo o país, registros federais de agrotóxicos e de outros produtos químicos e farmacêuticos. A confederação reconhece que cabe à Justiça trabalhista julgar questões de saúde, higiene e segurança dos trabalhadores, mas contesta decisões com efeitos além das relações de trabalho.",
+  "Na ação da CNI, Zanin pediu informações ao presidente da República e ao Congresso Nacional. Não há decisão de mérito nem liminar do Supremo nas duas ações."
+ ],
+ "no_brasil": "As duas ações tramitam juntas, sob o mesmo relator. O STF ainda não marcou o julgamento. Enquanto isso, valem os registros concedidos pelos órgãos federais e as decisões já tomadas nas ações civis públicas.",
+ "critica": [
+  {
+   "fonte": "Confederação Nacional da Indústria, na ADI 8046, segundo o STF",
+   "texto": "A entidade pede que o STF estabeleça limites nesses casos específicos e defina que controvérsias sobre registros e licenças concedidos por órgãos federais tramitem na Justiça Federal.",
+   "citacao": false,
+   "url": "https://noticias.stf.jus.br/postsnoticias/cni-aciona-stf-contra-suspensao-de-registros-de-agrotoxicos-e-farmaceuticos-pela-justica-do-trabalho/"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "O Ministério Público do Trabalho atua com base na proteção da saúde de quem aplica o produto no campo, e a própria CNI reconhece essa competência; a disputa é sobre o alcance das decisões. A posição do MPT nas ações ainda não foi divulgada pelo STF.",
+   "citacao": false,
+   "url": "https://noticias.stf.jus.br/postsnoticias/entidades-do-agronegocio-questionam-no-stf-competencia-da-justica-do-trabalho-para-julgar-acoes-sobre-agrotoxicos/"
+  }
+ ],
+ "para_quem": [
+  "Produtor que depende de defensivos com registro federal e corre o risco de vê-los suspensos por decisão judicial",
+  "Trabalhador rural que aplica agrotóxicos, cuja proteção é o fundamento das ações do MPT",
+  "Até o julgamento: valem os registros federais e as decisões já tomadas"
+ ],
+ "nao_e_para": [
+  "Não é decisão do STF: as ações foram apresentadas e aguardam análise",
+  "Não discute se um agrotóxico é seguro, e sim qual Justiça decide sobre o registro",
+  "Não tira da Justiça do Trabalho as causas de saúde e segurança do trabalhador"
+ ],
+ "veredito": "Registro de defensivo é decisão técnica dos órgãos federais, que pode ser contestada na Justiça Federal. Faz sentido o Supremo fixar a fronteira, sem tirar do trabalhador rural a proteção que a Justiça do Trabalho lhe garante.",
+ "fontes": [
+  {
+   "nome": "STF: Entidades do agronegócio questionam no STF competência da Justiça do Trabalho para julgar ações sobre agrotóxicos",
+   "url": "https://noticias.stf.jus.br/postsnoticias/entidades-do-agronegocio-questionam-no-stf-competencia-da-justica-do-trabalho-para-julgar-acoes-sobre-agrotoxicos/",
+   "data": "04/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "STF: CNI aciona STF contra suspensão de registros de agrotóxicos e farmacêuticos pela Justiça do Trabalho",
+   "url": "https://noticias.stf.jus.br/postsnoticias/cni-aciona-stf-contra-suspensao-de-registros-de-agrotoxicos-e-farmaceuticos-pela-justica-do-trabalho/",
+   "data": "16/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "STF: andamento da ADI 8056",
+   "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7763936",
+   "data": "04/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 55,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Ação no STF sobre quem pode suspender registro de defensivo usado pelo produtor rural"
+  },
+  "origem": {
+   "nome": "Supremo Tribunal Federal",
+   "url": "https://noticias.stf.jus.br/postsnoticias/entidades-do-agronegocio-questionam-no-stf-competencia-da-justica-do-trabalho-para-julgar-acoes-sobre-agrotoxicos/"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Pode alcançar todos os produtores que usam defensivos registrados; ainda sem decisão"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Decisão da Justiça que afeta o produtor, eixo da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Ação divulgada pelo STF em 4/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Duas notícias oficiais do STF e ficha da ação"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Juntamos as duas ações e explicamos o que está em disputa"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: notícias e ficha do STF (2)",
+    "Ato de quem tem poder: ação no Supremo (2)",
+    "Proximidade: nacional (2)",
+    "Conflito: Justiça do Trabalho contra órgãos reguladores (2)",
+    "Personagem com nome: Zanin e entidades (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Entidades do agronegócio questionam no STF competência da Justiça do Trabalho para julgar ações sobre agrotóxicos",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Justiça e defensivos",
+  "coleta": "2026-12-06",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido nas notícias oficiais do STF",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "íntegra das petições, posição do MPT e da Advocacia-Geral da União"
+  },
+  "duplicidade": {
+   "grupo": "Agrotóxicos na Justiça",
+   "itens": [
+    "ADI 8056",
+    "ADI 8046"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se a Justiça do Trabalho pode suspender registro de agrotóxico",
+   "entidades": [
+    "ADI 8056",
+    "ADI 8046",
+    "Cristiano Zanin",
+    "Sociedade Rural Brasileira",
+    "Abrapa",
+    "CropLife Brasil",
+    "CNI",
+    "Ministério Público do Trabalho"
+   ],
+   "termos": [
+    "Justiça do Trabalho registro agrotóxico STF",
+    "ADI 8056",
+    "competência Justiça do Trabalho defensivos"
+   ],
+   "atualizacao": "atualizar com liminar, pauta de julgamento ou manifestação da AGU"
+  },
+  "agro": {
+   "demanda": "Produtor afetado pela suspensão judicial de defensivo registrado",
+   "prazo": "sem prazo; aguarda decisão do relator",
+   "quem": "Produtores que usam defensivos, fabricantes e trabalhadores rurais"
+  }
+ },
+ "descricao_seo": "SRB, Abrapa e CropLife pedem ao STF, na ADI 8056, que a Justiça do Trabalho não interfira em registro de agrotóxico; relator é Zanin.",
+ "instituicao": "Supremo Tribunal Federal",
+ "editora": "Supremo Tribunal Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das notícias oficiais do STF, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: argumentos atribuídos às entidades e à CNI, segundo o STF; o outro lado apresenta o fundamento das ações do MPT e diz que a posição dele não foi divulgada; a nota diz que não há decisão. Sem citação literal de fala; sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/stf-adi-8056-agrotoxicos-justica-do-trabalho-competencia-srb-abrapa-croplife-zanin.jpg",
+  "credito": "Foto: Fernando Frazão/Agência Brasil (arquivo)",
+  "alt": "Frutas e tomates colhidos em sacola, sob folha de taioba (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/mm5b83kVyuu6hhvC-0-xr6C2KUI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/960400-20052015-_tng1915.jpg?itok=RWW5ERP-",
+  "pagina": "https://agenciabrasil.ebc.com.br/geral/noticia/2023-12/registro-de-novos-agrotoxicos-segue-em-alta-no-brasil"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-06T02:30:34-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-06T02:30:34-03:00"
+}
