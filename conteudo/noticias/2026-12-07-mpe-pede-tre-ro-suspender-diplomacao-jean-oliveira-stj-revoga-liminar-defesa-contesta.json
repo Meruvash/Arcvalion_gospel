@@ -1,0 +1,190 @@
+{
+ "slug": "mpe-pede-tre-ro-suspender-diplomacao-jean-oliveira-stj-revoga-liminar-defesa-contesta",
+ "data": "2026-12-07",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "MP Eleitoral pede ao TRE-RO suspender diplomação do deputado Jean Oliveira; defesa contesta",
+ "lide": "O Ministério Público Eleitoral pediu ao TRE de Rondônia que suspenda a diplomação do deputado estadual reeleito Jean Oliveira (PRD), marcada para o dia 15, e refaça a contagem dos votos para a Assembleia Legislativa. O pedido veio depois que o STJ revogou a liminar que tinha permitido a candidatura. A defesa pediu a manutenção do diploma, informaram o Rondoniagora e O Observador.",
+ "por_que_importa": "O caso decide se uma vaga na Assembleia Legislativa de Rondônia muda de dono depois da eleição, o que mexe com o voto de milhares de eleitores. Também testa até quando a Justiça pode rever uma candidatura já autorizada.",
+ "numeros": [
+  [
+   "15/12",
+   "é a data marcada para a diplomação dos eleitos em Rondônia",
+   "Rondoniagora, 06/12/2026"
+  ],
+  [
+   "7 de agosto",
+   "foi a data da liminar do STJ que suspendeu os efeitos da condenação e permitiu a candidatura",
+   "Rondoniagora, 06/12/2026"
+  ],
+  [
+   "23 páginas",
+   "tem a manifestação do procurador regional eleitoral; a da defesa tem 19",
+   "Rondoniagora, 06/12/2026"
+  ]
+ ],
+ "corpo": [
+  "Segundo o Rondoniagora, Jean Oliveira foi condenado pelo Tribunal de Justiça de Rondônia por corrupção passiva e disputou a eleição amparado por liminar do STJ. A Sexta Turma do STJ revogou a medida por unanimidade. Para o procurador Leonardo Trevizani Caberlon, isso restabeleceu a inelegibilidade, já que o registro foi deferido com a ressalva de nova aferição posterior.",
+  "O advogado Nelson Canedo sustenta que o registro transitou em julgado sem recurso do MP e que a Súmula 47 do TSE fixa a data da eleição como limite para novas causas de inelegibilidade. A primeira suplente da federação, Rosangela Donadon, também pediu providências."
+ ],
+ "no_brasil": "O TRE-RO ainda vai decidir. Se acolher o MP, os votos de Jean Oliveira podem ser recontados e a cadeira pode mudar de mãos; se acolher a defesa, ele é diplomado normalmente. Cabe recurso ao TSE em qualquer dos casos.",
+ "critica": [
+  {
+   "fonte": "Procurador regional eleitoral Leonardo Trevizani Caberlon, segundo o Rondoniagora",
+   "texto": "Com a superveniente revogação dessa medida, restabeleceu-se a eficácia do título judicial condenatório e, por consequência, a causa de inelegibilidade dele decorrente, ressalvada a eventual existência de outro provimento jurisdicional suspensivo",
+   "citacao": true,
+   "url": "https://www.rondoniagora.com/politica/mpe-pede-ao-tre-suspensao-da-diplomacao-de-jean-oliveira-e-retotalizacao-dos-votos-defesa-diz-que-decisao-do-stj-nao-pode-alterar-resultado"
+  },
+  {
+   "fonte": "Advogado Nelson Canedo, defesa de Jean Oliveira, segundo O Observador",
+   "texto": "A ressalva judicial, por sua vez, não institui um incidente de cancelamento do registro nem amplia os limites temporais das medidas eleitorais",
+   "citacao": true,
+   "url": "https://www.oobservador.com/2026/12/nelson-canedo-afirma-que-decisao.html"
+  }
+ ],
+ "para_quem": [
+  "Eleitores de Rondônia que votaram para deputado estadual",
+  "Partidos e suplentes da federação PRD/Solidariedade",
+  "Quem acompanha a Justiça Eleitoral no estado"
+ ],
+ "nao_e_para": [
+  "Não há decisão do TRE-RO ainda",
+  "O próprio MP pediu que se confirmem as informações sobre o julgamento do habeas corpus no STJ",
+  "Não localizamos o acórdão do STJ; os fatos vêm de dois veículos de Rondônia"
+ ],
+ "veredito": "Vale acompanhar. O eleitor merece regra clara antes do voto: candidatura autorizada por liminar deixa a vaga em suspenso por meses. A Justiça Eleitoral precisa decidir rápido e com fundamento, seja qual for o resultado.",
+ "versiculo": {
+  "texto": "A justiça, somente a justiça seguirás, para que vivas e possuas em herança a terra que te dará o SENHOR, teu Deus.",
+  "referencia": "Deuteronômio 16.20",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "Rondoniagora: MPE pede ao TRE suspensão da diplomação de Jean Oliveira e retotalização dos votos; defesa diz que decisão do STJ não pode alterar resultado (06/12/2026)",
+   "url": "https://www.rondoniagora.com/politica/mpe-pede-ao-tre-suspensao-da-diplomacao-de-jean-oliveira-e-retotalizacao-dos-votos-defesa-diz-que-decisao-do-stj-nao-pode-alterar-resultado",
+   "data": "06/12/2026",
+   "tipo": "reportagem_local"
+  },
+  {
+   "nome": "O Observador: Nelson Canedo afirma que decisão posterior às eleições não pode alterar o resultado das urnas (06/12/2026)",
+   "url": "https://www.oobservador.com/2026/12/nelson-canedo-afirma-que-decisao.html",
+   "data": "06/12/2026",
+   "tipo": "reportagem_local"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 56,
+  "trilha": "quente",
+  "abrangencia": "rondonia",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Disputa na Justiça Eleitoral sobre a diplomação de deputado estadual de Rondônia condenado em segunda instância"
+  },
+  "origem": {
+   "nome": "Rondoniagora",
+   "url": "https://www.rondoniagora.com/politica/mpe-pede-ao-tre-suspensao-da-diplomacao-de-jean-oliveira-e-retotalizacao-dos-votos-defesa-diz-que-decisao-do-stj-nao-pode-alterar-resultado"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "STJ já revogou a liminar; o pedido pode mudar uma cadeira da Assembleia de Rondônia"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Política de Rondônia e voto do eleitor, efeito indireto"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Manifestações de 04 e 05/12, noticiadas em 06/12, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 9,
+    "porque": "Duas publicações de veículos de Rondônia diferentes, com trechos das peças"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Expõe os argumentos do MP e da defesa lado a lado"
+   }
+  },
+  "publico": {
+   "pontos": 13,
+   "eixos": {
+    "valor": 5,
+    "viral": 6,
+    "cristao": 2
+   },
+   "criterios": [
+    "Proximidade: Rondônia (4)",
+    "Personagens com nome: Jean Oliveira, procurador, advogado (1)",
+    "Conflito claro: MP Eleitoral e defesa (3)",
+    "Utilidade: o que pode acontecer com a vaga (2)",
+    "Tema que já mobiliza o público: eleições (1)",
+    "Passagem bíblica que um pastor usaria: Deuteronômio 16.20 (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "MPE pede ao TRE suspensão da diplomação de Jean Oliveira e retotalização dos votos; defesa diz que decisão do STJ não pode alterar resultado",
+  "nucleo": "B - Rondônia",
+  "categoria": "Política / Justiça Eleitoral",
+  "coleta": "2026-12-07",
+  "verificacao": {
+   "grau_de_confianca": "medio",
+   "status": "confirmado em dois veículos de Rondônia",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "acórdão do STJ e peças no sistema do TRE-RO"
+  },
+  "duplicidade": {
+   "grupo": "Jean Oliveira diplomação",
+   "itens": [
+    "Rondoniagora 06/12",
+    "O Observador 06/12"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber se Jean Oliveira será diplomado deputado estadual",
+   "entidades": [
+    "Jean Oliveira",
+    "TRE-RO",
+    "Ministério Público Eleitoral",
+    "STJ",
+    "Assembleia Legislativa de Rondônia"
+   ],
+   "termos": [
+    "jean oliveira diplomação",
+    "tre ro jean oliveira",
+    "mpe pede suspensão diplomação rondônia"
+   ],
+   "atualizacao": "decisão do TRE-RO e diplomação em 15/12"
+  }
+ },
+ "descricao_seo": "MP Eleitoral pede ao TRE-RO suspender a diplomação de Jean Oliveira após o STJ revogar liminar; defesa diz que decisão não pode mudar a eleição.",
+ "instituicao": "Tribunal Regional Eleitoral de Rondônia",
+ "editora": "Rondoniagora",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura de duas reportagens de Rondônia, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: condenação atribuída ao TJRO conforme o Rondoniagora; os dois lados com citação literal conferida; nenhuma afirmação de culpa além do registrado nas fontes; opinião sobre o sistema, não sobre a pessoa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/mpe-pede-tre-ro-suspender-diplomacao-jean-oliveira-stj-revoga-liminar-defesa-contesta.jpg",
+  "credito": "Foto: Paulo Pinto/Agência Brasil",
+  "alt": "Eleitor confirma o voto na urna eletrônica (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/FMWsaOMussSbwsE4a4vrtXyMYEQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/24/_pin5556.jpg-9.jpg?itok=FAB186g_",
+  "pagina": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-07T02:27:40-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-07T02:27:40-03:00"
+}
