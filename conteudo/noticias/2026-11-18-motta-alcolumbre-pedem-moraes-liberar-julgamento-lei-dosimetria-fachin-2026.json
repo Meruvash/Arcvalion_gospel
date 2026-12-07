@@ -29,7 +29,7 @@
  "corpo": [
   "Segundo a nota conjunta divulgada pelos dois presidentes, Moraes ouviu os argumentos e informou que dará retorno sobre o pedido assim que possível. A lei está suspensa desde maio, quando Moraes, relator das ações, entendeu que não poderia aplicar a redução de penas caso a caso enquanto o STF não decidisse se o texto é constitucional, informou a Agência Brasil.",
   "Perguntado por jornalistas se pretende julgar o caso neste ano, Fachin respondeu que sim, mas a data depende de Moraes liberar o processo. A lei faz valer só a pena mais grave quando golpe de Estado e abolição violenta do Estado Democrático de Direito ocorrem no mesmo contexto, em vez de somar as duas.",
-  "Atualização (20/11): Moraes liberou o caso, e o julgamento das quatro ações contra a Lei 15.402/2026 foi marcado para o plenário virtual a partir de 4 de dezembro, segundo a Agência Brasil. O portal Claudio Dantas informa que a sessão virtual vai até 15 de dezembro. Atualização (05/12): com Nunes Marques, o placar chegou a 5 a 0 pela validade da lei, segundo a Agência Brasil."
+  "Atualização (20/11): Moraes liberou o caso, e o julgamento das quatro ações contra a Lei 15.402/2026 foi marcado para o plenário virtual a partir de 4 de dezembro, segundo a Agência Brasil. O portal Claudio Dantas informa que a sessão virtual vai até 15 de dezembro. Atualização (06/12): o STF formou maioria, com seis votos e nenhuma divergência, para validar a lei; para o relator, o Congresso ajustou regras gerais de pena sem conceder anistia. O julgamento vai até 15/12, informou o STF."
  ],
  "no_brasil": "As ações que contestam a lei foram apresentadas pela Associação Brasileira de Imprensa e pela federação PSOL-Rede. O projeto original é do deputado Marcelo Crivella. A defesa de Jair Bolsonaro, condenado a 27 anos e três meses, calcula redução de dois anos e cinco meses a três anos, segundo o portal Claudio Dantas.",
  "critica": [
@@ -116,6 +116,12 @@
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/seguindo-relator-nunes-marques-vota-favor-da-lei-da-dosimetria",
    "data": "05/12/2026",
    "tipo": "secundaria"
+  },
+  {
+   "nome": "STF: STF tem maioria para validar Lei da Dosimetria (06/12/2026)",
+   "url": "https://noticias.stf.jus.br/postsnoticias/stf-tem-maioria-para-validar-lei-da-dosimetria/",
+   "data": "06/12/2026",
+   "tipo": "primaria"
   }
  ],
  "crivo": {
@@ -232,9 +238,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-06T02:29:53-03:00",
+  "data": "2026-12-07T02:24:36-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-11-18T02:30:18-03:00",
- "atualizado_em": "2026-12-06T02:29:53-03:00"
+ "atualizado_em": "2026-12-07T02:24:36-03:00"
 }
