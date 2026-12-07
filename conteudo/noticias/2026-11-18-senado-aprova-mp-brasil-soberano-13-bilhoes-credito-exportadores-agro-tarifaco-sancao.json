@@ -28,7 +28,7 @@
  ],
  "corpo": [
   "A relatora, senadora Leany Lemos (PSB-DF), retirou a exigência de que o dinheiro extra viesse só de devoluções anteriores à União, sem mudar o teto de R$ 13,5 bilhões. O texto permite somar a verba a recursos próprios do BNDES e cria governança entre ministérios. A MP perderia a validade nesta quarta (18), segundo a Agência Senado.",
-  "Na mesma terça, a Câmara aprovou crédito extra de R$ 6,5 bilhões no Orçamento para o programa. Segundo o governo, as operações protocoladas no BNDES já somavam R$ 14,3 bilhões e o banco remanejou recursos entre modalidades, sem conseguir atender toda a demanda, informou a Agência Câmara. O crédito ainda depende do Senado. Atualização (3/12): o Senado aprovou em 2 de dezembro, sem mudanças, a MP 1.397/2026, que antecipa para 2026 os R$ 6,49 bilhões previstos no Orçamento de 2027; o texto vai à promulgação, informou a Agência Senado."
+  "Na mesma terça, a Câmara aprovou crédito extra de R$ 6,5 bilhões no Orçamento para o programa. Segundo o governo, as operações protocoladas no BNDES já somavam R$ 14,3 bilhões e o banco remanejou recursos entre modalidades, sem conseguir atender toda a demanda, informou a Agência Câmara. O crédito ainda depende do Senado. Atualização (3/12): o Senado aprovou em 2 de dezembro, sem mudanças, a MP 1.397/2026, que antecipa para 2026 os R$ 6,49 bilhões previstos no Orçamento de 2027; o texto vai à promulgação, informou a Agência Senado. Atualização (7/12): a MP virou a Lei 15.569, promulgada por Davi Alcolumbre e publicada no Diário Oficial desta segunda-feira (7); os R$ 6,49 bilhões vão para o Fundo de Garantia à Exportação, sem ampliar o limite de R$ 13,5 bilhões do plano, segundo a Agência Senado."
  ],
  "no_brasil": "Os dados abertos do Senado registram a aprovação do PLV 15/2026 em 17/11 e o envio à sanção. Nas duas primeiras edições, o programa aprovou mais de R$ 27 bilhões em mais de 1,7 mil operações, segundo a relatora.",
  "critica": [
@@ -84,6 +84,12 @@
    "nome": "Agência Senado: Aprovada antecipação de R$ 6,5 bilhões em crédito a exportadores",
    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/02/aprovada-antecipacao-de-r-6-5-bilhoes-em-credito-a-exportadores",
    "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Senado: Lei antecipa R$ 6,49 bilhões para exportadores afetados por tarifas dos EUA",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/lei-antecipa-r-6-49-bilhoes-para-exportadores-afetados-por-tarifas-dos-eua",
+   "data": "07/12/2026",
    "tipo": "primaria"
   }
  ],
@@ -201,9 +207,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-03T02:29:49-03:00",
+  "data": "2026-12-07T16:59:52-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-11-18T02:32:47-03:00",
- "atualizado_em": "2026-12-03T02:29:49-03:00"
+ "atualizado_em": "2026-12-07T16:59:52-03:00"
 }
