@@ -1,0 +1,193 @@
+{
+ "slug": "arabia-saudita-antidumping-frango-brasil-investigacao-12-meses-exportacoes",
+ "data": "2026-12-07",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Arábia Saudita abre investigação antidumping contra o frango brasileiro, seu principal fornecedor",
+ "lide": "A Arábia Saudita abriu em 1º de dezembro uma investigação antidumping sobre a carne de frango congelada importada do Brasil, da França, da Rússia e da Ucrânia, informou o Ministério da Agricultura. O Brasil responde por cerca de dois terços das compras sauditas do produto e vendeu ao país US$ 1,1 bilhão em 2025.",
+ "por_que_importa": "Uma investigação antidumping apura se o produto entra no país abaixo do preço considerado normal e pode terminar em sobretaxa às importações. Por ora, segundo o governo, nada muda nos embarques, mas está em jogo um dos principais compradores do frango que sai das granjas brasileiras.",
+ "numeros": [
+  [
+   "65,7%",
+   "das importações sauditas de frango congelado em 2025 vieram do Brasil; Rússia teve 13,6%, França 10,6% e Ucrânia 8,6%",
+   "Edital saudita, via Brasilagro, 02/12/2026"
+  ],
+  [
+   "US$ 923 milhões",
+   "em frango e outras aves vendidos à Arábia Saudita de janeiro a outubro de 2026",
+   "Secex/Comex Stat, via Brasilagro, 02/12/2026"
+  ],
+  [
+   "2% ou mais",
+   "é a margem de dumping alegada pela empresa saudita que fez a denúncia",
+   "Edital saudita, via Brasilagro, 02/12/2026"
+  ],
+  [
+   "12 a 18 meses",
+   "é o prazo da investigação pela lei saudita",
+   "Mapa, 02/12/2026"
+  ]
+ ],
+ "corpo": [
+  "Segundo o ministério, a abertura não significa, neste momento, medida restritiva ao comércio. O governo diz que vai acompanhar todas as etapas com o setor privado e prestar os esclarecimentos pedidos, para preservar o comércio entre os dois países.",
+  "De acordo com o edital da autoridade saudita de comércio exterior, relatado pelo Brasilagro, a denúncia partiu de uma empresa saudita, que alega margens de dumping iguais ou superiores a 2% e queda de preços, vendas e investimentos da indústria local. A apuração alcança frango inteiro, cortes e carne moída congelados e analisa as vendas de abril de 2025 a março de 2026.",
+  "Pela lei saudita, o procedimento deve terminar em até 12 meses, prorrogáveis até 18. De janeiro a outubro de 2026, o Brasil vendeu ao país US$ 923 milhões em carne de frango e outras aves, alta de 15,1% sobre o mesmo período de 2025, segundo dados da Secex citados pelo Brasilagro."
+ ],
+ "no_brasil": "Os embarques seguem normalmente enquanto a investigação corre. O risco é de médio prazo: se houver sobretaxa no fim do processo, o frango brasileiro fica mais caro no seu principal mercado no Golfo, e o efeito chega à cadeia que abastece os frigoríficos exportadores.",
+ "critica": [
+  {
+   "fonte": "Ministério da Agricultura e Pecuária, em nota",
+   "texto": "A abertura da investigação não implica, neste momento, a aplicação de medidas restritivas ao comércio.",
+   "citacao": true,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/arabia-saudita-2013-investigacao-antidumping-sobre-as-importacoes-de-carne-de-frango"
+  },
+  {
+   "fonte": "Limite do que se sabe",
+   "texto": "A margem alegada pela denunciante ainda será examinada, e o governo não informou quais exportadores brasileiros vão responder ao processo. Sem a determinação preliminar, não dá para medir a chance de sobretaxa.",
+   "citacao": false,
+   "url": "https://brasilagro.com.br/conteudo/arabia-saudita-inicia-investigacao-antidumping-sobre-frango-do-brasil.html"
+  }
+ ],
+ "para_quem": [
+  "Avicultor integrado que entrega frango a frigoríficos exportadores",
+  "Frigoríficos habilitados a exportar para a Arábia Saudita",
+  "Até a decisão: os embarques seguem sem restrição"
+ ],
+ "nao_e_para": [
+  "Não é sobretaxa: é a abertura da investigação",
+  "Não é embargo sanitário",
+  "Não atinge só o Brasil: França, Rússia e Ucrânia também são investigadas"
+ ],
+ "veredito": "Ainda não há tarifa, mas o Brasil tem muito a perder num mercado em que é o maior fornecedor. A defesa técnica, com governo e indústria juntos, precisa ser rápida e transparente, para o produtor saber o que esperar.",
+ "fontes": [
+  {
+   "nome": "Ministério da Agricultura e Pecuária: Arábia Saudita – investigação antidumping sobre as importações de carne de frango",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/arabia-saudita-2013-investigacao-antidumping-sobre-as-importacoes-de-carne-de-frango",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Brasilagro: Arábia Saudita inicia investigação antidumping sobre frango do Brasil",
+   "url": "https://brasilagro.com.br/conteudo/arabia-saudita-inicia-investigacao-antidumping-sobre-frango-do-brasil.html",
+   "data": "02/12/2026",
+   "tipo": "secundaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Ameaça de sobretaxa no principal comprador do frango brasileiro, com efeito na renda da cadeia avícola"
+  },
+  "origem": {
+   "nome": "Ministério da Agricultura e Pecuária",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/arabia-saudita-2013-investigacao-antidumping-sobre-as-importacoes-de-carne-de-frango"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Mercado de US$ 1,1 bilhão por ano para o frango brasileiro; ainda sem medida aplicada"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Comércio exterior do agro, fora do núcleo de crédito e dívida da aba"
+   },
+   "atualidade": {
+    "pontos": 11,
+    "porque": "Investigação aberta em 1º/12/2026 e comunicada pelo governo em 2/12"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Nota oficial do Mapa e reportagem com dados do edital e da Secex"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Explicamos o que a investigação pode e não pode mudar para o produtor"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: nota do Mapa (2)",
+    "Ato de quem tem poder: governo estrangeiro abre investigação (2)",
+    "Número forte: US$ 1,1 bilhão (2)",
+    "Proximidade: nacional (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Arábia Saudita – investigação antidumping sobre as importações de carne de frango",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Comércio exterior",
+  "coleta": "2026-12-07",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na nota oficial do Mapa; detalhes do edital pelo Brasilagro",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "íntegra do edital saudita, empresas brasileiras investigadas e nome da denunciante"
+  },
+  "duplicidade": {
+   "grupo": "Exportação de frango",
+   "itens": [
+    "Investigação antidumping saudita"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se a Arábia Saudita vai taxar o frango brasileiro",
+   "entidades": [
+    "Arábia Saudita",
+    "antidumping",
+    "carne de frango",
+    "Ministério da Agricultura e Pecuária"
+   ],
+   "termos": [
+    "Arábia Saudita antidumping frango",
+    "investigação antidumping frango brasileiro",
+    "exportação frango Arábia Saudita"
+   ],
+   "atualizacao": "atualizar com determinação preliminar ou sobretaxa"
+  },
+  "agro": {
+   "demanda": "Avicultor integrado e frigorífico exportador expostos a eventual sobretaxa saudita",
+   "prazo": "investigação de até 12 meses, prorrogáveis até 18, a partir de 1º/12/2026",
+   "quem": "Cadeia avícola exportadora"
+  }
+ },
+ "descricao_seo": "Arábia Saudita abre investigação antidumping sobre o frango do Brasil, que fornece dois terços das suas importações; ainda não há sobretaxa.",
+ "instituicao": "Ministério da Agricultura e Pecuária",
+ "editora": "Ministério da Agricultura e Pecuária",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota oficial, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: prazos e a frase citada vêm da nota do Mapa; margem alegada, escopo, período e participações estão atribuídos ao edital relatado pelo Brasilagro; dados de exportação atribuídos à Secex; a nota diz que não há medida aplicada nem dumping comprovado. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/arabia-saudita-antidumping-frango-brasil-investigacao-12-meses-exportacoes.jpg",
+  "credito": "Foto: José Cruz/Agência Brasil (arquivo)",
+  "alt": "Frangos em galpão de granja ao redor de um bebedouro (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/WKREhG4jnnhsUzA8pMFTK9-Zzh8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/frangos1ana.jpg?itok=du7NTHIG",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-11/china-suspende-proibicao-de-compra-de-carne-de-frango-do-brasil"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-07T16:48:30-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-07T16:48:30-03:00"
+}
