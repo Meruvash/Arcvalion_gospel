@@ -34,7 +34,7 @@
  "corpo": [
   "As subvenções são apuradas por mês e podem ser recebidas em dinheiro, em até 30 dias, ou compensadas com IRPJ, CSLL e contribuições previdenciárias da própria empresa. O governo poderia aumentar os percentuais, mas não reduzi-los, e teria de reajustá-los se baixar impostos do diesel fóssil.",
   "O texto revoga o trecho da Lei Complementar 214/2025 que previa alíquota diferenciada para o biodiesel feito com matéria-prima da agricultura familiar. Na justificativa, Lupion diz que a regra é inconstitucional, porque a Constituição só admite alíquota diferente por produto, e inaplicável, porque não há como separar no tanque o óleo que veio do pequeno produtor.",
-  "O adicional do Selo é proporcional ao que a usina gasta com a agricultura familiar e tem percentual maior para compras no Norte, no Nordeste e no Semiárido, onde, segundo o autor, organizar a produção familiar custa mais. O projeto afasta, para essas despesas, limites de leis fiscais recentes."
+  "O adicional do Selo é proporcional ao que a usina gasta com a agricultura familiar e tem percentual maior para compras no Norte, no Nordeste e no Semiárido, onde, segundo o autor, organizar a produção familiar custa mais. O projeto afasta, para essas despesas, limites de leis fiscais recentes. Atualização (7/12): o MDA lançou em 3 de dezembro o ConectaSBS, que substitui o sistema de gestão do Selo; a partir de 15 de janeiro de 2027, usinas lançam ali os dados com a conta gov.br, e o agricultor consulta suas entregas pelo celular, segundo o ministério."
  ],
  "no_brasil": "O projeto acaba de ser apresentado e ainda não foi distribuído às comissões. Por ser lei complementar, precisa do voto da maioria absoluta na Câmara e no Senado.",
  "critica": [
@@ -73,6 +73,12 @@
    "nome": "Câmara dos Deputados, Dados Abertos: ficha do PLP 325/2026",
    "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2660937",
    "data": "01/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "MDA: MDA lança ConectaSBS, nova plataforma digital do Selo Biocombustível Social",
+   "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/mda-lanca-conectasbs-nova-plataforma-digital-do-selo-biocombustivel-social",
+   "data": "04/12/2026",
    "tipo": "primaria"
   }
  ],
@@ -189,8 +195,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-03T02:49:53-03:00",
+  "data": "2026-12-07T02:26:36-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-03T02:49:53-03:00"
+ "publicado_em": "2026-12-03T02:49:53-03:00",
+ "atualizado_em": "2026-12-07T02:26:36-03:00"
 }

@@ -27,7 +27,7 @@
  ],
  "corpo": [
   "Segundo o Ministério do Desenvolvimento Agrário, pode participar o agricultor familiar com CAF ativo, renda familiar mensal de até 1,5 salário mínimo e área plantada de 0,6 a 5 hectares das culturas do programa; as prefeituras acrescentam o limite de imóvel de até quatro módulos fiscais. O benefício sai quando o estado e o município cumprem as etapas de verificação de perdas.",
-  "Para a safra 2026/2027, a Prefeitura de Vitória da Conquista (BA) informa que as inscrições são para agricultores de Alagoas, Amazonas, Bahia, Ceará, Maranhão, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio Grande do Norte e Sergipe, presencialmente na secretaria municipal ou pela plataforma gov.br."
+  "Para a safra 2026/2027, a Prefeitura de Vitória da Conquista (BA) informa que as inscrições são para agricultores de Alagoas, Amazonas, Bahia, Ceará, Maranhão, Minas Gerais, Paraíba, Pernambuco, Piauí, Rio Grande do Norte e Sergipe, presencialmente na secretaria municipal ou pela plataforma gov.br. Atualização (7/12): a Anater divulgou em 2 de dezembro o resultado do edital Da Terra à Mesa Garantia-Safra Semiárido, com R$ 315,9 milhões do Fundo Garantia-Safra para assistência técnica, fomento e capacitação de 24.543 famílias que aderiram ao programa, em 55 lotes nos dez estados do Semiárido, segundo o MDA."
  ],
  "no_brasil": "O Garantia-Safra foi criado pela Lei 10.420, de 2002, para o Nordeste e o norte de Minas Gerais; desde 2012, municípios de fora da área da Sudene podem aderir se comprovarem perdas sistemáticas por seca ou excesso de chuva. O valor do benefício e o número de cotas são definidos todo ano pelo Comitê Gestor.",
  "critica": [
@@ -72,6 +72,12 @@
    "nome": "Prefeitura de Vitória da Conquista (BA): Garantia-Safra 2026/2027 está com inscrições abertas",
    "url": "https://www.pmvc.ba.gov.br/garantia-safra-2026-2027-esta-com-inscricoes-abertas-produtores-podem-procurar-smdr-para-buscar-orientacoes/",
    "data": "04/08/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "MDA: Governo do Brasil anuncia resultado de edital de R$ 315,9 milhões para a agricultura familiar no Semiárido",
+   "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/governo-do-brasil-anuncia-resultado-de-edital-de-r-315-9-milhoes-para-a-agricultura-familiar-no-semiarido",
+   "data": "04/12/2026",
    "tipo": "primaria"
   }
  ],
@@ -190,8 +196,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-17T02:37:53-03:00",
+  "data": "2026-12-07T02:26:52-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-11-17T02:37:53-03:00"
+ "publicado_em": "2026-11-17T02:37:53-03:00",
+ "atualizado_em": "2026-12-07T02:26:52-03:00"
 }
