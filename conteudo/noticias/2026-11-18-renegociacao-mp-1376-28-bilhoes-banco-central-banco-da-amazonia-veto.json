@@ -32,7 +32,7 @@
  ],
  "corpo": [
   "Por finalidade, segundo os dados divulgados, R$ 13,28 bilhões vieram de custeio, R$ 12,65 bilhões de operações da MP 1.314/2025, R$ 1,15 bilhão de investimento e o restante de renegociações anteriores e comercialização. Entre os bancos, depois do Banco do Brasil vieram Sicredi (R$ 5 bilhões), Banrisul (R$ 3,3 bilhões), Caixa (R$ 2,7 bilhões) e Banco da Amazônia (R$ 1,8 bilhão).",
-  "O Rio Grande do Sul concentrou R$ 9,4 bilhões, em cerca de 43 mil contratos, seguido de Minas Gerais (R$ 2,5 bilhões), Mato Grosso (R$ 2,2 bilhões), Goiás (R$ 2 bilhões) e São Paulo (R$ 1,9 bilhão). Das fontes equalizadas, as LCAs responderam por R$ 12,58 bilhões. Atualização (5/12): Lula avalizou sanção com veto a seis trechos, segundo o Estadão/Broadcast, entre eles a renegociação de capital de giro, de operações com recursos do FNE, FNO e FCO e das operações \"mata-mata\"; a Folhapress cita ainda dívidas com revendas e o laudo coletivo. O prazo vai até 7 de dezembro."
+  "O Rio Grande do Sul concentrou R$ 9,4 bilhões, em cerca de 43 mil contratos, seguido de Minas Gerais (R$ 2,5 bilhões), Mato Grosso (R$ 2,2 bilhões), Goiás (R$ 2 bilhões) e São Paulo (R$ 1,9 bilhão). Das fontes equalizadas, as LCAs responderam por R$ 12,58 bilhões. Atualização (5/12): Lula avalizou sanção com veto a seis trechos, segundo o Estadão/Broadcast, entre eles a renegociação de capital de giro, de operações com recursos do FNE, FNO e FCO e das operações \"mata-mata\"; a Folhapress cita ainda dívidas com revendas e o laudo coletivo. Atualização (8/12): o prazo terminou na segunda (7), e nesta madrugada o Senado ainda registrava o texto como remetido à sanção. Pela Constituição, passados os 15 dias úteis, o silêncio do presidente importa sanção, e a lei tem de ser promulgada em 48 horas."
  ],
  "no_brasil": "O Congresso converteu a MP em projeto de lei, aprovado pelo Senado em 11 de novembro e enviado à sanção. Pelo texto, segundo a Agência Senado, o prazo para contratar as novas operações passa a contar da regulamentação da futura lei. Segundo o Broadcast, interlocutores dizem que a equipe econômica deve recomendar veto integral; o governo não se manifestou publicamente.",
  "critica": [
@@ -90,6 +90,18 @@
    "url": "https://www.terra.com.br/economia/lula-vai-sancionar-com-veto-parcial-projeto-de-lei-das-dividas-rurais-em-gesto-ao-agro,42bec470394500546015e4973cf94224yh83u2pt.html",
    "data": "12/2026",
    "tipo": "secundaria"
+  },
+  {
+   "nome": "Constituição Federal, art. 66, §§ 1º, 3º e 7º",
+   "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-publicacaooriginal-1-pl.html",
+   "data": "05/10/1988",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos: situação da MPV 1.376/2026",
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=MPV&numero=1376&ano=2026",
+   "data": "08/12/2026",
+   "tipo": "primaria"
   }
  ],
  "crivo": {
@@ -209,9 +221,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-05T14:44:21-03:00",
+  "data": "2026-12-08T02:29:44-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-11-18T14:58:25-03:00",
- "atualizado_em": "2026-12-05T14:44:21-03:00"
+ "atualizado_em": "2026-12-08T02:29:44-03:00"
 }
