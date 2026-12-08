@@ -1,0 +1,218 @@
+{
+ "slug": "uniao-europeia-embargo-carnes-brasil-frango-mel-votacao-comissao-agricultura-cobra-governo-itamaraty",
+ "data": "2026-12-08",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Câmara cobra governo sobre veto europeu às carnes enquanto UE avalia volta do frango",
+ "lide": "A Comissão de Agricultura da Câmara aprovou pedidos de informação aos ministérios da Agricultura, das Relações Exteriores e do Desenvolvimento sobre a exclusão do Brasil da lista europeia de exportadores de produtos de origem animal, e ouve nesta terça-feira (8) um diretor do Itamaraty. O comitê europeu tinha 7 e 8 de dezembro como nova data para decidir a volta do frango e do mel, segundo a ABPA.",
+ "por_que_importa": "Desde 3 de setembro, carnes, mel e outros produtos de origem animal do Brasil não entram na União Europeia, sob o argumento de falta de garantias sobre o uso de antimicrobianos na criação. A auditoria europeia aprovou os controles de aves e mel, mas a votação que liberaria os dois foi adiada em novembro. A carne bovina segue sem previsão.",
+ "numeros": [
+  [
+   "3 de setembro",
+   "é a data em que a UE suspendeu as importações de produtos de origem animal do Brasil",
+   "TV Sim Brasil, 18/11/2026"
+  ],
+  [
+   "US$ 763 milhões",
+   "valia em 2025 o mercado europeu para o frango brasileiro",
+   "TV Sim Brasil, 18/11/2026"
+  ],
+  [
+   "6 cadeias",
+   "tiveram a habilitação suprimida pelo Regulamento de Execução (UE) 2026/1189: bovinos, equídeos, aves, aquicultura, mel e tripas",
+   "REQ 130/2026, justificativa"
+  ],
+  [
+   "4 pedidos",
+   "de informação sobre o veto europeu aprovados em 2 de dezembro, além de um convite ao chanceler e uma moção de repúdio a Macron",
+   "Câmara, pauta da CAPADR de 2/12/2026"
+  ]
+ ],
+ "corpo": [
+  "Na justificativa do pedido ao ministro da Agricultura, o deputado Pedro Lupion (Republicanos-PR) diz que o Brasil foi o único país excluído da lista, enquanto Argentina, Paraguai e Uruguai continuaram habilitados, e que as exigências feitas ao país não foram divulgadas. Ele pergunta se há pendência sanitária para a volta de aves e mel e por que a separação da produção aceita nessas cadeias não valeu para a carne bovina.",
+  "A comissão também aprovou um convite ao chanceler Mauro Vieira, que no pedido original era convocação, e uma moção de repúdio às declarações do presidente francês, Emmanuel Macron, que chamou a carne brasileira de \"dopada\". Em nota, o governo brasileiro disse que a fala dissemina desinformação e que preocupa a \"clara natureza política\" das restrições europeias.",
+  "A audiência desta terça foi pedida pelo deputado Tião Medeiros (PP-PR) e tem como convidado Felipe Hees, diretor do Departamento de Política Comercial do Itamaraty. Segundo a TV Sim Brasil, o adiamento de novembro foi pedido pela Avec, entidade dos processadores europeus de aves, concorrente direta do frango brasileiro."
+ ],
+ "no_brasil": "Enquanto a lista não muda, frango, mel e carne bovina brasileiros seguem fora do mercado europeu. Os pedidos de informação dão aos ministros 30 dias para responder. A audiência de hoje está marcada para as 16h, no plenário 14 da Câmara.",
+ "critica": [
+  {
+   "fonte": "Governo brasileiro, em nota publicada pelo Ministério da Agricultura",
+   "texto": "Preocupa ao governo brasileiro a clara natureza política das restrições sanitárias atualmente impostas pela União Europeia ao Brasil.",
+   "citacao": true,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/declaracoes-do-presidente-da-franca-sobre-as-carnes-brasileiras"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "A Comissão Europeia justificou a suspensão com a falta de garantias sobre o uso de antimicrobianos na produção animal, e países do bloco pediram mais esclarecimentos antes de votar. O argumento europeu é sanitário, e a decisão depende de maioria entre os Estados-membros.",
+   "citacao": false,
+   "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/11/18/ue-adia-votacao-retomada-compras-frango-brasil"
+  }
+ ],
+ "para_quem": [
+  "Avicultor e apicultor que fornecem a frigoríficos e entrepostos habilitados para a Europa",
+  "Pecuarista de corte cujo frigorífico exportava para a União Europeia",
+  "Até a decisão europeia: as exportações para o bloco seguem suspensas"
+ ],
+ "nao_e_para": [
+  "Não é decisão da Câmara: os requerimentos pedem informações e cobram o governo",
+  "Não afeta as vendas para os outros mercados, como China e países árabes",
+  "Não confirma a data da votação europeia, que já foi adiada uma vez"
+ ],
+ "veredito": "Se a auditoria europeia aprovou os controles e mesmo assim a votação foi adiada, o problema deixou de ser técnico. A Câmara faz bem em cobrar, mas quem tem a chave é a diplomacia comercial, e o produtor precisa de prazo, não de nota.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: REQ 130/2026 CAPADR, pedido de informação ao ministro da Agricultura (Dep. Pedro Lupion)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206330",
+   "data": "26/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta e resultado da reunião da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Câmara: Comissão debate providências diante de ameaças à importação de carne brasileira",
+   "url": "https://www.camara.leg.br/noticias/1326449-comissao-debate-providencias-diante-de-ameacas-a-importacao-de-carne-brasileira",
+   "data": "07/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Ministério da Agricultura e Pecuária: Declarações do presidente da França sobre as carnes brasileiras",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/declaracoes-do-presidente-da-franca-sobre-as-carnes-brasileiras",
+   "data": "26/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "TV Sim Brasil: UE adia votação sobre retomada de compras de frango do Brasil",
+   "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/11/18/ue-adia-votacao-retomada-compras-frango-brasil",
+   "data": "18/11/2026",
+   "tipo": "secundaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 58,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Mercado europeu fechado para carnes e mel do Brasil, com votação europeia e cobrança da Câmara nesta semana"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206330"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Frango, mel e carne bovina fora de um mercado de centenas de milhões de dólares desde setembro"
+   },
+   "afinidade": {
+    "pontos": 11,
+    "porque": "Comércio exterior e renda da cadeia produtiva, ao lado do eixo de crédito e Justiça da aba"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Audiência com o Itamaraty nesta terça e votação europeia prevista para 7 e 8 de dezembro"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Requerimento, pauta oficial, Agência Câmara e nota do Ministério lidos; detalhes da votação por veículo secundário"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Reunimos o que a Câmara cobrou e o estado da negociação, que ainda não tínhamos publicado"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: requerimento e nota oficial (2)",
+    "Ato de quem tem poder: comissão cobra ministros (2)",
+    "Conflito: Brasil contra a União Europeia e Macron (2)",
+    "Proximidade: nacional (2)",
+    "Personagem com nome: Lupion e Macron (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "REQ 130/2026 CAPADR: exclusão do Brasil da lista da União Europeia",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Comércio exterior",
+  "coleta": "2026-12-08",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "conferido no requerimento, na pauta oficial, na Agência Câmara e na nota do Ministério; data e motivo do adiamento por veículo secundário",
+   "contradicoes": "fontes divergem sobre a lista exata de produtos afetados; usamos a do requerimento",
+   "sem_confirmacao": "resultado da reunião europeia de 7 e 8 de dezembro e texto do Regulamento (UE) 2026/1189 lido na fonte"
+  },
+  "duplicidade": {
+   "grupo": "Embargo europeu às carnes brasileiras",
+   "itens": [
+    "REQ 130/2026",
+    "REQ 128/2026",
+    "REQ 129/2026",
+    "audiência de 8/12"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-07-arabia-saudita-antidumping-frango-brasil-investigacao-12-meses-exportacoes"
+  },
+  "seo": {
+   "intencao": "saber quando a União Europeia volta a comprar frango e carne do Brasil",
+   "entidades": [
+    "União Europeia",
+    "antimicrobianos",
+    "Pedro Lupion",
+    "Emmanuel Macron",
+    "Felipe Hees",
+    "ABPA",
+    "Comissão de Agricultura"
+   ],
+   "termos": [
+    "embargo União Europeia carne brasileira",
+    "União Europeia frango Brasil votação",
+    "lista UE antimicrobianos Brasil"
+   ],
+   "atualizacao": "atualizar com o resultado da votação europeia e com o depoimento do Itamaraty"
+  },
+  "agro": {
+   "demanda": "Produtor e frigorífico exportador sem acesso ao mercado europeu desde setembro",
+   "prazo": "votação europeia prevista para 7 e 8 de dezembro; 30 dias para os ministros responderem",
+   "quem": "Cadeias de frango, mel e carne bovina exportadoras para a Europa"
+  }
+ },
+ "descricao_seo": "Comissão de Agricultura cobra governo sobre veto europeu às carnes do Brasil e ouve o Itamaraty; UE avalia volta do frango e do mel.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do requerimento, da pauta, da nota do Ministério e das reportagens, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: a lista de cadeias, o regulamento europeu e a comparação com os vizinhos estão atribuídos à justificativa de Lupion; data da suspensão, valor do mercado, pedido da Avec e nova data de votação atribuídos à TV Sim Brasil e à ABPA; frase citada literalmente da nota oficial; o argumento europeu aparece no outro lado; prazo de 30 dias é o do art. 50 da Constituição para pedidos de informação. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/uniao-europeia-embargo-carnes-brasil-frango-mel-votacao-comissao-agricultura-cobra-governo-itamaraty.jpg",
+  "credito": "Foto: José Cruz/Agência Brasil (arquivo)",
+  "alt": "Frangos em galpão de granja ao redor de um bebedouro (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/WKREhG4jnnhsUzA8pMFTK9-Zzh8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/frangos1ana.jpg?itok=du7NTHIG",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2025-11/china-suspende-proibicao-de-compra-de-carne-de-frango-do-brasil"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-08T02:42:33-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-08T02:42:33-03:00"
+}
