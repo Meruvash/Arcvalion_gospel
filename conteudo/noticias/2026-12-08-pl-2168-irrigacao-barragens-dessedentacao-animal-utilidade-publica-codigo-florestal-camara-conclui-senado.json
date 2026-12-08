@@ -1,0 +1,197 @@
+{
+ "slug": "pl-2168-irrigacao-barragens-dessedentacao-animal-utilidade-publica-codigo-florestal-camara-conclui-senado",
+ "data": "2026-12-08",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Câmara conclui projeto que põe irrigação e barragens rurais entre obras de utilidade pública",
+ "lide": "A Comissão de Constituição e Justiça da Câmara aprovou na quarta-feira (2) a redação final do PL 2168/2021, que inclui no Código Florestal as obras de irrigação e de dessedentação animal, inclusive barramentos de cursos d'água, entre as de utilidade pública. Com isso, o projeto encerra a passagem pela Câmara e segue para o Senado.",
+ "por_que_importa": "Pelo Código Florestal, só obras de utilidade pública, de interesse social ou de baixo impacto podem intervir em Área de Preservação Permanente, como margens de rios e nascentes. Na prática, o produtor que precisa de represa, canal ou rede elétrica para irrigar ou dar água ao gado passa a poder pedir autorização para essas obras com base na nova hipótese.",
+ "numeros": [
+  [
+   "2021",
+   "é o ano em que o projeto foi apresentado; o recurso para levá-lo ao Plenário ficou parado até ser rejeitado em 10 de novembro de 2026",
+   "Câmara dos Deputados, tramitação do PL 2168/2021"
+  ],
+  [
+   "37 a 13",
+   "foi o placar da aprovação do parecer na Comissão de Constituição e Justiça, em agosto de 2024",
+   "Câmara dos Deputados, tramitação do PL 2168/2021"
+  ],
+  [
+   "2 definições",
+   "novas entram na lei: obras de infraestrutura de irrigação e barramento ou represamento de curso d'água",
+   "Redação final, art. 2º"
+  ]
+ ],
+ "corpo": [
+  "O projeto é do então deputado José Mário Schreiner (MDB-GO), e a redação final, da relatora Coronel Fernanda (PL-MT). O texto define obras de irrigação como o conjunto de estruturas de captação, adução, distribuição ou drenagem de água, estradas, redes de energia e barramentos, e barramento como a estrutura de terra ou obra civil construída atravessando o curso d'água para formar um lago artificial.",
+  "A nova alínea manda respeitar os regulamentos de recursos hídricos, quando couber. O projeto tramitava de forma conclusiva, mas o deputado Chico Alencar (PSOL-RJ) e outros apresentaram em 2024 recurso para que o Plenário o votasse; o recurso foi rejeitado em 10 de novembro, e o texto voltou à CCJ só para a redação final.",
+  "A utilidade pública não dispensa autorização: a intervenção em Área de Preservação Permanente continua dependendo do órgão ambiental, como prevê o Código."
+ ],
+ "no_brasil": "No Senado, o projeto ainda passa pelas comissões antes de ir à sanção. Até lá, valem as hipóteses atuais do Código Florestal, e barragem em área de preservação depende de enquadramento caso a caso. A mudança interessa sobretudo a quem irriga ou precisa de água para o rebanho em regiões de estiagem.",
+ "critica": [
+  {
+   "fonte": "Redação final do PL 2168/2021, art. 1º",
+   "texto": "com vistas a garantir a segurança alimentar e hídrica do Brasil",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206378"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "Pôr irrigação ao lado de saneamento e energia como utilidade pública facilita represar rios e mexer em mata ciliar em escala privada. O texto não fixa tamanho de obra nem exige estudo de alternativa, o que pode levar a disputa por água e à judicialização.",
+   "citacao": false,
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2012/lei-12651-25-maio-2012-613076-normaatualizada-pl.html"
+  }
+ ],
+ "para_quem": [
+  "Produtor que precisa de represa, canal ou rede elétrica para irrigar ou dar água ao gado",
+  "Órgãos ambientais estaduais que autorizam intervenção em Área de Preservação Permanente",
+  "Até a lei: valem as hipóteses atuais do Código Florestal"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa pelo Senado",
+  "Não dispensa autorização do órgão ambiental nem outorga de água",
+  "Não libera desmatamento fora da Área de Preservação Permanente necessária à obra"
+ ],
+ "veredito": "Água para irrigar e dar ao gado é segurança alimentar, e tratar a obra como utilidade pública corrige um vazio que pune quem produz na seca. Mas o Senado deveria pôr limite de porte e exigir alternativa técnica, para não abrir a porta a represas sem controle.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: redação final do PL 2168/2021 (RDF 1 CCJC), relatora Coronel Fernanda",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206378",
+   "data": "27/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: tramitação do PL 2168/2021",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2286627/tramitacoes",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Lei 12.651/2012 (Código Florestal), arts. 3º e 8º, texto atualizado na Câmara",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2012/lei-12651-25-maio-2012-613076-normaatualizada-pl.html",
+   "data": "25/05/2012",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 56,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Regra do Código Florestal que destrava obras de irrigação e de água para o rebanho do produtor rural"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CCJC",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3206378"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Alcança produtores que irrigam ou dependem de represa para o gado em todo o país; ainda falta o Senado"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Código Florestal e produção rural, perto do eixo da aba"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Redação final aprovada em 2/12/2026, depois da rejeição do recurso em 10/11; segue ao Senado"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Redação final, tramitação oficial e Código Florestal lidos"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Explicamos o que a utilidade pública muda na Área de Preservação Permanente e o que não muda"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: redação final (2)",
+    "Ato de quem tem poder: Câmara conclui (2)",
+    "Utilidade: obras de água na propriedade (2)",
+    "Conflito: produção e preservação (1)",
+    "Personagem com nome: Coronel Fernanda (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "RDF 1 CCJC ao PL 2168/2021: irrigação e dessedentação animal como utilidade pública",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Código Florestal e água",
+  "coleta": "2026-12-08",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na redação final, na tramitação e no Código Florestal",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data de remessa ao Senado e posição do governo"
+  },
+  "duplicidade": {
+   "grupo": "Código Florestal e água",
+   "itens": [
+    "PL 2168/2021"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-03-pl-1256-inseguranca-hidrica-metade-sul-rs-reservatorios-irrigacao-desmatamento-amazonia-comissao-aprova"
+  },
+  "seo": {
+   "intencao": "saber se o produtor pode fazer barragem ou obra de irrigação em área de preservação",
+   "entidades": [
+    "PL 2168/2021",
+    "Código Florestal",
+    "utilidade pública",
+    "irrigação",
+    "barragem",
+    "Coronel Fernanda"
+   ],
+   "termos": [
+    "irrigação utilidade pública Código Florestal",
+    "barragem APP produtor rural",
+    "PL 2168 2021"
+   ],
+   "atualizacao": "atualizar com a tramitação no Senado"
+  },
+  "agro": {
+   "demanda": "Produtor com obra de irrigação, represa ou água para gado em Área de Preservação Permanente",
+   "prazo": "aprovado na Câmara; aguarda o Senado",
+   "quem": "Irrigantes e pecuaristas que dependem de barramento"
+  }
+ },
+ "descricao_seo": "Câmara conclui PL 2168/2021: obras de irrigação, barragens e água para o gado viram utilidade pública no Código Florestal. Texto vai ao Senado.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da redação final, da tramitação e do Código Florestal, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: definições copiadas da redação final; a regra das hipóteses de intervenção em APP vem do art. 8º do Código Florestal; placares e datas tirados da tramitação oficial; trecho citado literalmente do art. 1º do texto; a crítica está marcada como análise nossa; a nota diz que o texto não é lei e não dispensa autorização. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-2168-irrigacao-barragens-dessedentacao-animal-utilidade-publica-codigo-florestal-camara-conclui-senado.jpg",
+  "credito": "Théodore Rousseau, A lagoa (1855), The Metropolitan Museum of Art",
+  "alt": "Pintura do século XIX com gado bebendo numa lagoa entre árvores, sob céu nublado",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/rl/original/DP-34502-001.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/459115"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-08T02:51:58-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-08T02:51:58-03:00"
+}
