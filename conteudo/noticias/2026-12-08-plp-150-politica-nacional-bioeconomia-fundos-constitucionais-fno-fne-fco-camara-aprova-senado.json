@@ -1,0 +1,197 @@
+{
+ "slug": "plp-150-politica-nacional-bioeconomia-fundos-constitucionais-fno-fne-fco-camara-aprova-senado",
+ "data": "2026-12-08",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Câmara aprova política de bioeconomia que reserva até 5,5% dos fundos FNO, FNE e FCO",
+ "lide": "A Câmara aprovou na quarta-feira (2), por 396 votos a 41, o PLP 150/2022, que cria a Política Nacional de Bioeconomia e reserva aos projetos do setor uma fatia crescente do crédito dos fundos constitucionais do Norte, do Nordeste e do Centro-Oeste: 2,5% no primeiro ano, 4% no segundo e 5,5% do terceiro ao quinto. O texto segue para o Senado.",
+ "por_que_importa": "FNO, FNE e FCO são as principais fontes de crédito rural com juros menores nessas regiões. O texto autoriza reduzir os encargos de empréstimos para bioeconomia e inclui entre as diretrizes o acesso ao crédito rural para as cadeias do setor, que vão de atividades agrícolas e pecuárias a florestais, pesqueiras e extrativistas.",
+ "numeros": [
+  [
+   "R$ 4,6 bilhões",
+   "por ano é a estimativa do relator para a fatia dos fundos a partir do terceiro ano; R$ 2,1 bilhões no primeiro e R$ 3,3 bilhões no segundo",
+   "Parecer de Plenário, Dep. Rodrigo Rollemberg"
+  ],
+  [
+   "30%",
+   "dos fundos era a reserva do texto original, trocada pela escala de 2,5% a 5,5% por, no máximo, cinco anos",
+   "Parecer de Plenário, Dep. Rodrigo Rollemberg"
+  ],
+  [
+   "396 a 41",
+   "foi o placar da aprovação do substitutivo no Plenário",
+   "Câmara dos Deputados, tramitação do PLP 150/2022"
+  ],
+  [
+   "20% e 30%",
+   "são as margens de preferência que licitações poderão dar a bens e serviços nacionais da bioeconomia",
+   "Substitutivo, art. 16"
+  ]
+ ],
+ "corpo": [
+  "O projeto é do deputado Da Vitoria (PP-ES) e de outros integrantes do Centro de Estudos e Debates Estratégicos da Câmara; o substitutivo aprovado é do relator Rodrigo Rollemberg (PSB-DF). Segundo o parecer, a reserva de 30% prevista no texto original imobilizaria mais de R$ 25 bilhões por ano sob risco de empoçamento, e por isso foi trocada pela escala gradual, que respeita as decisões dos conselhos das superintendências regionais.",
+  "O texto muda a lei dos encargos dos fundos para permitir juros menores em financiamentos de bioeconomia e sociobioeconomia, ao lado dos projetos de conservação e recuperação ambiental. Também cria um conselho, uma estratégia nacional e um sistema de informações do setor e manda os planos regionais da Amazônia, do Nordeste e do Centro-Oeste considerarem a estratégia.",
+  "O destaque do Novo para retirar as margens de preferência em licitações foi rejeitado por 289 votos a 128."
+ ],
+ "no_brasil": "Por ser lei complementar, o texto precisa da maioria absoluta no Senado. Se virar lei, o que conta como projeto de bioeconomia e as condições de cada linha ainda dependem de regulamento e dos conselhos dos fundos. Rondônia e os demais estados do Norte são atendidos pelo FNO.",
+ "critica": [
+  {
+   "fonte": "Deputado Rodrigo Rollemberg (PSB-DF), relator, no parecer de Plenário",
+   "texto": "Conservação sem desenvolvimento econômico é insustentável.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208203"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "A fatia dos fundos para bioeconomia sai do mesmo bolo que financia o custeio e o investimento da lavoura e da pecuária: se a demanda por projetos de bioeconomia não aparecer, o dinheiro pode ficar parado ou faltar para outras linhas.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208203"
+  }
+ ],
+ "para_quem": [
+  "Agricultor familiar, extrativista e cooperativa do Norte, do Nordeste e do Centro-Oeste com projeto de bioeconomia",
+  "Bancos operadores do FNO, do FNE e do FCO",
+  "Até a lei: valem as linhas atuais dos fundos"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa pelo Senado",
+  "Não cria linha de crédito pronta: depende de regulamento e dos conselhos",
+  "Não reduz juros automaticamente: a redução é autorizada, não obrigatória"
+ ],
+ "veredito": "Dar crédito barato a quem ganha dinheiro com a floresta em pé faz sentido, e trocar os 30% por uma escala menor foi prudente. O risco é a fatia virar dinheiro carimbado sem projeto, enquanto falta crédito ao produtor tradicional da mesma região.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: parecer de Plenário do relator Rodrigo Rollemberg e substitutivo ao PLP 150/2022",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208203",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: tramitação e votações do PLP 150/2022",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2341099/tramitacoes",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 54,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Destinação de crédito dos fundos constitucionais, fonte de crédito rural do Norte, Nordeste e Centro-Oeste"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, Plenário",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208203"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Até R$ 4,6 bilhões por ano dos fundos regionais, mas ainda depende do Senado e de regulamento"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Crédito rural dos fundos constitucionais, perto do núcleo da aba"
+   },
+   "atualidade": {
+    "pontos": 11,
+    "porque": "Aprovado pelo Plenário da Câmara em 2/12/2026, em regime de urgência; aguarda envio ao Senado"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Parecer, substitutivo e votações oficiais lidos"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Mostramos o efeito no crédito dos fundos, pouco explicado na cobertura da política"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer e votações (2)",
+    "Ato de quem tem poder: Plenário aprova (2)",
+    "Número forte: R$ 4,6 bilhões por ano (2)",
+    "Proximidade: Norte, Nordeste e Centro-Oeste (1)",
+    "Personagem com nome: Rollemberg e Da Vitoria (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PLP 150/2022: Política Nacional de Bioeconomia",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito dos fundos constitucionais",
+  "coleta": "2026-12-08",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no parecer de Plenário, no substitutivo e nas votações oficiais",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "posição do governo e data de votação no Senado; os valores anuais são estimativa do relator"
+  },
+  "duplicidade": {
+   "grupo": "Bioeconomia e fundos constitucionais",
+   "itens": [
+    "PLP 150/2022"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que a política nacional de bioeconomia muda no crédito do FNO, FNE e FCO",
+   "entidades": [
+    "PLP 150/2022",
+    "Política Nacional de Bioeconomia",
+    "FNO",
+    "FNE",
+    "FCO",
+    "Rodrigo Rollemberg",
+    "Da Vitoria"
+   ],
+   "termos": [
+    "política nacional de bioeconomia aprovada",
+    "bioeconomia fundos constitucionais",
+    "PLP 150 2022"
+   ],
+   "atualizacao": "atualizar com a votação no Senado"
+  },
+  "agro": {
+   "demanda": "Produtor, extrativista ou cooperativa que quer crédito dos fundos regionais para projeto de bioeconomia",
+   "prazo": "aprovado na Câmara em 2/12/2026; aguarda o Senado",
+   "quem": "Tomadores de crédito do FNO, FNE e FCO"
+  }
+ },
+ "descricao_seo": "Câmara aprova PLP 150/2022, política de bioeconomia que reserva 2,5% a 5,5% do crédito do FNO, FNE e FCO e autoriza juros menores.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do parecer, do substitutivo e das votações, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: percentuais, prazos e redução de encargos copiados do substitutivo; valores anuais e o argumento do empoçamento atribuídos ao relator; placares tirados da tramitação oficial; frase do relator citada literalmente; a nota diz que o texto não é lei e que a redução de juros é autorizativa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/plp-150-politica-nacional-bioeconomia-fundos-constitucionais-fno-fne-fco-camara-aprova-senado.jpg",
+  "credito": "Foto: Marcelo Camargo/Agência Brasil (arquivo)",
+  "alt": "Extrativista sobe em palmeira para colher cachos de açaí (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/k6y1i58KH_vhLAVzs7ZJpRNK3LU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/10/agrofloresta-salvaterra-mc_abr_02102025-18_0.jpg?itok=Ka2eYZLi",
+  "pagina": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-04/governo-investe-r-132-milhoes-em-regularizacao-fundiaria-na-amazonia"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-08T02:46:33-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-08T02:46:33-03:00"
+}
