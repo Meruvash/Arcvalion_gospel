@@ -1,0 +1,190 @@
+{
+ "slug": "lei-15573-estoques-medicamentos-sus-tempo-real-veto-divulgacao-internet-marcos-rogerio",
+ "data": "2026-12-08",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Lei manda SUS controlar estoque de remédios em tempo real, mas veta divulgação na internet",
+ "lide": "Foi publicada na segunda-feira (7) a Lei 15.573/2026, que obriga o SUS a controlar o consumo e os estoques de medicamentos e produtos de saúde por um sistema integrado, em tempo real. O presidente vetou o trecho que mandava divulgar na internet o que há em cada farmácia e almoxarifado público, informou a Agência Senado.",
+ "por_que_importa": "Quem já voltou do posto sem o remédio sabe o peso da falta. Um controle em tempo real pode evitar desabastecimento, mas o veto tira do cidadão a chance de conferir, antes de sair de casa, se o medicamento está disponível.",
+ "numeros": [
+  [
+   "15.573/2026",
+   "é o número da lei, de 4 de dezembro, publicada em 7 de dezembro",
+   "Senado Federal, dados abertos"
+  ],
+  [
+   "2021",
+   "é o ano em que o projeto (PL 1.932/2021) foi aprovado no Senado",
+   "Agência Senado, 07/12/2026"
+  ],
+  [
+   "1",
+   "trecho foi vetado: o que mandava divulgar os estoques pela internet",
+   "Agência Senado, 07/12/2026"
+  ]
+ ],
+ "corpo": [
+  "O sistema vai reunir dados por estado e pelo Distrito Federal, com gestão compartilhada entre União, estados e municípios. O projeto é do senador Jayme Campos (União-MT) e foi relatado no Senado por Marcos Rogério (PL-RO); a Câmara aprovou o texto em agosto de 2026.",
+  "Segundo a Agência Senado, o governo justificou o veto dizendo que a divulgação detalhada dos estoques poderia reduzir a margem de negociação com fornecedores, encarecer as compras e expor os produtos a riscos. O veto ainda será analisado pelo Congresso."
+ ],
+ "no_brasil": "A lei já vale, mas o sistema depende de implantação pelos gestores do SUS. A divulgação ao público dos estoques só volta se o Congresso derrubar o veto. Até lá, o cidadão continua precisando ligar ou ir ao posto para saber se o remédio chegou.",
+ "critica": [
+  {
+   "fonte": "Justificativa do veto, segundo a Agência Senado",
+   "texto": "O governo justificou o veto pela possibilidade de a divulgação detalhada dos estoques reduzir a margem de negociação da administração pública com fornecedores e elevar os custos das aquisições.",
+   "citacao": true,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/estoques-de-medicamentos-do-sus-terao-monitoramento-em-tempo-real"
+  },
+  {
+   "fonte": "Trecho vetado, segundo a Agência Senado",
+   "texto": "O dispositivo vetado previa divulgar pela internet os estoques de medicamentos, fórmulas nutricionais e produtos de saúde das farmácias e almoxarifados do SUS, com acessibilidade para pessoas com deficiência.",
+   "citacao": false,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/estoques-de-medicamentos-do-sus-terao-monitoramento-em-tempo-real"
+  }
+ ],
+ "para_quem": [
+  "Pacientes que dependem de remédios do SUS",
+  "Secretarias municipais e estaduais de saúde",
+  "Parlamentares que vão analisar o veto"
+ ],
+ "nao_e_para": [
+  "Não garante que o remédio vai estar disponível, só melhora o controle",
+  "A divulgação ao público foi vetada e depende do Congresso",
+  "O prazo de implantação do sistema não foi detalhado"
+ ],
+ "veredito": "Controle é bom, transparência é melhor. Quem paga o remédio do SUS é o contribuinte, e ele tem o direito de saber se há estoque. O Congresso deveria derrubar o veto e devolver essa informação a quem mais precisa dela.",
+ "versiculo": {
+  "texto": "Não detenhas dos seus donos o bem, estando na tua mão poder fazê-lo.",
+  "referencia": "Provérbios 3.27",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "Agência Senado: Estoques de medicamentos do SUS terão monitoramento em tempo real (07/12/2026)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/estoques-de-medicamentos-do-sus-terao-monitoramento-em-tempo-real",
+   "data": "07/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos: PL 1.932/2021, transformado na Lei 15.573/2026",
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?codigoMateria=148567",
+   "data": "07/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 60,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Gestão e transparência dos estoques de medicamentos do SUS e veto presidencial à divulgação"
+  },
+  "origem": {
+   "nome": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/estoques-de-medicamentos-do-sus-terao-monitoramento-em-tempo-real"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "Lei publicada que obriga o SUS a controlar estoques; trecho de transparência vetado"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Saúde pública e transparência, efeito indireto para as famílias"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Lei publicada na segunda-feira, 07/12, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Matéria oficial do Senado e norma conferida nos dados abertos"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Explica o que muda e o que o veto tira do cidadão"
+   }
+  },
+  "publico": {
+   "pontos": 15,
+   "eixos": {
+    "valor": 7,
+    "viral": 5,
+    "cristao": 3
+   },
+   "criterios": [
+    "Documento primário: dados abertos do Senado (2)",
+    "Proximidade: nacional, com relator de Rondônia (3)",
+    "Utilidade: o que muda no posto de saúde (2)",
+    "Tema que já mobiliza o público: falta de remédios (3)",
+    "Conflito claro: transparência e veto (2)",
+    "Passagem bíblica que um pastor usaria: Provérbios 3.27 (2)",
+    "Gancho cristão: cuidado com o próximo (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Estoques de medicamentos do SUS terão monitoramento em tempo real",
+  "nucleo": "A - Brasil",
+  "categoria": "Saúde pública / transparência",
+  "coleta": "2026-12-08",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na Agência Senado e nos dados abertos",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "texto integral no Diário Oficial (Planalto bloqueia robô)"
+  },
+  "duplicidade": {
+   "grupo": "Lei 15.573/2026",
+   "itens": [
+    "Agência Senado 07/12"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber se o SUS vai mostrar estoque de remédios",
+   "entidades": [
+    "Lei 15.573/2026",
+    "SUS",
+    "estoques de medicamentos",
+    "Marcos Rogério",
+    "Jayme Campos"
+   ],
+   "termos": [
+    "lei 15573 estoque medicamentos",
+    "sus estoque remédio tempo real",
+    "veto divulgação estoque sus"
+   ],
+   "atualizacao": "análise do veto no Congresso"
+  }
+ },
+ "descricao_seo": "Lei 15.573/2026 obriga o SUS a controlar estoques de remédios em tempo real; Lula vetou a divulgação dos estoques na internet.",
+ "instituicao": "Congresso Nacional",
+ "editora": "Senado Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da matéria oficial e dos dados abertos do Senado, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: justificativa do veto citada literalmente da fonte; opinião sobre o veto (ato público), sem atacar pessoa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/lei-15573-estoques-medicamentos-sus-tempo-real-veto-divulgacao-internet-marcos-rogerio.jpg",
+  "credito": "Foto: Elza Fiuza/Agência Brasil",
+  "alt": "Balcão de farmácia com prateleiras de medicamentos ao fundo (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/7CL_oGrnz0YPjvwzCtUe4kz-a70=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/farmaci-popular-1.jpg?itok=zidXxUN3",
+  "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2025-02/ministra-anuncia-gratuidade-dos-41-medicamentos-no-farmacia-popular"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-08T02:26:28-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-08T02:26:28-03:00"
+}
