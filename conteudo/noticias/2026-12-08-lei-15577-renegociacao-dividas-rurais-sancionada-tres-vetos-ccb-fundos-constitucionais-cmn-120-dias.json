@@ -1,0 +1,202 @@
+{
+ "slug": "lei-15577-renegociacao-dividas-rurais-sancionada-tres-vetos-ccb-fundos-constitucionais-cmn-120-dias",
+ "data": "2026-12-08",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": true,
+ "opiniao_forte": true,
+ "selo": "Boa notícia",
+ "titulo": "Lula sanciona renegociação das dívidas rurais com três vetos; crédito ainda depende do CMN",
+ "lide": "O presidente Lula sancionou com três vetos a Lei 15.577, publicada no Diário Oficial desta terça-feira (8), que cria linhas para renegociar dívidas de produtores atingidos por clima extremo ou queda de preços entre 2019 e 2025, com juros de 5% a 12% ao ano e até R$ 8 milhões por produtor, segundo a Agência Senado. A contratação depende de regulamento do Conselho Monetário Nacional.",
+ "por_que_importa": "Ficaram de pé as mudanças do Congresso que mais ampliam o acesso: data de corte das dívidas em atraso em 31 de outubro, laudo técnico coletivo para provar perdas e exigência menor de perda no Norte, Nordeste e Centro-Oeste. Caíram a renegociação de Cédulas de Crédito Bancário usadas para pagar dívida rural e a aplicação das condições dos fundos constitucionais às renegociações.",
+ "numeros": [
+  [
+   "6% e 5%",
+   "de juros ao ano para o Pronaf, com limite de R$ 400 mil nas condições gerais e de R$ 500 mil nas excepcionais",
+   "Lei 15.577, segundo a Agência Senado"
+  ],
+  [
+   "9% e 8%",
+   "ao ano para o Pronamp, com limites de R$ 2 milhões e R$ 2,5 milhões",
+   "Lei 15.577, segundo a Agência Senado"
+  ],
+  [
+   "12% e 11%",
+   "ao ano para os demais produtores, com limites de R$ 4 milhões e R$ 8 milhões",
+   "Lei 15.577, segundo a Agência Senado"
+  ],
+  [
+   "120 dias",
+   "é o prazo para contratar, contado da regulamentação pelo CMN",
+   "Lei 15.577, segundo a Agência Senado"
+  ]
+ ],
+ "corpo": [
+  "Pode renegociar quem teve perdas em duas ou mais safras entre 2019 e 2025, com queda de pelo menos 30% da renda bruta esperada; nas áreas da Sudam, Sudene e Sudeco, o mínimo cai para 25%. Quem perdeu três ou mais safras por clima, com queda de 40% (35% nessas regiões), entra nas condições excepcionais, com prazo de até dez anos. Nas gerais, são oito anos, sempre com dois de carência para o principal.",
+  "Entram custeio, comercialização, industrialização, investimento e capital de giro, além de Cédulas de Produto Rural emitidas a cooperativas, revendas e cerealistas. O FNO, o FNE e o FCO seguem como fonte de recursos. A lei também autoriza a União a ser cotista de um fundo garantidor privado para crédito rural e pune com perda do benefício e cinco anos sem crédito subvencionado quem usar documento falso.",
+  "Os vetos de CCBs e das condições dos fundos foram recomendados pela Fazenda, que alegou risco de desvio de finalidade e conflito com os limites das linhas especiais; o terceiro, da AGU e do Planejamento, apenas retira a revogação expressa da MP. O Congresso pode derrubá-los em sessão conjunta."
+ ],
+ "no_brasil": "A lei vale desde a publicação, mas os bancos só contratam depois que o CMN regulamentar; a partir daí, o produtor tem 120 dias. Renegociar não impede novo crédito rural nem leva, por si só, a cadastro restritivo. Dívidas já enviadas à dívida ativa da União ficam de fora.",
+ "critica": [
+  {
+   "fonte": "Agência Senado, sobre a justificativa do veto às CCBs",
+   "texto": "Na justificativa do veto, o Executivo argumenta que a inclusão dessas operações, de natureza distinta do crédito rural, poderia ampliar o risco de desvio de finalidade dos financiamentos, diante da dificuldade de comprovação do vínculo dos recursos com a atividade agropecuária.",
+   "citacao": true,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/lula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-tres-vetos"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Muitos produtores trocaram dívida rural por CCB no banco justamente porque não havia linha de renegociação; com o veto, quem fez isso fica de fora das condições especiais, ainda que o dinheiro tenha pago custeio ou CPR. Cabe ao Congresso decidir se derruba o veto.",
+   "citacao": false,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/lula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-tres-vetos"
+  }
+ ],
+ "para_quem": [
+  "Produtor e cooperativa com perdas em duas ou mais safras entre 2019 e 2025, inadimplentes até 31 de outubro de 2026",
+  "Quem tem CPR com cooperativa, revenda ou cerealista",
+  "Até o CMN regulamentar: ainda não há contratação"
+ ],
+ "nao_e_para": [
+  "Não vale para dívida já inscrita na dívida ativa da União",
+  "Não cobre CCB usada para quitar dívida rural: esse trecho foi vetado",
+  "Não é renegociação automática: precisa provar perda e contratar em até 120 dias da regulamentação"
+ ],
+ "veredito": "A sanção manteve o essencial que o Congresso conquistou, como o laudo coletivo e a data de 31 de outubro. Mas o veto às CCBs pune quem já tinha se virado no banco para pagar a dívida rural. Agora a pressa é do CMN: sem regulamento rápido, a lei não chega ao produtor antes da próxima safra.",
+ "fontes": [
+  {
+   "nome": "Agência Senado: Lula sanciona lei de renegociação de dívidas rurais com três vetos",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/lula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-tres-vetos",
+   "data": "08/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos: situação da MPV 1.376/2026 (transformada em norma jurídica com veto parcial)",
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=MPV&numero=1376&ano=2026",
+   "data": "08/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 76,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Sanção da lei de renegociação das dívidas rurais, o principal tema da aba Agro, com os vetos e as regras finais"
+  },
+  "origem": {
+   "nome": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/lula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-tres-vetos"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 18,
+    "porque": "Alcança produtores endividados de todo o país, com limites de até R$ 8 milhões e fundos constitucionais como fonte"
+   },
+   "afinidade": {
+    "pontos": 19,
+    "porque": "Renegociação de dívida rural, núcleo da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 18,
+    "porque": "Lei publicada no Diário Oficial desta terça-feira, 8/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 14,
+    "porque": "Agência Senado e dados abertos do Senado lidos; o Diário Oficial não abriu daqui"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Mostramos o que caiu e o que ficou e o que o produtor precisa esperar do CMN"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 8,
+    "viral": 4,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: notícia oficial e dados do Senado (2)",
+    "Ato de quem tem poder: sanção presidencial (2)",
+    "Proximidade: nacional, com regra especial para o Norte (2)",
+    "Número forte: até R$ 8 milhões (2)",
+    "Utilidade: quem pode renegociar e quando (2)",
+    "Conflito: vetos e Congresso (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Lula sanciona lei de renegociação de dívidas rurais com três vetos",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Renegociação de dívida rural",
+  "coleta": "2026-12-08",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na Agência Senado e nos dados abertos do Senado",
+   "contradicoes": "reportagens anteriores previam seis vetos; a lei saiu com três",
+   "sem_confirmacao": "texto da lei e da mensagem de veto lidos no Diário Oficial, fora do ar para nós; data da regulamentação pelo CMN"
+  },
+  "duplicidade": {
+   "grupo": "MP 1.376 e renegociação das dívidas rurais",
+   "itens": [
+    "Lei 15.577/2026",
+    "PLV 16/2026",
+    "MP 1.376/2026"
+   ],
+   "ja_publicado_por_nos": true,
+   "relacionada": "2026-11-12-senado-aprova-mp-renegociacao-dividas-rurais-vai-sancao"
+  },
+  "seo": {
+   "intencao": "saber o que a lei de renegociação das dívidas rurais permite e quando contratar",
+   "entidades": [
+    "Lei 15.577/2026",
+    "MP 1.376/2026",
+    "Lula",
+    "CMN",
+    "Pronaf",
+    "Pronamp",
+    "FNO",
+    "FNE",
+    "FCO"
+   ],
+   "termos": [
+    "lei renegociação dívidas rurais sancionada",
+    "Lei 15.577 vetos",
+    "renegociação dívida rural 2026 juros limite"
+   ],
+   "atualizacao": "atualizar com a resolução do CMN e a sessão do Congresso sobre os vetos"
+  },
+  "agro": {
+   "demanda": "Produtor endividado por perda de safra ou queda de preço que quer renegociar; quem tinha CCB e ficou de fora pelo veto",
+   "prazo": "120 dias depois da regulamentação pelo CMN",
+   "quem": "Produtores e cooperativas com perdas em duas ou mais safras entre 2019 e 2025"
+  }
+ },
+ "descricao_seo": "Lei 15.577 sancionada com três vetos: renegociação de dívidas rurais com juros de 5% a 12% e até R$ 8 milhões; contratação depende do CMN.",
+ "instituicao": "Senado Federal",
+ "editora": "Agência Senado",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da notícia oficial e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: juros, limites, prazos, percentuais e vetos atribuídos à Agência Senado, que leu o Diário Oficial; trecho citado literalmente da Agência Senado; o outro lado está marcado como análise nossa sobre o efeito do veto; a nota diz que a contratação depende do CMN e que os vetos podem cair. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/lei-15577-renegociacao-dividas-rurais-sancionada-tres-vetos-ccb-fundos-constitucionais-cmn-120-dias.jpg",
+  "credito": "Foto: Valter Campanato/Agência Brasil (arquivo)",
+  "alt": "Pivô de irrigação molha lavoura em área experimental da Embrapa Cerrados (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/1PmUzvE-8LQblwTVshYEXGHjmYk=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vac_abr_10061916762_0.jpg?itok=H4c1npB9",
+  "pagina": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-07/mp-de-renegociacao-de-dividas-rurais-preve-punicoes-contra-fraudes/"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-08T14:46:30-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-08T14:46:30-03:00"
+}
