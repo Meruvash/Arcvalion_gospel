@@ -1,0 +1,198 @@
+{
+ "slug": "pl-1063-cobranca-uso-agua-isencao-agricultor-familiar-comissao-minas-energia-aprova-substitutivo",
+ "data": "2026-12-08",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Comissão troca isenção da cobrança pela água por desconto possível ao agricultor familiar",
+ "lide": "A Comissão de Minas e Energia da Câmara aprovou na quarta-feira (2) o PL 1063/2026, que nasceu para isentar da cobrança pelo uso da água produtores com até seis módulos fiscais. O substitutivo do relator, Hugo Leal (PSD-RJ), trocou a isenção automática por uma diretriz: os comitês devem considerar redução ou isenção para agricultores familiares ao fixar os valores.",
+ "por_que_importa": "Em bacias onde a cobrança já existe, quem capta água para irrigar ou dar ao rebanho paga pelo volume outorgado. O texto original livraria o pequeno e o médio produtor e estenderia o benefício a quem usa a água só na produção rural; a versão aprovada deixa a decisão para cada bacia e restringe o alcance à agricultura familiar.",
+ "numeros": [
+  [
+   "6 módulos fiscais",
+   "era o limite da isenção automática no texto original de Sergio Souza",
+   "PL 1063/2026, texto original, segundo o parecer"
+  ],
+  [
+   "4 módulos fiscais",
+   "era o limite do projeto apensado de Evair Vieira de Melo, para quem usa mão de obra familiar",
+   "Parecer do relator, PRL 2 CME"
+  ],
+  [
+   "3 projetos",
+   "foram reunidos no substitutivo: os PLs 1063, 3334 e 5100, todos de 2026",
+   "Parecer do relator, PRL 2 CME"
+  ]
+ ],
+ "corpo": [
+  "O projeto é do deputado Sergio Souza (MDB-PR). Na justificativa, segundo o parecer, ele diz que interpretações restritivas vêm afastando normas estaduais de isenção da cobrança, e o texto original preservava as leis estaduais já editadas sobre o tema.",
+  "O relator argumentou que a cobrança não tem finalidade só arrecadatória: é instrumento para incentivar o uso racional da água, e uma isenção geral poderia comprometer a gestão em bacias com escassez ou conflito de uso. Por isso, o substitutivo apenas acrescenta à Lei das Águas que, na fixação dos valores, deverão ser considerados mecanismos de redução ou isenção para agricultores familiares e empreendedores familiares rurais."
+ ],
+ "no_brasil": "O projeto tramita de forma conclusiva e segue para as comissões de Agricultura, de Finanças e Tributação e de Constituição e Justiça, onde o texto ainda pode mudar. Até lá, cada comitê de bacia decide se cobra e quanto, e as isenções estaduais seguem valendo onde existem.",
+ "critica": [
+  {
+   "fonte": "Deputado Hugo Leal (PSD-RJ), relator, no parecer",
+   "texto": "A cobrança pelo uso dos recursos hídricos não possui finalidade exclusivamente arrecadatória",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3204621"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "\"Deverão ser considerados\" não obriga ninguém a dar desconto: o comitê pode considerar e manter a cobrança. O médio produtor, que estava no texto original, saiu da proteção, e a disputa sobre as leis estaduais de isenção continua sem resposta.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3204621"
+  }
+ ],
+ "para_quem": [
+  "Agricultor familiar que capta água em bacia com cobrança pelo uso",
+  "Médio produtor que irriga e seria isento pelo texto original",
+  "Até a lei: valem as regras de cada comitê de bacia e as isenções estaduais"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa por três comissões e pelo Senado",
+  "Não isenta automaticamente: só manda considerar redução ou isenção",
+  "Não dispensa a outorga de uso da água"
+ ],
+ "veredito": "O relator tem razão em não tirar da bacia a decisão sobre a água, mas o texto ficou tão aberto que pode não mudar nada. A Comissão de Agricultura deveria ao menos fixar um piso de proteção ao agricultor familiar.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Hugo Leal e substitutivo ao PL 1063/2026 (PRL 2 CME)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3204621",
+   "data": "25/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: PL 1063/2026, texto original (Dep. Sergio Souza)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3094550",
+   "data": "10/03/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: tramitação do PL 1063/2026",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2607683/tramitacoes",
+   "data": "07/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 51,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Custo da água para o produtor que irriga ou dá água ao rebanho em bacias com cobrança"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CME",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3204621"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Alcança agricultores familiares em bacias com cobrança; o texto aprovado é só diretriz"
+   },
+   "afinidade": {
+    "pontos": 11,
+    "porque": "Custo de produção e água no campo, ao lado do eixo da aba"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Parecer aprovado em 2/12/2026 e publicado em 8/12, quando o projeto chegou à Comissão de Agricultura"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Parecer, substitutivo e tramitação oficial lidos"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Mostramos como a isenção virou diretriz sem obrigação"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer e substitutivo (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Utilidade: quem paga pela água (2)",
+    "Personagem com nome: Sergio Souza e Hugo Leal (1)",
+    "Conflito: isenção contra gestão das bacias (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PRL 2 CME ao PL 1063/2026: cobrança pelo uso da água e pequenos produtores",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Água e custo de produção",
+  "coleta": "2026-12-08",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no parecer, no substitutivo e na tramitação",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "quantas bacias cobram de produtores rurais e data de votação na Comissão de Agricultura"
+  },
+  "duplicidade": {
+   "grupo": "Água e produtor rural",
+   "itens": [
+    "PL 1063/2026",
+    "PL 3334/2026",
+    "PL 5100/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se o pequeno produtor vai pagar pelo uso da água",
+   "entidades": [
+    "PL 1063/2026",
+    "cobrança pelo uso da água",
+    "Lei das Águas",
+    "Sergio Souza",
+    "Hugo Leal",
+    "agricultura familiar"
+   ],
+   "termos": [
+    "isenção cobrança uso da água produtor rural",
+    "cobrança água agricultor familiar",
+    "PL 1063 2026"
+   ],
+   "atualizacao": "atualizar com a votação na Comissão de Agricultura"
+  },
+  "agro": {
+   "demanda": "Produtor cobrado pelo uso da água em bacia com cobrança instituída",
+   "prazo": "projeto em tramitação; sem prazo de votação",
+   "quem": "Agricultores familiares e produtores irrigantes"
+  }
+ },
+ "descricao_seo": "Comissão aprova PL 1063/2026 com substitutivo: em vez de isenção, comitês devem considerar desconto na cobrança pela água ao agricultor familiar.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do parecer, do substitutivo e da tramitação, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: o texto do substitutivo e os limites dos projetos foram copiados do parecer; o argumento do autor está atribuído à justificativa relatada no parecer; frase do relator citada literalmente; a crítica está marcada como análise nossa; a nota diz que o texto não é lei nem isenta automaticamente. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-1063-cobranca-uso-agua-isencao-agricultor-familiar-comissao-minas-energia-aprova-substitutivo.jpg",
+  "credito": "Foto: Marcelo Camargo/Agência Brasil (arquivo)",
+  "alt": "Represa com nível baixo e árvores secas durante estiagem (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/iRknFxLGrMetlzZPoc_ymgiOXOI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/1091400-mcamgo_abr_1309173365.jpg?itok=4F9i835f",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2022-01/estiagem-causa-prejuizos-agricultura-e-ameaca-o-abastecimento"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-08T02:54:10-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-08T02:54:10-03:00"
+}
