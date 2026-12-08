@@ -1,0 +1,204 @@
+{
+ "slug": "pl-4930-cota-reserva-ambiental-cra-reserva-legal-integral-amazonia-legal-comissao-agricultura-aprova",
+ "data": "2026-12-08",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Comissão aprova cota ambiental sobre toda a Reserva Legal de imóveis da Amazônia",
+ "lide": "A Comissão de Agricultura da Câmara aprovou na quarta-feira (2) o PL 4930/2025, que permite a imóveis rurais de floresta ou cerrado da Amazônia Legal emitir Cota de Reserva Ambiental (CRA) sobre toda a Reserva Legal, e não só sobre o que exceder o mínimo. Hoje, segundo o parecer, isso só vale para imóveis de até quatro módulos fiscais.",
+ "por_que_importa": "Na Amazônia, o produtor tem de manter 80% do imóvel em floresta, ou 35% no cerrado, contra 20% no resto do país. A cota é um título negociável: quem tem déficit de Reserva Legal em outro imóvel pode comprá-la para compensar. O projeto transforma a reserva obrigatória do médio e do grande produtor amazônico em ativo vendável.",
+ "numeros": [
+  [
+   "80% e 35%",
+   "de Reserva Legal exigidos na Amazônia Legal, em floresta e em cerrado, contra 20% nas demais regiões",
+   "Parecer do relator, PRL 1 CAPADR"
+  ],
+  [
+   "4 módulos fiscais",
+   "é o limite atual para emitir cota sobre toda a Reserva Legal, segundo o parecer",
+   "Parecer do relator, PRL 1 CAPADR"
+  ],
+  [
+   "3 comissões",
+   "ainda analisam o projeto: Amazônia, Meio Ambiente e Constituição e Justiça",
+   "Câmara dos Deputados, tramitação"
+  ]
+ ],
+ "corpo": [
+  "O projeto é do deputado Pastor Diniz (União-RR), e o substitutivo aprovado, do relator Henderson Pinto (MDB-PA). O texto diz que a autorização é medida compensatória pelas exigências maiores da região e não significa flexibilizar a proteção ambiental, reduzir os percentuais de Reserva Legal nem autorizar novos desmatamentos.",
+  "O relator acrescentou condições: a emissão depende de inscrição ativa no Cadastro Ambiental Rural, ainda que pendente de análise, e fica proibido usar a mesma área para cota e para crédito de carbono ou outra compensação. Se o cadastro for cancelado ou indeferido, a emissão fica suspensa até a regularização. Um regulamento deve garantir o acesso de pequenos e médios produtores ao mercado de cotas.",
+  "Pelo Código Florestal, quem tem menos Reserva Legal do que a lei exige pode compensar o déficit com a compra de cotas, depois de inscrever o imóvel no cadastro ambiental."
+ ],
+ "no_brasil": "O projeto tramita de forma conclusiva e segue para as comissões da Amazônia e dos Povos Originários, de Meio Ambiente e de Constituição e Justiça antes do Senado. Rondônia está inteira na Amazônia Legal, e seus imóveis de floresta ou cerrado seriam alcançados pela regra.",
+ "critica": [
+  {
+   "fonte": "Deputado Henderson Pinto (MDB-PA), relator, no parecer",
+   "texto": "Ao permitir que a vegetação nativa conservada seja tratada como ativo ambiental transacionável, o mecanismo valoriza a floresta em pé, incentiva a regularização ambiental e fortalece o mercado de ativos ambientais vinculados ao agronegócio.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3107163"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "A Reserva Legal mínima é obrigação, não excedente. Se ela vira cota, mais títulos chegam ao mercado para compensar déficits em outros imóveis sem nenhum hectare novo de floresta preservado, e o preço da cota tende a cair, inclusive para o pequeno produtor que já podia vendê-la.",
+   "citacao": false,
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2012/lei-12651-25-maio-2012-613076-normaatualizada-pl.html"
+  }
+ ],
+ "para_quem": [
+  "Médio e grande produtor de área de floresta ou cerrado na Amazônia Legal com Reserva Legal preservada e CAR ativo",
+  "Produtor de outras regiões com déficit de Reserva Legal que compensa comprando cotas",
+  "Até a lei: só imóveis de até quatro módulos emitem cota sobre toda a reserva"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa por três comissões e pelo Senado",
+  "Não reduz os 80% ou 35% de Reserva Legal na Amazônia",
+  "Não vale para imóvel sem inscrição ativa no Cadastro Ambiental Rural"
+ ],
+ "veredito": "Compensar quem guarda 80% de floresta é justo, e a cota é um caminho de mercado melhor que afrouxar a reserva. Mas o texto precisa mostrar que não vai baratear a regularização de quem desmatou demais em outro lugar, ou o ganho ambiental vira só papel.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Henderson Pinto e substitutivo ao PL 4930/2025 (PRL 1 CAPADR)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3107163",
+   "data": "31/03/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: PL 4930/2025, texto original (Dep. Pastor Diniz)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3011932",
+   "data": "02/10/2025",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta e resultado da reunião da CAPADR de 2/12/2026 (evento 85507)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85507/pauta",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Lei 12.651/2012 (Código Florestal), arts. 44 e 66, texto atualizado na Câmara",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2012/lei-12651-25-maio-2012-613076-normaatualizada-pl.html",
+   "data": "25/05/2012",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Renda e regularização ambiental do produtor da Amazônia Legal, com a Reserva Legal virando ativo negociável"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3107163"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Alcança médios e grandes imóveis da Amazônia Legal e o mercado de compensação de Reserva Legal; ainda em tramitação"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Código Florestal e renda do produtor, com peso em Rondônia"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Parecer aprovado pela Comissão de Agricultura em 2/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Parecer, substitutivo, texto original, pauta oficial e Código Florestal lidos"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Explicamos o efeito da cota no mercado de compensação, além do que o relator mudou"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer e substitutivo (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Proximidade: Amazônia Legal e Rondônia (2)",
+    "Conflito: produção e proteção ambiental (1)",
+    "Personagem com nome: Pastor Diniz e Henderson Pinto (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PRL 1 CAPADR ao PL 4930/2025: CRA sobre a integralidade da Reserva Legal na Amazônia Legal",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Código Florestal",
+  "coleta": "2026-12-08",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no parecer, no substitutivo, na pauta oficial e no Código Florestal",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "posição do Ministério do Meio Ambiente e data de votação nas próximas comissões"
+  },
+  "duplicidade": {
+   "grupo": "Código Florestal e Reserva Legal",
+   "itens": [
+    "PL 4930/2025"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se o produtor da Amazônia pode vender cota de Reserva Legal",
+   "entidades": [
+    "PL 4930/2025",
+    "Cota de Reserva Ambiental",
+    "Reserva Legal",
+    "Amazônia Legal",
+    "Código Florestal",
+    "Henderson Pinto",
+    "Pastor Diniz"
+   ],
+   "termos": [
+    "cota de reserva ambiental Amazônia",
+    "CRA reserva legal integral",
+    "PL 4930 2025"
+   ],
+   "atualizacao": "atualizar com a votação na Comissão da Amazônia"
+  },
+  "agro": {
+   "demanda": "Produtor da Amazônia Legal que quer emitir cota sobre a Reserva Legal; produtor com déficit que precisa compensar",
+   "prazo": "projeto em tramitação; sem prazo de votação",
+   "quem": "Médios e grandes imóveis de floresta ou cerrado na Amazônia Legal"
+  }
+ },
+ "descricao_seo": "Comissão aprova PL 4930/2025: imóvel de floresta ou cerrado na Amazônia Legal poderá emitir cota ambiental sobre toda a Reserva Legal.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do parecer, do Código Florestal e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: condições copiadas do substitutivo; a regra atual dos quatro módulos está atribuída ao parecer; a compensação por cota vem do art. 66 do Código Florestal; frase do relator citada literalmente do parecer; a crítica ao efeito de mercado está marcada como análise nossa; a nota diz que o texto não é lei. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-4930-cota-reserva-ambiental-cra-reserva-legal-integral-amazonia-legal-comissao-agricultura-aprova.jpg",
+  "credito": "Foto: Fernando Frazão/Agência Brasil (arquivo)",
+  "alt": "Vista aérea de floresta densa cortada por um rio (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/17Gr9w6Halr_xS-APd26UAq8SK8=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/06/18/dji_0104.jpg?itok=dAKF4H43",
+  "pagina": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-10/desmatamento-caiu-418-na-amazonia-e-238-no-cerrado-em-um-ano"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-08T02:38:28-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-08T02:38:28-03:00"
+}
