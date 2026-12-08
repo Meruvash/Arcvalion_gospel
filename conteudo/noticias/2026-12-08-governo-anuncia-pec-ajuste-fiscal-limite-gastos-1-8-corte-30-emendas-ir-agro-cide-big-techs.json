@@ -1,0 +1,191 @@
+{
+ "slug": "governo-anuncia-pec-ajuste-fiscal-limite-gastos-1-8-corte-30-emendas-ir-agro-cide-big-techs",
+ "data": "2026-12-08",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Governo anuncia PEC do ajuste fiscal com teto de gastos e corte de 30% nas emendas",
+ "lide": "O governo anunciou na segunda-feira (7) uma nova etapa do ajuste fiscal, com uma PEC, um projeto de lei e um decreto. A PEC limita a 1,8% ao ano o crescimento real das despesas quando a dívida estiver em alta e corta 30% das emendas parlamentares e dos fundos Partidário e Eleitoral, informaram a Agência Senado e a Agência Brasil.",
+ "por_que_importa": "Conta pública desequilibrada vira juro alto, inflação e menos emprego para as famílias. O pacote mexe no bolso de bancos, grandes empresas de tecnologia e produtores rurais de alta renda, e também no dinheiro que deputados e senadores mandam para suas bases.",
+ "numeros": [
+  [
+   "1,8%",
+   "é o limite de crescimento real das despesas quando a dívida estiver em alta",
+   "Agência Brasil, 07/12/2026"
+  ],
+  [
+   "30%",
+   "é o corte nas emendas parlamentares e nos fundos Partidário e Eleitoral",
+   "Agência Senado, 07/12/2026"
+  ],
+  [
+   "R$ 78,4 bilhões",
+   "é a economia estimada pelo governo para 2027",
+   "Agência Brasil, 07/12/2026"
+  ]
+ ],
+ "corpo": [
+  "Segundo a Agência Senado, a PEC também corta 30% do custeio, exceto saúde e educação, e proíbe novas vinculações de receita até 2030. O projeto de lei eleva de 20% para 25% a CSLL dos bancos, cria um adicional de 10% no Imposto de Renda de empresários do agronegócio com altos rendimentos e uma Cide sobre big techs.",
+  "As medidas foram apresentadas pelos ministros Dario Durigan (Fazenda) e Bruno Moretti (Planejamento), com o futuro ministro da Fazenda, Luiz Carlos Trabuco. O governo quer aprovar as propostas ainda neste ano. Em novembro, o Congresso já aprovou a primeira etapa do ajuste (Lei Complementar 239)."
+ ],
+ "no_brasil": "Nada muda por enquanto: a PEC precisa de três quintos dos votos em dois turnos na Câmara e no Senado, e o projeto de lei também depende do Congresso. A tributação de títulos incentivados ficará a cargo de um decreto do Executivo.",
+ "critica": [
+  {
+   "fonte": "Ministro do Planejamento, Bruno Moretti, segundo a Agência Senado",
+   "texto": "O que estamos propondo ao país é um grande pacto pelo equilíbrio fiscal. O centro da proposta é a economia de despesas",
+   "citacao": true,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal"
+  },
+  {
+   "fonte": "Ponto de atenção, segundo a Agência Brasil",
+   "texto": "Além do corte de gastos, o pacote prevê aumento de impostos para bancos e produtores rurais e uma nova contribuição sobre big techs, o que depende de aprovação do Congresso.",
+   "citacao": false,
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos"
+  }
+ ],
+ "para_quem": [
+  "Famílias que sentem juros e inflação",
+  "Produtores rurais de alta renda e bancos",
+  "Prefeituras que dependem de emendas parlamentares"
+ ],
+ "nao_e_para": [
+  "Não é lei: tudo depende do Congresso",
+  "As estimativas de economia são do governo e variam entre as divulgações",
+  "Saúde e educação ficam fora do corte de custeio"
+ ],
+ "veredito": "Vale acompanhar. Cortar gasto é o caminho certo, e cortar emendas e fundo eleitoral dá exemplo. O risco está no outro lado da balança: ajuste que vira só mais imposto para quem produz não resolve o problema.",
+ "versiculo": {
+  "texto": "Pois qual de vós, querendo edificar uma torre, não se assenta primeiro a fazer as contas dos gastos, para ver se tem com que a acabar?",
+  "referencia": "Lucas 14.28",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "Agência Senado: Senado vai analisar PEC com novas medidas de ajuste fiscal (07/12/2026)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal",
+   "data": "07/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Pacote fiscal prevê aperto em limite de gastos e tributos a bancos (07/12/2026)",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
+   "data": "07/12/2026",
+   "tipo": "secundaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 53,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Novo pacote de ajuste fiscal do governo: teto de gastos, corte de emendas e aumento de tributos"
+  },
+  "origem": {
+   "nome": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 5,
+    "porque": "Propostas anunciadas que ainda dependem do Congresso"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Contas públicas e impostos, efeito indireto para as famílias"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Anúncio de segunda-feira, 07/12, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Matéria oficial do Senado com detalhes da PEC e confirmação da Agência Brasil"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Mostra quem paga a conta: bancos, big techs, produtores de alta renda e emendas"
+   }
+  },
+  "publico": {
+   "pontos": 15,
+   "eixos": {
+    "valor": 7,
+    "viral": 6,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: matéria oficial do Senado (2)",
+    "Proximidade: nacional (2)",
+    "Personagens com nome: Durigan, Moretti, Trabuco (1)",
+    "Utilidade: o que muda e para quem (3)",
+    "Conflito claro: corte de gastos e aumento de impostos (3)",
+    "Tema que já mobiliza o público: emendas e fundo eleitoral (2)",
+    "Passagem bíblica que um pastor usaria: Lucas 14.28 (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Senado vai analisar PEC com novas medidas de ajuste fiscal",
+  "nucleo": "A - Brasil",
+  "categoria": "Política / economia",
+  "coleta": "2026-12-08",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na Agência Senado e na Agência Brasil",
+   "contradicoes": "as estimativas de economia divergem entre as duas agências; usamos a da Agência Brasil para 2027 e registramos a diferença",
+   "sem_confirmacao": "número da PEC e protocolo no Senado"
+  },
+  "duplicidade": {
+   "grupo": "Ajuste fiscal 2ª etapa",
+   "itens": [
+    "Agência Senado 07/12",
+    "Agência Brasil 07/12"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber o que muda com o novo pacote fiscal do governo",
+   "entidades": [
+    "PEC do ajuste fiscal",
+    "Dario Durigan",
+    "Bruno Moretti",
+    "emendas parlamentares",
+    "CSLL"
+   ],
+   "termos": [
+    "pec ajuste fiscal 2026",
+    "corte 30% emendas",
+    "limite de gastos 1,8%"
+   ],
+   "atualizacao": "protocolo da PEC e tramitação no Congresso"
+  }
+ },
+ "descricao_seo": "Governo anuncia PEC do ajuste fiscal: limite de 1,8% para despesas, corte de 30% em emendas e fundos e mais tributos para bancos e big techs.",
+ "instituicao": "Governo Federal",
+ "editora": "Senado Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da Agência Senado e da Agência Brasil, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: valores atribuídos às fontes e divergência registrada; citação literal de Moretti conferida; opinião sobre a política, sem atacar pessoa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/governo-anuncia-pec-ajuste-fiscal-limite-gastos-1-8-corte-30-emendas-ir-agro-cide-big-techs.jpg",
+  "credito": "Foto: Pedro França/Agência Senado",
+  "alt": "Fachada do Congresso Nacional, em Brasília (foto de arquivo)",
+  "licenca": "Reprodução autorizada mediante citação da Agência Senado",
+  "origem": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal/fachada_senado_20190118_00095pf.jpg",
+  "pagina": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-08T02:28:51-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-08T02:28:51-03:00"
+}
