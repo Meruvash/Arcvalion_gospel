@@ -1,0 +1,190 @@
+{
+ "slug": "meu-imovel-rural-car-cna-senar-mgi-acordo-orientacao-produtores-pre-requisitos-credito-rural",
+ "data": "2026-12-09",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Informativo",
+ "titulo": "Aplicativo Meu Imóvel Rural ganha apoio da CNA para produtor ajustar CAR e acessar crédito",
+ "lide": "O Ministério da Gestão, o Ministério da Agricultura, a CNA e o Senar assinaram na segunda-feira (7) um acordo para orientar produtores no uso do Meu Imóvel Rural, plataforma do governo que reúne dados do imóvel, e na atualização do Cadastro Ambiental Rural. Segundo a ministra Esther Dweck, o aplicativo permite verificar se o produtor cumpre os pré-requisitos para o crédito rural, informou a CNA.",
+ "por_que_importa": "O CAR em dia é exigência para tomar crédito rural. Segundo a ministra, há produtores com cadastro já analisado que só precisam completar uma informação básica para que ele tenha validade; a parceria quer alcançar esse público com a estrutura do Senar no interior.",
+ "numeros": [
+  [
+   "1 milhão",
+   "de cadastros ambientais rurais já validados, segundo a ministra da Gestão",
+   "CNA, 07/12/2026"
+  ],
+  [
+   "2,2 milhões",
+   "de cadastros já analisados",
+   "CNA, 07/12/2026"
+  ],
+  [
+   "4 instituições",
+   "assinaram o acordo: MGI, Ministério da Agricultura, CNA e Senar",
+   "Ministério da Agricultura, 07/12/2026"
+  ]
+ ],
+ "corpo": [
+  "A plataforma, desenvolvida pelo Ministério da Gestão, reúne em um só lugar informações e documentos de diferentes bases do governo: o produtor consulta dados da propriedade, acompanha a situação cadastral e ambiental e baixa documentos. Pelo acordo, o ministério mantém o sistema, e CNA e Senar fazem capacitação e orientação nos estados.",
+  "\"Essa parceria vai nos ajudar a chegar ao produtor rural que já tem o CAR analisado, mas que, às vezes, precisa apenas preencher uma informação básica no sistema para que o cadastro tenha validade\", disse Esther Dweck, segundo o Ministério da Agricultura."
+ ],
+ "no_brasil": "O acordo não muda regra do CAR nem do crédito: amplia a orientação. O produtor pode procurar o sindicato rural ou o Senar do seu estado para ajuda no uso do aplicativo, conforme as ações forem implantadas.",
+ "critica": [
+  {
+   "fonte": "Ministra Esther Dweck, segundo o Ministério da Agricultura",
+   "texto": "Com essa integração, vamos qualificar os dados e acelerar o percurso dos produtores para a regularização ambiental, que é um passo muito importante para o país",
+   "citacao": true,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-mgi-e-sistema-cna-firmam-parceria-para-ampliar-acesso-de-produtores-rurais-a-ferramenta-meu-imovel-rural"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "O acordo é de divulgação e orientação, sem prazo nem meta de cadastros a corrigir. O gargalo do CAR costuma estar na análise pelos órgãos estaduais, que a parceria não resolve.",
+   "citacao": false,
+   "url": "https://cnabrasil.org.br/noticias/sistema-cna-senar-e-ministerio-da-gestao-e-inovacao-firmam-parceria-para-apoiar-produtores-na-regularizacao-ambiental"
+  }
+ ],
+ "para_quem": [
+  "Produtor com CAR analisado mas pendente de informação",
+  "Quem precisa provar regularidade ambiental para tomar crédito rural",
+  "Sindicatos rurais e técnicos do Senar"
+ ],
+ "nao_e_para": [
+  "Não muda as regras do CAR nem do crédito rural",
+  "Não valida cadastro automaticamente",
+  "Não substitui a análise do órgão ambiental estadual"
+ ],
+ "veredito": "Útil e barato: muito cadastro trava por detalhe, e o Senar chega onde o governo não chega. Mas a fila maior está na análise estadual, e sem acelerar esse elo o aplicativo só mostra ao produtor o problema que ele já tem.",
+ "fontes": [
+  {
+   "nome": "Ministério da Agricultura e Pecuária: Mapa, MGI e Sistema CNA firmam parceria para ampliar acesso de produtores rurais à ferramenta Meu Imóvel Rural",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-mgi-e-sistema-cna-firmam-parceria-para-ampliar-acesso-de-produtores-rurais-a-ferramenta-meu-imovel-rural",
+   "data": "07/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "CNA: Sistema CNA/Senar e Ministério da Gestão e Inovação firmam parceria para apoiar produtores na regularização ambiental",
+   "url": "https://cnabrasil.org.br/noticias/sistema-cna-senar-e-ministerio-da-gestao-e-inovacao-firmam-parceria-para-apoiar-produtores-na-regularizacao-ambiental",
+   "data": "07/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 51,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Regularização do CAR, pré-requisito para o crédito rural do produtor"
+  },
+  "origem": {
+   "nome": "Ministério da Agricultura e Pecuária",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-mgi-e-sistema-cna-firmam-parceria-para-ampliar-acesso-de-produtores-rurais-a-ferramenta-meu-imovel-rural"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Alcança produtores com pendência no CAR; acordo só de orientação"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "CAR e acesso ao crédito rural, perto do núcleo da aba"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Acordo assinado em 7/12/2026 na sede da CNA, com ações de orientação a começar nos estados"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Notas oficiais do Ministério da Agricultura e da CNA lidas"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Ligamos o aplicativo ao requisito do crédito rural"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: notas oficiais (2)",
+    "Utilidade: ajustar o CAR para o crédito (2)",
+    "Proximidade: nacional (2)",
+    "Número forte: 2,2 milhões de cadastros analisados (1)",
+    "Personagem com nome: Esther Dweck (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Mapa, MGI e Sistema CNA firmam parceria para ampliar acesso de produtores rurais à ferramenta Meu Imóvel Rural",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / CAR e crédito",
+  "coleta": "2026-12-09",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido nas notas do Ministério da Agricultura e da CNA",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "cronograma das ações de orientação nos estados"
+  },
+  "duplicidade": {
+   "grupo": "CAR e regularização ambiental",
+   "itens": [
+    "Acordo Meu Imóvel Rural"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber como usar o Meu Imóvel Rural para regularizar o CAR e acessar crédito",
+   "entidades": [
+    "Meu Imóvel Rural",
+    "CAR",
+    "CNA",
+    "Senar",
+    "MGI",
+    "Esther Dweck"
+   ],
+   "termos": [
+    "Meu Imóvel Rural aplicativo",
+    "CAR crédito rural pré-requisito",
+    "parceria CNA MGI CAR"
+   ],
+   "atualizacao": "atualizar com o início das ações nos estados"
+  },
+  "agro": {
+   "demanda": "Produtor com CAR pendente que não consegue crédito rural",
+   "prazo": "acordo assinado em 7/12/2026; sem prazo de execução divulgado",
+   "quem": "Produtores com cadastro ambiental incompleto"
+  }
+ },
+ "descricao_seo": "Acordo entre governo, CNA e Senar orienta produtores no Meu Imóvel Rural para ajustar o CAR e verificar pré-requisitos do crédito rural.",
+ "instituicao": "Ministério da Agricultura e Pecuária",
+ "editora": "Ministério da Agricultura e Pecuária",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das notas oficiais, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números atribuídos à ministra segundo a CNA; falas citadas literalmente das notas oficiais; a crítica está marcada como análise nossa; a nota diz que o acordo não muda regra do CAR nem do crédito. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/meu-imovel-rural-car-cna-senar-mgi-acordo-orientacao-produtores-pre-requisitos-credito-rural.jpg",
+  "credito": "Jacob van Ruisdael, Campos de trigo (c. 1670), The Metropolitan Museum of Art",
+  "alt": "Pintura do século XVII com campos de trigo divididos por uma estrada de terra, sob nuvens",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DP145911.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/437549"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-09T02:46:25-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-09T02:46:25-03:00"
+}
