@@ -29,7 +29,7 @@
  "corpo": [
   "Segundo a Agência Brasil, Mendonça Filho disse que, se a idade for reduzida, os jovens não cumprirão pena no mesmo estabelecimento dos maiores de 18 anos, e que ainda não decidiu se limita a mudança aos crimes hediondos. Ele afirmou que o compromisso do presidente da Câmara, Hugo Motta, é levar o texto ao Plenário na primeira semana de dezembro.",
   "O secretário de Assuntos Legislativos do Ministério da Justiça, Paulo Modesto, disse que a pasta segue a orientação do presidente Lula e admite a redução, de forma excepcional, para crimes hediondos, com cumprimento em estabelecimento distinto. O secretário nacional de Segurança Pública, Chico Lucas, alertou para o risco de encarceramento em massa se a redução valer para todos os crimes, informou a Agência Câmara.",
-  "Atualização (02/12): Mendonça Filho apresentou o parecer pela redução da maioridade penal para 16 anos em todos os crimes, com cumprimento de pena em estabelecimento separado dos adultos e regras definidas em lei própria em até 180 dias, informou a Agência Brasil."
+  "Atualização (02/12): Mendonça Filho apresentou o parecer pela redução da maioridade penal para 16 anos em todos os crimes, com cumprimento de pena em estabelecimento separado dos adultos e regras definidas em lei própria em até 180 dias, informou a Agência Brasil. Atualização (08/12): a comissão especial aprovou o parecer por 22 votos a 7; faltam os destaques, e a PEC depois precisa de 308 votos em dois turnos no Plenário, segundo a Agência Brasil."
  ],
  "no_brasil": "No Senado, Davi Alcolumbre tirou de pauta a PEC sobre o mesmo tema para esperar a Câmara, como o portal noticiou em 5/11. Crimes hediondos, pela Lei 8.072/1990, incluem estupro, latrocínio, feminicídio e homicídio qualificado, entre outros.",
  "critica": [
@@ -90,6 +90,12 @@
    "nome": "Agência Brasil: Relator apresenta parecer por redução da maioridade penal para 16 anos (02/12/2026)",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/relator-apresenta-parecer-por-reducao-da-maioridade-penal-para-16-anos",
    "data": "02/12/2026",
+   "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Brasil: Comissão aprova redução da maioridade penal para 16 anos (08/12/2026)",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-aprova-reducao-da-maioridade-penal-para-16-anos",
+   "data": "08/12/2026",
    "tipo": "secundaria"
   }
  ],
@@ -208,9 +214,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-05T02:31:21-03:00",
+  "data": "2026-12-09T02:24:39-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-11-11T02:29:19-03:00",
- "atualizado_em": "2026-12-05T02:31:21-03:00"
+ "atualizado_em": "2026-12-09T02:24:39-03:00"
 }
