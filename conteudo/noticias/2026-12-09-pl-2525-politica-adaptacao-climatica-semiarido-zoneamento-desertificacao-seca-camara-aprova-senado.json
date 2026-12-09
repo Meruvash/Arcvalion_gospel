@@ -1,0 +1,196 @@
+{
+ "slug": "pl-2525-politica-adaptacao-climatica-semiarido-zoneamento-desertificacao-seca-camara-aprova-senado",
+ "data": "2026-12-09",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Câmara aprova política climática para o Semiárido com zoneamento e plano contra a seca",
+ "lide": "A Câmara aprovou na terça-feira (8) o PL 2525/2023, que cria uma política de adaptação climática para o Semiárido, com zoneamento ecológico-econômico para definir onde ficam agropecuária, extrativismo, conservação e energia, e planos estaduais contra a seca e a desertificação. O texto segue para o Senado.",
+ "por_que_importa": "Para o produtor da região, o zoneamento pode orientar onde investir e onde haverá restrição, e os planos estaduais obrigam cada governo a definir antes da seca o que será feito em segurança hídrica e apoio aos municípios. O texto prevê ainda incentivos fiscais e de crédito para cadeias de baixo impacto e assistência técnica a pequenos produtores.",
+ "numeros": [
+  [
+   "20 anos",
+   "é o prazo máximo para revisão do zoneamento ecológico-econômico do Semiárido",
+   "Agência Câmara, 09/12/2026"
+  ],
+  [
+   "17%",
+   "da Caatinga em unidades de proteção integral era a meta do texto original, retirada pelo relator",
+   "Agência Câmara, 09/12/2026"
+  ],
+  [
+   "3 emendas",
+   "de Plenário foram apresentadas e rejeitadas pelo relator",
+   "Câmara dos Deputados, tramitação do PL 2525/2023"
+  ]
+ ],
+ "corpo": [
+  "O projeto é da deputada Iza Arruda (MDB-PE), aprovado na forma do substitutivo do relator Benes Leocádio (União-RN), que aproveitou o texto de Fernando Mineiro (PT-RN) na Comissão de Meio Ambiente e ajustou a delimitação do Semiárido à definida pela Sudene. Os estados da região terão de fazer planos de ação com medidas de segurança hídrica para seca prolongada e apoio aos municípios, com apoio técnico da União.",
+  "Os programas de segurança hídrica, energia e preservação da Caatinga com pagamento por serviços ambientais, previstos no original, ficaram para regulamento. Entre os instrumentos estão alertas de seca, fomento a pesquisa em culturas e rebanhos adaptados e incentivos para novas cadeias produtivas e para energia eólica e solar."
+ ],
+ "no_brasil": "O texto depende do Senado. Se virar lei, o zoneamento e os planos estaduais ainda precisam ser elaborados, e os incentivos dependem de regulamento e de orçamento. Vale para os municípios do Semiárido delimitados pela Sudene.",
+ "critica": [
+  {
+   "fonte": "Deputado Benes Leocádio (União-RN), relator, à Agência Câmara",
+   "texto": "Foram retirados os dispositivos que previam a implantação de programas e despesas concretas",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1327513-camara-aprova-politica-de-adaptacao-climatica-e-desenvolvimento-sustentavel-para-o-semiarido"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "Sem os programas e as despesas do original, a política vira um conjunto de diretrizes e obrigações de planejamento. Para o produtor, o ganho concreto depende de os estados fazerem os planos e de o governo regulamentar crédito e incentivos.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/noticias/1327513-camara-aprova-politica-de-adaptacao-climatica-e-desenvolvimento-sustentavel-para-o-semiarido"
+  }
+ ],
+ "para_quem": [
+  "Produtor rural e agricultor familiar do Semiárido delimitado pela Sudene",
+  "Estados da região, que terão de fazer planos contra a seca e a desertificação",
+  "Até a lei: valem as políticas atuais de convivência com o Semiárido"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa pelo Senado",
+  "Não cria linha de crédito nem programa pronto",
+  "Não fixa mais meta de área de Caatinga protegida"
+ ],
+ "veredito": "Planejar a seca antes que ela chegue é o que o Semiárido sempre pediu, e o zoneamento dá previsibilidade a quem produz. Mas sem dinheiro e com os programas empurrados para regulamento, a lei corre o risco de virar papel bonito na próxima estiagem.",
+ "fontes": [
+  {
+   "nome": "Agência Câmara: Câmara aprova política de adaptação climática e desenvolvimento sustentável para o Semiárido",
+   "url": "https://www.camara.leg.br/noticias/1327513-camara-aprova-politica-de-adaptacao-climatica-e-desenvolvimento-sustentavel-para-o-semiarido",
+   "data": "09/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: tramitação do PL 2525/2023",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2361928/tramitacoes",
+   "data": "08/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: parecer de Plenário do relator Benes Leocádio ao PL 2525/2023",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211862",
+   "data": "08/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Política de convivência com a seca que orienta a produção rural e o crédito no Semiárido"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, Plenário",
+   "url": "https://www.camara.leg.br/noticias/1327513-camara-aprova-politica-de-adaptacao-climatica-e-desenvolvimento-sustentavel-para-o-semiarido"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Alcança produtores do Semiárido, mas o texto é de diretrizes e depende do Senado e de regulamento"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Produção rural e seca, fora do núcleo de crédito e dívida"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Aprovado pelo Plenário da Câmara na noite de 8/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Agência Câmara, tramitação oficial e parecer de Plenário"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Mostramos o que o relator cortou e o que fica para o produtor"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: tramitação e parecer (2)",
+    "Ato de quem tem poder: Plenário aprova (2)",
+    "Proximidade: Semiárido (2)",
+    "Personagem com nome: Iza Arruda e Benes Leocádio (1)",
+    "Utilidade: planos contra a seca (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Câmara aprova política de adaptação climática e desenvolvimento sustentável para o Semiárido",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Seca e Semiárido",
+  "coleta": "2026-12-09",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na Agência Câmara e na tramitação oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "placar da votação e data de chegada ao Senado"
+  },
+  "duplicidade": {
+   "grupo": "Seca e Semiárido",
+   "itens": [
+    "PL 2525/2023"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que muda com a política de adaptação climática do Semiárido",
+   "entidades": [
+    "PL 2525/2023",
+    "Semiárido",
+    "Caatinga",
+    "Sudene",
+    "Iza Arruda",
+    "Benes Leocádio"
+   ],
+   "termos": [
+    "política adaptação climática Semiárido",
+    "PL 2525 2023",
+    "zoneamento ecológico-econômico Semiárido"
+   ],
+   "atualizacao": "atualizar com a tramitação no Senado"
+  },
+  "agro": {
+   "demanda": "Produtor do Semiárido afetado por seca que precisa de planejamento, crédito e assistência técnica",
+   "prazo": "aprovado na Câmara em 8/12/2026; aguarda o Senado",
+   "quem": "Produtores e agricultores familiares do Semiárido"
+  }
+ },
+ "descricao_seo": "Câmara aprova PL 2525/2023: política climática do Semiárido com zoneamento ecológico-econômico e planos estaduais contra a seca. Texto vai ao Senado.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da notícia oficial, da tramitação e do parecer, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: conteúdo atribuído à Agência Câmara e à tramitação oficial; frase do relator citada literalmente como publicada pela Agência Câmara; a crítica está marcada como análise nossa; a nota diz que o texto não é lei e não cria crédito pronto. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-2525-politica-adaptacao-climatica-semiarido-zoneamento-desertificacao-seca-camara-aprova-senado.jpg",
+  "credito": "Anton Mauve, A volta ao redil (século XIX), The Metropolitan Museum of Art",
+  "alt": "Pintura do século XIX com pastor e cão conduzindo rebanho de ovelhas por terra seca e arada",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DP-23076-001.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/437042"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-09T02:27:16-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-09T02:27:16-03:00"
+}

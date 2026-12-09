@@ -34,7 +34,7 @@
  "corpo": [
   "Na justificativa do pedido ao ministro da Agricultura, o deputado Pedro Lupion (Republicanos-PR) diz que o Brasil foi o único país excluído da lista, enquanto Argentina, Paraguai e Uruguai continuaram habilitados, e que as exigências feitas ao país não foram divulgadas. Ele pergunta se há pendência sanitária para a volta de aves e mel e por que a separação da produção aceita nessas cadeias não valeu para a carne bovina.",
   "A comissão também aprovou um convite ao chanceler Mauro Vieira, que no pedido original era convocação, e uma moção de repúdio às declarações do presidente francês, Emmanuel Macron, que chamou a carne brasileira de \"dopada\". Em nota, o governo brasileiro disse que a fala dissemina desinformação e que preocupa a \"clara natureza política\" das restrições europeias.",
-  "A audiência desta terça foi pedida pelo deputado Tião Medeiros (PP-PR) e tem como convidado Felipe Hees, diretor do Departamento de Política Comercial do Itamaraty. Segundo a TV Sim Brasil, o adiamento de novembro foi pedido pela Avec, entidade dos processadores europeus de aves, concorrente direta do frango brasileiro."
+  "A audiência de 8/12 foi pedida por Tião Medeiros (PP-PR), com convite a Felipe Hees, do Itamaraty. Segundo a TV Sim Brasil, o adiamento de novembro foi pedido pela Avec, entidade dos processadores europeus de aves, concorrente direta do frango brasileiro. Atualização (9/12): o comitê europeu adiou a votação de 8 para 9 de dezembro; se a proposta não passar, o setor teme que o tema fique para maio de 2027, segundo o Agrimídia."
  ],
  "no_brasil": "Enquanto a lista não muda, frango, mel e carne bovina brasileiros seguem fora do mercado europeu. Os pedidos de informação dão aos ministros 30 dias para responder. A audiência de hoje está marcada para as 16h, no plenário 14 da Câmara.",
  "critica": [
@@ -91,6 +91,12 @@
    "nome": "TV Sim Brasil: UE adia votação sobre retomada de compras de frango do Brasil",
    "url": "https://tvsimbrasil.com.br/brasil/agro/noticia/2026/11/18/ue-adia-votacao-retomada-compras-frango-brasil",
    "data": "18/11/2026",
+   "tipo": "secundaria"
+  },
+  {
+   "nome": "Agrimídia: UE adia para quarta-feira (9) decisão sobre retomada da exportação de frango brasileiro",
+   "url": "https://agrimidia.com.br/avicultura-industrial/2026/12/08/ue-adia-para-quarta-feira-9-decisao-sobre-retomada-da-exportacao-de-frango-brasileiro/",
+   "data": "08/12/2026",
    "tipo": "secundaria"
   }
  ],
@@ -211,8 +217,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-08T02:42:33-03:00",
+  "data": "2026-12-09T02:24:55-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-08T02:42:33-03:00"
+ "publicado_em": "2026-12-08T02:42:33-03:00",
+ "atualizado_em": "2026-12-09T02:24:55-03:00"
 }
