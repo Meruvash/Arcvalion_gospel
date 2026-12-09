@@ -1,0 +1,196 @@
+{
+ "slug": "pl-6155-imposto-minimo-altas-rendas-atividade-rural-deducao-revogada-pacote-fiscal-urgencia",
+ "data": "2026-12-09",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Pacote fiscal tira dedução da renda rural no imposto mínimo das altas rendas",
+ "lide": "O PL 6155/2026, do pacote fiscal do governo, revoga o trecho da Lei 9.250/1995 que permite deduzir a parcela isenta da atividade rural da base do imposto mínimo das altas rendas, cobrado de quem ganha mais de R$ 600 mil por ano. A Câmara aprovou urgência para o projeto na terça-feira (8), e o relator é Claudio Cajado (PP-BA).",
+ "por_que_importa": "Hoje o produtor pessoa física de renda alta pode tirar da conta do imposto mínimo a parte do resultado rural que a lei isenta. Sem essa dedução, mais renda do campo entra na base do imposto, que chega a 10% para rendas a partir de R$ 1,2 milhão por ano, segundo o líder do governo.",
+ "numeros": [
+  [
+   "R$ 600 mil",
+   "por ano é a renda a partir da qual vale o imposto mínimo das altas rendas",
+   "PL 6155/2026, justificativa"
+  ],
+  [
+   "10%",
+   "é a alíquota para quem tem renda do agro acima de R$ 1,2 milhão por ano, segundo o líder do governo",
+   "Agência Câmara, 08/12/2026"
+  ],
+  [
+   "4º mês",
+   "após a publicação é quando a revogação passaria a produzir efeitos",
+   "PL 6155/2026, art. 18"
+  ]
+ ],
+ "corpo": [
+  "O projeto, apresentado pelo líder do governo, Paulo Pimenta (PT-RS), também cria uma Cide sobre big techs e eleva de 20% para 25% a CSLL dos bancos. Na justificativa, a revogação da dedução rural serve para alinhar a regra à finalidade do imposto mínimo.",
+  "Pimenta negou à Agência Câmara que exista um imposto sobre o agronegócio e disse que a cobrança recai sobre a renda da pessoa física, seja qual for a origem. Ele afirmou que o governo aceita ajustes no Congresso, desde que preservados os resultados fiscais. Como o projeto tramita em urgência, pode ser votado direto no Plenário."
+ ],
+ "no_brasil": "O texto ainda precisa ser aprovado pela Câmara e pelo Senado. A mudança alcança só pessoas físicas com renda anual acima de R$ 600 mil; o resultado da atividade rural de quem fica abaixo desse valor não é afetado. Produtores organizados como empresa seguem as regras do IRPJ.",
+ "critica": [
+  {
+   "fonte": "Deputado Paulo Pimenta (PT-RS), líder do governo, à Agência Câmara",
+   "texto": "Em primeiro lugar, não existe imposto do agro nenhum sendo proposto. O que existe é Imposto de Renda da Pessoa Física.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1327307-lider-do-governo-nega-imposto-sobre-o-agro-e-descarta-recuo-em-taxacao-de-bancos-e-big-techs"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "A isenção parcial da renda rural existe porque a atividade tem risco climático e de preço maior que outras; tirá-la do cálculo do imposto mínimo pesa mais no ano bom, que costuma pagar as perdas dos anos ruins. O debate sobre o efeito no médio e no grande produtor ainda vai à Câmara e ao Senado.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211371"
+  }
+ ],
+ "para_quem": [
+  "Produtor pessoa física com renda total acima de R$ 600 mil por ano",
+  "Contadores e consultores que planejam o imposto da atividade rural",
+  "Até a lei: vale a dedução atual da parcela isenta"
+ ],
+ "nao_e_para": [
+  "Não é lei: depende de votação na Câmara e no Senado",
+  "Não muda o imposto de quem tem renda anual abaixo de R$ 600 mil",
+  "Não altera o Funrural nem o IRPJ das empresas rurais"
+ ],
+ "veredito": "O governo tem razão em que renda alta deve pagar imposto, venha de onde vier. Mas o resultado rural oscila com clima e preço, e tirar a dedução sem regra de média plurianual pune o ano bom que paga os anos ruins. O Congresso deveria corrigir isso antes de votar.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: PL 6155/2026, íntegra e justificativa (Dep. Paulo Pimenta)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211371",
+   "data": "07/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: tramitação do PL 6155/2026",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639/tramitacoes",
+   "data": "08/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Câmara: Líder do governo nega imposto sobre o agro e descarta recuo em taxação de bancos e big techs",
+   "url": "https://www.camara.leg.br/noticias/1327307-lider-do-governo-nega-imposto-sobre-o-agro-e-descarta-recuo-em-taxacao-de-bancos-e-big-techs",
+   "data": "08/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 62,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Tributação da renda da atividade rural do produtor pessoa física no pacote fiscal"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3211371"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Atinge produtores pessoas físicas de renda alta, minoria com peso na produção; ainda é projeto"
+   },
+   "afinidade": {
+    "pontos": 15,
+    "porque": "Imposto sobre o resultado da atividade rural, perto do núcleo da aba"
+   },
+   "atualidade": {
+    "pontos": 14,
+    "porque": "Projeto apresentado em 7/12 e com urgência aprovada em 8/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Íntegra, tramitação e declaração oficial lidas"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Mostramos o artigo exato que muda para o produtor, além da disputa política"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: íntegra do projeto (2)",
+    "Ato de quem tem poder: urgência aprovada (2)",
+    "Conflito: governo e agro (2)",
+    "Número forte: R$ 600 mil (2)",
+    "Personagem com nome: Paulo Pimenta (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PL 6155/2026: Cide-Digital, CSLL dos bancos e revogação do art. 16-A, § 1º, VIII, da Lei 9.250",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Tributação da atividade rural",
+  "coleta": "2026-12-09",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na íntegra do projeto, na tramitação e na Agência Câmara",
+   "contradicoes": "Pimenta citou à Agência Câmara rendas acima de R$ 500 mil; a justificativa do projeto fala em R$ 600 mil, valor que usamos",
+   "sem_confirmacao": "texto atualizado do art. 16-A da Lei 9.250 lido na fonte; estimativa de arrecadação com a mudança"
+  },
+  "duplicidade": {
+   "grupo": "Pacote fiscal de dezembro",
+   "itens": [
+    "PL 6155/2026"
+   ],
+   "ja_publicado_por_nos": true,
+   "relacionada": "2026-12-08-governo-anuncia-pec-ajuste-fiscal-limite-gastos-1-8-corte-30-emendas-ir-agro-cide-big-techs"
+  },
+  "seo": {
+   "intencao": "saber se o produtor rural vai pagar mais imposto de renda com o pacote fiscal",
+   "entidades": [
+    "PL 6155/2026",
+    "imposto mínimo",
+    "Lei 9.250/1995",
+    "atividade rural",
+    "Paulo Pimenta",
+    "Claudio Cajado"
+   ],
+   "termos": [
+    "imposto de renda produtor rural pacote fiscal",
+    "imposto mínimo atividade rural",
+    "PL 6155 2026 agro"
+   ],
+   "atualizacao": "atualizar com o parecer de Claudio Cajado e a votação no Plenário"
+  },
+  "agro": {
+   "demanda": "Produtor pessoa física de renda alta que perde a dedução da parcela rural isenta no imposto mínimo",
+   "prazo": "urgência aprovada em 8/12/2026; efeitos a partir do quarto mês após a publicação, se virar lei",
+   "quem": "Produtores rurais pessoas físicas com renda acima de R$ 600 mil por ano"
+  }
+ },
+ "descricao_seo": "PL 6155/2026 revoga a dedução da renda rural isenta no imposto mínimo de quem ganha mais de R$ 600 mil; urgência aprovada na Câmara.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, da tramitação e da notícia oficial, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: a revogação e a vigência copiadas dos arts. 17 e 18 do projeto; o efeito da regra revogada está descrito como na justificativa; a alíquota de 10% e a negativa de imposto do agro estão atribuídas a Pimenta; frase citada literalmente da Agência Câmara; o outro lado é análise nossa; a divergência entre R$ 500 mil e R$ 600 mil foi registrada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-6155-imposto-minimo-altas-rendas-atividade-rural-deducao-revogada-pacote-fiscal-urgencia.jpg",
+  "credito": "Martin Johnson Heade, Prados de Newburyport (c. 1876–81), The Metropolitan Museum of Art",
+  "alt": "Pintura do século XIX com nuvens de tempestade sobre um campo com montes de feno",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ad/original/DT2050.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/11053"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-09T02:32:30-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-09T02:32:30-03:00"
+}
