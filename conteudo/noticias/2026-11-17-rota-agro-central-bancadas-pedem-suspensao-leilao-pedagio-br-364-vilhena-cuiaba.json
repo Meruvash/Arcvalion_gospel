@@ -28,7 +28,7 @@
  ],
  "corpo": [
   "A ANTT aprovou o Edital de Concessão 2/2026 pela Deliberação 263, publicada no Diário Oficial em 4 de setembro. Em 10 de novembro, a Comissão de Infraestrutura do Senado aprovou dois requerimentos do senador Jaime Bagattoli (PL-RO): pedido de auditoria do TCU sobre a licitação do lote CN3 e audiência pública sobre a viabilidade do edital, este subscrito por Jayme Campos, segundo os dados abertos do Senado.",
-  "O ofício das bancadas, assinado por Maurício Carvalho (RO), Coronel Fernanda (MT) e Alan Rick (AC), pede ainda revisão dos estudos e da modelagem. O presidente da comissão, Marcos Rogério (PL-RO), disse que fará a audiência se o leilão for mantido. Atualização (4/12): a Comissão de Infraestrutura marcou para 9 de dezembro, às 11h de Brasília, a reunião com a convocação do ministro dos Transportes, George Santoro, para explicar o edital, segundo a agenda oficial do Senado. O leilão segue previsto para 17 de dezembro."
+  "O ofício das bancadas, assinado por Maurício Carvalho (RO), Coronel Fernanda (MT) e Alan Rick (AC), pede ainda revisão dos estudos e da modelagem. O presidente da comissão, Marcos Rogério (PL-RO), disse que fará a audiência se o leilão for mantido. Atualização (4/12): a Comissão de Infraestrutura marcou para 9 de dezembro, às 11h de Brasília, a reunião com a convocação do ministro dos Transportes, George Santoro, para explicar o edital, segundo a agenda oficial do Senado. O leilão segue previsto para 17 de dezembro. Atualização (9/12): na audiência, Santoro defendeu o projeto e não confirmou o adiamento pedido pelos senadores; disse que espera enviar estudos e respostas por escrito até 14 de dezembro, segundo a Agência Senado."
  ],
  "no_brasil": "O projeto prevê R$ 6,13 bilhões em investimentos. A Rota Agro Norte, de Porto Velho a Vilhena, já tem pedágio eletrônico em funcionamento. Até a manhã de 17/11 não havia notícia de resposta do Ministério dos Transportes nem de decisão do TCU sobre o pedido.",
  "critica": [
@@ -96,6 +96,12 @@
    "nome": "Senado Federal, Dados Abertos: agenda da Comissão de Serviços de Infraestrutura de 9/12/2026",
    "url": "https://legis.senado.leg.br/dadosabertos/comissao/agenda/20261209/20261209",
    "data": "03/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Senado: Senadores pedem adiamento do leilão da Rota Agro Central",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senadores-pedem-adiamento-do-leilao-da-rota-agro-central",
+   "data": "09/12/2026",
    "tipo": "primaria"
   }
  ],
@@ -216,9 +222,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-04T02:38:06-03:00",
+  "data": "2026-12-09T14:51:36-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-11-17T02:38:18-03:00",
- "atualizado_em": "2026-12-04T02:38:06-03:00"
+ "atualizado_em": "2026-12-09T14:51:36-03:00"
 }
