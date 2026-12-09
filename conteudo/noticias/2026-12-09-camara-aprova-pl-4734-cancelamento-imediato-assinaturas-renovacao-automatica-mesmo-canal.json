@@ -1,0 +1,190 @@
+{
+ "slug": "camara-aprova-pl-4734-cancelamento-imediato-assinaturas-renovacao-automatica-mesmo-canal",
+ "data": "2026-12-09",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Câmara aprova cancelamento imediato de assinaturas pelo mesmo canal usado para contratar",
+ "lide": "A Câmara dos Deputados aprovou o PL 4.734/2024, que garante ao consumidor cancelar na hora, pelo mesmo canal usado na contratação, contratos com renovação automática, como assinaturas de serviços. O pedido suspende as cobranças futuras. O texto vai ao Senado, informou a Agência Câmara.",
+ "por_que_importa": "Assinar é um clique; cancelar costuma virar maratona de telefone, chat e espera, enquanto a cobrança continua no cartão. A regra mexe direto no orçamento das famílias que perdem dinheiro com serviços que já não usam.",
+ "numeros": [
+  [
+   "4.734/2024",
+   "é o número do projeto, da deputada Adriana Ventura (Novo-SP)",
+   "Câmara dos Deputados, dados abertos"
+  ],
+  [
+   "30 dias",
+   "é a antecedência mínima para avisar da renovação de contratos de 12 meses ou mais",
+   "Agência Câmara, 08/12/2026"
+  ],
+  [
+   "3 dias",
+   "antes do fim do período grátis o fornecedor terá de avisar que a cobrança vai começar",
+   "Agência Câmara, 08/12/2026"
+  ]
+ ],
+ "corpo": [
+  "Pelo substitutivo do relator, Kim Kataguiri (Missão-SP), é prática abusiva criar barreiras artificiais ao cancelamento, inclusive exigir canal diferente do usado na contratação, salvo razão técnica ou de segurança comprovada. Em assinaturas pagas no cartão, o fornecedor deve avisar a operadora na hora para suspender as cobranças.",
+  "No cancelamento antecipado de contratos com prazo determinado, valem os encargos previstos no contrato. Se virar lei, a regra entra em vigor 180 dias depois da publicação."
+ ],
+ "no_brasil": "O projeto ainda precisa passar pelo Senado e ser sancionado. Até lá, vale o Código de Defesa do Consumidor como está; quem enfrentar dificuldade para cancelar pode registrar reclamação no Procon ou no consumidor.gov.br.",
+ "critica": [
+  {
+   "fonte": "Deputado Kim Kataguiri (Missão-SP), relator, segundo a Agência Câmara",
+   "texto": "Na hora de contratar é um clique, mas na hora de sair é quase proibitivo.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1327524-camara-aprova-direito-do-consumidor-ao-cancelamento-imediato-de-contratos-com-renovacao-automatica"
+  },
+  {
+   "fonte": "Exceção prevista no texto, segundo a Agência Câmara",
+   "texto": "Barreiras ao cancelamento continuam permitidas quando houver razão técnica ou de segurança devidamente comprovada, e contratos com prazo podem cobrar os encargos previstos.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/noticias/1327524-camara-aprova-direito-do-consumidor-ao-cancelamento-imediato-de-contratos-com-renovacao-automatica"
+  }
+ ],
+ "para_quem": [
+  "Famílias com assinaturas de streaming, academia, aplicativos e internet",
+  "Quem usa período de teste grátis",
+  "Empresas que vendem serviços por assinatura"
+ ],
+ "nao_e_para": [
+  "Não é lei ainda: falta o Senado e a sanção",
+  "Contratos com prazo determinado podem cobrar multa prevista",
+  "Se aprovada, a regra só vale 180 dias depois da publicação"
+ ],
+ "veredito": "Projeto justo. Quem entra pela porta da frente tem de poder sair por ela. Dificultar o cancelamento para continuar cobrando é desonesto, e a lei faz bem em chamar isso pelo nome: prática abusiva.",
+ "versiculo": {
+  "texto": "Seja, porém, o vosso falar: Sim, sim; não, não, porque o que passa disso é de procedência maligna.",
+  "referencia": "Mateus 5.37",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "Agência Câmara: Câmara aprova direito do consumidor ao cancelamento imediato de contratos com renovação automática (08/12/2026)",
+   "url": "https://www.camara.leg.br/noticias/1327524-camara-aprova-direito-do-consumidor-ao-cancelamento-imediato-de-contratos-com-renovacao-automatica",
+   "data": "08/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: PL 4.734/2024",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2476625",
+   "data": "08/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Orçamento das famílias e cobranças indevidas em assinaturas com renovação automática"
+  },
+  "origem": {
+   "nome": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1327524-camara-aprova-direito-do-consumidor-ao-cancelamento-imediato-de-contratos-com-renovacao-automatica"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 5,
+    "porque": "Projeto aprovado no Plenário da Câmara; depende do Senado e de sanção"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Defesa do consumidor e orçamento doméstico, efeito indireto"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Aprovado na terça-feira, 08/12, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Matéria oficial da Câmara e projeto conferido nos dados abertos"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Explica o que muda no cartão, no teste grátis e na renovação"
+   }
+  },
+  "publico": {
+   "pontos": 16,
+   "eixos": {
+    "valor": 8,
+    "viral": 6,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: dados abertos da Câmara (2)",
+    "Proximidade: nacional (2)",
+    "Personagens com nome: Kim Kataguiri, Adriana Ventura (1)",
+    "Utilidade: como cancelar e o que fazer hoje (4)",
+    "Tema que já mobiliza o público: cobrança de assinaturas (3)",
+    "Conflito claro: consumidor e empresas (2)",
+    "Passagem bíblica que um pastor usaria: Mateus 5.37 (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Câmara aprova direito do consumidor ao cancelamento imediato de contratos com renovação automática",
+  "nucleo": "A - Brasil",
+  "categoria": "Família / consumidor",
+  "coleta": "2026-12-09",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na Agência Câmara e nos dados abertos",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data de análise no Senado"
+  },
+  "duplicidade": {
+   "grupo": "PL 4.734/2024",
+   "itens": [
+    "Agência Câmara 08/12"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber se a lei vai facilitar o cancelamento de assinaturas",
+   "entidades": [
+    "PL 4.734/2024",
+    "Código de Defesa do Consumidor",
+    "renovação automática",
+    "Kim Kataguiri",
+    "Adriana Ventura"
+   ],
+   "termos": [
+    "cancelamento imediato assinatura lei",
+    "renovação automática cancelar",
+    "pl 4734/2024"
+   ],
+   "atualizacao": "votação no Senado"
+  }
+ },
+ "descricao_seo": "Câmara aprova o PL 4.734/2024: consumidor poderá cancelar assinaturas com renovação automática na hora, pelo mesmo canal da contratação.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da matéria oficial e dos dados abertos da Câmara, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: nenhuma empresa nomeada; citação literal do relator conferida; deixa claro que é projeto; opinião sobre a prática, não sobre empresa específica. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/camara-aprova-pl-4734-cancelamento-imediato-assinaturas-renovacao-automatica-mesmo-canal.jpg",
+  "credito": "Foto: Bruno Spada/Câmara dos Deputados",
+  "alt": "Deputado Kim Kataguiri, relator, discursa no Plenário da Câmara",
+  "licenca": "Uso livre e gratuito com crédito no formato Nome do Fotógrafo/Câmara dos Deputados",
+  "origem": "https://www.camara.leg.br/midias/image/2026/12/img20261208192042982.jpg",
+  "pagina": "https://www.camara.leg.br/noticias/1327524-camara-aprova-direito-do-consumidor-ao-cancelamento-imediato-de-contratos-com-renovacao-automatica"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-09T02:32:06-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-09T02:32:06-03:00"
+}
