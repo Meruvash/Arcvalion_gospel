@@ -1,0 +1,189 @@
+{
+ "slug": "pl-6088-fracao-minima-parcelamento-imovel-rural-5000-m2-comissao-agricultura-senado-aprova",
+ "data": "2026-12-09",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Comissão do Senado aprova fração mínima de 5.000 m² para dividir imóvel rural",
+ "lide": "A Comissão de Agricultura do Senado aprovou nesta quarta-feira (9) o PL 6088/2023, que reduz para 5.000 m² a fração mínima de parcelamento do imóvel rural. Pelo parecer do relator, Wellington Fagundes (PL-MT), a regra só vale para imóveis com infraestrutura viária e energética adequada. Segundo o parecer, a área mínima exigida hoje é de dois hectares.",
+ "por_que_importa": "A fração mínima define o menor pedaço em que um imóvel rural pode ser dividido e registrado. Com o limite atual, herdeiros e pequenos compradores muitas vezes não conseguem escriturar partes menores; o relator diz que a regra virou burocracia e que exceções vêm sendo abertas a conta-gotas.",
+ "numeros": [
+  [
+   "5.000 m²",
+   "é a nova fração mínima proposta, equivalente a meio hectare",
+   "PL 6088/2023 e parecer na CRA"
+  ],
+  [
+   "2 hectares",
+   "é a área que, segundo o relator, deixou de ser necessária para garantir a função social do imóvel",
+   "Parecer do senador Wellington Fagundes"
+  ],
+  [
+   "1 comissão",
+   "analisou o projeto no Senado: a de Agricultura, à qual foi distribuído com exclusividade",
+   "Parecer do senador Wellington Fagundes"
+  ]
+ ],
+ "corpo": [
+  "O projeto é do deputado Zé Trovão e veio da Câmara. Ele muda a Lei 5.868/1972 e revoga as alíneas a, b e c do § 1º e o § 2º do art. 8º. O relator apresentou emenda de redação para condicionar o meio hectare à existência de acesso viário e energia, argumentando que isso evita a favelização das áreas rurais.",
+  "No parecer, Fagundes lembra que a Lei 13.001/2014 já abriu exceções à fração mínima em alguns casos e defende resolver a questão de uma vez. Segundo o autor, a diminuição da fração é uma demanda antiga da população."
+ ],
+ "no_brasil": "O Senado ainda não informou o próximo passo; como a emenda do relator acrescenta uma condição, o texto pode ter de voltar à Câmara. Até a lei mudar, vale a fração mínima atual, e divisões menores dependem das exceções já previstas.",
+ "critica": [
+  {
+   "fonte": "Senador Wellington Fagundes (PL-MT), relator, no parecer",
+   "texto": "A Fração Mínima de Parcelamento deve ser 0,5 hectare, como previsto na proposição.",
+   "citacao": true,
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/9fa053cc-d12d-44c0-af2e-0fdf166883d3"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "\"Infraestrutura viária e energética adequada\" não tem definição no texto: cartórios e prefeituras vão interpretar cada caso, e lotes de meio hectare em área rural também facilitam chacreamentos que viram bairro sem a estrutura de cidade.",
+   "citacao": false,
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/9fa053cc-d12d-44c0-af2e-0fdf166883d3"
+  }
+ ],
+ "para_quem": [
+  "Herdeiros e famílias que querem dividir e registrar parte de um imóvel rural",
+  "Pequenos compradores de terra rural com acesso e energia",
+  "Até a lei: vale a fração mínima atual e as exceções já previstas"
+ ],
+ "nao_e_para": [
+  "Não é lei: o texto ainda não foi sancionado",
+  "Não vale para imóvel sem acesso viário e energia, pela emenda do relator",
+  "Não dispensa registro, georreferenciamento nem regras ambientais"
+ ],
+ "veredito": "Meio hectare com estrada e luz é terra suficiente para produzir e morar, e a regra atual empurra famílias para a informalidade. A condição de infraestrutura é sensata, mas precisa de critério claro, ou vira motivo de recusa em cartório.",
+ "fontes": [
+  {
+   "nome": "Senado Federal: parecer do senador Wellington Fagundes ao PL 6088/2023 na CRA",
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/9fa053cc-d12d-44c0-af2e-0fdf166883d3",
+   "data": "09/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos: resultado da 27ª reunião da CRA de 9/12/2026",
+   "url": "https://legis.senado.leg.br/dadosabertos/comissao/reuniao/15147",
+   "data": "09/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 57,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Divisão e registro de imóveis rurais pequenos, com efeito em herança e acesso à terra"
+  },
+  "origem": {
+   "nome": "Senado Federal, CRA",
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/9fa053cc-d12d-44c0-af2e-0fdf166883d3"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Alcança proprietários e herdeiros de imóveis rurais em todo o país; ainda falta etapa final"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Direito agrário e regularização da terra do produtor"
+   },
+   "atualidade": {
+    "pontos": 14,
+    "porque": "Aprovado pela Comissão de Agricultura do Senado nesta quarta-feira, 9/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Parecer e resultado oficial da reunião lidos"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Explicamos a condição de infraestrutura incluída pelo relator"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Utilidade: dividir terra em herança (2)",
+    "Proximidade: nacional (2)",
+    "Personagem com nome: Wellington Fagundes (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Parecer da CRA ao PL 6088/2023: fração mínima de parcelamento do imóvel rural",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Direito agrário",
+  "coleta": "2026-12-09",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no parecer e no resultado oficial da reunião",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "se o texto volta à Câmara ou segue à sanção"
+  },
+  "duplicidade": {
+   "grupo": "Fração mínima de parcelamento",
+   "itens": [
+    "PL 6088/2023"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber qual o tamanho mínimo para dividir e registrar imóvel rural",
+   "entidades": [
+    "PL 6088/2023",
+    "fração mínima de parcelamento",
+    "Lei 5.868/1972",
+    "Wellington Fagundes",
+    "Zé Trovão"
+   ],
+   "termos": [
+    "fração mínima de parcelamento rural 5000 m2",
+    "dividir imóvel rural tamanho mínimo",
+    "PL 6088 2023"
+   ],
+   "atualizacao": "atualizar com o envio à sanção ou o retorno à Câmara"
+  },
+  "agro": {
+   "demanda": "Família que quer partilhar ou vender parte pequena de imóvel rural e não consegue registrar",
+   "prazo": "aprovado na CRA em 9/12/2026; próxima etapa a confirmar",
+   "quem": "Proprietários, herdeiros e compradores de pequenas áreas rurais"
+  }
+ },
+ "descricao_seo": "Comissão de Agricultura do Senado aprova PL 6088/2023: fração mínima de 5.000 m² para dividir imóvel rural com acesso viário e energia.",
+ "instituicao": "Senado Federal",
+ "editora": "Senado Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do parecer e do resultado da reunião, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: conteúdo copiado do parecer e da emenda; a área atual de dois hectares está atribuída ao relator; frase citada literalmente do parecer; a nota não afirma o próximo passo e diz que o texto pode voltar à Câmara; a crítica está marcada como análise nossa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-6088-fracao-minima-parcelamento-imovel-rural-5000-m2-comissao-agricultura-senado-aprova.jpg",
+  "credito": "Théodore Rousseau, A lagoa (1855), The Metropolitan Museum of Art",
+  "alt": "Pintura do século XIX com gado bebendo numa lagoa entre árvores, num campo aberto",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/rl/original/DP-34502-001.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/459115"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-09T16:53:39-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-09T16:53:39-03:00"
+}
