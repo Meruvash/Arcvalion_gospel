@@ -28,7 +28,8 @@
  ],
  "corpo": [
   "Segundo a Agência Senado, a PEC também corta 30% do custeio, exceto saúde e educação, e proíbe novas vinculações de receita até 2030. O projeto de lei eleva de 20% para 25% a CSLL dos bancos, cria um adicional de 10% no Imposto de Renda de empresários do agronegócio com altos rendimentos e uma Cide sobre big techs.",
-  "As medidas foram apresentadas pelos ministros Dario Durigan (Fazenda) e Bruno Moretti (Planejamento), com o futuro ministro da Fazenda, Luiz Carlos Trabuco. O governo quer aprovar as propostas ainda neste ano. Em novembro, o Congresso já aprovou a primeira etapa do ajuste (Lei Complementar 239)."
+  "As medidas foram apresentadas pelos ministros Dario Durigan (Fazenda) e Bruno Moretti (Planejamento), com o futuro ministro da Fazenda, Luiz Carlos Trabuco. O governo quer aprovar as propostas ainda neste ano. Em novembro, o Congresso já aprovou a primeira etapa do ajuste (Lei Complementar 239).",
+  "Atualização (08/12): Jaques Wagner (PT-BA) protocolou no Senado a PEC 26/2026, com outros 26 parlamentares; o texto também corta 20% dos benefícios tributários. Na Câmara, foi aprovada urgência para o PL 6.155/2026, que taxa big techs, bancos e altas rendas, inclusive da atividade rural."
  ],
  "no_brasil": "Nada muda por enquanto: a PEC precisa de três quintos dos votos em dois turnos na Câmara e no Senado, e o projeto de lei também depende do Congresso. A tributação de títulos incentivados ficará a cargo de um decreto do Executivo.",
  "critica": [
@@ -73,6 +74,18 @@
    "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pacote-fiscal-preve-aperto-em-limite-de-gastos-e-tributos-bancos",
    "data": "07/12/2026",
    "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Senado: Jaques Wagner apresenta PEC de ajuste fiscal com economia anual de R$ 78,4 bi (08/12/2026)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/jaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi",
+   "data": "08/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Câmara: Deputados aprovam urgência para projeto do segundo pacote fiscal do governo (08/12/2026)",
+   "url": "https://www.camara.leg.br/noticias/1327439-deputados-aprovam-urgencia-para-projeto-do-segundo-pacote-fiscal-do-governo",
+   "data": "08/12/2026",
+   "tipo": "primaria"
   }
  ],
  "crivo": {
@@ -184,8 +197,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-08T02:28:51-03:00",
+  "data": "2026-12-09T02:26:12-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-08T02:28:51-03:00"
+ "publicado_em": "2026-12-08T02:28:51-03:00",
+ "atualizado_em": "2026-12-09T02:26:12-03:00"
 }
