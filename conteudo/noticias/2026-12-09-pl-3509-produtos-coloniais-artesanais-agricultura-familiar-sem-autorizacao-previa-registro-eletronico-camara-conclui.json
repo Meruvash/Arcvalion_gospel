@@ -1,0 +1,190 @@
+{
+ "slug": "pl-3509-produtos-coloniais-artesanais-agricultura-familiar-sem-autorizacao-previa-registro-eletronico-camara-conclui",
+ "data": "2026-12-09",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Câmara conclui projeto que libera venda de produto colonial sem autorização prévia",
+ "lide": "A Comissão de Constituição e Justiça da Câmara aprovou na terça-feira (8) a redação final do PL 3509/2023, que dispensa o agricultor familiar de autorização governamental prévia para fabricar e vender em todo o país produtos coloniais ou artesanais, como embutidos, queijos e doces, bastando um registro eletrônico automático de cada produto. O texto segue para o Senado.",
+ "por_que_importa": "Hoje, para vender fora do município, o pequeno produtor esbarra em licenças e inspeções pensadas para a indústria. O projeto troca a autorização prévia por registro eletrônico, rotulagem e fiscalização de caráter orientador, o que pode abrir mercado para a agroindústria familiar que hoje vende na informalidade.",
+ "numeros": [
+  [
+   "0",
+   "autorizações prévias exigidas para fabricar, distribuir e vender, observadas as normas de escala, higiene e boas práticas",
+   "Redação final, art. 2º"
+  ],
+  [
+   "1 registro",
+   "eletrônico automático por produto, feito antes da primeira venda no órgão definido em regulamento",
+   "Redação final, art. 3º, I"
+  ],
+  [
+   "2023",
+   "foi o ano de apresentação; o projeto passou sem recurso ao Plenário e terminou na CCJ",
+   "Câmara dos Deputados, tramitação do PL 3509/2023"
+  ]
+ ],
+ "corpo": [
+  "O projeto é do deputado Cobalchini (MDB-SC), e a redação final, do relator Pedro Lupion (Republicanos-PR). Vale para produtos de origem animal ou vegetal feitos em pequena escala por agricultores familiares que controlam todas as etapas e definem as próprias receitas. Produtos com risco sanitário relevante podem exigir capacitação prévia em boas práticas e rastreabilidade, conforme regulamento.",
+  "O rótulo deve trazer o produtor responsável, a forma de conservação e a validade. Produtos feitos com acompanhamento técnico de servidores ou profissionais credenciados podem levar selo distintivo. O agricultor responde pela segurança do alimento, e o descumprimento das regras é infração sanitária."
+ ],
+ "no_brasil": "No Senado, o texto ainda passa pelas comissões. Se virar lei, o registro eletrônico e as exigências por tipo de produto dependem de regulamento. Até lá, valem as regras atuais de inspeção sanitária, como o Selo Arte e os serviços municipais e estaduais.",
+ "critica": [
+  {
+   "fonte": "Redação final do PL 3509/2023, art. 7º, parágrafo único",
+   "texto": "A fiscalização e a inspeção de que trata o caput deste artigo têm natureza prioritariamente orientadora.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207453"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "Trocar a autorização prévia por registro automático transfere o controle para depois da venda. Sem estrutura de fiscalização e com o regulamento ainda por fazer, o risco é de alimento de origem animal circular pelo país sem que ninguém o tenha visto antes.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207453"
+  }
+ ],
+ "para_quem": [
+  "Agricultor familiar com CAF que faz queijo, salame, doce, conserva ou pão para vender",
+  "Feiras, mercados e lojas que compram da agroindústria familiar",
+  "Até a lei: valem as inspeções municipal, estadual e federal e o Selo Arte"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa pelo Senado",
+  "Não dispensa rótulo, boas práticas nem fiscalização sanitária",
+  "Não vale para indústria ou produção em grande escala"
+ ],
+ "veredito": "Corrige uma injustiça antiga: o queijo da colônia não pode ser tratado como produto de fábrica. O Senado precisa só garantir que o regulamento venha rápido e que a fiscalização orientadora não vire ausência de fiscalização nos produtos de origem animal.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: redação final do PL 3509/2023 (RDF 1 CCJC), relator Pedro Lupion",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207453",
+   "data": "30/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: tramitação do PL 3509/2023",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2373663/tramitacoes",
+   "data": "08/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 58,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Comercialização de produtos da agroindústria familiar, renda direta do pequeno produtor"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CCJC",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3207453"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Alcança a agroindústria familiar de todo o país; depende do Senado e de regulamento"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Renda e comercialização do agricultor familiar, ao lado do eixo da aba"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Redação final aprovada em 8/12/2026; o texto vai ao Senado"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Redação final e tramitação oficial lidas"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Explicamos o que muda na prática para quem vende produto colonial"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: redação final (2)",
+    "Ato de quem tem poder: Câmara conclui (2)",
+    "Utilidade: como vender produto artesanal (2)",
+    "Proximidade: nacional (1)",
+    "Personagem com nome: Cobalchini e Lupion (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "RDF 1 CCJC ao PL 3509/2023: produtos alimentícios coloniais ou artesanais da agricultura familiar",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Agroindústria familiar",
+  "coleta": "2026-12-09",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na redação final e na tramitação oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "posição do Ministério da Agricultura e da Anvisa e data de chegada ao Senado"
+  },
+  "duplicidade": {
+   "grupo": "Agroindústria familiar",
+   "itens": [
+    "PL 3509/2023"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-04-pl-1540-politica-feiras-livres-agricultura-familiar-taxas-alvaras-comissao-agricultura-aprova"
+  },
+  "seo": {
+   "intencao": "saber se o agricultor familiar pode vender queijo e salame sem autorização",
+   "entidades": [
+    "PL 3509/2023",
+    "produtos coloniais",
+    "agricultura familiar",
+    "Cobalchini",
+    "Pedro Lupion",
+    "registro eletrônico"
+   ],
+   "termos": [
+    "venda produto colonial sem autorização",
+    "produtos artesanais agricultura familiar lei",
+    "PL 3509 2023"
+   ],
+   "atualizacao": "atualizar com a tramitação no Senado"
+  },
+  "agro": {
+   "demanda": "Agricultor familiar que fabrica produto colonial e não consegue autorização para vender fora do município",
+   "prazo": "aprovado na Câmara; aguarda o Senado",
+   "quem": "Agroindústrias familiares de produtos coloniais e artesanais"
+  }
+ },
+ "descricao_seo": "Câmara conclui PL 3509/2023: agricultor familiar poderá vender produto colonial no país sem autorização prévia, com registro eletrônico.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da redação final e da tramitação, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: regras copiadas dos artigos da redação final; trecho citado literalmente do art. 7º; a crítica está marcada como análise nossa; exemplos de produtos (queijo, embutidos, doces) são ilustrativos e o texto legal fala em produtos de origem animal ou vegetal; a nota diz que o texto não é lei. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-3509-produtos-coloniais-artesanais-agricultura-familiar-sem-autorizacao-previa-registro-eletronico-camara-conclui.jpg",
+  "credito": "Antoine Vollon, Natureza-morta com queijo (provavelmente fim da década de 1870), The Metropolitan Museum of Art",
+  "alt": "Pintura do século XIX com queijo sobre palha, tigela de leite, cebolas penduradas e tomates numa mesa",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DT1989.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/437916"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-09T02:36:52-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-09T02:36:52-03:00"
+}
