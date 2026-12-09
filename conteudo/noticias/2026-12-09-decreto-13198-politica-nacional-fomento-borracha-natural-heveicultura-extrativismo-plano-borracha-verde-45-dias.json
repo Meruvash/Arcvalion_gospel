@@ -1,0 +1,189 @@
+{
+ "slug": "decreto-13198-politica-nacional-fomento-borracha-natural-heveicultura-extrativismo-plano-borracha-verde-45-dias",
+ "data": "2026-12-09",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Boa notícia",
+ "titulo": "Governo cria política nacional da borracha natural e plano para seringal em 45 dias",
+ "lide": "O governo federal instituiu a Política Nacional de Fomento da Borracha Natural Brasileira pelo Decreto 13.198, publicado no Diário Oficial de terça-feira (8). A política vale para a seringueira cultivada e para a borracha extrativista e será executada pelo plano Borracha+Verde, que o Ministério da Agricultura tem 45 dias para elaborar, informou a pasta.",
+ "por_que_importa": "O país ainda importa boa parte da borracha que usa, segundo o próprio governo, e o produtor nacional disputa preço com o produto de fora. A política promete integrar a cadeia do seringal à indústria, buscar mais produtividade e renda e respeitar os territórios de indígenas e comunidades tradicionais que vivem da extração.",
+ "numeros": [
+  [
+   "45 dias",
+   "é o prazo, a partir de 8 de dezembro, para o Ministério da Agricultura elaborar o plano Borracha+Verde",
+   "Ministério da Agricultura, 08/12/2026"
+  ],
+  [
+   "5 ministérios",
+   "participam do plano: Agricultura, Desenvolvimento Agrário, Indústria e Comércio, Fazenda e Meio Ambiente",
+   "Ministério da Agricultura, 08/12/2026"
+  ],
+  [
+   "5 anos",
+   "é o prazo máximo para revisão do plano",
+   "Ministério da Agricultura, 08/12/2026"
+  ]
+ ],
+ "corpo": [
+  "Entre as diretrizes estão o desenvolvimento sustentável da cadeia para atender o mercado nacional, a competitividade e a rentabilidade da borracha brasileira e a valorização do produto nos mercados interno e externo, com padrões de qualidade. A política também prevê inclusão socioprodutiva e mais autossuficiência do país.",
+  "O plano terá participação de representantes da cadeia, inclusive indígenas e comunidades tradicionais. Para o secretário de Política Agrícola, Guilherme Campos, a borracha é matéria-prima estratégica, da qual o país ainda é muito dependente de importações; o ministro André de Paula disse que a meta é que o desenvolvimento da cadeia se traduza em mais renda para as famílias que vivem da borracha."
+ ],
+ "no_brasil": "O decreto cria diretrizes; o que muda no bolso do produtor depende do plano Borracha+Verde, que deve sair até o fim de janeiro de 2027, e dos instrumentos que ele trouxer, como crédito, preço mínimo e assistência técnica. Até lá, valem as políticas atuais para a borracha.",
+ "critica": [
+  {
+   "fonte": "Guilherme Campos, secretário de Política Agrícola do Ministério da Agricultura",
+   "texto": "Estamos falando de uma matéria-prima estratégica para o país, da qual ainda somos muito dependentes de importações.",
+   "citacao": true,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/governo-federal-institui-politica-nacional-de-fomento-da-borracha-natural-brasileira"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "O decreto não traz dinheiro, meta de produção nem instrumento novo de preço: tudo fica para um plano a ser escrito em 45 dias. A cadeia já teve políticas da borracha no passado, e o seringueiro extrativista costuma ser o elo que menos ganha.",
+   "citacao": false,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/governo-federal-institui-politica-nacional-de-fomento-da-borracha-natural-brasileira"
+  }
+ ],
+ "para_quem": [
+  "Produtor de seringueira cultivada e usinas de beneficiamento",
+  "Seringueiros extrativistas, indígenas e comunidades tradicionais que vivem do látex",
+  "Até o plano: valem as políticas atuais para a borracha"
+ ],
+ "nao_e_para": [
+  "Não cria crédito nem preço mínimo novo por si só",
+  "Não muda a tarifa de importação da borracha",
+  "Não substitui o plano Borracha+Verde, ainda a ser elaborado"
+ ],
+ "veredito": "Ter uma política nacional para a borracha é um passo certo para quem vive do seringal. Mas decreto de diretriz não paga o látex: o teste é se o plano Borracha+Verde vai trazer preço e crédito que cheguem ao seringueiro, e não só à indústria.",
+ "fontes": [
+  {
+   "nome": "Ministério da Agricultura e Pecuária: Governo Federal institui Política Nacional de Fomento da Borracha Natural Brasileira",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/governo-federal-institui-politica-nacional-de-fomento-da-borracha-natural-brasileira",
+   "data": "08/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos de Legislação: Decreto nº 13.198, de 07/12/2026",
+   "url": "https://legis.senado.leg.br/dadosabertos/legislacao/lista?tipo=DEC&numero=13198&ano=2026",
+   "data": "07/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 56,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Política federal para a cadeia da borracha natural, cultivada e extrativista"
+  },
+  "origem": {
+   "nome": "Ministério da Agricultura e Pecuária",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/governo-federal-institui-politica-nacional-de-fomento-da-borracha-natural-brasileira"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Alcança produtores de seringueira e extrativistas; o efeito depende do plano a ser elaborado"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Política agrícola para uma cadeia produtiva rural, com peso na Amazônia"
+   },
+   "atualidade": {
+    "pontos": 14,
+    "porque": "Decreto publicado no Diário Oficial de 8/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Nota oficial do Ministério e registro do decreto nos dados abertos do Senado"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Mostramos o que o decreto faz e o que ainda depende do plano"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: decreto e nota oficial (2)",
+    "Ato de quem tem poder: decreto presidencial (2)",
+    "Proximidade: Amazônia e regiões produtoras (2)",
+    "Prazo: plano em 45 dias (2)",
+    "Personagem com nome: André de Paula (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Governo Federal institui Política Nacional de Fomento da Borracha Natural Brasileira",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Borracha natural",
+  "coleta": "2026-12-09",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na nota do Ministério e no registro do decreto no Senado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "íntegra do decreto no Diário Oficial, fora do ar para nós; dados de importação de borracha"
+  },
+  "duplicidade": {
+   "grupo": "Borracha natural",
+   "itens": [
+    "Decreto 13.198/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que muda para o produtor de borracha com a nova política nacional",
+   "entidades": [
+    "Decreto 13.198/2026",
+    "Política Nacional de Fomento da Borracha Natural",
+    "Borracha+Verde",
+    "heveicultura",
+    "Ministério da Agricultura"
+   ],
+   "termos": [
+    "política nacional borracha natural",
+    "decreto 13.198 borracha",
+    "plano Borracha+Verde seringueiro"
+   ],
+   "atualizacao": "atualizar com a publicação do plano Borracha+Verde"
+  },
+  "agro": {
+   "demanda": "Seringueiro ou heveicultor que espera preço, crédito ou assistência para a borracha",
+   "prazo": "plano Borracha+Verde em até 45 dias a partir de 8/12/2026",
+   "quem": "Produtores de seringueira, extrativistas e usinas de beneficiamento"
+  }
+ },
+ "descricao_seo": "Decreto 13.198 cria a Política Nacional de Fomento da Borracha Natural; plano Borracha+Verde deve sair em 45 dias, segundo o Ministério da Agricultura.",
+ "instituicao": "Ministério da Agricultura e Pecuária",
+ "editora": "Ministério da Agricultura e Pecuária",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota oficial e do registro do decreto, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: diretrizes, prazos e ministérios atribuídos à nota oficial do Ministério; número e data do decreto conferidos nos dados abertos do Senado; frase do secretário citada literalmente; a crítica está marcada como análise nossa; a nota diz que o decreto não cria crédito nem preço por si só. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/decreto-13198-politica-nacional-fomento-borracha-natural-heveicultura-extrativismo-plano-borracha-verde-45-dias.jpg",
+  "credito": "Foto: Fernando Frazão/Agência Brasil (arquivo)",
+  "alt": "Indígena do povo Rikbaktsa ao lado de seringueira sangrada, com o látex escorrendo para um recipiente (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/LfL_hWnX0xh30wCJnA2TTnKac8E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/04/18/_d6a4328_1.jpg?itok=4_QzA5FI",
+  "pagina": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2025-04/povo-rikbaktsa-volta-extrair-latex-sem-patroes-e-respeitando-mata"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-09T02:42:48-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-09T02:42:48-03:00"
+}
