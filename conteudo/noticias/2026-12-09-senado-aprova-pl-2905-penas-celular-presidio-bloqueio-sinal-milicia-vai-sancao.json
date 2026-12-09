@@ -1,0 +1,189 @@
+{
+ "slug": "senado-aprova-pl-2905-penas-celular-presidio-bloqueio-sinal-milicia-vai-sancao",
+ "data": "2026-12-09",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Senado aprova até seis anos de prisão para quem levar celular a presídio",
+ "lide": "O Senado aprovou na terça-feira (8) o PL 2.905/2022, que endurece as penas para a entrada e o uso de celulares em presídios e obriga as operadoras a fornecer tecnologia para bloquear o sinal nas unidades. Quem facilitar a entrada dos aparelhos poderá pegar de quatro a seis anos de reclusão. O texto segue para sanção, informou a Agência Senado.",
+ "por_que_importa": "Celular dentro da cadeia é a ferramenta com que facções comandam crimes, extorsões e ataques do lado de fora. Fechar essa porta mexe com a segurança de famílias em todo o país, inclusive em Rondônia.",
+ "numeros": [
+  [
+   "4 a 6 anos",
+   "de reclusão para quem facilitar a entrada de celular; hoje são 3 meses a 1 ano de detenção",
+   "Agência Senado, 08/12/2026"
+  ],
+  [
+   "4 anos",
+   "é a pena máxima prevista para o preso em regime fechado flagrado com aparelho sem autorização judicial",
+   "Agência Senado, 08/12/2026"
+  ],
+  [
+   "6 a 12 anos",
+   "é a nova pena para constituição de milícia privada; hoje são 4 a 8",
+   "Agência Senado, 08/12/2026"
+  ]
+ ],
+ "corpo": [
+  "O texto é o substitutivo da Câmara ao projeto apresentado no Senado em 2005. Hoje, o preso flagrado com celular comete só falta grave; com a mudança, passa a cometer crime. Diretores e agentes que deixarem de impedir o acesso aos aparelhos poderão pegar até quatro anos. O projeto prevê ainda cadastro biométrico obrigatório dos presos e revista do preso antes e depois das visitas.",
+  "O relator na CCJ, Hamilton Mourão (Republicanos-RS), apresentou quatro emendas e tirou a milícia privada da lista expressa de crimes hediondos. Celulares apreendidos poderão ser destruídos com autorização judicial."
+ ],
+ "no_brasil": "O presidente tem 15 dias úteis para sancionar ou vetar. Se virar lei, as operadoras terão de colaborar com o bloqueio de sinal e os presídios poderão usar detectores de metais e inspeção por imagens nas visitas, quando houver equipamento.",
+ "critica": [
+  {
+   "fonte": "Agência Senado, sobre a regra atual",
+   "texto": "Atualmente a posse de celular por detento é considerada falta grave, sujeita a sanções disciplinares, como a perda de benefícios e a regressão de regime.",
+   "citacao": true,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/senado-aprova-aumento-de-penas-para-uso-de-celulares-em-presidios"
+  },
+  {
+   "fonte": "Ponto de atenção, segundo a Agência Senado",
+   "texto": "O texto também garante visita em dias alternativos para parentes que não puderem ir nos dias marcados por causa de trabalho ou estudo.",
+   "citacao": false,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/senado-aprova-aumento-de-penas-para-uso-de-celulares-em-presidios"
+  }
+ ],
+ "para_quem": [
+  "Agentes penitenciários e diretores de presídios",
+  "Famílias de presos que fazem visitas",
+  "Moradores de cidades atingidas por ordens vindas de dentro das cadeias"
+ ],
+ "nao_e_para": [
+  "Não é lei ainda: depende de sanção",
+  "O bloqueio de sinal depende de tecnologia e de cooperação das operadoras",
+  "A milícia privada saiu da lista expressa de crimes hediondos"
+ ],
+ "veredito": "Vale acompanhar a sanção. Celular na cela é crime organizado com escritório pago pelo contribuinte. Punir quem leva o aparelho e bloquear o sinal são medidas óbvias; o desafio será fiscalizar de verdade.",
+ "versiculo": {
+  "texto": "Praticar a justiça é alegria para o justo, mas espanto para os que praticam a iniquidade.",
+  "referencia": "Provérbios 21.15",
+  "traducao": "ARC"
+ },
+ "fontes": [
+  {
+   "nome": "Agência Senado: Senado aprova aumento de penas para uso de celulares em presídios (08/12/2026)",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/senado-aprova-aumento-de-penas-para-uso-de-celulares-em-presidios",
+   "data": "08/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos: PL 2.905/2022 (substitutivo da Câmara)",
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?codigoMateria=155313",
+   "data": "08/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Combate ao comando do crime de dentro dos presídios por celular"
+  },
+  "origem": {
+   "nome": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/senado-aprova-aumento-de-penas-para-uso-de-celulares-em-presidios"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 5,
+    "porque": "Projeto aprovado pelo Congresso que ainda depende de sanção"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Segurança pública, efeito indireto para as famílias"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Aprovado na terça-feira, 08/12, dentro de 48 horas"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Matéria oficial do Senado e situação conferida nos dados abertos"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Compara a regra de hoje com a que passa a valer"
+   }
+  },
+  "publico": {
+   "pontos": 14,
+   "eixos": {
+    "valor": 6,
+    "viral": 6,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: dados abertos do Senado (2)",
+    "Proximidade: nacional (2)",
+    "Personagens com nome: Hamilton Mourão (1)",
+    "Tema que já mobiliza o público: crime organizado (4)",
+    "Utilidade: o que muda nas penas (3)",
+    "Passagem bíblica que um pastor usaria: Provérbios 21.15 (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Senado aprova aumento de penas para uso de celulares em presídios",
+  "nucleo": "A - Brasil",
+  "categoria": "Segurança / Congresso",
+  "coleta": "2026-12-09",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na Agência Senado e nos dados abertos",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "redação final enviada à sanção"
+  },
+  "duplicidade": {
+   "grupo": "PL 2.905/2022",
+   "itens": [
+    "Agência Senado 08/12"
+   ],
+   "ja_publicado_por_nos": false
+  },
+  "seo": {
+   "intencao": "saber qual a pena para levar celular para presídio",
+   "entidades": [
+    "PL 2.905/2022",
+    "celular em presídio",
+    "Senado",
+    "Hamilton Mourão",
+    "Lei de Execução Penal"
+   ],
+   "termos": [
+    "pena celular presídio",
+    "pl 2905/2022",
+    "bloqueio sinal celular presídio"
+   ],
+   "atualizacao": "sanção ou veto"
+  }
+ },
+ "descricao_seo": "Senado aprova o PL 2.905/2022: pena de 4 a 6 anos para quem levar celular a presídio, crime para preso com aparelho e bloqueio de sinal.",
+ "instituicao": "Senado Federal",
+ "editora": "Senado Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da matéria oficial e dos dados abertos do Senado, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: penas atribuídas à fonte; deixa claro que depende de sanção; citação literal conferida; opinião sobre a medida, sem acusar pessoa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/senado-aprova-pl-2905-penas-celular-presidio-bloqueio-sinal-milicia-vai-sancao.jpg",
+  "credito": "Foto: Carlos Moura/Agência Senado",
+  "alt": "Senador Hamilton Mourão, relator, discursa da bancada no plenário do Senado",
+  "licenca": "Reprodução autorizada mediante citação da Agência Senado",
+  "origem": "https://www12.senado.leg.br/noticias/materias/2026/12/08/senado-aprova-aumento-de-penas-para-uso-de-celulares-em-presidios/20261208_07652cm.jpg",
+  "pagina": "https://www12.senado.leg.br/noticias/materias/2026/12/08/senado-aprova-aumento-de-penas-para-uso-de-celulares-em-presidios"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-09T02:29:53-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-09T02:29:53-03:00"
+}
