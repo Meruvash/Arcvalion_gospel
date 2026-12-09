@@ -28,7 +28,8 @@
  ],
  "corpo": [
   "Segundo o Rondoniagora, Jean Oliveira foi condenado pelo Tribunal de Justiça de Rondônia por corrupção passiva e disputou a eleição amparado por liminar do STJ. A Sexta Turma do STJ revogou a medida por unanimidade. Para o procurador Leonardo Trevizani Caberlon, isso restabeleceu a inelegibilidade, já que o registro foi deferido com a ressalva de nova aferição posterior.",
-  "O advogado Nelson Canedo sustenta que o registro transitou em julgado sem recurso do MP e que a Súmula 47 do TSE fixa a data da eleição como limite para novas causas de inelegibilidade. A primeira suplente da federação, Rosangela Donadon, também pediu providências."
+  "O advogado Nelson Canedo sustenta que o registro transitou em julgado sem recurso do MP e que a Súmula 47 do TSE fixa a data da eleição como limite para novas causas de inelegibilidade. A primeira suplente da federação, Rosangela Donadon, também pediu providências.",
+  "Atualização (07/12): a relatora no TRE-RO, juíza Úrsula Gonçalves Theodoro de Faria Souza, adiou a análise do pedido de suspensão, pediu informações urgentes ao STJ e ao TJRO e quer que o colegiado julgue o caso antes da diplomação, informou o Rondoniagora."
  ],
  "no_brasil": "O TRE-RO ainda vai decidir. Se acolher o MP, os votos de Jean Oliveira podem ser recontados e a cadeira pode mudar de mãos; se acolher a defesa, ele é diplomado normalmente. Cabe recurso ao TSE em qualquer dos casos.",
  "critica": [
@@ -72,6 +73,12 @@
    "nome": "O Observador: Nelson Canedo afirma que decisão posterior às eleições não pode alterar o resultado das urnas (06/12/2026)",
    "url": "https://www.oobservador.com/2026/12/nelson-canedo-afirma-que-decisao.html",
    "data": "06/12/2026",
+   "tipo": "reportagem_local"
+  },
+  {
+   "nome": "Rondoniagora: Juíza requisita informações urgentes ao STJ e TJRO e pede que TRE decida sobre inelegibilidade de Jean Oliveira antes da diplomação (08/12/2026)",
+   "url": "https://www.rondoniagora.com/politica/juiza-requisita-informacoes-urgentes-ao-stj-e-tjro-e-pede-que-tre-decida-sobre-inelegibilidade-de-jean-oliveira-antes-da-diplomacao",
+   "data": "08/12/2026",
    "tipo": "reportagem_local"
   }
  ],
@@ -183,8 +190,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-07T02:27:40-03:00",
+  "data": "2026-12-09T02:27:40-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-07T02:27:40-03:00"
+ "publicado_em": "2026-12-07T02:27:40-03:00",
+ "atualizado_em": "2026-12-09T02:27:40-03:00"
 }
