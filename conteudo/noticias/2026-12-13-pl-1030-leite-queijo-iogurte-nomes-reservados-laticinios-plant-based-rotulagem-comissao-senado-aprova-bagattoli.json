@@ -1,0 +1,197 @@
+{
+ "slug": "pl-1030-leite-queijo-iogurte-nomes-reservados-laticinios-plant-based-rotulagem-comissao-senado-aprova-bagattoli",
+ "data": "2026-12-13",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Comissão do Senado aprova reservar leite, queijo e iogurte a produtos de origem animal",
+ "lide": "A Comissão de Agricultura do Senado aprovou na quarta-feira (9) o PL 1030/2026, que reserva aos produtos lácteos palavras como leite, queijo, manteiga, requeijão e iogurte e proíbe que similares, inclusive os de origem vegetal, usem rótulos que confundam o consumidor. O relator, Jaime Bagattoli (PL-RO), tirou do texto as regras para carne e mel aprovadas pela Câmara.",
+ "por_que_importa": "Para o produtor de leite, a regra protege o valor do produto na gôndola contra bebidas vegetais apresentadas como leite. Para o consumidor, o texto exige informação clara sobre a composição em rótulos, balcões e cardápios, inclusive digitais.",
+ "numeros": [
+  [
+   "12 termos",
+   "ficam reservados aos lácteos, entre eles leite, queijo, manteiga, requeijão, doce de leite, iogurte e cream cheese, além de outros definidos em regulamento",
+   "Substitutivo do relator, art. 3º"
+  ],
+  [
+   "2018",
+   "é o ano do projeto original na Câmara, da então deputada Tereza Cristina",
+   "Parecer do senador Jaime Bagattoli"
+  ],
+  [
+   "180 dias",
+   "era o prazo para a lei entrar em vigor no texto da Câmara",
+   "Parecer do senador Jaime Bagattoli"
+  ]
+ ],
+ "corpo": [
+  "O projeto aprovado pela Câmara também reservava à carne nomes como bife, hambúrguer, nuggets e linguiça e restringia o uso da palavra mel. No parecer, Bagattoli afirma que misturar lácteos, carne e mel na mesma lei provocaria uma inflação regulatória e poderia gerar insegurança jurídica, e limitou o substitutivo ao leite e seus derivados.",
+  "Pelo substitutivo, fabricante que fizer lácteos e similares terá de usar embalagens com imagens e cores distintas, e restaurantes e mercados deverão informar a natureza do produto vegetal em cardápios e gôndolas. Denominações vegetais já consagradas pelo uso tradicional podem ser mantidas."
+ ],
+ "no_brasil": "O parecer indica que o texto ainda será analisado pelo Plenário do Senado e, por ter sido modificado, voltará à Câmara. Até lá, valem as normas atuais do Ministério da Agricultura e da Anvisa sobre rotulagem de lácteos e de produtos vegetais.",
+ "critica": [
+  {
+   "fonte": "Senador Jaime Bagattoli (PL-RO), relator, no parecer",
+   "texto": "Misturar na mesma legislação os produtos lácteos com outros produtos, como os de origem animal (carne) e mel, provocaria uma inflação regulatória complexa e poderia gerar insegurança jurídica.",
+   "citacao": true,
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/9dec9bb1-5629-4259-b6fa-5fa77ff0605c"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Fabricantes de bebidas e alimentos vegetais costumam argumentar que o consumidor sabe o que compra e que restringir nomes dificulta a concorrência; o próprio texto preserva denominações vegetais já consagradas, o que deve gerar disputa sobre quais termos se enquadram.",
+   "citacao": false,
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/9dec9bb1-5629-4259-b6fa-5fa77ff0605c"
+  }
+ ],
+ "para_quem": [
+  "Produtor de leite e laticínios, inclusive queijarias familiares",
+  "Indústria de bebidas e alimentos vegetais, que terá de mudar rótulos",
+  "Até a lei: valem as normas atuais de rotulagem"
+ ],
+ "nao_e_para": [
+  "Não é lei: passa pelo Plenário do Senado e volta à Câmara",
+  "Não trata mais de carne nem de mel no texto do relator",
+  "Não proíbe a venda de produtos vegetais, só regula nomes e rótulos"
+ ],
+ "veredito": "Leite é leite, e o consumidor tem direito de saber o que compra; para o produtor, o nome é parte do valor. O relator acertou ao focar nos lácteos, mas a exceção para nomes consagrados vai precisar de regulamento claro para não virar brecha.",
+ "fontes": [
+  {
+   "nome": "Senado Federal: parecer do senador Jaime Bagattoli ao PL 1030/2026 na CRA",
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/9dec9bb1-5629-4259-b6fa-5fa77ff0605c",
+   "data": "09/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos: resultado da 27ª reunião da CRA de 9/12/2026",
+   "url": "https://legis.senado.leg.br/dadosabertos/comissao/reuniao/15147",
+   "data": "09/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal: avulso do PL 1030/2026, texto da Câmara",
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/76efc052-5c77-4908-97d3-6c9693f1ce40",
+   "data": "04/03/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 56,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Proteção do nome e do mercado do leite e derivados do produtor rural"
+  },
+  "origem": {
+   "nome": "Senado Federal, CRA",
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/9dec9bb1-5629-4259-b6fa-5fa77ff0605c"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Mexe com toda a cadeia do leite e com a indústria de produtos vegetais; ainda falta o Plenário"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Comercialização do leite, com peso em Rondônia, terra do relator"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Aprovado pela Comissão de Agricultura do Senado em 9/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Parecer, substitutivo, texto da Câmara e resultado oficial lidos"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Mostramos que carne e mel saíram do texto"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 4,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Conflito: leite contra plant based (2)",
+    "Proximidade: relator de Rondônia (2)",
+    "Personagem com nome: Bagattoli e Tereza Cristina (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Parecer da CRA ao PL 1030/2026: denominação e rotulagem de similares aos lácteos",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Leite e rotulagem",
+  "coleta": "2026-12-13",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "conferido no parecer do relator, no avulso e no resultado oficial da reunião",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "se houve ajuste ao parecer na votação; data de votação no Plenário"
+  },
+  "duplicidade": {
+   "grupo": "Rotulagem de lácteos e plant based",
+   "itens": [
+    "PL 1030/2026",
+    "PL 10.556/2018"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se bebida vegetal pode ser chamada de leite",
+   "entidades": [
+    "PL 1030/2026",
+    "plant based",
+    "leite",
+    "Jaime Bagattoli",
+    "Tereza Cristina",
+    "rotulagem"
+   ],
+   "termos": [
+    "leite vegetal nome proibido projeto",
+    "PL 1030 2026 lácteos",
+    "rotulagem plant based Senado"
+   ],
+   "atualizacao": "atualizar com a votação no Plenário do Senado"
+  },
+  "agro": {
+   "demanda": "Produtor de leite e queijaria que perde mercado para similares vendidos com nome de lácteo",
+   "prazo": "aguarda Plenário do Senado e retorno à Câmara",
+   "quem": "Cadeia do leite e indústria de produtos vegetais"
+  }
+ },
+ "descricao_seo": "Comissão do Senado aprova PL 1030/2026: leite, queijo, manteiga e iogurte ficam reservados a lácteos; relator tira carne e mel do texto.",
+ "instituicao": "Senado Federal",
+ "editora": "Senado Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do parecer, do texto da Câmara e do resultado da reunião, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: termos reservados e obrigações copiados do substitutivo; o argumento para retirar carne e mel está citado literalmente do parecer; o outro lado é descrição genérica marcada como análise, sem atribuir fala a empresa; a nota diz que o texto não é lei. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-1030-leite-queijo-iogurte-nomes-reservados-laticinios-plant-based-rotulagem-comissao-senado-aprova-bagattoli.jpg",
+  "credito": "Antoine Vollon, Natureza-morta com queijo (provavelmente fim da década de 1870), The Metropolitan Museum of Art",
+  "alt": "Pintura do século XIX com queijo sobre palha e tigela de leite numa mesa",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DT1989.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/437916"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-13T14:56:45-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-13T14:56:45-03:00"
+}

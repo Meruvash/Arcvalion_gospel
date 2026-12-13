@@ -580,8 +580,8 @@
   "lastmod": "2026-11-28T05:31:23+00:00"
  },
  "https://opaladino.com.br/noticias/categoria/chamada-agro/": {
-  "hash": "d0158239fdfb8b01",
-  "lastmod": "2026-12-13T17:54:45+00:00"
+  "hash": "b529dcf67301274d",
+  "lastmod": "2026-12-13T17:56:58+00:00"
  },
  "https://opaladino.com.br/noticias/categoria/economia-e-negocios/": {
   "hash": "4463178584cb68ad",
@@ -968,32 +968,36 @@
   "lastmod": "2026-11-11T02:34:45-03:00"
  },
  "https://opaladino.com.br/noticias/pagina/2/": {
-  "hash": "13369bdc3df7fc2e",
-  "lastmod": "2026-12-13T17:54:45+00:00"
+  "hash": "e306296a5e53f361",
+  "lastmod": "2026-12-13T17:56:58+00:00"
  },
  "https://opaladino.com.br/noticias/pagina/3/": {
-  "hash": "d6a4b49c26c9830b",
-  "lastmod": "2026-12-13T17:54:45+00:00"
+  "hash": "0d530eff2fff9b09",
+  "lastmod": "2026-12-13T17:56:58+00:00"
  },
  "https://opaladino.com.br/noticias/pagina/4/": {
-  "hash": "32ce2e1ce12b3d7a",
-  "lastmod": "2026-12-13T17:54:45+00:00"
+  "hash": "92d3acbb951212fb",
+  "lastmod": "2026-12-13T17:56:58+00:00"
  },
  "https://opaladino.com.br/noticias/pagina/5/": {
-  "hash": "1e31a12e06fb1cb7",
-  "lastmod": "2026-12-13T17:54:45+00:00"
+  "hash": "9c86a157d0e785e7",
+  "lastmod": "2026-12-13T17:56:58+00:00"
  },
  "https://opaladino.com.br/noticias/pagina/6/": {
-  "hash": "37309d75726536a2",
-  "lastmod": "2026-12-13T17:54:45+00:00"
+  "hash": "d434b905f6f7596d",
+  "lastmod": "2026-12-13T17:56:58+00:00"
  },
  "https://opaladino.com.br/noticias/pagina/7/": {
-  "hash": "6ce1b4cf70ace78e",
-  "lastmod": "2026-12-13T17:54:45+00:00"
+  "hash": "dc97f8825212b0ff",
+  "lastmod": "2026-12-13T17:56:58+00:00"
  },
  "https://opaladino.com.br/noticias/pagina/8/": {
-  "hash": "30b7ad3b149dc25d",
-  "lastmod": "2026-12-13T17:54:45+00:00"
+  "hash": "0bdd3bb89004bd82",
+  "lastmod": "2026-12-13T17:56:58+00:00"
+ },
+ "https://opaladino.com.br/noticias/pagina/9/": {
+  "hash": "0514f4f6469855b9",
+  "lastmod": null
  },
  "https://opaladino.com.br/noticias/pec-seguranca-votacao-senado-maioridade-penal/": {
   "hash": "fd88ce94bc6c1f13",
@@ -1010,6 +1014,10 @@
  "https://opaladino.com.br/noticias/pgpaf-bonus-novembro-pronaf-cacau-laranja-caf-ativo-ate-9-dezembro/": {
   "hash": "97ddd62a7c93e18c",
   "lastmod": "2026-11-19T12:25:46+00:00"
+ },
+ "https://opaladino.com.br/noticias/pl-1030-leite-queijo-iogurte-nomes-reservados-laticinios-plant-based-rotulagem-comissao-senado-aprova-bagattoli/": {
+  "hash": "92345ede8e0e8cf1",
+  "lastmod": "2026-12-13T14:56:45-03:00"
  },
  "https://opaladino.com.br/noticias/pl-1062-credito-rural-apicultores-meliponicultores-juros-3-por-cento-450-mil-comissao-agricultura-aprova/": {
   "hash": "163324ac2bedd72b",
