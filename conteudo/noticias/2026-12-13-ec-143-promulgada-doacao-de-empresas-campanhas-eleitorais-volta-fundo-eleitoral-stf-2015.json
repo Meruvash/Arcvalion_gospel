@@ -1,0 +1,186 @@
+{
+ "slug": "ec-143-promulgada-doacao-de-empresas-campanhas-eleitorais-volta-fundo-eleitoral-stf-2015",
+ "data": "2026-12-13",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": true,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Emenda promulgada volta a permitir doação de empresas a campanhas eleitorais",
+ "lide": "O Congresso promulgou na sexta-feira (11) a Emenda Constitucional 143, do ajuste fiscal, que volta a permitir o financiamento de campanhas por empresas, proibido desde 2015 por decisão do Supremo Tribunal Federal. A Câmara retirou os limites aprovados pelo Senado, e as condições das doações ainda dependem de lei, informou a Agência Senado.",
+ "por_que_importa": "A doação empresarial foi o centro dos grandes escândalos de corrupção da década passada e foi proibida pelo STF. Ela volta pela Constituição, dentro de uma emenda sobre contas públicas, sem teto definido: tudo fica para uma lei que o Congresso ainda vai escrever antes das próximas eleições.",
+ "numeros": [
+  [
+   "2015",
+   "é o ano em que o STF proibiu o financiamento de campanhas por empresas",
+   "Agência Senado, 11/12/2026"
+  ],
+  [
+   "30%",
+   "do Fundo Eleitoral de 2026 era o teto das doações empresariais no texto do Senado, retirado pela Câmara",
+   "Agência Senado, 11/12/2026"
+  ],
+  [
+   "R$ 5 bi para R$ 3,5 bi",
+   "é a redução do Fundo Eleitoral citada pelo líder da Maioria, Silvio Costa Filho",
+   "Agência Câmara, 11/12/2026"
+  ]
+ ],
+ "corpo": [
+  "A emenda resulta da PEC 26/2026, de Jaques Wagner (PT-BA), relatada no Senado por Camilo Santana (PT-CE) e na Câmara por Mauro Benevides Filho (União-CE). O Senado condicionava as doações ao acionamento do mecanismo de contenção de despesas e as limitava a 30% do Fundo Eleitoral corrigido; os deputados retiraram as duas restrições.",
+  "Na votação, o líder da Maioria, Silvio Costa Filho (Republicanos-PE), defendeu buscar na iniciativa privada o dinheiro cortado do fundo. Glauber Braga (PSOL-RJ) e deputados do PT criticaram a volta da doação, por ampliar o lobby de grandes empresas sobre os mandatos."
+ ],
+ "no_brasil": "A permissão está na Constituição, mas a regra prática depende de lei: valor máximo, quem pode doar e como prestar contas. Até essa lei, vale o que está na legislação eleitoral. O debate deve ocupar o Congresso no ano que antecede as eleições municipais de 2028.",
+ "critica": [
+  {
+   "fonte": "Deputado Silvio Costa Filho (Republicanos-PE), líder da Maioria, à Agência Câmara",
+   "texto": "O grande mérito desse projeto é que estamos reduzindo de R$ 5 bilhões para R$ 3,5 bilhões o Fundo Eleitoral.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais"
+  },
+  {
+   "fonte": "Deputado Glauber Braga (PSOL-RJ), à Agência Câmara",
+   "texto": "É a farra das empreiteiras! É a farra dos banqueiros!",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais"
+  }
+ ],
+ "para_quem": [
+  "Eleitor, que verá campanhas financiadas também por empresas",
+  "Partidos e candidatos, que dependerão da futura lei de doações",
+  "Até a nova lei: valem as regras eleitorais atuais"
+ ],
+ "nao_e_para": [
+  "Não define valores nem limites: isso fica para lei",
+  "Não acaba com o Fundo Eleitoral, que foi reduzido",
+  "Não vale automaticamente para a próxima eleição sem regulamentação"
+ ],
+ "veredito": "Gastar menos dinheiro público com campanha é certo, e o eleitor não deveria pagar panfleto. Mas devolver a doação de empresas sem teto, enfiada numa emenda fiscal, é convite a repetir o passado. A lei que vem precisa de limite baixo, transparência em tempo real e proibição a quem tem contrato com o governo.",
+ "fontes": [
+  {
+   "nome": "Agência Senado: Congresso promulga emenda do ajuste que pode poupar R$ 1 trilhão em 10 anos",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
+   "data": "11/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Câmara: Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
+   "url": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais",
+   "data": "11/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 74,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Mudança constitucional no financiamento das campanhas, proibido pelo STF desde 2015"
+  },
+  "origem": {
+   "nome": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 18,
+    "porque": "Muda a regra de financiamento de todas as eleições do país"
+   },
+   "afinidade": {
+    "pontos": 16,
+    "porque": "Política e ética pública, eixo central do portal"
+   },
+   "atualidade": {
+    "pontos": 15,
+    "porque": "Emenda promulgada em sessão do Congresso de 11/12/2026, dois dias atrás, com a lei de regulamentação ainda por fazer"
+   },
+   "comprovacao": {
+    "pontos": 15,
+    "porque": "Notícias oficiais do Senado e da Câmara com o texto e as falas"
+   },
+   "originalidade": {
+    "pontos": 10,
+    "porque": "Destacamos o que a emenda deixa em aberto e o que a lei precisa trazer"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 7,
+    "viral": 5,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: notícias oficiais (2)",
+    "Ato de quem tem poder: emenda promulgada (2)",
+    "Conflito: governo e oposição (2)",
+    "Número forte: Fundo de R$ 5 bi para R$ 3,5 bi (2)",
+    "Proximidade: nacional (2)",
+    "Personagem com nome: líderes partidários (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Congresso promulga emenda do ajuste que pode poupar R$ 1 trilhão em 10 anos",
+  "nucleo": "A - Brasil",
+  "categoria": "Política / Eleições",
+  "coleta": "2026-12-13",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido nas agências do Senado e da Câmara",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "texto da emenda lido no Diário Oficial; reação do TSE e do STF"
+  },
+  "duplicidade": {
+   "grupo": "PEC do ajuste fiscal",
+   "itens": [
+    "EC 143/2026",
+    "PEC 26/2026"
+   ],
+   "ja_publicado_por_nos": true,
+   "relacionada": "2026-12-08-governo-anuncia-pec-ajuste-fiscal-limite-gastos-1-8-corte-30-emendas-ir-agro-cide-big-techs"
+  },
+  "seo": {
+   "intencao": "saber se empresas voltam a poder doar para campanhas eleitorais",
+   "entidades": [
+    "Emenda Constitucional 143",
+    "PEC 26/2026",
+    "financiamento empresarial de campanha",
+    "Fundo Eleitoral",
+    "STF"
+   ],
+   "termos": [
+    "doação de empresas campanha volta",
+    "financiamento empresarial eleições emenda 143",
+    "fundo eleitoral reduzido"
+   ],
+   "atualizacao": "atualizar com o projeto de lei que regulamenta as doações"
+  }
+ },
+ "descricao_seo": "Emenda Constitucional 143, promulgada em 11/12, volta a permitir doação de empresas a campanhas, proibida pelo STF em 2015; limites dependem de lei.",
+ "instituicao": "Congresso Nacional",
+ "editora": "Agência Senado",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das notícias oficiais, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: conteúdo da emenda e mudanças atribuídos às agências oficiais; falas citadas literalmente da Agência Câmara, com os dois lados; sem acusação a pessoa; o veredito critica a regra, não pessoas. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/ec-143-promulgada-doacao-de-empresas-campanhas-eleitorais-volta-fundo-eleitoral-stf-2015.jpg",
+  "credito": "Foto: Paulo Pinto/Agência Brasil (arquivo)",
+  "alt": "Eleitor confirma o voto na urna eletrônica (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/FMWsaOMussSbwsE4a4vrtXyMYEQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/09/24/_pin5556.jpg-9.jpg?itok=FAB186g_",
+  "pagina": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-13T15:05:12-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-13T15:05:12-03:00"
+}
