@@ -1,0 +1,184 @@
+{
+ "slug": "mp-1406-credito-15-bilhoes-subvencao-diesel-anp-12-medida-provisoria-62-bilhoes-oriente-medio",
+ "data": "2026-12-13",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "MP abre mais R$ 15,4 bilhões para subsidiar diesel; ano soma R$ 62 bilhões",
+ "lide": "O governo editou na quarta-feira (9) a Medida Provisória 1.406, que abre crédito extraordinário de R$ 15,4 bilhões para a ANP pagar subvenção a produtores e importadores de óleo diesel. Segundo a Agência Câmara, é a 12ª medida provisória do ano com o mesmo objetivo, que somam R$ 62,1 bilhões, para conter a alta causada pela guerra no Oriente Médio.",
+ "por_que_importa": "O subsídio segura o preço do diesel nas bombas, o que pesa no frete, nos alimentos e no custo do produtor rural. Mas o dinheiro sai fora do limite de gastos e piora o resultado das contas públicas e a dívida, na mesma semana em que o Congresso aprovou um ajuste fiscal.",
+ "numeros": [
+  [
+   "R$ 15,4 bilhões",
+   "é o crédito extraordinário aberto pela MP 1.406 em favor do Ministério de Minas e Energia",
+   "MP 1.406/2026, art. 1º"
+  ],
+  [
+   "12ª",
+   "medida provisória do ano com o objetivo de evitar aumento do diesel",
+   "Agência Câmara, 11/12/2026"
+  ],
+  [
+   "R$ 62,1 bilhões",
+   "é o total dessas medidas provisórias em 2026",
+   "Agência Câmara, 11/12/2026"
+  ]
+ ],
+ "corpo": [
+  "O dinheiro vai para a ação de subvenção econômica a produtores e importadores de óleo diesel criada pela MP 1.391, de setembro, e é executado pela Agência Nacional do Petróleo. A MP vale desde a publicação, no Diário Oficial de 9 de dezembro.",
+  "Segundo a Agência Câmara, créditos extraordinários não afetam o limite de despesas do governo, mas têm impacto na meta de resultado das contas públicas e na dívida. Na mesma semana, o governo prorrogou por decreto, até 31 de dezembro, a desoneração dos tributos federais sobre gasolina e etanol."
+ ],
+ "no_brasil": "A MP será analisada pela Comissão Mista de Orçamento e pelos plenários da Câmara e do Senado. Como crédito extraordinário, o dinheiro já pode ser usado; o Congresso pode rejeitar a MP, mas o gasto feito antes disso fica válido.",
+ "critica": [
+  {
+   "fonte": "Agência Câmara, sobre o efeito das MPs",
+   "texto": "Os créditos não afetam o limite de despesas do governo, mas têm impacto na meta de resultado das contas públicas, afetando a dívida pública.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1328588-medida-provisoria-libera-credito-de-r-15-bilhoes-para-subsidiar-precos-do-diesel"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "O governo justifica as medidas com a alta internacional do petróleo provocada pela guerra no Oriente Médio; sem a subvenção, o aumento chegaria direto ao frete e ao preço dos alimentos.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/noticias/1328588-medida-provisoria-libera-credito-de-r-15-bilhoes-para-subsidiar-precos-do-diesel"
+  }
+ ],
+ "para_quem": [
+  "Caminhoneiros, produtores rurais e empresas que dependem do diesel",
+  "Contribuinte, que paga a conta do subsídio",
+  "Até nova decisão: o subsídio segue valendo"
+ ],
+ "nao_e_para": [
+  "Não reduz o preço de forma automática na bomba de cada posto",
+  "Não muda os impostos do diesel",
+  "Não tem prazo definido para acabar"
+ ],
+ "veredito": "Segurar o diesel protege o frete e a comida, e é compreensível numa guerra. Mas R$ 62 bilhões em subsídio num ano de ajuste é dinheiro que o país não tem; o governo precisa dizer quando o socorro acaba e quem paga a conta.",
+ "fontes": [
+  {
+   "nome": "Diário Oficial da União: Medida Provisória 1.406, de 9 de dezembro de 2026",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3213988",
+   "data": "09/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Câmara: Medida provisória libera crédito de R$ 15 bilhões para subsidiar preços do diesel",
+   "url": "https://www.camara.leg.br/noticias/1328588-medida-provisoria-libera-credito-de-r-15-bilhoes-para-subsidiar-precos-do-diesel",
+   "data": "11/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 57,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Subsídio bilionário ao diesel e seu efeito no preço dos alimentos e nas contas públicas"
+  },
+  "origem": {
+   "nome": "Diário Oficial da União",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3213988"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Afeta o preço do diesel e do frete em todo o país e as contas públicas"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Economia e gasto público, com reflexo no produtor"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "MP publicada em 9/12/2026 e noticiada pela Câmara em 11/12"
+   },
+   "comprovacao": {
+    "pontos": 14,
+    "porque": "Texto da MP no Diário Oficial e notícia oficial da Câmara"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Somamos o total do ano e o contraste com o ajuste fiscal"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: MP no Diário Oficial (2)",
+    "Número forte: R$ 62,1 bilhões (2)",
+    "Proximidade: nacional (2)",
+    "Utilidade: preço do diesel (2)",
+    "Conflito: ajuste e gasto (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Medida provisória libera crédito de R$ 15 bilhões para subsidiar preços do diesel",
+  "nucleo": "A - Brasil",
+  "categoria": "Economia / Combustíveis",
+  "coleta": "2026-12-13",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no Diário Oficial e na Agência Câmara",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "valor da subvenção por litro em vigor"
+  },
+  "duplicidade": {
+   "grupo": "Subsídio ao diesel",
+   "itens": [
+    "MP 1.406/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber quanto o governo gasta para segurar o preço do diesel",
+   "entidades": [
+    "MP 1.406/2026",
+    "diesel",
+    "subvenção",
+    "ANP",
+    "Ministério de Minas e Energia"
+   ],
+   "termos": [
+    "subsídio diesel 2026 total",
+    "MP 1406 diesel",
+    "crédito extraordinário diesel 15 bilhões"
+   ],
+   "atualizacao": "atualizar com a votação da MP"
+  }
+ },
+ "descricao_seo": "MP 1.406 abre R$ 15,4 bilhões para subsidiar o diesel; é a 12ª do ano com esse fim, e o total chega a R$ 62,1 bilhões, segundo a Câmara.",
+ "instituicao": "Presidência da República",
+ "editora": "Diário Oficial da União",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da MP e da notícia oficial, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: valor, destino e vigência copiados da MP; contagem de MPs e total atribuídos à Agência Câmara; frase citada literalmente; o outro lado resume a justificativa da guerra noticiada; o veredito critica a política, não pessoas. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/mp-1406-credito-15-bilhoes-subvencao-diesel-anp-12-medida-provisoria-62-bilhoes-oriente-medio.jpg",
+  "credito": "Foto: Arquivo/Agência Senado",
+  "alt": "Bicos de bomba de diesel em posto de combustível (foto de arquivo)",
+  "licenca": "Reprodução livre com citação da Agência Senado",
+  "origem": "https://www12.senado.leg.br/noticias/materias/2026/04/08/mp-libera-subsidio-de-ate-r-1-20-por-litro-de-diesel-importado/combustivel_diesel_02.jpg",
+  "pagina": "https://www12.senado.leg.br/noticias/materias/2026/04/08/mp-libera-subsidio-de-ate-r-1-20-por-litro-de-diesel-importado"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-13T15:07:58-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-13T15:07:58-03:00"
+}
