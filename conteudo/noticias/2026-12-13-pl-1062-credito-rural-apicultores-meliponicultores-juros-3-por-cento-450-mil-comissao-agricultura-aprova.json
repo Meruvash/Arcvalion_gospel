@@ -1,0 +1,201 @@
+{
+ "slug": "pl-1062-credito-rural-apicultores-meliponicultores-juros-3-por-cento-450-mil-comissao-agricultura-aprova",
+ "data": "2026-12-13",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Comissão aprova crédito rural de até R$ 450 mil a 3% ao ano para apicultores",
+ "lide": "A Comissão de Agricultura da Câmara aprovou na quarta-feira (9) o PL 1062/2026, que cria uma linha especial de crédito rural de investimento para apicultores e meliponicultores da agricultura familiar, com juros de 3% ao ano, limite de R$ 450 mil por produtor, prazo mínimo de seis anos e bônus de 15% para quem paga em dia.",
+ "por_que_importa": "Hoje o criador de abelhas disputa as linhas gerais do Pronaf com outras atividades. O projeto cria condições próprias para quem quer investir em colmeias, casa de mel e equipamentos, com projeto simplificado e assistência técnica financiável.",
+ "numeros": [
+  [
+   "3%",
+   "ao ano é a taxa efetiva de juros da linha",
+   "PL 1062/2026, art. 2º, III"
+  ],
+  [
+   "R$ 450 mil",
+   "é o limite de financiamento por beneficiário",
+   "PL 1062/2026, art. 2º, V"
+  ],
+  [
+   "15%",
+   "de bônus sobre as parcelas pagas até o vencimento",
+   "PL 1062/2026, art. 2º, IV"
+  ],
+  [
+   "6 anos",
+   "é o prazo mínimo de pagamento, com até dois de carência",
+   "PL 1062/2026, art. 2º, II"
+  ]
+ ],
+ "corpo": [
+  "O projeto é do deputado Jorge Goetten (Republicanos-SC), e o relator, Albuquerque (Republicanos-RR), votou pela aprovação sem mudanças. Os recursos podem vir das fontes controladas e não controladas do crédito rural; o risco fica com os fundos constitucionais nas operações com seus recursos e com os bancos nas demais.",
+  "A contratação de assistência técnica é obrigatória, e o custo do projeto simplificado e da assistência entra no valor financiado. As operações podem ter equalização de juros pela União, fora dos fundos constitucionais, mas o texto manda compensar o gasto reduzindo os recursos de equalização das demais linhas de crédito rural."
+ ],
+ "no_brasil": "O projeto segue para as comissões de Finanças e Tributação e de Constituição e Justiça antes do Senado. Até virar lei, o apicultor familiar continua a usar as linhas do Pronaf disponíveis no Plano Safra.",
+ "critica": [
+  {
+   "fonte": "Deputado Albuquerque (Republicanos-RR), relator, no parecer",
+   "texto": "Ela surge como uma alternativa real e lucrativa para gerar renda na agricultura familiar, sem exigir grandes extensões de terra.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169561"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "A linha não traz dinheiro novo: a equalização sai do mesmo bolo que barateia o crédito das demais atividades, como manda o art. 5º. Ou seja, o mel ganha à custa de outras linhas do Plano Safra.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3094538"
+  }
+ ],
+ "para_quem": [
+  "Apicultor e meliponicultor enquadrado na agricultura familiar",
+  "Cooperativas e associações de produtores de mel",
+  "Até a lei: valem as linhas atuais do Pronaf"
+ ],
+ "nao_e_para": [
+  "Não é lei: ainda passa por duas comissões e pelo Senado",
+  "Não vale para produtor fora da agricultura familiar",
+  "Não aumenta o orçamento total de equalização do crédito rural"
+ ],
+ "veredito": "Juro de 3% com assistência técnica é a receita certa para uma atividade que cabe em pouca terra e rende bem. Mas tirar a equalização das outras linhas é vestir um santo despindo outro; o certo é o Plano Safra prever recurso próprio para o mel.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: PL 1062/2026, íntegra (Dep. Jorge Goetten)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3094538",
+   "data": "10/03/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Albuquerque ao PL 1062/2026 (PRL 1 CAPADR)",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169561",
+   "data": "07/08/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: pauta e resultado da reunião da CAPADR de 9/12/2026 (evento 85614)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/eventos/85614/pauta",
+   "data": "09/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 56,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Nova linha de crédito rural com juros subsidiados para a apicultura familiar"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, CAPADR",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3169561"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Alcança apicultores familiares de todo o país; ainda depende de duas comissões e do Senado"
+   },
+   "afinidade": {
+    "pontos": 15,
+    "porque": "Crédito rural, núcleo da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Parecer aprovado pela Comissão de Agricultura em 9/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Projeto, parecer e resultado da pauta oficial lidos"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Mostramos de onde sai o dinheiro da equalização"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 7,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: projeto e parecer (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Número forte: 3% ao ano e R$ 450 mil (2)",
+    "Utilidade: condições do crédito (2)",
+    "Personagem com nome: Jorge Goetten (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PL 1062/2026: linha especial de crédito rural para apicultores e meliponicultores",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-13",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no projeto, no parecer e na pauta oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "estimativa de custo e posição do governo"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural para apicultura",
+   "itens": [
+    "PL 1062/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se existe crédito rural especial para apicultor",
+   "entidades": [
+    "PL 1062/2026",
+    "apicultura",
+    "meliponicultura",
+    "Pronaf",
+    "Jorge Goetten",
+    "Albuquerque"
+   ],
+   "termos": [
+    "crédito rural apicultor",
+    "linha de crédito mel 3% ao ano",
+    "PL 1062 2026"
+   ],
+   "atualizacao": "atualizar com a votação na Comissão de Finanças"
+  },
+  "agro": {
+   "demanda": "Apicultor familiar que quer financiar colmeias, casa de mel e equipamentos",
+   "prazo": "projeto em tramitação; sem prazo de votação",
+   "quem": "Apicultores e meliponicultores da agricultura familiar"
+  }
+ },
+ "descricao_seo": "Comissão aprova PL 1062/2026: crédito rural para apicultores com juros de 3% ao ano, até R$ 450 mil e bônus de 15% para quem paga em dia.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do parecer e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: condições copiadas dos arts. 2º a 5º do projeto; frase do relator citada literalmente do parecer; a crítica sobre a origem da equalização decorre do art. 5º e está marcada como análise; a nota diz que o texto não é lei. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-1062-credito-rural-apicultores-meliponicultores-juros-3-por-cento-450-mil-comissao-agricultura-aprova.jpg",
+  "credito": "Jacob van Ruisdael, Campos de trigo (c. 1670), The Metropolitan Museum of Art",
+  "alt": "Pintura do século XVII com campos cultivados divididos por uma estrada de terra, sob nuvens",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DP145911.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/437549"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-13T14:52:33-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-13T14:52:33-03:00"
+}
