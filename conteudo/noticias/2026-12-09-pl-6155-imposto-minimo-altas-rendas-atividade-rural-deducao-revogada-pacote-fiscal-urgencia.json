@@ -5,8 +5,8 @@
  "status": "publicado",
  "manchete": false,
  "opiniao_forte": true,
- "selo": "Motivo de alerta",
- "titulo": "Pacote fiscal tira dedução da renda rural no imposto mínimo das altas rendas",
+ "selo": "Informativo",
+ "titulo": "Pacote fiscal propôs tirar dedução da renda rural no imposto mínimo; trecho caiu",
  "lide": "O PL 6155/2026, do pacote fiscal do governo, revoga o trecho da Lei 9.250/1995 que permite deduzir a parcela isenta da atividade rural da base do imposto mínimo das altas rendas, cobrado de quem ganha mais de R$ 600 mil por ano. A Câmara aprovou urgência para o projeto na terça-feira (8), e o relator é Claudio Cajado (PP-BA).",
  "por_que_importa": "Hoje o produtor pessoa física de renda alta pode tirar da conta do imposto mínimo a parte do resultado rural que a lei isenta. Sem essa dedução, mais renda do campo entra na base do imposto, que chega a 10% para rendas a partir de R$ 1,2 milhão por ano, segundo o líder do governo.",
  "numeros": [
@@ -28,7 +28,7 @@
  ],
  "corpo": [
   "O projeto, apresentado pelo líder do governo, Paulo Pimenta (PT-RS), também cria uma Cide sobre big techs e eleva de 20% para 25% a CSLL dos bancos. Na justificativa, a revogação da dedução rural serve para alinhar a regra à finalidade do imposto mínimo.",
-  "Pimenta negou à Agência Câmara que exista um imposto sobre o agronegócio e disse que a cobrança recai sobre a renda da pessoa física, seja qual for a origem. Ele afirmou que o governo aceita ajustes no Congresso, desde que preservados os resultados fiscais. Como o projeto tramita em urgência, pode ser votado direto no Plenário."
+  "Pimenta negou à Agência Câmara que exista um imposto sobre o agronegócio e disse que a cobrança recai sobre a renda da pessoa física, seja qual for a origem. Ele afirmou que o governo aceita ajustes no Congresso, desde que preservados os resultados fiscais. Como o projeto tramita em urgência, pode ser votado direto no Plenário. Atualização (13/12): o texto aprovado pelo Congresso e enviado à sanção em 11 de dezembro não traz a revogação da dedução rural e cobra 5% de IR de pessoas físicas sobre LCA e CRA emitidas a partir de 2027, segundo o autógrafo."
  ],
  "no_brasil": "O texto ainda precisa ser aprovado pela Câmara e pelo Senado. A mudança alcança só pessoas físicas com renda anual acima de R$ 600 mil; o resultado da atividade rural de quem fica abaixo desse valor não é afetado. Produtores organizados como empresa seguem as regras do IRPJ.",
  "critica": [
@@ -73,6 +73,12 @@
    "nome": "Agência Câmara: Líder do governo nega imposto sobre o agro e descarta recuo em taxação de bancos e big techs",
    "url": "https://www.camara.leg.br/noticias/1327307-lider-do-governo-nega-imposto-sobre-o-agro-e-descarta-recuo-em-taxacao-de-bancos-e-big-techs",
    "data": "08/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: autógrafo do PL 6155/2026 enviado à sanção",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214855",
+   "data": "11/12/2026",
    "tipo": "primaria"
   }
  ],
@@ -189,8 +195,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-09T02:32:30-03:00",
+  "data": "2026-12-13T14:48:05-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-09T02:32:30-03:00"
+ "publicado_em": "2026-12-09T02:32:30-03:00",
+ "atualizado_em": "2026-12-13T14:48:05-03:00"
 }

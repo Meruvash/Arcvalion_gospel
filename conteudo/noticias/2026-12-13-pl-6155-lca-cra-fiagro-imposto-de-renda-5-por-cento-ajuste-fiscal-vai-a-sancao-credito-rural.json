@@ -1,0 +1,203 @@
+{
+ "slug": "pl-6155-lca-cra-fiagro-imposto-de-renda-5-por-cento-ajuste-fiscal-vai-a-sancao-credito-rural",
+ "data": "2026-12-13",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": true,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Ajuste fiscal vai à sanção com IR de 5% sobre LCA, CRA e Fiagro",
+ "lide": "O Congresso aprovou e mandou à sanção o PL 6155/2026, do ajuste fiscal, que passa a cobrar 5% de Imposto de Renda na fonte de pessoas físicas sobre os rendimentos da Letra de Crédito do Agronegócio (LCA) e do Certificado de Recebíveis do Agronegócio (CRA), hoje isentos. Os Fiagro pagarão o mesmo sobre o que aplicarem nesses títulos. Vale só para papéis emitidos a partir de 2027.",
+ "por_que_importa": "LCA e CRA são títulos lastreados em créditos do agronegócio, e a isenção para a pessoa física ajuda a atrair o dinheiro que os bancos e empresas usam para financiar o campo. Com a cobrança, o investidor tende a pedir mais rendimento, e o custo pode chegar ao crédito do produtor. A revogação da dedução da renda rural no imposto mínimo, que estava no projeto original, saiu do texto final.",
+ "numeros": [
+  [
+   "5%",
+   "de IR na fonte sobre rendimentos de LCA, CRA, LCI, CRI e LIG de pessoas físicas",
+   "Autógrafo do PL 6155/2026, art. 36"
+  ],
+  [
+   "31/12/2026",
+   "é a data-limite: títulos emitidos e integralizados até lá continuam isentos, mesmo se vendidos depois",
+   "Autógrafo, art. 38"
+  ],
+  [
+   "1º/1/2027",
+   "é quando a tributação desses títulos começa a produzir efeitos",
+   "Autógrafo, art. 40, IV"
+  ],
+  [
+   "R$ 20 bilhões",
+   "é o potencial de arrecadação do projeto, segundo o relator no Senado, Renan Filho",
+   "Agência Senado, 11/12/2026"
+  ]
+ ],
+ "corpo": [
+  "O texto foi aprovado pela Câmara na noite de quinta-feira (10), horas depois do Senado, e os deputados acolheram a emenda dos senadores que estende a cobrança aos fundos imobiliários e aos Fiagro quando aplicarem nesses títulos. O relator na Câmara foi Claudio Cajado (PP-BA). O projeto também cria a Cide-Digital sobre big techs, eleva a CSLL dos bancos de 20% para 25% e incorpora o Imposto Seletivo.",
+  "Seguem isentos na pessoa física o Certificado de Depósito Agropecuário, o Warrant Agropecuário e o Certificado de Direitos Creditórios do Agronegócio, que continuam listados na Lei 11.033/2004. A versão original do projeto revogava a dedução da parcela isenta da atividade rural no imposto mínimo das altas rendas; esse artigo não aparece no texto enviado à sanção."
+ ],
+ "no_brasil": "O presidente tem 15 dias úteis para sancionar ou vetar. Quem já tem LCA ou CRA, ou comprar até 31 de dezembro, segue isento até o vencimento. A partir de 2027, bancos e emissoras terão de oferecer taxas maiores para manter a mesma atratividade, ou captar menos para o agro.",
+ "critica": [
+  {
+   "fonte": "Agência Senado, sobre o relator Renan Filho",
+   "texto": "O senador Renan Filho afirmou que o projeto tem o potencial de atingir R$ 20 bilhões de arrecadação.",
+   "citacao": true,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "A isenção de LCA e CRA é um incentivo que custa caro ao Tesouro e beneficia sobretudo investidores de renda alta; o governo argumenta que todos devem contribuir para o ajuste. A alíquota de 5% é menor que a da renda fixa comum, o que mantém parte da vantagem dos títulos do agro.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214855"
+  }
+ ],
+ "para_quem": [
+  "Produtor que toma crédito rural com recursos de LCA, cujo custo pode subir",
+  "Investidor pessoa física em LCA, CRA ou cotas de Fiagro",
+  "Até 31/12/2026: títulos emitidos seguem isentos"
+ ],
+ "nao_e_para": [
+  "Não muda os títulos emitidos até 31 de dezembro de 2026",
+  "Não atinge CDA, WA e CDCA, que seguem isentos",
+  "Não revoga a dedução da renda rural no imposto mínimo: o trecho saiu do texto"
+ ],
+ "veredito": "O governo achou dinheiro no lugar mais fácil, mas a LCA banca parte importante do crédito rural, inclusive o equalizado do Plano Safra. Cobrar 5% parece pouco e pode encarecer a próxima safra; o mínimo é ampliar a equalização para compensar.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: autógrafo do PL 6155/2026 enviado à sanção",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214855",
+   "data": "11/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Senado: Ajuste fiscal que taxa big techs vai à sanção",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao",
+   "data": "11/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: tramitação do PL 6155/2026",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2662639/tramitacoes",
+   "data": "11/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 71,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Tributação dos títulos que financiam o crédito rural, com efeito no custo do dinheiro para o produtor"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3214855"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 17,
+    "porque": "Atinge a principal captação privada do crédito ao agro em todo o país a partir de 2027"
+   },
+   "afinidade": {
+    "pontos": 16,
+    "porque": "Crédito rural e seu custo, núcleo da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 14,
+    "porque": "Aprovado em 10/12/2026 e enviado à sanção em 11/12"
+   },
+   "comprovacao": {
+    "pontos": 15,
+    "porque": "Autógrafo lido, com artigos e datas, e notícia oficial do Senado"
+   },
+   "originalidade": {
+    "pontos": 9,
+    "porque": "Mostramos o efeito no agro e que a dedução rural saiu do texto, pouco notado na cobertura"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 8,
+    "viral": 4,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: autógrafo (2)",
+    "Ato de quem tem poder: Congresso aprova (2)",
+    "Número forte: 5% e R$ 20 bilhões (2)",
+    "Utilidade: quem paga e quando (2)",
+    "Proximidade: nacional (2)",
+    "Conflito: governo e agro (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Ajuste fiscal que taxa big techs vai à sanção",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Tributação e crédito rural",
+  "coleta": "2026-12-13",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no autógrafo enviado à sanção, na tramitação e na Agência Senado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "sanção e eventuais vetos; impacto estimado no custo do crédito rural"
+  },
+  "duplicidade": {
+   "grupo": "Pacote fiscal de dezembro",
+   "itens": [
+    "PL 6155/2026"
+   ],
+   "ja_publicado_por_nos": true,
+   "relacionada": "2026-12-09-pl-6155-imposto-minimo-altas-rendas-atividade-rural-deducao-revogada-pacote-fiscal-urgencia"
+  },
+  "seo": {
+   "intencao": "saber se a LCA e o Fiagro vão pagar imposto de renda",
+   "entidades": [
+    "PL 6155/2026",
+    "LCA",
+    "CRA",
+    "Fiagro",
+    "Imposto de Renda",
+    "Claudio Cajado",
+    "Renan Filho"
+   ],
+   "termos": [
+    "LCA imposto de renda 2027",
+    "Fiagro tributação 5%",
+    "ajuste fiscal LCA CRA"
+   ],
+   "atualizacao": "atualizar com a sanção, vetos e reação do setor"
+  },
+  "agro": {
+   "demanda": "Produtor e cooperativa que dependem de crédito lastreado em LCA; investidores do agro",
+   "prazo": "vale para títulos emitidos a partir de 1º/1/2027; sanção em até 15 dias úteis",
+   "quem": "Tomadores de crédito rural, emissores e investidores de LCA, CRA e Fiagro"
+  }
+ },
+ "descricao_seo": "PL 6155/2026 vai à sanção: LCA, CRA e Fiagro passam a pagar 5% de IR em títulos emitidos a partir de 2027; dedução rural saiu do texto.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do autógrafo, da tramitação e da notícia oficial, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: alíquota, títulos, regra de transição e vigência copiadas dos arts. 36 a 40 do autógrafo; ausência da revogação do art. 16-A da Lei 9.250 conferida por busca no autógrafo; arrecadação atribuída ao relator; frase citada literalmente da Agência Senado; o efeito no custo do crédito e o veredito são análise nossa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-6155-lca-cra-fiagro-imposto-de-renda-5-por-cento-ajuste-fiscal-vai-a-sancao-credito-rural.jpg",
+  "credito": "Foto: Valter Campanato/Agência Brasil (arquivo)",
+  "alt": "Pivô de irrigação molha lavoura em área experimental da Embrapa Cerrados (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/1PmUzvE-8LQblwTVshYEXGHjmYk=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vac_abr_10061916762_0.jpg?itok=H4c1npB9",
+  "pagina": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-07/mp-de-renegociacao-de-dividas-rurais-preve-punicoes-contra-fraudes/"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-13T14:48:05-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-13T14:48:05-03:00"
+}
