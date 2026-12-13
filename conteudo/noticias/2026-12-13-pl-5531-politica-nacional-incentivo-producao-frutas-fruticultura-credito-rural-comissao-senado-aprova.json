@@ -1,0 +1,200 @@
+{
+ "slug": "pl-5531-politica-nacional-incentivo-producao-frutas-fruticultura-credito-rural-comissao-senado-aprova",
+ "data": "2026-12-13",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Comissão do Senado aprova política nacional para a produção de frutas",
+ "lide": "A Comissão de Agricultura do Senado aprovou na quarta-feira (9), sem mudanças, o PL 5531/2025, que cria a Política Nacional de Incentivo à Produção de Frutas. O texto prevê crédito rural em condições favorecidas, seguro, assistência técnica, certificação e apoio à exportação para a fruticultura, com atenção ao agricultor familiar. Segue para o Plenário.",
+ "por_que_importa": "A fruticultura ocupa 2,15 milhões de hectares e gerou R$ 91,53 bilhões em valor de produção em 2025, segundo dados citados pelo relator, mas exporta pouco. A política lista instrumentos para ampliar produção, reduzir perdas e abrir mercados, e põe a fruta nas compras públicas do PAA e da merenda escolar.",
+ "numeros": [
+  [
+   "R$ 91,53 bilhões",
+   "foi o valor bruto da produção de frutas em 2025, segundo o Ministério da Agricultura citado pelo relator",
+   "Parecer do senador Zequinha Marinho"
+  ],
+  [
+   "2,15 milhões",
+   "de hectares é a área com as principais frutas em 2024, segundo o IBGE",
+   "Parecer do senador Zequinha Marinho"
+  ],
+  [
+   "US$ 1,57 bilhão",
+   "foi o valor exportado em frutas em 2025, em 1,31 milhão de toneladas",
+   "Parecer do senador Zequinha Marinho"
+  ],
+  [
+   "15 finalidades",
+   "estão listadas na política, de ampliar a produção a apoiar frutas nativas dos biomas",
+   "PL 5531/2025, art. 2º"
+  ]
+ ],
+ "corpo": [
+  "O projeto é do deputado Evair Vieira de Melo e tramitava desde 2015 na Câmara. Os instrumentos são o crédito rural favorecido em juros e prazos, a pesquisa e a assistência técnica, a certificação de origem e qualidade, a Produção Integrada de Frutas e o Plano ABC. Os recursos podem vir do Orçamento da União, de operações de crédito e de outras fontes legais.",
+  "Entre as finalidades estão ampliar o seguro do crédito e da renda na fruticultura, modernizar a logística de escoamento, reforçar a fiscalização fitossanitária, incentivar sistemas integrados com lavoura, floresta e pecuária e apoiar frutas nativas dos biomas brasileiros."
+ ],
+ "no_brasil": "O relator votou pela aprovação sem emendas. Se o Plenário do Senado mantiver o texto, ele vai à sanção. A política é de diretrizes: crédito e seguro específicos dependem do Plano Safra e de regulamento.",
+ "critica": [
+  {
+   "fonte": "Senador Zequinha Marinho (Podemos-PA), relator, no parecer",
+   "texto": "Apesar de sua relevância econômica e social, o país ainda carece de um marco regulatório voltado ao aprimoramento das práticas de produção e comercialização de frutas",
+   "citacao": true,
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/4332d668-59b6-43e8-a674-53932bd63b18"
+  },
+  {
+   "fonte": "Limite do texto",
+   "texto": "A política não cria linha de crédito, não fixa juros nem reserva recurso: lista instrumentos que já existem e depende do Orçamento. Para o fruticultor, o ganho real virá se o Plano Safra traduzir as diretrizes em condições concretas.",
+   "citacao": false,
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/9baa73c3-7d6b-40e6-8e19-17d5cb076387"
+  }
+ ],
+ "para_quem": [
+  "Fruticultores, inclusive agricultores familiares",
+  "Cooperativas e agroindústrias de frutas e derivados",
+  "Até a lei: valem as linhas atuais do Plano Safra"
+ ],
+ "nao_e_para": [
+  "Não é lei: depende do Plenário do Senado e da sanção",
+  "Não cria linha de crédito nem juros específicos",
+  "Não garante orçamento para a política"
+ ],
+ "veredito": "Um setor que fatura R$ 90 bilhões e exporta tão pouco merece política própria, e o foco em logística e sanidade é o certo. Mas sem dinheiro carimbado, a lei vale como bússola, não como motor.",
+ "fontes": [
+  {
+   "nome": "Senado Federal: parecer do senador Zequinha Marinho ao PL 5531/2025 na CRA",
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/4332d668-59b6-43e8-a674-53932bd63b18",
+   "data": "09/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal: avulso do PL 5531/2025, texto aprovado pela Câmara",
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/9baa73c3-7d6b-40e6-8e19-17d5cb076387",
+   "data": "27/10/2025",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos: resultado da 27ª reunião da CRA de 9/12/2026",
+   "url": "https://legis.senado.leg.br/dadosabertos/comissao/reuniao/15147",
+   "data": "09/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Política nacional da fruticultura com crédito rural e seguro entre os instrumentos"
+  },
+  "origem": {
+   "nome": "Senado Federal, CRA",
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/4332d668-59b6-43e8-a674-53932bd63b18"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Alcança fruticultores de todo o país, mas é lei de diretrizes"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Crédito, seguro e comercialização da produção rural"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Aprovado pela Comissão de Agricultura do Senado em 9/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Parecer, texto da Câmara e resultado oficial lidos"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Separamos o que a política garante do que depende de orçamento"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer e texto (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Número forte: R$ 91,53 bilhões (2)",
+    "Proximidade: nacional (1)",
+    "Personagem com nome: Zequinha Marinho (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Parecer da CRA ao PL 5531/2025: Política Nacional de Incentivo à Produção de Frutas",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Fruticultura",
+  "coleta": "2026-12-13",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no parecer, no texto da Câmara e no resultado oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data de votação no Plenário"
+  },
+  "duplicidade": {
+   "grupo": "Fruticultura",
+   "itens": [
+    "PL 5531/2025"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que muda para o fruticultor com a política nacional de frutas",
+   "entidades": [
+    "PL 5531/2025",
+    "fruticultura",
+    "Política Nacional de Incentivo à Produção de Frutas",
+    "Zequinha Marinho",
+    "Evair Vieira de Melo"
+   ],
+   "termos": [
+    "política nacional de frutas",
+    "fruticultura crédito rural lei",
+    "PL 5531 2025"
+   ],
+   "atualizacao": "atualizar com a votação no Plenário do Senado"
+  },
+  "agro": {
+   "demanda": "Fruticultor que busca crédito, seguro e acesso à exportação",
+   "prazo": "aguarda Plenário do Senado",
+   "quem": "Fruticultores e agroindústrias de frutas"
+  }
+ },
+ "descricao_seo": "Comissão do Senado aprova PL 5531/2025, política nacional de frutas com crédito favorecido, seguro e apoio à exportação; texto vai ao Plenário.",
+ "instituicao": "Senado Federal",
+ "editora": "Senado Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do parecer, do texto e do resultado da reunião, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: finalidades e instrumentos copiados do texto da Câmara; números atribuídos ao parecer e às fontes que ele cita; frase do relator citada literalmente; a crítica está marcada como análise nossa; a nota diz que o texto não é lei. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-5531-politica-nacional-incentivo-producao-frutas-fruticultura-credito-rural-comissao-senado-aprova.jpg",
+  "credito": "Auguste Renoir, Natureza-morta com pêssegos (1881), The Metropolitan Museum of Art",
+  "alt": "Pintura de Renoir com pêssegos numa travessa de louça e peras sobre toalha branca",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DT1140.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/437429"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-13T14:59:51-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-13T14:59:51-03:00"
+}
