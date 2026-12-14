@@ -28,9 +28,9 @@
  ],
  "corpo": [
   "O projeto nasceu no Senado em 2018 (PLS 404/2018), que chegou a aprovar 20 anos como prazo geral. A Câmara rejeitou essa parte em julho e manteve os 15 anos. Heinze aceitou a mudança: segundo o parecer, não se demonstrou que o prazo atual seja insuficiente para culturas anuais.",
-  "O relator só rejeitou a retirada, feita pela Câmara, do dispositivo que exclui flores e plantas ornamentais de exceções da lei, como a reserva de material para uso próprio. Para ele, o argumento da segurança alimentar que justifica guardar semente não vale para um mercado de consumo não alimentar. Atualização (5/12): o projeto foi incluído na pauta do Plenário do Senado da sessão de 9 de dezembro, em turno único, segundo a tramitação oficial."
+  "O relator só rejeitou a retirada, feita pela Câmara, do dispositivo que exclui flores e plantas ornamentais de exceções da lei, como a reserva de material para uso próprio. Para ele, o argumento da segurança alimentar que justifica guardar semente não vale para um mercado de consumo não alimentar. Atualização (5/12): o projeto foi incluído na pauta do Plenário do Senado da sessão de 9 de dezembro, em turno único, segundo a tramitação oficial. Atualização (9/12): o Plenário do Senado aprovou o projeto na versão do relator, com os 25 anos para videiras, frutíferas e cana e a restrição para flores e plantas ornamentais, e o texto foi à sanção presidencial."
  ],
- "no_brasil": "Como o Senado é a Casa de origem, cabe ao Plenário decidir entre o texto dele e as mudanças da Câmara; depois, o projeto segue à sanção. O texto também fixa um critério de área para lavouras destinadas a processamento industrial: ao menos 4 módulos fiscais ou 150 hectares, o que for maior.",
+ "no_brasil": "O Plenário do Senado aprovou o texto em 9 de dezembro e o projeto seguiu à sanção. Até a sanção e a publicação da lei, valem os prazos atuais da Lei de Proteção de Cultivares. O texto também fixa um critério de área para lavouras destinadas a processamento industrial: ao menos 4 módulos fiscais ou 150 hectares, o que for maior.",
  "critica": [
   {
    "fonte": "Senador Luis Carlos Heinze (PP-RS), relator, no parecer",
@@ -74,6 +74,12 @@
    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/25/cra-aprova-ampliacao-do-prazo-de-protecao-de-novas-variedades-de-plantas",
    "data": "25/11/2026",
    "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Senado: Vai à sanção prazo maior de proteção a novas variedades de plantas",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/vai-a-sancao-prazo-maior-de-protecao-a-novas-variedades-de-plantas",
+   "data": "09/12/2026",
+   "tipo": "primaria"
   }
  ],
  "crivo": {
@@ -188,9 +194,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-05T02:33:51-03:00",
+  "data": "2026-12-14T02:40:44-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-11-26T02:31:24-03:00",
- "atualizado_em": "2026-12-05T02:33:51-03:00"
+ "atualizado_em": "2026-12-14T02:40:44-03:00"
 }
