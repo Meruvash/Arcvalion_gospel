@@ -1,0 +1,195 @@
+{
+ "slug": "credito-rural-empresarial-cai-17-por-cento-cinco-meses-cpr-metade-lca-norte-45-safra-2026-27",
+ "data": "2026-12-14",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Crédito rural cai 17,3% em cinco meses, e CPR já responde por metade do dinheiro",
+ "lide": "Os produtores da agricultura empresarial contrataram R$ 182,2 bilhões em crédito rural de julho a novembro, queda de 17,3% sobre o mesmo período da safra anterior, informou o Ministério da Agricultura em 9 de dezembro. As Cédulas de Produto Rural somaram R$ 89,4 bilhões e já são 49,1% do total; no Norte, o crédito bancário caiu 45,5%.",
+ "por_que_importa": "O dinheiro barato do banco encolheu, e o produtor está trocando o crédito rural tradicional pela CPR, título negociado com revendas, tradings e investidores. Segundo o boletim, juros altos, inadimplência e pedidos de recuperação judicial levaram os bancos a exigir mais garantias, o que adia investimentos.",
+ "numeros": [
+  [
+   "R$ 182,2 bilhões",
+   "em crédito rural empresarial de julho a novembro, ante R$ 220,2 bilhões na safra anterior",
+   "Ministério da Agricultura, 09/12/2026"
+  ],
+  [
+   "49,1%",
+   "do total veio de CPR, ante 39,2% no mesmo período da safra passada",
+   "Ministério da Agricultura, 09/12/2026"
+  ],
+  [
+   "-45,5%",
+   "foi a queda do crédito bancário no Norte, para R$ 4,8 bilhões, com 50,6% menos contratos",
+   "Boletim de crédito rural do Mapa, jul–nov/2026"
+  ],
+  [
+   "8,7%",
+   "era a inadimplência dos produtores pessoas físicas em setembro, após recorde de 9,69% em agosto, segundo o Banco Central citado no boletim",
+   "Boletim de crédito rural do Mapa"
+  ]
+ ],
+ "corpo": [
+  "Fora a CPR, o custeio somou R$ 56 bilhões, a comercialização R$ 13,8 bilhões, a industrialização R$ 7 bilhões e o investimento R$ 16 bilhões, com queda em todos os programas: o Inovagro recuou 49,2% e o RenovAgro 37,6%. O número de contratos caiu 31,8%, para 186.752. Os dados não incluem o Pronaf.",
+  "Entre as fontes, a LCA na modalidade controlada, com R$ 19,1 bilhões, segue como a principal fonte de juros controlados, e a LCA livre somou R$ 21,2 bilhões. Dos R$ 97,6 bilhões equalizáveis previstos para a safra, R$ 33,7 bilhões, ou 34,6%, já foram contratados. O boletim cita Selic de 13,75% ao ano e cerca de 2 mil pedidos de recuperação judicial no agro em 2025, segundo a Serasa Experian."
+ ],
+ "no_brasil": "No Norte, onde está Rondônia, o crédito bancário à agricultura empresarial caiu de R$ 8,7 bilhões para R$ 4,8 bilhões no período, a maior queda entre as regiões. O tíquete médio na região ficou em R$ 868 mil por contrato.",
+ "critica": [
+  {
+   "fonte": "Boletim de crédito rural do Ministério da Agricultura",
+   "texto": "Nesse contexto, as instituições financeiras têm adotado maior seletividade e exigido garantias mais robustas, o que tende a postergar decisões de investimento.",
+   "citacao": true,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027/Boletim_Credito_Rural_EmpresarialSemPronaf_Safra20262027_JulNov2026_5oBoletim7.pdf"
+  },
+  {
+   "fonte": "Limite dos dados",
+   "texto": "Os números são provisórios e excluem o Pronaf. A alta da CPR mostra que o produtor achou outra porta, mas ela costuma ter custo maior e menos proteção que o crédito rural oficial, e o governo ainda não apresentou resposta à queda do investimento.",
+   "citacao": false,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027"
+  }
+ ],
+ "para_quem": [
+  "Produtor médio e grande que depende de crédito bancário para custeio e investimento",
+  "Quem financia a safra por CPR com revenda, trading ou investidor",
+  "Até o fim da safra: os recursos equalizáveis ainda têm 65% por contratar"
+ ],
+ "nao_e_para": [
+  "Não inclui o crédito do Pronaf",
+  "Não é número final: os dados são provisórios",
+  "Não significa falta de dinheiro equalizado: 34,6% foi usado até novembro"
+ ],
+ "veredito": "O crédito rural está ficando caro e seletivo, e o produtor migra para a CPR por falta de opção. Com juros de 13,75% e inadimplência alta, o governo precisa acelerar a renegociação aprovada neste mês e destravar o investimento, ou a próxima safra começa ainda mais endividada.",
+ "fontes": [
+  {
+   "nome": "Ministério da Agricultura e Pecuária: Crédito rural para a agricultura empresarial soma R$ 182,2 bilhões nos cinco primeiros meses da safra 2026/2027",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027",
+   "data": "09/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Ministério da Agricultura e Pecuária: Boletim de crédito rural da agricultura empresarial, julho a novembro de 2026",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027/Boletim_Credito_Rural_EmpresarialSemPronaf_Safra20262027_JulNov2026_5oBoletim7.pdf",
+   "data": "09/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 64,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Queda do crédito rural e avanço da CPR no financiamento da safra, com efeito no Norte e em Rondônia"
+  },
+  "origem": {
+   "nome": "Ministério da Agricultura e Pecuária",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "Mostra o encolhimento do crédito a todo o agro empresarial e a troca por CPR"
+   },
+   "afinidade": {
+    "pontos": 17,
+    "porque": "Crédito rural, núcleo da aba Agro, com recorte do Norte"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Dados de julho a novembro divulgados pelo Ministério em 9/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 14,
+    "porque": "Nota oficial e boletim com tabelas por região e programa"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Destacamos a CPR como metade do crédito e a queda no Norte"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: boletim oficial (2)",
+    "Número forte: queda de 17,3% e 45,5% no Norte (2)",
+    "Proximidade: Norte e Rondônia (2)",
+    "Utilidade: onde está o dinheiro da safra (2)",
+    "Conflito: bancos seletivos (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Crédito rural para a agricultura empresarial soma R$ 182,2 bilhões nos cinco primeiros meses da safra 2026/2027",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-14",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na nota oficial e no boletim do Ministério",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "dados por estado, como Rondônia"
+  },
+  "duplicidade": {
+   "grupo": "Boletim mensal do crédito rural",
+   "itens": [
+    "Boletim jul–nov/2026"
+   ],
+   "ja_publicado_por_nos": true,
+   "relacionada": "2026-11-14-credito-rural-empresarial-cai-19-norte-rondonia-safra-2026-27"
+  },
+  "seo": {
+   "intencao": "saber quanto caiu o crédito rural na safra 2026/2027",
+   "entidades": [
+    "crédito rural",
+    "CPR",
+    "LCA",
+    "Plano Safra 2026/2027",
+    "Ministério da Agricultura",
+    "Sicor"
+   ],
+   "termos": [
+    "crédito rural queda safra 2026 2027",
+    "CPR metade do crédito agro",
+    "crédito rural Norte queda"
+   ],
+   "atualizacao": "atualizar com o boletim de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor que não consegue crédito bancário e recorre à CPR; produtor endividado",
+   "prazo": "safra 2026/2027, até junho de 2027",
+   "quem": "Agricultura empresarial, médios e grandes produtores, sobretudo no Norte"
+  }
+ },
+ "descricao_seo": "Crédito rural empresarial cai 17,3% de julho a novembro, para R$ 182,2 bilhões; CPR chega a 49,1% do total e Norte recua 45,5%.",
+ "instituicao": "Ministério da Agricultura e Pecuária",
+ "editora": "Ministério da Agricultura e Pecuária",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota oficial e do boletim, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: todos os números copiados da nota e das tabelas do boletim; inadimplência e recuperações atribuídas às fontes que o boletim cita; frase citada literalmente do boletim; a avaliação sobre custo da CPR e o veredito são análise nossa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/credito-rural-empresarial-cai-17-por-cento-cinco-meses-cpr-metade-lca-norte-45-safra-2026-27.jpg",
+  "credito": "Martin Johnson Heade, Prados de Newburyport (c. 1876–81), The Metropolitan Museum of Art",
+  "alt": "Pintura do século XIX com nuvens de tempestade sobre um campo com montes de feno",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ad/original/DT2050.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/11053"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-14T02:28:42-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-14T02:28:42-03:00"
+}
