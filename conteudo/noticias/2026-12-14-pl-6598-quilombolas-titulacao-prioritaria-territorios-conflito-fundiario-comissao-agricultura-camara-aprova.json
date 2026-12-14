@@ -1,0 +1,190 @@
+{
+ "slug": "pl-6598-quilombolas-titulacao-prioritaria-territorios-conflito-fundiario-comissao-agricultura-camara-aprova",
+ "data": "2026-12-14",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Motivo de alerta",
+ "titulo": "Comissão de Agricultura aprova prioridade na titulação de quilombos em áreas com conflito de terra",
+ "lide": "A Comissão de Agricultura da Câmara aprovou na quarta-feira (9) o PL 6598/2025, que manda a União dar tramitação prioritária e célere à titulação de territórios quilombolas quando houver risco à comunidade. Pelo substitutivo do relator, João Daniel (PT-SE), conflitos fundiários e disputas territoriais estão entre os motivos que justificam a prioridade.",
+ "por_que_importa": "Para o produtor vizinho de área reivindicada por quilombo, a disputa pela terra pode passar a acelerar o processo de titulação. O texto não muda as regras de defesa no processo, mas encurta o tempo para resolver o caso.",
+ "numeros": [
+  [
+   "180 dias",
+   "é o prazo para a lei entrar em vigor depois de publicada, se aprovada",
+   "Substitutivo do relator, art. 2º"
+  ],
+  [
+   "4 comissões",
+   "analisam o projeto em caráter conclusivo: Agricultura, Segurança Pública, Direitos Humanos e Constituição e Justiça",
+   "Avulso do PL 6598-A/2025"
+  ]
+ ],
+ "corpo": [
+  "O projeto, do deputado Amom Mandel (Cidadania-AM), cria o artigo 34-A no Estatuto da Igualdade Racial. O substitutivo lista como hipóteses de prioridade invasões, grilagem, ameaças, conflitos fundiários, violência ou disputas territoriais, além de desmatamento, garimpo e mineração ilegais. A prova pode vir de relatórios, autos de fiscalização, inquéritos civis, recomendações, representações e decisões judiciais, inclusive do Ministério Público e da Defensoria Pública.",
+  "Havendo ameaça à integridade física da comunidade, a União deve elaborar um plano específico de proteção territorial, em articulação com o Sistema Único de Segurança Pública. O parecer foi lido na comissão pelo deputado Welter, segundo a tramitação oficial."
+ ],
+ "no_brasil": "O texto segue para a Comissão de Segurança Pública, que recebeu o projeto em 10 de dezembro, e depois para Direitos Humanos e Constituição e Justiça. Como a análise é conclusiva, pode ir ao Senado sem passar pelo Plenário, salvo recurso. Até lá, a titulação segue as regras atuais.",
+ "critica": [
+  {
+   "fonte": "Deputado João Daniel (PT-SE), relator, no parecer",
+   "texto": "Em territórios sob risco atual ou iminente, a tramitação prioritária dos processos administrativos não representa privilégio indevido, mas instrumento racional de atuação estatal diante de situações concretas de ameaça, violência ou degradação.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3151915"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "A lista de provas aceitas inclui representações e recomendações, que não exigem decisão judicial; produtores com títulos antigos na mesma área podem ver um conflito com a comunidade usado para acelerar o processo, sem garantia expressa de que seu direito de defesa terá o mesmo ritmo.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215314"
+  }
+ ],
+ "para_quem": [
+  "Produtores com áreas próximas ou sobrepostas a territórios quilombolas",
+  "Comunidades quilombolas com processo de titulação parado",
+  "Incra e órgãos fundiários"
+ ],
+ "nao_e_para": [
+  "Não é lei: faltam três comissões da Câmara e o Senado",
+  "Não cria território novo nem muda o rito de contestação"
+ ],
+ "veredito": "Comunidade ameaçada por garimpo e crime merece proteção rápida. Mas incluir conflito fundiário e simples representação como gatilho de prioridade pode atropelar o produtor de boa-fé; as próximas comissões precisam garantir que a pressa valha também para o direito de defesa.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: parecer do relator João Daniel ao PL 6598/2025 na Comissão de Agricultura",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3151915",
+   "data": "23/06/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: avulso do PL 6598-A/2025 com o parecer da Comissão de Agricultura",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3215314",
+   "data": "12/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, Dados Abertos: tramitação do PL 6598/2025",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2598640/tramitacoes",
+   "data": "11/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 55,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Titulação de territórios quilombolas e conflito de terra com produtores rurais"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados, Comissão de Agricultura",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3151915"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Pode acelerar titulações em áreas disputadas por produtores; ainda faltam três comissões e o Senado"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Direito de propriedade e conflito fundiário, tema sensível ao produtor"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Aprovado pela Comissão de Agricultura da Câmara em 9/12/2026; parecer publicado em 12/12"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Projeto, parecer com substitutivo, avulso e tramitação oficial lidos"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Mostramos que conflito fundiário e representação bastam como gatilho"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 4,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: parecer e substitutivo (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Conflito: terra e quilombos (2)",
+    "Personagem com nome: Amom Mandel e João Daniel (2)",
+    "Proximidade: produtor vizinho de área reivindicada (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PL 6598/2025: tramitação prioritária na titulação de territórios quilombolas em situação de risco",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Questão fundiária",
+  "coleta": "2026-12-14",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "conferido no projeto, no parecer com substitutivo, no avulso e na tramitação",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "se houve mudança no substitutivo na votação; o texto adotado no avulso é imagem"
+  },
+  "duplicidade": {
+   "grupo": "Titulação quilombola",
+   "itens": [
+    "PL 6598/2025"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que muda na titulação de terras quilombolas",
+   "entidades": [
+    "PL 6598/2025",
+    "Estatuto da Igualdade Racial",
+    "quilombolas",
+    "João Daniel",
+    "Amom Mandel",
+    "Incra"
+   ],
+   "termos": [
+    "titulação quilombola prioridade projeto",
+    "PL 6598 2025",
+    "conflito fundiário quilombo produtor rural"
+   ],
+   "atualizacao": "atualizar com a votação na Comissão de Segurança Pública"
+  },
+  "agro": {
+   "demanda": "Produtor com área próxima ou sobreposta a território quilombola em titulação",
+   "prazo": "tramita nas comissões da Câmara; vigência 180 dias após a publicação, se aprovado",
+   "quem": "Produtores rurais, comunidades quilombolas e Incra"
+  }
+ },
+ "descricao_seo": "Comissão de Agricultura da Câmara aprova PL 6598/2025: titulação prioritária de quilombos com conflito fundiário, invasão ou garimpo ilegal.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do parecer, do avulso e da tramitação, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: hipóteses e meios de prova copiados do substitutivo; a frase do relator é literal do parecer; o outro lado é análise marcada, sem atribuir fala a ninguém; a nota diz que o texto não é lei. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-6598-quilombolas-titulacao-prioritaria-territorios-conflito-fundiario-comissao-agricultura-camara-aprova.jpg",
+  "credito": "Paul Gauguin, Uma fazenda na Bretanha (c. 1894), The Metropolitan Museum of Art",
+  "alt": "Pintura de Gauguin com casas de pedra de telhado vermelho entre árvores e campos de uma fazenda",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DP123847.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/436448"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-14T02:43:40-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-14T02:43:40-03:00"
+}
