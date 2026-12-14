@@ -1,0 +1,189 @@
+{
+ "slug": "pl-1819-isencao-imposto-de-renda-aposentados-pensionistas-70-anos-faixas-idade-comissao-idoso-aprova",
+ "data": "2026-12-14",
+ "categoria": "familia-e-valores",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Comissão aprova isenção maior do Imposto de Renda para aposentados a partir dos 70 anos",
+ "lide": "A Comissão de Defesa dos Direitos da Pessoa Idosa da Câmara aprovou o PL 1819/2026, que amplia a isenção do Imposto de Renda sobre aposentadorias e pensões a partir dos 70 anos. O limite isento sobe a cada cinco anos de idade e chega a R$ 15.231,84 por mês para quem tem 100 anos ou mais.",
+ "por_que_importa": "Quem envelhece gasta mais com remédio, cuidador e adaptação da casa, e muitas famílias ajudam a pagar essa conta. A parcela isenta extra para quem tem 65 anos ou mais está em R$ 1.903,98 desde 2015, segundo o autor do projeto.",
+ "numeros": [
+  [
+   "R$ 3.807,96",
+   "é o limite mensal isento proposto aos 70 anos, o dobro do atual, que vale desde os 65",
+   "PL 1819/2026, art. 6º, XXV"
+  ],
+  [
+   "R$ 1.903,98",
+   "é o acréscimo a cada cinco anos de idade, até os 100 anos",
+   "Justificação do PL 1819/2026"
+  ],
+  [
+   "R$ 15.231,84",
+   "é o limite mensal isento proposto para quem tem 100 anos ou mais",
+   "PL 1819/2026, art. 6º, XXXI"
+  ]
+ ],
+ "corpo": [
+  "O projeto é do deputado Zé Vitor (PL-MG) e teve parecer favorável do relator, Weliton Prado (PSD-MG). Pelo texto, a isenção vale para aposentadoria, pensão, reserva remunerada ou reforma pagas pela Previdência Social, por órgão público ou por previdência privada, sem prejuízo da faixa isenta da tabela mensal do imposto. As faixas são 70, 75, 80, 85, 90, 95 e 100 anos.",
+  "Segundo o relator, a medida permite que os idosos invistam no autocuidado e cubram as despesas da longevidade. Nem o projeto nem o parecer trazem estimativa de quanto o governo deixaria de arrecadar, conta que a Comissão de Finanças terá de examinar. Se aprovada, a lei vale a partir do ano seguinte ao da publicação."
+ ],
+ "no_brasil": "O texto ainda passa, em caráter conclusivo, pelas comissões de Finanças e Tributação e de Constituição e Justiça, e depois vai ao Senado. Até lá, continua valendo a parcela extra isenta de R$ 1.903,98 por mês para aposentados e pensionistas a partir dos 65 anos.",
+ "critica": [
+  {
+   "fonte": "Deputado Zé Vitor (PL-MG), autor, na justificação do projeto",
+   "texto": "A manutenção de um único limite de isenção, independentemente da idade do aposentado, mostra-se insuficiente para garantir tratamento tributário adequado às diferentes realidades vividas ao longo da velhice.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3113093"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Sem estimativa de impacto, o projeto esbarra nas regras fiscais que exigem compensar a perda de arrecadação; além disso, a isenção por idade beneficia mais quem tem aposentadoria alta, já que quem ganha pouco muitas vezes já não paga imposto.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3203384"
+  }
+ ],
+ "para_quem": [
+  "Aposentados e pensionistas com 70 anos ou mais que pagam Imposto de Renda",
+  "Filhos que ajudam a custear o cuidado dos pais idosos"
+ ],
+ "nao_e_para": [
+  "Não é lei: faltam duas comissões da Câmara e o Senado",
+  "Não muda nada para quem tem menos de 70 anos"
+ ],
+ "veredito": "Honrar pai e mãe também passa pelo bolso: faz sentido aliviar o imposto de quem trabalhou a vida inteira e agora paga mais caro para envelhecer. Mas o projeto precisa dizer quanto custa e mirar quem mais precisa, ou corre o risco de virar promessa de fim de ano sem chance de sair do papel.",
+ "fontes": [
+  {
+   "nome": "Agência Câmara: Comissão aprova ampliação da isenção do IR para aposentados e pensionistas a partir dos 70 anos",
+   "url": "https://www.camara.leg.br/noticias/1328563-comissao-aprova-ampliacao-da-isencao-do-ir-para-aposentados-e-pensionistas-a-partir-dos-70-anos",
+   "data": "11/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Câmara dos Deputados: texto do PL 1819/2026, do deputado Zé Vitor",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3113093",
+   "data": "14/04/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: parecer do relator Weliton Prado na Comissão de Defesa dos Direitos da Pessoa Idosa",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3203384",
+   "data": "23/11/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 57,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Renda de pais e avós aposentados e o custo do cuidado na velhice"
+  },
+  "origem": {
+   "nome": "Câmara dos Deputados",
+   "url": "https://www.camara.leg.br/noticias/1328563-comissao-aprova-ampliacao-da-isencao-do-ir-para-aposentados-e-pensionistas-a-partir-dos-70-anos"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Atinge aposentados com 70 anos ou mais que pagam IR, mas ainda faltam comissões e o Senado"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Cuidado com os idosos e a família, valor caro ao leitor cristão"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Aprovado pela comissão da Câmara e noticiado em 11/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Projeto, parecer e notícia oficial lidos"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Mostramos que não há estimativa de impacto e que o valor-base está parado desde 2015"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 7,
+    "viral": 4,
+    "cristao": 1
+   },
+   "criterios": [
+    "Dinheiro no bolso: isenção de IR (2)",
+    "Documento primário: projeto e parecer (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Utilidade: valores por faixa de idade (2)",
+    "Personagem com nome: Zé Vitor e Weliton Prado (2)",
+    "Proximidade: pais e avós aposentados (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Comissão aprova ampliação da isenção do IR para aposentados e pensionistas a partir dos 70 anos",
+  "nucleo": "A - Brasil",
+  "categoria": "Família / Idosos e Imposto de Renda",
+  "coleta": "2026-12-14",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "conferido no projeto, no parecer e na notícia oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "impacto na arrecadação; data de votação na Comissão de Finanças"
+  },
+  "duplicidade": {
+   "grupo": "Isenção de IR para idosos",
+   "itens": [
+    "PL 1819/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se aposentado com mais de 70 anos vai ter isenção maior do IR",
+   "entidades": [
+    "PL 1819/2026",
+    "Imposto de Renda",
+    "aposentados",
+    "Zé Vitor",
+    "Weliton Prado"
+   ],
+   "termos": [
+    "isenção IR aposentado 70 anos",
+    "PL 1819 2026",
+    "imposto de renda idosos faixas"
+   ],
+   "atualizacao": "atualizar com a votação na Comissão de Finanças e Tributação"
+  }
+ },
+ "descricao_seo": "Comissão da Câmara aprova PL 1819/2026: isenção do IR para aposentados sobe a cada cinco anos a partir dos 70 e chega a R$ 15,2 mil aos 100.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do projeto, do parecer e da notícia oficial, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: valores copiados do texto do projeto; a frase do autor é literal da justificação; a falta de estimativa de impacto foi conferida no projeto e no parecer; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-1819-isencao-imposto-de-renda-aposentados-pensionistas-70-anos-faixas-idade-comissao-idoso-aprova.jpg",
+  "credito": "Jacob Backer, Retrato de uma senhora idosa (século XVII), The Metropolitan Museum of Art",
+  "alt": "Retrato pintado no século XVII de uma senhora idosa de touca e gola branca plissada",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DP121324.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/435597"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-14T02:50:06-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-14T02:50:06-03:00"
+}
