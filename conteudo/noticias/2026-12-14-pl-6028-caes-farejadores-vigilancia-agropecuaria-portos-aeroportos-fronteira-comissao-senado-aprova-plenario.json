@@ -1,0 +1,183 @@
+{
+ "slug": "pl-6028-caes-farejadores-vigilancia-agropecuaria-portos-aeroportos-fronteira-comissao-senado-aprova-plenario",
+ "data": "2026-12-14",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Comissão do Senado aprova cães farejadores na vigilância agropecuária de portos, aeroportos e fronteiras",
+ "lide": "A Comissão de Agricultura do Senado aprovou na quarta-feira (9) o PL 6028/2019, que prevê o uso de cães farejadores nas ações de vigilância e defesa agropecuária em portos, aeroportos e postos de fronteira internacional. O objetivo é barrar a entrada de produtos proibidos ou que tragam risco sanitário à produção brasileira. O texto segue para o Plenário.",
+ "por_que_importa": "Uma praga ou doença que entra pela mala de um viajante pode fechar mercados e custar caro ao rebanho e à lavoura. Para o produtor, cada barreira na fronteira protege a sanidade que sustenta as exportações.",
+ "numeros": [
+  [
+   "2019",
+   "é o ano em que o projeto foi apresentado na Câmara, pelo então deputado Neri Geller",
+   "Agência Senado"
+  ],
+  [
+   "3 tipos de local",
+   "portos, aeroportos e postos de fronteira internacional, onde o uso dos cães passa a ser previsto",
+   "Ementa do PL 6028/2019"
+  ]
+ ],
+ "corpo": [
+  "Pelo texto, os cães serão usados nas ações de vigilância e defesa sanitária do Sistema Unificado de Atenção à Sanidade Agropecuária (Suasa). O relator, senador Chico Rodrigues (PSB-RR), apresentou emendas: retirou o trecho que punia viajantes vindos do exterior com produtos proibidos, porque, segundo ele, a Lei 14.515, de 2022, já prevê sanções para essas infrações.",
+  "Outra mudança permite usar os cães em outros pontos do país, em apoio à fiscalização do trânsito de plantas e animais entre estados, que cabe às instâncias intermediárias do Suasa e pode ter apoio do Ministério da Agricultura por acordos de cooperação técnica. Para o relator, os cães são uma ferramenta móvel, ágil, precisa e de baixo custo."
+ ],
+ "no_brasil": "O projeto já passou pela Câmara e, segundo os dados abertos do Senado, aguarda prazo de emendas perante a Mesa antes do Plenário. Se o Senado mantiver as emendas da comissão, o texto volta à Câmara. Até lá, o uso de cães depende das regras atuais de cada operação de fiscalização.",
+ "critica": [
+  {
+   "fonte": "Senador Chico Rodrigues (PSB-RR), relator, à Agência Senado",
+   "texto": "Os cães são uma ferramenta móvel, ágil, precisa e de baixo custo para a fiscalização.",
+   "citacao": true,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/uso-de-caes-farejadores-na-fiscalizacao-agropecuaria-segue-para-o-plenario"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "A lei não cria por si só os cães nem os adestradores: sem orçamento e pessoal para o serviço, a previsão pode ficar no papel; o texto aprovado também tirou a punição específica para viajantes, que passa a depender da lei de 2022.",
+   "citacao": false,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/uso-de-caes-farejadores-na-fiscalizacao-agropecuaria-segue-para-o-plenario"
+  }
+ ],
+ "para_quem": [
+  "Pecuarista e agricultor que dependem da sanidade para exportar",
+  "Fiscais federais agropecuários e órgãos estaduais de defesa",
+  "Viajantes que chegam do exterior"
+ ],
+ "nao_e_para": [
+  "Não é lei: falta o Plenário do Senado e a volta à Câmara",
+  "Não cria punição nova para viajantes, que ficou fora do texto",
+  "Não garante, sozinho, verba para ampliar o serviço"
+ ],
+ "veredito": "Boa medida, barata e eficaz: o cão acha na bagagem o que o raio X não mostra, e a sanidade é o passaporte do agro brasileiro. Falta o governo pôr dinheiro e gente no serviço para que a lei não fique só no papel.",
+ "fontes": [
+  {
+   "nome": "Agência Senado: Uso de cães farejadores na fiscalização agropecuária segue para o Plenário",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/uso-de-caes-farejadores-na-fiscalizacao-agropecuaria-segue-para-o-plenario",
+   "data": "10/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos: tramitação do PL 6028/2019",
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=PL&numero=6028&ano=2019",
+   "data": "10/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Defesa sanitária da produção agropecuária nas fronteiras"
+  },
+  "origem": {
+   "nome": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/uso-de-caes-farejadores-na-fiscalizacao-agropecuaria-segue-para-o-plenario"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Atinge a defesa sanitária de todo o país, mas ainda falta o Plenário e a Câmara"
+   },
+   "afinidade": {
+    "pontos": 11,
+    "porque": "Sanidade animal e vegetal, base das exportações do produtor"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Aprovado pela Comissão de Agricultura do Senado em 9/12/2026 e noticiado em 10/12"
+   },
+   "comprovacao": {
+    "pontos": 11,
+    "porque": "Notícia oficial da Agência Senado e tramitação nos dados abertos do Senado"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Apontamos a falta de verba e a retirada da punição a viajantes"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 5,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Documento primário: tramitação oficial (2)",
+    "Personagem com nome: Chico Rodrigues e Neri Geller (2)",
+    "Curiosidade: cão na fiscalização (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Uso de cães farejadores na fiscalização agropecuária segue para o Plenário",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Defesa sanitária",
+  "coleta": "2026-12-14",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "conferido na Agência Senado e nos dados abertos do Senado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data da votação no Plenário"
+  },
+  "duplicidade": {
+   "grupo": "Cães farejadores na defesa agropecuária",
+   "itens": [
+    "PL 6028/2019"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se cães farejadores vão fiscalizar bagagem em aeroporto",
+   "entidades": [
+    "PL 6028/2019",
+    "Chico Rodrigues",
+    "Neri Geller",
+    "Suasa",
+    "cães farejadores"
+   ],
+   "termos": [
+    "cães farejadores aeroporto agropecuária",
+    "PL 6028 2019",
+    "vigilância agropecuária fronteira"
+   ],
+   "atualizacao": "atualizar com a votação no Plenário"
+  },
+  "agro": {
+   "demanda": "Produtor exposto a pragas e doenças que entram pela fronteira",
+   "prazo": "aguarda Plenário do Senado e retorno à Câmara",
+   "quem": "Pecuaristas, agricultores e defesa agropecuária"
+  }
+ },
+ "descricao_seo": "Comissão do Senado aprova PL 6028/2019: cães farejadores na vigilância agropecuária de portos, aeroportos e fronteiras. Texto vai ao Plenário.",
+ "instituicao": "Senado Federal",
+ "editora": "Senado Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da notícia oficial e dos dados de tramitação, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: fatos atribuídos à Agência Senado; a frase do relator é literal da fonte; o outro lado é análise marcada, sem atribuir fala a ninguém; a nota diz que o texto não é lei. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-6028-caes-farejadores-vigilancia-agropecuaria-portos-aeroportos-fronteira-comissao-senado-aprova-plenario.jpg",
+  "credito": "Rosa Bonheur, Um cão de caça limier briquet (c. 1856), The Metropolitan Museum of Art",
+  "alt": "Pintura do século XIX de um cão de caça malhado de branco e marrom, atento, num bosque",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DP123961.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/435704"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-14T02:32:24-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-14T02:32:24-03:00"
+}
