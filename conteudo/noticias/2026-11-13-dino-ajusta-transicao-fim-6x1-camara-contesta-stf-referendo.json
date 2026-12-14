@@ -31,7 +31,7 @@
   "O referendo está no plenário virtual, em sessão extraordinária que vai até as 23h59 de segunda-feira (16), informou o STF. Dino votou para manter a própria decisão e Alexandre de Moraes o acompanhou, segundo O Antagonista. A Câmara defende o calendário da emenda, mas contesta a jornada de 8h24 sem acordo coletivo, o fim dos limites semanal e mensal das folgas, o prazo dado ao Congresso e a extensão de uma exceção a empregados de estatais.",
   "Atualização (26/11): Lula regulamentou a 5x2 pelo Decreto 13.173/2026, e o divisor da hora cai para 210 em 16/12. Na terça (24), a CNI pediu ao STF a suspensão do decreto e da Portaria MTE 2.041/2026, por invadirem competência do Congresso, segundo o portal Claudio Dantas."
  ],
- "no_brasil": "A emenda foi aprovada no Senado em 14 de outubro e promulgada em 16 de outubro. Ela garante dois dias de repouso remunerado por semana, preferencialmente aos domingos, sem redução de salário, e baixa a jornada para 40 horas em dezembro de 2027, segundo a Agência Senado.",
+ "no_brasil": "A primeira etapa começa na quarta (16): 42 horas semanais e dois dias de descanso, sem redução de salário; 40 horas em dezembro de 2027. Atualização (11 e 12/12): o STF retoma na segunda (14) o julgamento, agora de mérito, até as 23h55 de terça (15); o placar estava 4 a 0 pela liminar de Dino. O PGR apoiou eventual adiamento, e a AGU pediu a rejeição da ação da CNI, segundo a Agência Brasil.",
  "critica": [
   {
    "fonte": "Advocacia da Câmara dos Deputados, na manifestação ao STF, segundo O Antagonista",
@@ -133,6 +133,18 @@
    "nome": "Claudio Dantas: CNI aciona STF contra regras do governo para jornada de trabalho e escala 5x2 (25/11/2026)",
    "url": "https://claudiodantas.com.br/cni-aciona-stf-regras-governo-escala-5x2/",
    "data": "25/11/2026",
+   "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Brasil: Fachin marca retomada de julgamento de ações sobre escala 5x2",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-marca-retomada-de-julgamento-de-acoes-sobre-escala-5x2",
+   "data": "11/12/2026",
+   "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Brasil: Governo pede ao STF rejeição de ações contra jornada 5X2",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-pede-ao-stf-rejeicao-de-acoes-contra-jornada-5x2",
+   "data": "12/12/2026",
    "tipo": "secundaria"
   }
  ],
@@ -253,9 +265,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-26T02:29:08-03:00",
+  "data": "2026-12-14T02:47:50-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-11-13T14:52:27-03:00",
- "atualizado_em": "2026-11-26T02:29:08-03:00"
+ "atualizado_em": "2026-12-14T02:47:50-03:00"
 }

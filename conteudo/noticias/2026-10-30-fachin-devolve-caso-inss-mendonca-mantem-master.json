@@ -26,7 +26,7 @@
  ],
  "corpo": [
   "As duas operações, Sem Desconto (PET 15041) e Compliance Zero (PET 15556 e PET 16662), foram tiradas de Mendonça em 12 de setembro, depois que o ministro Alexandre de Moraes enviou a Fachin uma representação (PET 16704) apontando supostas irregularidades na relatoria. Mendonça negou as acusações, segundo o G1. Segundo o STF, a PGR não identificou elementos de crime de abuso de autoridade.",
-  "Para Fachin, no caso do INSS não há menção ou indício concreto contra autoridade com foro que justifique manter o processo na Presidência. Já o caso Master cita autoridade sujeita ao STF e fica com ele até o fim do julgamento da questão de ordem, do pedido de vista de Dino ou da entrega do relatório da PF sobre as menções a ministros. Segundo o tribunal, a medida não antecipa juízo sobre o mérito."
+  "Para Fachin, no caso do INSS não há menção ou indício concreto contra autoridade com foro que justifique manter o processo na Presidência. Já o caso Master cita autoridade sujeita ao STF e fica com ele até o fim do julgamento da questão de ordem, do pedido de vista de Dino ou da entrega do relatório da PF sobre as menções a ministros. Segundo o tribunal, a medida não antecipa juízo sobre o mérito. Atualização (10/12): um dia antes do fim do prazo de 90 dias, Fachin devolveu a Mendonça também a investigação principal do caso Master, dizendo que a decisão não antecipa conclusões, informou a Agência Brasil."
  ],
  "no_brasil": "Segundo o InfoMoney (31/07), Mendonça é também o ministro que autorizou a PF a abrir inquérito sobre Fábio Luís Lula da Silva, o Lulinha, por suspeita de corrupção e tráfico de influência; a apuração trata de fatos diferentes, mas nasceu de provas da Operação Sem Desconto. Lulinha nega irregularidades.",
  "critica": [
@@ -92,6 +92,12 @@
    "nome": "Mural de pautas do Ancapsu: Fachin decide devolver investigação do INSS a Mendonça / Mendonça volta a chefiar investigação do roubo no INSS e envolvimento de Lulinha (pauta sugerida pelo público)",
    "url": "https://ancap.su/site/noticias",
    "data": "30/10/2026",
+   "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Brasil: Fachin devolve a André Mendonça relatoria do Caso Master no STF (11/12/2026)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-devolve-andre-mendonca-relatoria-do-caso-master-no-stf",
+   "data": "11/12/2026",
    "tipo": "secundaria"
   }
  ],
@@ -213,7 +219,7 @@
  "publicado_em": "2026-10-30T13:42:53-03:00",
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-10-30T21:20:19-03:00",
+  "data": "2026-12-14T02:47:50-03:00",
   "modo": "automatica"
  },
  "correcoes": [
@@ -222,5 +228,5 @@
    "texto": "Correção em 30/10/2026: o inquérito sobre Lulinha apura suspeita de corrupção e tráfico de influência (InfoMoney, 31/07), não só tráfico de influência; saiu a frase atribuída ao presidente Lula, que não tinha fonte aberta; a negativa de Mendonça é atribuída ao G1."
   }
  ],
- "atualizado_em": "2026-10-30T21:20:19-03:00"
+ "atualizado_em": "2026-12-14T02:47:50-03:00"
 }

@@ -31,7 +31,7 @@
   "O teor dos relatórios é sigiloso. A Agência Brasil afirma que não é possível saber o contexto das citações nem o grau de relação dos ministros com Vorcaro, que está preso. Menção em conversa de terceiro não significa crime.",
   "Atualização (21/11): a pedido de André Mendonça, Fachin retirou o sigilo do relatório sobre ele. A PF escreveu que não identificou \"registros que evidenciem diálogo direto\" entre Vorcaro e o ministro, informou a Agência Brasil. Os outros três relatórios seguem sob sigilo. Atualização (26 e 27/11): Fachin manteve, com parecer da PGR, as prisões de dois investigados do núcleo hacker, do ex-presidente do BRB Paulo Henrique Costa e do advogado Daniel Monteiro, informou o STF."
  ],
- "no_brasil": "No Senado, a Comissão de Fiscalização e Controle aprovou em 18/11 proposta do senador Marcio Bittar (PL-AC) para fiscalizar, com ajuda do TCU, a atuação do Banco Central e da CVM antes da liquidação do Master, informou a Agência Senado.",
+ "no_brasil": "No Senado, a Comissão de Fiscalização e Controle aprovou em 18/11 proposta do senador Marcio Bittar (PL-AC) para fiscalizar o Banco Central e a CVM no caso, informou a Agência Senado. Atualização (11/12): Dino enviou a Fachin pedido da PF, com aval da PGR, para apurar suspeita de exploração de prestígio com o nome de Mendonça, envolvendo o deputado Cezinha de Madureira (PL-SP); a PF ressalvou não ver vantagem pedida ou recebida por juiz, segundo a Agência Brasil.",
  "critica": [
   {
    "fonte": "Presidência do STF, Informe à Imprensa de 18/11/2026",
@@ -104,6 +104,12 @@
    "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-prisoes-de-ex-presidente-do-brb-e-de-advogado-investigados-no-caso-master/",
    "data": "27/11/2026",
    "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Dino envia a Fachin pedido da PF para investigar instituto de Mendonça (11/12/2026)",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-envia-fachin-pedido-da-pf-para-investigar-instituto-de-mendonca",
+   "data": "11/12/2026",
+   "tipo": "secundaria"
   }
  ],
  "crivo": {
@@ -220,9 +226,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-28T02:31:16-03:00",
+  "data": "2026-12-14T02:47:58-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-11-20T02:30:54-03:00",
- "atualizado_em": "2026-11-28T02:31:16-03:00"
+ "atualizado_em": "2026-12-14T02:47:58-03:00"
 }
