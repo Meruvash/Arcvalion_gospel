@@ -1,0 +1,190 @@
+{
+ "slug": "caso-atalla-acordo-encerra-conflito-fundiario-18-anos-parana-8600-hectares-incra-reforma-agraria-tjpr",
+ "data": "2026-12-14",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Acordo no Paraná encerra conflito de 18 anos e passa 8,6 mil hectares ao Incra",
+ "lide": "Foi homologado na sexta-feira (11), em Curitiba, o acordo que encerra o Caso Atalla, conflito possessório coletivo que tramitava havia cerca de 18 anos na Justiça do Paraná. Segundo o Ministério do Desenvolvimento Agrário, 24 imóveis do Grupo Atalla, com 8,6 mil hectares no Norte do estado, passam ao Incra para a reforma agrária.",
+ "por_que_importa": "Conflito de posse que se arrasta por quase duas décadas trava a terra, a produção e a vida de quem está dos dois lados. A solução negociada, com o dono da área à mesa, é um caminho diferente da desapropriação e da ocupação sem fim.",
+ "numeros": [
+  [
+   "8.609 hectares",
+   "em 24 imóveis rurais do Grupo Atalla entram no acordo",
+   "Ministério do Desenvolvimento Agrário"
+  ],
+  [
+   "600 famílias",
+   "devem ser assentadas na primeira fase, em 20 imóveis com 5.147 hectares",
+   "Ministério do Desenvolvimento Agrário"
+  ],
+  [
+   "R$ 3 bilhões",
+   "é a previsão de recursos discricionários do Incra para o próximo ano, segundo o ministério",
+   "Ministério do Desenvolvimento Agrário"
+  ]
+ ],
+ "corpo": [
+  "A homologação ocorreu na 14ª sessão de mediação do Tribunal de Justiça do Paraná, com a ministra Fernanda Machiaveli. Pelo acordo, as áreas vão ao Incra por doação em pagamento e por permuta com imóveis da União. Os assentamentos serão criados em Centenário do Sul e Porecatu, e as famílias passam a ter acesso a crédito, moradia, PAA e PNAE.",
+  "Os números de famílias variam nas notas do próprio ministério: a de 10/12 fala em mais de 500 acampadas; na sessão, o presidente do Incra, César Aldrighi, citou 1.018. A ministra disse que os trabalhadores ocuparam há 18 anos uma área improdutiva. O ministério não informou o valor das terras nem o que a União entrega na permuta."
+ ],
+ "no_brasil": "Com a homologação, o processo de posse se encerra e começa a etapa administrativa no Incra: incorporar as áreas, criar os assentamentos e selecionar as famílias. O ministério fala em assentar cerca de 600 famílias nos próximos meses.",
+ "critica": [
+  {
+   "fonte": "Fernanda Machiaveli, ministra do Desenvolvimento Agrário, na sessão",
+   "texto": "A Constituição de 1988 garante o direito de propriedade, mas diz que a propriedade tem que cumprir sua função social.",
+   "citacao": true,
+   "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/governo-do-brasil-avanca-na-reforma-agraria-com-acordo-que-encerra-conflito-fundiario-de-18-anos-no-parana"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "A nota oficial só traz a versão do governo e dos acampados; a posição do Grupo Atalla sobre o acordo e sobre a classificação da área como improdutiva não aparece, e o custo da permuta para a União não foi divulgado.",
+   "citacao": false,
+   "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/governo-do-brasil-avanca-na-reforma-agraria-com-acordo-que-encerra-conflito-fundiario-de-18-anos-no-parana"
+  }
+ ],
+ "para_quem": [
+  "Produtores e proprietários com áreas em conflito de posse",
+  "Famílias acampadas do Norte do Paraná",
+  "Municípios de Centenário do Sul e Porecatu"
+ ],
+ "nao_e_para": [
+  "Não é desapropriação: as terras saem por acordo, doação em pagamento e permuta",
+  "Não vale para outras ocupações sem acordo homologado"
+ ],
+ "veredito": "Acordo homologado com o dono da terra à mesa é melhor que duas décadas de insegurança para todos. Mas falta transparência: o governo precisa dizer quanto valem as áreas e o que a União entrega em troca, porque é dinheiro público.",
+ "fontes": [
+  {
+   "nome": "Ministério do Desenvolvimento Agrário: acordo que encerra conflito fundiário de 18 anos no Paraná",
+   "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/governo-do-brasil-avanca-na-reforma-agraria-com-acordo-que-encerra-conflito-fundiario-de-18-anos-no-parana",
+   "data": "11/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Ministério do Desenvolvimento Agrário: ministra participa de sessão que homologa acordo do Caso Atalla",
+   "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/ministra-fernanda-machiaveli-participa-de-sessao-que-homologa-acordo-para-encerrar-conflito-fundiario-de-18-anos-no-parana",
+   "data": "10/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Conflito de posse de terra rural e reforma agrária no Paraná"
+  },
+  "origem": {
+   "nome": "Ministério do Desenvolvimento Agrário",
+   "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/governo-do-brasil-avanca-na-reforma-agraria-com-acordo-que-encerra-conflito-fundiario-de-18-anos-no-parana"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Encerra conflito de 8,6 mil hectares e define o destino de centenas de famílias"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Direito de propriedade e conflito agrário, tema sensível ao produtor"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Acordo homologado pela Justiça do Paraná em 11/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 9,
+    "porque": "Duas notas oficiais do ministério; sem a versão do Grupo Atalla nem o termo do acordo"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Mostramos a divergência no número de famílias e a falta do valor da permuta"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 4,
+    "cristao": 0
+   },
+   "criterios": [
+    "Conflito: posse de terra (2)",
+    "Ato de quem tem poder: Justiça homologa (2)",
+    "Número concreto: 8,6 mil hectares (2)",
+    "Personagem com nome: ministra e presidente do Incra (2)",
+    "Dinheiro público: R$ 3 bilhões ao Incra (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Governo do Brasil avança na reforma agrária com acordo que encerra conflito fundiário de 18 anos no Paraná",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Conflito fundiário",
+  "coleta": "2026-12-14",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "conferido em duas notas oficiais do ministério",
+   "contradicoes": "número de famílias: mais de 500 na nota de 10/12 e 1.018 na fala do presidente do Incra",
+   "sem_confirmacao": "termo do acordo, valor das áreas e da permuta, posição do Grupo Atalla"
+  },
+  "duplicidade": {
+   "grupo": "Caso Atalla",
+   "itens": [
+    "Caso Atalla, TJPR"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber como terminou o conflito de terra do Caso Atalla no Paraná",
+   "entidades": [
+    "Caso Atalla",
+    "Grupo Atalla",
+    "Incra",
+    "TJPR",
+    "Fernanda Machiaveli",
+    "Porecatu",
+    "Centenário do Sul"
+   ],
+   "termos": [
+    "Caso Atalla acordo Paraná",
+    "conflito fundiário Porecatu",
+    "reforma agrária acordo TJPR 2026"
+   ],
+   "atualizacao": "atualizar com a criação dos assentamentos e o termo do acordo"
+  },
+  "agro": {
+   "demanda": "Proprietário rural com área ocupada ou em disputa de posse que busca solução negociada",
+   "prazo": "acordo homologado em 11/12/2026; assentamentos nos próximos meses",
+   "quem": "Proprietários rurais, famílias acampadas e Incra"
+  }
+ },
+ "descricao_seo": "Acordo homologado na Justiça do Paraná encerra o Caso Atalla após 18 anos: 8,6 mil hectares passam ao Incra para a reforma agrária.",
+ "instituicao": "Ministério do Desenvolvimento Agrário",
+ "editora": "Ministério do Desenvolvimento Agrário",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das notas oficiais, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: fatos atribuídos às notas do ministério; a classificação da área como improdutiva é atribuída à ministra; a frase literal foi lida na fonte; a falta da versão do Grupo Atalla está dita. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/caso-atalla-acordo-encerra-conflito-fundiario-18-anos-parana-8600-hectares-incra-reforma-agraria-tjpr.jpg",
+  "credito": "Fritz von Uhde, Voltando para casa (c. 1889), The Metropolitan Museum of Art",
+  "alt": "Pintura do século XIX de uma camponesa com cesto nas costas e uma criança pela mão caminhando numa estrada de terra",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DP-20645-001.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/437860"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-14T02:37:17-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-14T02:37:17-03:00"
+}
