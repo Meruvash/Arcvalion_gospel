@@ -1,0 +1,187 @@
+{
+ "slug": "china-habilita-mais-sete-frigorificos-brasileiros-carne-bovina-aves-suina-11-desde-auditoria-gacc",
+ "data": "2026-12-14",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Boa notícia",
+ "titulo": "China habilita mais sete frigoríficos brasileiros e chega a 11 desde a auditoria de setembro",
+ "lide": "A Administração-Geral de Aduanas da China (GACC) habilitou na sexta-feira (11) mais sete estabelecimentos brasileiros para exportar carnes: três de carne bovina, três de aves e um de suína, em cinco estados. Segundo o Ministério da Agricultura, sobe para 11 o número de unidades aprovadas desde a auditoria remota de setembro.",
+ "por_que_importa": "Cada frigorífico habilitado para a China é mais um comprador disputando o boi, o frango e o porco do produtor. A China ficou com 31,2% das exportações do agro brasileiro de janeiro a novembro.",
+ "numeros": [
+  [
+   "7 unidades",
+   "habilitadas em 11/12: três de carne bovina, três de aves e uma de suína",
+   "Ministério da Agricultura"
+  ],
+  [
+   "US$ 51,4 bilhões",
+   "em produtos agropecuários comprados pela China de janeiro a novembro de 2026",
+   "Ministério da Agricultura"
+  ],
+  [
+   "US$ 6,8 bilhões",
+   "em carne bovina in natura exportada para a China no mesmo período",
+   "Ministério da Agricultura"
+  ]
+ ],
+ "corpo": [
+  "As habilitações resultam das auditorias remotas feitas pelas autoridades chinesas de 17 a 23 de setembro, que avaliaram 17 estabelecimentos brasileiros. Na época, quatro foram aprovados, dois de carne bovina e dois de aves. Os demais atenderam a pedidos complementares da autoridade sanitária chinesa com planos de ação feitos pelas empresas com o ministério.",
+  "Nos onze primeiros meses do ano, segundo o ministério, as vendas de carne de frango para a China somaram cerca de US$ 909,7 milhões e as de carne suína, US$ 208,7 milhões. Com a bovina, as três proteínas movimentaram perto de US$ 7,9 bilhões. O ministério não divulgou na nota os nomes das empresas nem os estados das unidades."
+ ],
+ "no_brasil": "A habilitação vale para os estabelecimentos aprovados, que podem embarcar para a China conforme as exigências do país. Das 17 unidades auditadas em setembro, seis ainda não aparecem como aprovadas na conta do ministério.",
+ "critica": [
+  {
+   "fonte": "Ministério da Agricultura e Pecuária, em nota",
+   "texto": "O resultado reflete a continuidade do trabalho de cooperação técnica entre os dois países e reforça a confiança no sistema brasileiro de inspeção sanitária.",
+   "citacao": true,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Depender de um único comprador para quase um terço das exportações é risco: uma decisão sanitária ou política de Pequim pode suspender plantas de uma hora para outra, como já ocorreu em outros anos, e o produtor sente no preço.",
+   "citacao": false,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes"
+  }
+ ],
+ "para_quem": [
+  "Pecuarista de corte, avicultor e suinocultor integrados",
+  "Frigoríficos que buscam habilitação para a China"
+ ],
+ "nao_e_para": [
+  "Não abre mercado novo: amplia o número de plantas num mercado já aberto",
+  "Não garante preço maior ao produtor por si só"
+ ],
+ "veredito": "Boa notícia, fruto de trabalho técnico sério de empresas e fiscais. Mas o Brasil não pode pôr um terço do agro na mão de um só cliente: a mesma diplomacia que habilita frigorífico na China precisa abrir e destravar outros mercados, como o europeu, que segue fechado ao frango.",
+ "fontes": [
+  {
+   "nome": "Ministério da Agricultura e Pecuária: China habilita mais sete estabelecimentos brasileiros para exportação de carnes",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes",
+   "data": "11/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: China habilita mais sete frigoríficos brasileiros para exportação",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/china-habilita-mais-sete-frigorificos-brasileiros-para-exportacao",
+   "data": "13/12/2026",
+   "tipo": "oficial"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 55,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Mercado externo para carne bovina, de aves e suína do produtor"
+  },
+  "origem": {
+   "nome": "Ministério da Agricultura e Pecuária",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Amplia a demanda por boi, frango e porco no maior destino do agro brasileiro"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Pecuária e exportação, temas centrais do produtor"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Habilitação anunciada pela China e pelo ministério em 11/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 10,
+    "porque": "Nota oficial do ministério e reportagem da Agência Brasil; lista de empresas não divulgada"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Mostramos a dependência da China e as plantas ainda pendentes da auditoria"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Ato de quem tem poder: China habilita (2)",
+    "Número concreto: 7 e 11 unidades (2)",
+    "Dinheiro: US$ 51,4 bilhões (2)",
+    "Proximidade: pecuária do produtor (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "China habilita mais sete estabelecimentos brasileiros para exportação de carnes",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Exportação de carnes",
+  "coleta": "2026-12-14",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "conferido na nota oficial do ministério",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "nomes das empresas e estados das unidades habilitadas"
+  },
+  "duplicidade": {
+   "grupo": "Habilitação de frigoríficos na China",
+   "itens": [
+    "GACC dezembro 2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber quantos frigoríficos brasileiros a China habilitou",
+   "entidades": [
+    "China",
+    "GACC",
+    "Ministério da Agricultura",
+    "carne bovina",
+    "frango",
+    "carne suína"
+   ],
+   "termos": [
+    "China habilita frigoríficos brasileiros dezembro 2026",
+    "exportação carne China 2026",
+    "GACC habilitação Brasil"
+   ],
+   "atualizacao": "atualizar com a lista de plantas e novas habilitações"
+  },
+  "agro": {
+   "demanda": "Produtor de boi, frango e porco que depende de frigorífico habilitado para exportar",
+   "prazo": "habilitação já em vigor",
+   "quem": "Pecuaristas, avicultores, suinocultores e frigoríficos"
+  }
+ },
+ "descricao_seo": "China habilita mais sete frigoríficos brasileiros de carne bovina, de aves e suína; já são 11 desde a auditoria de setembro, diz o ministério.",
+ "instituicao": "Ministério da Agricultura e Pecuária",
+ "editora": "Ministério da Agricultura e Pecuária",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota oficial, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números e frase literal da nota do ministério; o outro lado é análise marcada, sem atribuir fala a ninguém; não citamos empresas. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/china-habilita-mais-sete-frigorificos-brasileiros-carne-bovina-aves-suina-11-desde-auditoria-gacc.jpg",
+  "credito": "Emile van Marcke, A comporta (século XIX), The Metropolitan Museum of Art",
+  "alt": "Pintura do século XIX com uma vaca dentro da água junto a uma comporta e gado pastando sob céu de tempestade",
+  "licenca": "Domínio público (CC0), Open Access do Metropolitan Museum of Art",
+  "origem": "https://images.metmuseum.org/CRDImages/ep/original/DP-23286-001.jpg",
+  "pagina": "https://www.metmuseum.org/art/collection/search/436971"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-14T02:34:36-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-14T02:34:36-03:00"
+}
