@@ -1,0 +1,185 @@
+{
+ "slug": "senado-cdh-audiencia-vicio-em-pornografia-criancas-adolescentes-inteligencia-artificial-plataformas-girao",
+ "data": "2026-12-14",
+ "categoria": "familia-e-valores",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Audiência no Senado alerta para vício em pornografia entre adolescentes e o papel da inteligência artificial",
+ "lide": "A Comissão de Direitos Humanos do Senado debateu na sexta-feira (11) os impactos do vício em pornografia. Psicólogos, educadores e um representante do Ministério da Saúde alertaram para o consumo cada vez mais cedo, para algoritmos que entregam o conteúdo sem que o usuário peça e para a inteligência artificial que cria imagens falsas, até de crianças.",
+ "por_que_importa": "O celular pôs a pornografia ao alcance de qualquer criança, e a inteligência artificial agora fabrica imagens de pessoas reais sem consentimento. É um assunto que entra em casa, na escola e na igreja, e que pais e pastores não podem tratar com silêncio.",
+ "numeros": [
+  [
+   "6 convidados",
+   "participaram da audiência, entre eles representantes do Conselho Federal de Psicologia, da ChildFund Brasil e do Ministério da Saúde",
+   "Pauta da 85ª reunião da CDH"
+  ],
+  [
+   "2023",
+   "é o ano em que o Senado já havia debatido o tema, na Comissão de Assuntos Sociais",
+   "Agência Senado"
+  ]
+ ],
+ "corpo": [
+  "Presidida pelo senador Eduardo Girão (Novo-CE), a audiência foi pedida pelo senador Sargento Reginauro. Girão defendeu tratar o consumo de pornografia como questão de saúde pública e de direitos humanos. O escritor Paulo Vitor Pina disse que a compulsão pode levar a conteúdos cada vez mais extremos e contribuir para traições e separações.",
+  "Claudio Brites da Silva, do Conselho Federal de Psicologia, afirmou que os algoritmos entregam o conteúdo muitas vezes sem pedido e defendeu responsabilizar as plataformas. Fernando Pessoa de Albuquerque, do Ministério da Saúde, citou comportamentos misóginos e de objetificação. Camila Flores, do Instituto Isabel, lembrou músicas e livros com teor sexual ao alcance das crianças. O Ministério dos Direitos Humanos confirmou ausência, segundo a pauta."
+ ],
+ "no_brasil": "A audiência não vota projeto. A representante da ChildFund Brasil lembrou que o Estatuto Digital da Criança e do Adolescente já existe e cobrou sua implementação efetiva. Pais podem usar controle parental e acompanhar o que os filhos acessam, ouvem e leem.",
+ "critica": [
+  {
+   "fonte": "Senador Eduardo Girão (Novo-CE), na audiência, segundo a Agência Senado",
+   "texto": "O silêncio protege quem faz mal, e a informação protege quem é vulnerável.",
+   "citacao": true,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/participantes-de-audiencia-alertam-para-efeitos-do-consumo-de-pornografia"
+  },
+  {
+   "fonte": "Águeda Carmo, da ChildFund Brasil, segundo a Agência Senado",
+   "texto": "A lei já existe. A gente precisa que ela de fato seja implementada efetivamente.",
+   "citacao": true,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/participantes-de-audiencia-alertam-para-efeitos-do-consumo-de-pornografia"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Parte das comparações feitas na audiência, como a de que a pornografia viciaria mais que drogas, foi atribuída a estudos estrangeiros citados de forma genérica; o debate científico sobre a classificação do vício em pornografia ainda não é consenso.",
+   "citacao": false,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/participantes-de-audiencia-alertam-para-efeitos-do-consumo-de-pornografia"
+  }
+ ],
+ "para_quem": [
+  "Pais e mães de crianças e adolescentes com celular",
+  "Pastores, líderes de jovens e educadores",
+  "Quem luta contra o vício e busca ajuda"
+ ],
+ "nao_e_para": [
+  "Não é projeto de lei nem muda regra agora",
+  "Não é campanha contra a internet, mas contra o acesso precoce e sem limite"
+ ],
+ "veredito": "A pornografia não é diversão inofensiva: destrói casamentos, deforma a visão de sexo dos meninos e explora mulheres e crianças. O Estado precisa cobrar das plataformas, mas a primeira barreira é a família, que deve vigiar o celular dos filhos e falar do assunto sem vergonha, e a igreja, que deve acolher quem quer se libertar.",
+ "fontes": [
+  {
+   "nome": "Agência Senado: Participantes de audiência alertam para efeitos do consumo de pornografia",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/participantes-de-audiencia-alertam-para-efeitos-do-consumo-de-pornografia",
+   "data": "11/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Senado Federal: pauta da 85ª reunião extraordinária da CDH, audiência pública sobre o vício em pornografia",
+   "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/07ba5b28-96e1-4d4b-b258-78ffce9dedac",
+   "data": "10/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 60,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Proteção de crianças, adolescentes e casamentos contra o vício em pornografia"
+  },
+  "origem": {
+   "nome": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/participantes-de-audiencia-alertam-para-efeitos-do-consumo-de-pornografia"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Atinge famílias de todo o país, mas a audiência não vota projeto"
+   },
+   "afinidade": {
+    "pontos": 17,
+    "porque": "Família, sexualidade e proteção dos filhos, centrais para o leitor cristão"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Audiência pública da CDH do Senado em 11/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 11,
+    "porque": "Notícia oficial da Agência Senado e pauta oficial da reunião"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Mostramos a ausência do Ministério dos Direitos Humanos e o alerta sobre inteligência artificial"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 3
+   },
+   "criterios": [
+    "Ato de quem tem poder: audiência no Senado (2)",
+    "Documento primário: pauta oficial (2)",
+    "Proximidade: assunto de toda família (2)",
+    "Personagem com nome: Girão e convidados (2)",
+    "Utilidade: o que os pais podem fazer (2)",
+    "Pede resposta do cristão: acolher quem quer se libertar (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Participantes de audiência alertam para efeitos do consumo de pornografia",
+  "nucleo": "A - Brasil",
+  "categoria": "Família / Pornografia e proteção da infância",
+  "coleta": "2026-12-14",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "conferido na Agência Senado e na pauta oficial da CDH",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "estudos estrangeiros citados pelo sexólogo; íntegra das falas"
+  },
+  "duplicidade": {
+   "grupo": "Vício em pornografia no Senado",
+   "itens": [
+    "REQ 136/2026-CDH"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "entender os efeitos do vício em pornografia em adolescentes",
+   "entidades": [
+    "Comissão de Direitos Humanos do Senado",
+    "Eduardo Girão",
+    "ECA Digital",
+    "Conselho Federal de Psicologia",
+    "Ministério da Saúde"
+   ],
+   "termos": [
+    "vício em pornografia adolescentes",
+    "audiência Senado pornografia 2026",
+    "pornografia inteligência artificial crianças"
+   ],
+   "atualizacao": "atualizar se surgir projeto de lei a partir da audiência"
+  }
+ },
+ "descricao_seo": "Audiência na CDH do Senado alerta para vício em pornografia entre adolescentes, algoritmos e inteligência artificial; ECA Digital cobrado.",
+ "instituicao": "Senado Federal",
+ "editora": "Senado Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da notícia oficial e da pauta, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: falas atribuídas conforme a Agência Senado; citações literais lidas na fonte; a ausência do ministério consta da pauta oficial; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/senado-cdh-audiencia-vicio-em-pornografia-criancas-adolescentes-inteligencia-artificial-plataformas-girao.jpg",
+  "credito": "Foto: Saulo Cruz/Agência Senado",
+  "alt": "Senador Eduardo Girão preside audiência pública na Comissão de Direitos Humanos do Senado",
+  "licenca": "Reprodução livre com citação da Agência Senado e do autor",
+  "origem": "https://www12.senado.leg.br/noticias/materias/2026/12/11/participantes-de-audiencia-alertam-para-efeitos-do-consumo-de-pornografia/20261211_00185sc.jpg",
+  "pagina": "https://www12.senado.leg.br/noticias/materias/2026/12/11/participantes-de-audiencia-alertam-para-efeitos-do-consumo-de-pornografia"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-14T02:46:48-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-14T02:46:48-03:00"
+}
