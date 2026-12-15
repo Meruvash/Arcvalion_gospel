@@ -1,0 +1,188 @@
+{
+ "slug": "exportacoes-agronegocio-recorde-novembro-15-bilhoes-carne-bovina-milho-sorgo-equador-filipinas-marrocos",
+ "data": "2026-12-15",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Exportações do agro batem recorde em novembro com US$ 15,4 bilhões, puxadas por milho e carne",
+ "lide": "As exportações do agronegócio brasileiro somaram US$ 15,4 bilhões em novembro, o maior valor para o mês na série histórica e 16,3% acima de novembro de 2025, informou o Ministério da Agricultura nesta terça-feira (15). No ano, as vendas chegam a US$ 164,6 bilhões, alta de 6%.",
+ "por_que_importa": "Exportação forte sustenta o preço do grão e do boi na porteira. O dado também mostra quais mercados cresceram, informação útil para quem decide o que plantar e para quem vender.",
+ "numeros": [
+  [
+   "US$ 1,8 bilhão",
+   "em carne bovina in natura, recorde para novembro, com alta de 178% nas vendas aos Estados Unidos",
+   "Ministério da Agricultura"
+  ],
+  [
+   "+53,3%",
+   "foi a alta do milho, que somou US$ 1,6 bilhão, com mais compras da União Europeia, da Argélia e de Taiwan",
+   "Ministério da Agricultura"
+  ],
+  [
+   "736",
+   "aberturas de mercado desde o início de 2023, com as novas do Equador, das Filipinas e do Marrocos",
+   "Ministério da Agricultura"
+  ]
+ ],
+ "corpo": [
+  "O complexo soja liderou em novembro, com US$ 3,3 bilhões, seguido de carnes (US$ 3 bilhões). O farelo de soja subiu 124,8%, para US$ 1,2 bilhão. O café verde rendeu US$ 1,4 bilhão, 6,3% menos, apesar de volume 15,3% maior. O agro respondeu por 44,1% das exportações do país no mês.",
+  "A China seguiu como maior destino, com US$ 3,5 bilhões, mas comprou 7,4% menos. A União Europeia, em segundo, cresceu 17,7%, e os Estados Unidos, 66,9%. O sorgo, sem vendas em novembro de 2025, chegou a US$ 279,9 milhões. Nesta terça, o governo anunciou a abertura do Equador para sementes de maracujá, das Filipinas para ovos processados e do Marrocos para fibra de coco."
+ ],
+ "no_brasil": "Os números são da balança comercial do agronegócio compilada pelo Ministério da Agricultura. As novas aberturas de mercado permitem exportar os produtos autorizados, desde que as empresas cumpram as exigências sanitárias de cada país.",
+ "critica": [
+  {
+   "fonte": "Ministério da Agricultura, em nota",
+   "texto": "A abertura do mercado chinês para o sorgo brasileiro, formalizada em novembro de 2024, exemplifica como as negociações sanitárias e fitossanitárias podem se converter em oportunidades comerciais.",
+   "citacao": true,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/exportacoes-do-agronegocio-brasileiro-batem-recorde-em-novembro-e-somam-us-164-6-bilhoes-no-ano"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Recorde em dólar não garante renda ao produtor: câmbio, frete e custo de insumos definem a margem, e a queda das compras chinesas mostra a dependência de poucos clientes; a União Europeia segue fechada ao frango brasileiro.",
+   "citacao": false,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/exportacoes-do-agronegocio-brasileiro-batem-recorde-em-novembro-e-somam-us-164-6-bilhoes-no-ano"
+  }
+ ],
+ "para_quem": [
+  "Produtores de soja, milho, sorgo, café e carne bovina",
+  "Exportadores de ovos, fibra de coco e sementes de maracujá"
+ ],
+ "nao_e_para": [
+  "Não é preço pago ao produtor: é a receita das exportações"
+ ],
+ "veredito": "Boa notícia para o campo, que segue segurando a balança comercial do país. O desafio é transformar recorde de exportação em renda na porteira, com crédito mais barato e logística melhor, e continuar abrindo mercados para depender menos da China.",
+ "fontes": [
+  {
+   "nome": "Ministério da Agricultura: Exportações do agronegócio brasileiro batem recorde em novembro e somam US$ 164,6 bilhões no ano",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/exportacoes-do-agronegocio-brasileiro-batem-recorde-em-novembro-e-somam-us-164-6-bilhoes-no-ano",
+   "data": "15/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Ministério da Agricultura: Abertura de mercado agropecuário para o Brasil no Equador, Filipinas e Marrocos",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/abertura-de-mercado-agropecuario-para-o-brasil-no-equador-filipinas-e-marrocos",
+   "data": "15/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 55,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Exportações e abertura de mercados para os produtos do produtor rural"
+  },
+  "origem": {
+   "nome": "Ministério da Agricultura e Pecuária",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/exportacoes-do-agronegocio-brasileiro-batem-recorde-em-novembro-e-somam-us-164-6-bilhoes-no-ano"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Receita externa de todo o agro, com recordes em carne, milho e farelo"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Mercado e preço dos produtos do campo"
+   },
+   "atualidade": {
+    "pontos": 15,
+    "porque": "Dados e aberturas divulgados pelo ministério em 15/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 11,
+    "porque": "Duas notas oficiais do Ministério da Agricultura"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Cruzamos o recorde com a queda das compras da China"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 4,
+    "cristao": 0
+   },
+   "criterios": [
+    "Número concreto: US$ 15,4 bilhões (2)",
+    "Dinheiro: receita do agro (2)",
+    "Documento primário: notas do ministério (2)",
+    "Gatilho no calendário: divulgado hoje (2)",
+    "Utilidade: mercados que cresceram (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Exportações do agronegócio brasileiro batem recorde em novembro e somam US$ 164,6 bilhões no ano",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Exportações",
+  "coleta": "2026-12-15",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido em duas notas oficiais do ministério",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "dados por estado"
+  },
+  "duplicidade": {
+   "grupo": "Balança do agro novembro 2026",
+   "itens": [
+    "Agrostat novembro 2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-14-china-habilita-mais-sete-frigorificos-brasileiros-carne-bovina-aves-suina-11-desde-auditoria-gacc"
+  },
+  "seo": {
+   "intencao": "saber quanto o agro exportou em novembro de 2026",
+   "entidades": [
+    "Ministério da Agricultura",
+    "exportações do agronegócio",
+    "carne bovina",
+    "milho",
+    "sorgo",
+    "China",
+    "União Europeia"
+   ],
+   "termos": [
+    "exportações agronegócio novembro 2026 recorde",
+    "balança comercial agro 2026",
+    "exportação carne bovina Estados Unidos 2026"
+   ],
+   "atualizacao": "atualizar com o fechamento de 2026"
+  },
+  "agro": {
+   "demanda": "Produtor que vende para exportação e acompanha preço e destinos",
+   "prazo": "dados de novembro de 2026",
+   "quem": "Produtores de grãos, carne, café e exportadores"
+  }
+ },
+ "descricao_seo": "Exportações do agro batem recorde em novembro: US$ 15,4 bilhões, alta de 16,3%; carne bovina, milho e sorgo puxam, e China compra menos.",
+ "instituicao": "Ministério da Agricultura e Pecuária",
+ "editora": "Ministério da Agricultura e Pecuária",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das notas oficiais, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números copiados das notas do ministério; frase literal lida na fonte; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/exportacoes-agronegocio-recorde-novembro-15-bilhoes-carne-bovina-milho-sorgo-equador-filipinas-marrocos.jpg",
+  "credito": "Martin Johnson Heade, Porto de York, costa do Maine (1877), The Art Institute of Chicago",
+  "alt": "Pintura de 1877 com veleiros numa baía calma sob céu enevoado",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/3192ae4d-ffca-fe91-af12-2ca681f43e13/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/152747"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-15T14:48:28-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-15T14:48:28-03:00"
+}
