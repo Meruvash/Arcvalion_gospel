@@ -1,0 +1,190 @@
+{
+ "slug": "conab-leilao-pepro-laranja-agricultura-familiar-sergipe-para-rio-grande-do-sul-3540-toneladas-escoamento",
+ "data": "2026-12-15",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Conab faz leilão nesta terça para ajudar agricultor familiar a vender laranja abaixo do preço mínimo",
+ "lide": "A Conab realiza nesta terça-feira (15), a partir das 9h, leilão de Prêmio Equalizador Pago ao Produtor (Pepro) para apoiar a venda de 3,54 mil toneladas de laranja da safra 2026/27 de agricultores familiares de Sergipe, do Pará e do Rio Grande do Sul. O prêmio vale para a fruta in natura entregue à indústria de processamento.",
+ "por_que_importa": "Quando o preço da laranja cai abaixo do mínimo, o produtor familiar vende no prejuízo. O Pepro cobre parte da diferença e ajuda a fruta a chegar à indústria. Em dezembro, a laranja de Sergipe tem o maior desconto do PGPAF no Pronaf, 76,6%, sinal de preço muito baixo.",
+ "numeros": [
+  [
+   "3,54 mil toneladas",
+   "de laranja terão apoio ao escoamento: 1,87 mil em Sergipe, 1,1 mil no Pará e 565,48 no Rio Grande do Sul",
+   "Conab, Aviso Pepro nº 139/2026"
+  ],
+  [
+   "R$ 19,8 milhões",
+   "é o teto de recursos para o apoio à laranja in natura da safra 2026/27",
+   "Conab"
+  ],
+  [
+   "76,6%",
+   "é o bônus de desconto do PGPAF nas parcelas do Pronaf para a laranja de Sergipe em dezembro",
+   "Conab, Portaria SAF/MDA nº 380/2026"
+  ]
+ ],
+ "corpo": [
+  "O pregão será pelo Sistema de Comercialização Eletrônica da Conab. Podem participar agricultores familiares independentes ou suas cooperativas, que precisam estar inscritos na bolsa de mercadorias, cadastrados no Sican da Conab e em dia com o Cadin, o Sicaf, a Fazenda Federal e a Seguridade Social. Para receber o prêmio, é preciso comprovar a produção e a venda à indústria.",
+  "A operação foi autorizada pelas Portarias Interministeriais nº 45 e nº 48 de 2026, dos ministérios da Agricultura, da Fazenda, do Planejamento e do Desenvolvimento Agrário. No PGPAF de dezembro, a laranja também tem descontos altos no Pará (64,53%) e na Bahia (57,44%), segundo a Conab."
+ ],
+ "no_brasil": "O leilão é só para laranja de Sergipe, Pará e Rio Grande do Sul, conforme o Aviso nº 139/2026, publicado no Portal de Comercialização da Conab. O bônus do PGPAF de dezembro vale de 10 de dezembro a 9 de janeiro para parcelas do Pronaf de produtos da lista.",
+ "critica": [
+  {
+   "fonte": "Conab, em nota",
+   "texto": "Para receber o prêmio, o produtor ou cooperativa deverá comprovar a produção e a venda do produto in natura para indústria de processamento.",
+   "citacao": true,
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-fara-leilao-de-apoio-a-escoamento-de-3-54-mil-toneladas-de-laranja-na-proxima-semana"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "O Pepro socorre a safra, mas não resolve a dependência de poucas indústrias compradoras, que define o preço pago ao citricultor; e a lista de exigências cadastrais pode afastar justamente o pequeno produtor menos organizado.",
+   "citacao": false,
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-fara-leilao-de-apoio-a-escoamento-de-3-54-mil-toneladas-de-laranja-na-proxima-semana"
+  }
+ ],
+ "para_quem": [
+  "Agricultor familiar e cooperativas de laranja de Sergipe, Pará e Rio Grande do Sul",
+  "Produtor com parcela do Pronaf de laranja nos estados da lista do PGPAF"
+ ],
+ "nao_e_para": [
+  "Não vale para laranja de mesa, só para a fruta entregue à indústria",
+  "Não é crédito: é prêmio sobre a venda comprovada"
+ ],
+ "veredito": "O leilão ajuda, mas é remédio de curto prazo. Desconto de 76% no Pronaf mostra que a laranja do pequeno produtor está sendo paga muito abaixo do custo, e o governo precisa atacar a concentração da compra e abrir mercado, não só socorrer a safra a cada ano.",
+ "fontes": [
+  {
+   "nome": "Conab: Conab fará leilão de apoio a escoamento de 3,54 mil toneladas de laranja na próxima semana",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-fara-leilao-de-apoio-a-escoamento-de-3-54-mil-toneladas-de-laranja-na-proxima-semana",
+   "data": "10/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Conab: Milho passa a integrar relação de produtos com acesso ao bônus do PGPAF no mês de dezembro",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/milho-passa-a-integrar-relacao-de-produtos-com-acesso-ao-bonus-do-pgpaf-no-mes-de-dezembro",
+   "data": "09/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 53,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Garantia de preço mínimo e escoamento da laranja da agricultura familiar"
+  },
+  "origem": {
+   "nome": "Conab",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-fara-leilao-de-apoio-a-escoamento-de-3-54-mil-toneladas-de-laranja-na-proxima-semana"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 10,
+    "porque": "Atinge citricultores familiares de três estados, com até R$ 19,8 milhões"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Preço mínimo e renda do produtor"
+   },
+   "atualidade": {
+    "pontos": 14,
+    "porque": "Leilão marcado para as 9h desta terça, 15/12/2026, com aviso nº 139/2026 publicado e bônus do PGPAF de dezembro em vigor desde 10/12"
+   },
+   "comprovacao": {
+    "pontos": 11,
+    "porque": "Duas notas oficiais da Conab com os números do aviso e da portaria"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Cruzamos o leilão com o bônus do PGPAF da laranja"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Dinheiro: prêmio ao produtor (2)",
+    "Utilidade: quem pode participar (2)",
+    "Gatilho no calendário: leilão hoje (2)",
+    "Número concreto: 3,54 mil toneladas (2)",
+    "Documento primário: aviso e portaria (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Conab fará leilão de apoio a escoamento de 3,54 mil toneladas de laranja na próxima semana",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Preço mínimo e comercialização",
+  "coleta": "2026-12-15",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "conferido em duas notas oficiais da Conab",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "valor do prêmio por quilo e resultado do leilão"
+  },
+  "duplicidade": {
+   "grupo": "Pepro laranja 2026/27",
+   "itens": [
+    "Aviso Pepro 139/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-16-pgpaf-bonus-novembro-pronaf-cacau-laranja-caf-ativo-ate-9-dezembro"
+  },
+  "seo": {
+   "intencao": "saber como participar do leilão de Pepro de laranja da Conab",
+   "entidades": [
+    "Conab",
+    "Pepro",
+    "laranja",
+    "PGPAF",
+    "Pronaf",
+    "Sergipe",
+    "Pará",
+    "Rio Grande do Sul"
+   ],
+   "termos": [
+    "leilão Pepro laranja Conab dezembro 2026",
+    "preço mínimo laranja agricultor familiar",
+    "bônus PGPAF laranja"
+   ],
+   "atualizacao": "atualizar com o resultado do leilão"
+  },
+  "agro": {
+   "demanda": "Citricultor familiar que vende laranja abaixo do preço mínimo ou paga parcela do Pronaf",
+   "prazo": "leilão em 15/12/2026; bônus PGPAF de 10/12 a 9/1",
+   "quem": "Agricultores familiares e cooperativas de laranja de SE, PA e RS"
+  }
+ },
+ "descricao_seo": "Conab faz leilão de Pepro em 15/12 para escoar 3,54 mil toneladas de laranja de agricultores familiares de Sergipe, Pará e Rio Grande do Sul.",
+ "instituicao": "Conab",
+ "editora": "Conab",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das notas oficiais, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: volumes, valores, exigências e percentuais copiados das notas da Conab; a frase literal foi lida na fonte; o outro lado é análise marcada, sem atribuir fala a empresa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/conab-leilao-pepro-laranja-agricultura-familiar-sergipe-para-rio-grande-do-sul-3540-toneladas-escoamento.jpg",
+  "credito": "Thomas Fearnley, Pérgola com laranjeiras (c. 1834), The Art Institute of Chicago",
+  "alt": "Pintura do século XIX de uma pérgola de pilares brancos entre laranjeiras carregadas de frutos",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/3236b056-f154-b3b6-3c37-6d70cac49bfe/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/160229"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-15T02:31:35-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-15T02:31:35-03:00"
+}
