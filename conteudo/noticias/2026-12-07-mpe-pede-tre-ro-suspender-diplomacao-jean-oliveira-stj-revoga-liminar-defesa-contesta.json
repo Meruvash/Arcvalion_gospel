@@ -6,7 +6,7 @@
  "manchete": false,
  "opiniao_forte": false,
  "selo": "Vale acompanhar",
- "titulo": "MP Eleitoral pede ao TRE-RO suspender diplomação do deputado Jean Oliveira; defesa contesta",
+ "titulo": "TRE-RO declara deputado Jean Oliveira inelegível por 5 a 2 e impede diplomação",
  "lide": "O Ministério Público Eleitoral pediu ao TRE de Rondônia que suspenda a diplomação do deputado estadual reeleito Jean Oliveira (PRD), marcada para o dia 15, e refaça a contagem dos votos para a Assembleia Legislativa. O pedido veio depois que o STJ revogou a liminar que tinha permitido a candidatura. A defesa pediu a manutenção do diploma, informaram o Rondoniagora e O Observador.",
  "por_que_importa": "O caso decide se uma vaga na Assembleia Legislativa de Rondônia muda de dono depois da eleição, o que mexe com o voto de milhares de eleitores. Também testa até quando a Justiça pode rever uma candidatura já autorizada.",
  "numeros": [
@@ -29,7 +29,7 @@
  "corpo": [
   "Segundo o Rondoniagora, Jean Oliveira foi condenado pelo Tribunal de Justiça de Rondônia por corrupção passiva e disputou a eleição amparado por liminar do STJ. A Sexta Turma do STJ revogou a medida por unanimidade. Para o procurador Leonardo Trevizani Caberlon, isso restabeleceu a inelegibilidade, já que o registro foi deferido com a ressalva de nova aferição posterior.",
   "O advogado Nelson Canedo sustenta que o registro transitou em julgado sem recurso do MP e que a Súmula 47 do TSE fixa a data da eleição como limite para novas causas de inelegibilidade. A primeira suplente da federação, Rosangela Donadon, também pediu providências.",
-  "Atualização (07/12): a relatora no TRE-RO, juíza Úrsula Gonçalves Theodoro de Faria Souza, adiou a análise do pedido de suspensão, pediu informações urgentes ao STJ e ao TJRO e quer que o colegiado julgue o caso antes da diplomação, informou o Rondoniagora."
+  "Atualização (07/12): a relatora no TRE-RO, juíza Úrsula Gonçalves Theodoro de Faria Souza, adiou a análise do pedido de suspensão, pediu informações urgentes ao STJ e ao TJRO e quer que o colegiado julgue o caso antes da diplomação, informou o Rondoniagora. Atualização (14/12): por 5 votos a 2, o TRE-RO seguiu a relatora, reconheceu a inelegibilidade de Jean Oliveira (PRD), desconstituiu o registro e impediu a diplomação; os votos vão para a federação PRD/Solidariedade, com retotalização, e Rosângela Donadon será convocada, informou o Rondoniagora. Ficaram vencidos os desembargadores Daniel Lagos e Raduan Miguel."
  ],
  "no_brasil": "O TRE-RO ainda vai decidir. Se acolher o MP, os votos de Jean Oliveira podem ser recontados e a cadeira pode mudar de mãos; se acolher a defesa, ele é diplomado normalmente. Cabe recurso ao TSE em qualquer dos casos.",
  "critica": [
@@ -79,6 +79,12 @@
    "nome": "Rondoniagora: Juíza requisita informações urgentes ao STJ e TJRO e pede que TRE decida sobre inelegibilidade de Jean Oliveira antes da diplomação (08/12/2026)",
    "url": "https://www.rondoniagora.com/politica/juiza-requisita-informacoes-urgentes-ao-stj-e-tjro-e-pede-que-tre-decida-sobre-inelegibilidade-de-jean-oliveira-antes-da-diplomacao",
    "data": "08/12/2026",
+   "tipo": "reportagem_local"
+  },
+  {
+   "nome": "Rondoniagora: Por 5 votos a 2, TRE-RO declara deputado Jean Oliveira inelegível e impede diplomação",
+   "url": "https://www.rondoniagora.com/eleicoes/por-5-votos-a-2-tre-ro-declara-deputado-jean-oliveira-inelegivel-e-impede-diplomacao",
+   "data": "14/12/2026",
    "tipo": "reportagem_local"
   }
  ],
@@ -190,9 +196,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-09T02:27:40-03:00",
+  "data": "2026-12-15T02:36:43-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-12-07T02:27:40-03:00",
- "atualizado_em": "2026-12-09T02:27:40-03:00"
+ "atualizado_em": "2026-12-15T02:36:43-03:00"
 }
