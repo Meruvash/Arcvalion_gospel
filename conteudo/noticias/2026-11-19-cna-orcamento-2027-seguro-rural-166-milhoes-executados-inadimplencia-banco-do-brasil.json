@@ -33,7 +33,7 @@
  ],
  "corpo": [
   "Segundo a Agência Câmara, o setor apresentou cerca de R$ 1 bilhão em emendas ao Orçamento de 2027 (PLN 24/26), sobretudo para pesquisa, defesa agropecuária e estradas vicinais. A assessora da CNA Isabel Mendes de Faria disse que os recursos precisam estar garantidos e defendeu trabalhar a Lei de Diretrizes Orçamentárias para evitar cortes e contingenciamentos.",
-  "Na mesma audiência, os deputados Alceu Moreira (MDB-RS) e Domingos Sávio (PL-MG) criticaram a presidente do Banco do Brasil, Tarciana Medeiros, que em 12 de novembro disse que médios e grandes produtores inadimplentes se recusaram a renegociar. Alceu Moreira pediu uma comissão especial sobre o banco; Domingos Sávio quer convocar a presidente e o ministro da Fazenda."
+  "Na mesma audiência, os deputados Alceu Moreira (MDB-RS) e Domingos Sávio (PL-MG) criticaram a presidente do Banco do Brasil, Tarciana Medeiros, que em 12 de novembro disse que médios e grandes produtores inadimplentes se recusaram a renegociar. Alceu Moreira pediu uma comissão especial sobre o banco; Domingos Sávio quer convocar a presidente e o ministro da Fazenda. Atualização (11/12): o Ministério da Agricultura informou que, do orçamento inicial de cerca de R$ 1 bilhão para a subvenção em 2026, foram aplicados R$ 166 milhões até novembro e outros R$ 241 milhões foram liberados em dezembro."
  ],
  "no_brasil": "O relator setorial de Agricultura no Orçamento, deputado Gabriel Nunes (PSD-BA), disse que vai buscar os ajustes possíveis. O Congresso tem até dezembro para votar o Orçamento de 2027. O ajuste fiscal aprovado pelo Senado na quarta, que vai à Câmara, permite contingenciar despesas obrigatórias com teto.",
  "critica": [
@@ -72,6 +72,12 @@
    "nome": "Agência Senado: Senado completa votação, e ajuste fiscal segue para a Câmara",
    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/18/senado-completa-votacao-e-ajuste-fiscal-segue-para-a-camara",
    "data": "18/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Ministério da Agricultura: SPA encerra quadriênio com recordes no crédito rural e avanços nas políticas agrícolas",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/spa-encerra-quadrienio-com-recordes-no-credito-rural-e-avancos-nas-politicas-agricolas",
+   "data": "11/12/2026",
    "tipo": "primaria"
   }
  ],
@@ -192,8 +198,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-19T02:31:53-03:00",
+  "data": "2026-12-15T02:41:42-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-11-19T02:31:53-03:00"
+ "publicado_em": "2026-11-19T02:31:53-03:00",
+ "atualizado_em": "2026-12-15T02:41:42-03:00"
 }
