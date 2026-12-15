@@ -1,0 +1,188 @@
+{
+ "slug": "raoni-metuktire-morre-94-anos-cacique-kayapo-luto-oficial-tres-dias-peixoto-de-azevedo",
+ "data": "2026-12-15",
+ "categoria": "politica-e-sociedade",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Informativo",
+ "titulo": "Cacique Raoni morre aos 94 anos em Mato Grosso, e Lula decreta luto de três dias",
+ "lide": "O cacique Raoni Metuktire, do povo Kayapó, morreu na segunda-feira (14), aos 94 anos, em Peixoto de Azevedo (MT), segundo o Ministério dos Povos Indígenas, informou a Agência Brasil. O presidente Lula decretou luto oficial de três dias, e os presidentes da Câmara e do Senado divulgaram notas de pesar.",
+ "por_que_importa": "Raoni foi por décadas a liderança indígena brasileira mais conhecida no mundo e influenciou debates sobre terras indígenas que mexem com o campo, a Amazônia e a política externa do país.",
+ "numeros": [
+  [
+   "94 anos",
+   "era a idade de Raoni, segundo o Ministério dos Povos Indígenas",
+   "Agência Brasil"
+  ],
+  [
+   "3 dias",
+   "de luto oficial decretados pelo presidente Lula",
+   "Agência Brasil"
+  ],
+  [
+   "362 mil hectares",
+   "tem a Terra Indígena Kapôt Nhĩnore, reconhecida em novembro, antigo pedido de Raoni, segundo Lula",
+   "Agência Brasil"
+  ]
+ ],
+ "corpo": [
+  "Raoni nasceu na antiga aldeia Krajmopyjakare, hoje Kapôt, no nordeste de Mato Grosso, e atuou na elaboração da Constituição de 1988, segundo a Agência Brasil. Ganhou projeção internacional na defesa das terras indígenas e da Amazônia.",
+  "Lula disse em rede social que conviveu com Raoni por décadas e lembrou que ele subiu a rampa do Planalto na posse de 2023. O presidente da França, Emmanuel Macron, a Unesco e o presidente do Senado, Davi Alcolumbre, também lamentaram a morte. Hugo Motta afirmou que Raoni mostrou que proteger a Amazônia é parte do desenvolvimento do país."
+ ],
+ "no_brasil": "O luto oficial de três dias vale em todo o país, com bandeiras a meio mastro em prédios públicos. A Terra Indígena Kapôt Nhĩnore, reconhecida em novembro para os povos Mẽbêngôkre e Yudjá, segue com a posse declarada pelo governo.",
+ "critica": [
+  {
+   "fonte": "Hugo Motta (Republicanos-PB), presidente da Câmara, em rede social, segundo a Agência Câmara",
+   "texto": "Ele mostrou ao mundo que respeitar e proteger a Amazônia é parte do nosso desenvolvimento.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1329359-motta-lamenta-morte-do-cacique-raoni-e-destaca-legado-na-defesa-da-amazonia"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "A atuação de Raoni por grandes demarcações sempre teve críticos entre produtores rurais e parlamentares do agro, que apontam insegurança jurídica para quem tem título em áreas reivindicadas; o tema segue em disputa no Congresso e no STF.",
+   "citacao": false,
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/lula-decreta-luto-oficial-de-tres-dias-pela-morte-do-cacique-raoni"
+  }
+ ],
+ "para_quem": [
+  "Quem acompanha a política indígena e ambiental",
+  "Produtores e moradores de áreas próximas a terras indígenas"
+ ],
+ "nao_e_para": [
+  "Não muda, por si, nenhuma demarcação em andamento"
+ ],
+ "veredito": "Raoni foi um líder que defendeu o seu povo com coragem por quase um século, e a morte de qualquer pessoa merece respeito. O desafio que fica é fazer a proteção dos indígenas conviver com a segurança jurídica de quem produz no campo, sem transformar a terra em guerra.",
+ "fontes": [
+  {
+   "nome": "Agência Brasil: Raoni morre aos 94 anos e deixa legado de luta pelos povos indígenas",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/raoni-morre-aos-94-anos-e-deixa-legado-de-luta-pelos-povos-indigenas",
+   "data": "14/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Agência Brasil: Lula decreta luto oficial de três dias pela morte do cacique Raoni",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/lula-decreta-luto-oficial-de-tres-dias-pela-morte-do-cacique-raoni",
+   "data": "14/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Agência Câmara: Motta lamenta morte do cacique Raoni e destaca legado na defesa da Amazônia",
+   "url": "https://www.camara.leg.br/noticias/1329359-motta-lamenta-morte-do-cacique-raoni-e-destaca-legado-na-defesa-da-amazonia",
+   "data": "14/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 62,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Morte da liderança indígena mais conhecida do país, com luto oficial e repercussão no Congresso"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/raoni-morre-aos-94-anos-e-deixa-legado-de-luta-pelos-povos-indigenas"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "Luto oficial nacional e repercussão no Congresso e no exterior"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Política indígena e terras, tema que toca o campo e a Amazônia"
+   },
+   "atualidade": {
+    "pontos": 18,
+    "porque": "Morte confirmada pelo ministério em 14/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Agência Brasil e Agência Câmara, com confirmação do Ministério dos Povos Indígenas"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Ligamos o legado à disputa sobre demarcações"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 5,
+    "viral": 5,
+    "cristao": 0
+   },
+   "criterios": [
+    "Personagem com nome: Raoni (2)",
+    "Ato de quem tem poder: luto oficial (2)",
+    "Repercussão: Macron, Unesco, Congresso (2)",
+    "Proximidade: Mato Grosso e Amazônia (2)",
+    "Conflito: demarcações (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Raoni morre aos 94 anos e deixa legado de luta pelos povos indígenas",
+  "nucleo": "A - Brasil",
+  "categoria": "Política / Povos indígenas",
+  "coleta": "2026-12-15",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido em duas reportagens da Agência Brasil e na Agência Câmara",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da morte e local do sepultamento"
+  },
+  "duplicidade": {
+   "grupo": "Morte de Raoni",
+   "itens": [
+    "Raoni Metuktire"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber como e quando morreu o cacique Raoni",
+   "entidades": [
+    "Raoni Metuktire",
+    "Kayapó",
+    "Peixoto de Azevedo",
+    "Lula",
+    "Hugo Motta",
+    "Kapôt Nhĩnore"
+   ],
+   "termos": [
+    "Raoni morre",
+    "cacique Raoni 94 anos",
+    "luto oficial Raoni"
+   ],
+   "atualizacao": "atualizar com o sepultamento e a causa da morte"
+  }
+ },
+ "descricao_seo": "Cacique Raoni Metuktire, do povo Kayapó, morre aos 94 anos em Peixoto de Azevedo (MT); Lula decreta luto oficial de três dias.",
+ "instituicao": "Ministério dos Povos Indígenas",
+ "editora": "Agência Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das reportagens oficiais, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: idade, local e data atribuídos ao ministério via Agência Brasil; a frase de Motta é literal da fonte; o outro lado descreve críticas genéricas, sem atribuir fala a ninguém. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/raoni-metuktire-morre-94-anos-cacique-kayapo-luto-oficial-tres-dias-peixoto-de-azevedo.jpg",
+  "credito": "Foto: Tânia Rêgo/Agência Brasil",
+  "alt": "Cacique Raoni Metuktire, com cocar amarelo e disco labial, em evento em 2025 (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/ja8IbvO5_ftQt0nU7GRaypmp2uE=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/16/_rbr7603.jpg?itok=VSmFk_Lz",
+  "pagina": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/raoni-morre-aos-94-anos-e-deixa-legado-de-luta-pelos-povos-indigenas"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-15T02:28:32-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-15T02:28:32-03:00"
+}
