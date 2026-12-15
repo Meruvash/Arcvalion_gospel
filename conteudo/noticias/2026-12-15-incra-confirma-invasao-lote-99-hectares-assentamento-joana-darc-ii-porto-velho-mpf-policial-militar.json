@@ -1,0 +1,182 @@
+{
+ "slug": "incra-confirma-invasao-lote-99-hectares-assentamento-joana-darc-ii-porto-velho-mpf-policial-militar",
+ "data": "2026-12-15",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Motivo de alerta",
+ "titulo": "Incra confirma invasão de lote de 99 hectares em assentamento de Porto Velho, diz MPF",
+ "lide": "O Incra confirmou ao Ministério Público Federal a invasão de um lote de 99 hectares no Projeto de Assentamento Joana D'Arc II, em Porto Velho, informou o MPF. Segundo as informações iniciais, a ocupação teria sido feita por um sargento da Polícia Militar de Rondônia e a esposa dele, em área concedida a um agricultor da reforma agrária.",
+ "por_que_importa": "Quem recebeu um lote e produz nele tem direito à posse, e o Estado tem de garantir isso, venha a ameaça de onde vier. O caso mostra que a invasão de terra também atinge o pequeno produtor assentado.",
+ "numeros": [
+  [
+   "99 hectares",
+   "é o tamanho do lote nº 34 do assentamento Joana D'Arc II",
+   "MPF"
+  ],
+  [
+   "2013",
+   "é o ano desde o qual o agricultor mora e produz no lote, segundo as vistorias do Incra",
+   "MPF"
+  ]
+ ],
+ "corpo": [
+  "Na vistoria feita a partir de cobranças do MPF, os fiscais do Incra encontraram cercas originais derrubadas, marcos e porteira instalados sem autorização, construções precárias iniciadas e placas oficiais retiradas. O lote está em nome de um beneficiário com contrato de concessão de uso emitido em 2024 e aditado em 2026, sem registro de abandono, arrendamento ou transferência irregular.",
+  "Segundo os relatórios técnicos, o policial e os demais ocupantes não têm vínculo com o assentamento. O Incra comunicou a Energisa Rondônia e a Corregedoria-Geral da Polícia Militar e recolocou placas no local. O MPF cobrou apuração e responsabilização nas esferas criminal, administrativa e militar. O nome do policial não foi divulgado."
+ ],
+ "no_brasil": "O caso tramita no MPF como procedimento preparatório nº 1.31.000.001376/2026-57. Segundo o órgão, medidas judiciais serão adotadas para proteger o lote. Os suspeitos não foram identificados publicamente e têm direito a defesa.",
+ "critica": [
+  {
+   "fonte": "Ministério Público Federal em Rondônia, em nota",
+   "texto": "O MPF prosseguirá na fiscalização das ações dos órgãos públicos e no acompanhamento do caso para assegurar a proteção ao patrimônio da União e o cumprimento dos direitos garantidos pela Constituição Federal e pela legislação fundiária.",
+   "citacao": true,
+   "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ro/noticias/mpf-cobra-e-incra-age-contra-invasao-de-terra-publica-por-policial-militar-em-porto-velho-ro"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "A versão dos ocupantes não foi divulgada; o MPF fala em informações iniciais e em suspeita, e a responsabilidade do policial ainda depende de apuração da Corregedoria e da Justiça.",
+   "citacao": false,
+   "url": "https://www.oobservador.com/2026/12/incra-confirma-ocupacao-irregular-de.html"
+  }
+ ],
+ "para_quem": [
+  "Assentados da reforma agrária em Rondônia",
+  "Pequenos produtores com lote ameaçado por invasão"
+ ],
+ "nao_e_para": [
+  "Não é condenação: o caso ainda está em apuração"
+ ],
+ "veredito": "Invasão de terra é crime, seja contra fazendeiro, seja contra assentado. Se a suspeita contra um policial se confirmar, o caso é ainda mais grave, porque quem deveria proteger a lei não pode usá-la a seu favor. A resposta tem de ser rápida e devolver o lote a quem produz nele.",
+ "fontes": [
+  {
+   "nome": "MPF em Rondônia: MPF cobra e Incra age contra invasão de terra pública por policial militar em Porto Velho (RO)",
+   "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ro/noticias/mpf-cobra-e-incra-age-contra-invasao-de-terra-publica-por-policial-militar-em-porto-velho-ro",
+   "data": "11/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "O Observador: Incra confirma ocupação irregular de lote de 99 hectares em assentamento federal de Porto Velho",
+   "url": "https://www.oobservador.com/2026/12/incra-confirma-ocupacao-irregular-de.html",
+   "data": "14/12/2026",
+   "tipo": "reportagem_local"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 56,
+  "trilha": "quente",
+  "abrangencia": "porto-velho",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Posse e proteção do lote de agricultor assentado contra invasão"
+  },
+  "origem": {
+   "nome": "Ministério Público Federal em Rondônia",
+   "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ro/noticias/mpf-cobra-e-incra-age-contra-invasao-de-terra-publica-por-policial-militar-em-porto-velho-ro"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 9,
+    "porque": "Caso de um lote, mas com suspeita contra policial e repercussão na segurança dos assentados"
+   },
+   "afinidade": {
+    "pontos": 14,
+    "porque": "Direito de posse do produtor, em Porto Velho"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Nota do MPF de 11/12/2026, repercutida em 14/12"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Nota oficial do MPF com número do procedimento e reportagem local"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Ninguém na imprensa nacional deu o caso"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 6,
+    "viral": 6,
+    "cristao": 0
+   },
+   "criterios": [
+    "Proximidade: Porto Velho (2)",
+    "Conflito: invasão de terra (2)",
+    "Documento primário: nota do MPF (2)",
+    "Ato de quem tem poder: Incra e MPF (2)",
+    "Personagem: policial suspeito (2)",
+    "Número concreto: 99 hectares (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "MPF cobra e Incra age contra invasão de terra pública por policial militar em Porto Velho (RO)",
+  "nucleo": "B - Rondônia",
+  "categoria": "Agro / Posse e reforma agrária",
+  "coleta": "2026-12-15",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "conferido na nota do MPF e em reportagem local",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "identidade dos ocupantes e versão deles"
+  },
+  "duplicidade": {
+   "grupo": "Invasão de lote no PA Joana D'Arc II",
+   "itens": [
+    "PP 1.31.000.001376/2026-57"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que houve no assentamento Joana D'Arc II em Porto Velho",
+   "entidades": [
+    "Incra",
+    "MPF",
+    "Joana D'Arc II",
+    "Porto Velho",
+    "Polícia Militar de Rondônia"
+   ],
+   "termos": [
+    "invasão lote assentamento Porto Velho",
+    "Joana D'Arc II Incra MPF",
+    "policial invasão terra Rondônia"
+   ],
+   "atualizacao": "atualizar com a ação judicial e a apuração da Corregedoria"
+  },
+  "agro": {
+   "demanda": "Assentado ou produtor com lote invadido que precisa de reintegração de posse",
+   "prazo": "apuração em curso; medidas judiciais anunciadas pelo MPF",
+   "quem": "Assentados da reforma agrária e pequenos produtores de Rondônia"
+  }
+ },
+ "descricao_seo": "Incra confirma ao MPF invasão de lote de 99 hectares no assentamento Joana D'Arc II, em Porto Velho; suspeita recai sobre sargento da PM.",
+ "instituicao": "Ministério Público Federal",
+ "editora": "MPF em Rondônia",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota oficial e da reportagem local, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: autoria tratada como suspeita e atribuída ao MPF ('teria sido feita', 'informações iniciais'); suspeitos não nomeados; frase literal lida na nota; o texto lembra o direito de defesa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/incra-confirma-invasao-lote-99-hectares-assentamento-joana-darc-ii-porto-velho-mpf-policial-militar.jpg",
+  "credito": "George Inness, A fazenda solitária, Nantucket (1892), The Art Institute of Chicago",
+  "alt": "Pintura de 1892 com uma casa de madeira isolada num campo verde sob céu escuro de tempestade",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/f4269701-8862-2c0e-efb3-e5cd97fc7c09/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/69844"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-15T02:40:29-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-15T02:40:29-03:00"
+}
