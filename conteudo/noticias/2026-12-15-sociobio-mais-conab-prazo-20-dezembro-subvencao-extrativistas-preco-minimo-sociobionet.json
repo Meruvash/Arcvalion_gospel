@@ -1,0 +1,182 @@
+{
+ "slug": "sociobio-mais-conab-prazo-20-dezembro-subvencao-extrativistas-preco-minimo-sociobionet",
+ "data": "2026-12-15",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Extrativista tem até 20 de dezembro para pedir subvenção do Sociobio Mais à Conab",
+ "lide": "Produtores extrativistas que venderam abaixo do preço mínimo do governo têm até 20 de dezembro para pedir a subvenção do Programa de Valorização da Sociobiodiversidade e do Extrativismo, o Sociobio Mais, informou a Conab. O pedido é feito só pelo SociobioNet, sistema da companhia que roda em computador, não em celular.",
+ "por_que_importa": "Para quem vive de produtos extrativos da floresta e do campo, a subvenção cobre a diferença quando o mercado paga menos que o mínimo. Quem perde o prazo deixa o dinheiro na mesa.",
+ "numeros": [
+  [
+   "20 de dezembro",
+   "é o prazo final para enviar as solicitações de subvenção",
+   "Conab"
+  ],
+  [
+   "3 formas",
+   "de acesso: individual, por associação ou cooperativa e via representante",
+   "Conab"
+  ]
+ ],
+ "corpo": [
+  "A subvenção é paga quando o beneficiário comprova a venda por valor inferior ao preço mínimo. Se a nota fiscal tiver preço maior que o mínimo, o sistema não aceita o pedido. Primeiro é preciso se cadastrar no Sican com a conta gov.br; depois, enviar a solicitação pelo SociobioNet, com documentos em PDF e a nota fiscal em XML.",
+  "O programa precisa ser instalado em computador com Windows 10 ou superior e pode ser preenchido sem internet, mas a transmissão exige conexão. Associações e cooperativas podem distribuir a quantidade de uma nota entre os associados. Um técnico da Conab confere o preço no Siagro antes do pagamento."
+ ],
+ "no_brasil": "O pedido vale para produtos extrativos com preço mínimo fixado pelo governo federal. As solicitações são analisadas pelas superintendências regionais da Conab, que conferem o Menor Preço Aceitável de cada produto.",
+ "critica": [
+  {
+   "fonte": "Conab, em nota",
+   "texto": "O SociobioNet não funciona em celulares.",
+   "citacao": true,
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-divulga-prazo-para-o-envio-de-solicitacoes-de-subvencao-do-sociobio-mais"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Exigir computador com Windows, nota fiscal em XML e cadastro no gov.br afasta justamente o extrativista que mora longe e não tem esse equipamento; sem ajuda de associações, sindicatos e técnicos, muitos ficam de fora.",
+   "citacao": false,
+   "url": "https://www.gov.br/conab/pt-br/atuacao/sociobiodiversidade/sociobionet"
+  }
+ ],
+ "para_quem": [
+  "Extrativistas que venderam abaixo do preço mínimo em 2026",
+  "Associações e cooperativas de produtos da sociobiodiversidade"
+ ],
+ "nao_e_para": [
+  "Não vale para venda com preço igual ou acima do mínimo",
+  "Não é feito pelo celular"
+ ],
+ "veredito": "A subvenção é um direito de quem tira o sustento da floresta, e o prazo é curto. Mas o governo precisa simplificar o acesso: um sistema que só roda em computador com Windows não combina com a realidade do extrativista no interior da Amazônia.",
+ "fontes": [
+  {
+   "nome": "Conab: Conab divulga prazo para o envio de solicitações de subvenção do Sociobio Mais",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-divulga-prazo-para-o-envio-de-solicitacoes-de-subvencao-do-sociobio-mais",
+   "data": "11/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Conab: página do SociobioNet",
+   "url": "https://www.gov.br/conab/pt-br/atuacao/sociobiodiversidade/sociobionet",
+   "data": "15/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Preço mínimo e renda do produtor extrativista"
+  },
+  "origem": {
+   "nome": "Conab",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/conab-divulga-prazo-para-o-envio-de-solicitacoes-de-subvencao-do-sociobio-mais"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 9,
+    "porque": "Atinge extrativistas que venderam abaixo do mínimo, com forte presença na Amazônia"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Renda do produtor rural da floresta, incluindo Rondônia"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Prazo final em 20/12/2026, divulgado pela Conab em 10/12"
+   },
+   "comprovacao": {
+    "pontos": 11,
+    "porque": "Nota oficial e página oficial do sistema na Conab"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Apontamos a barreira do sistema que não roda em celular"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Prazo: até 20/12 (2)",
+    "Utilidade: passo a passo (2)",
+    "Dinheiro: subvenção (2)",
+    "Proximidade: extrativistas da Amazônia (2)",
+    "Documento primário: Conab (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Conab divulga prazo para o envio de solicitações de subvenção do Sociobio Mais",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Extrativismo e preço mínimo",
+  "coleta": "2026-12-15",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na nota e na página oficial da Conab",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "lista de produtos e preços mínimos vigentes"
+  },
+  "duplicidade": {
+   "grupo": "Sociobio Mais prazo 2026",
+   "itens": [
+    "SDPE 2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o prazo e como pedir a subvenção do Sociobio Mais",
+   "entidades": [
+    "Conab",
+    "Sociobio Mais",
+    "SociobioNet",
+    "SDPE",
+    "Sican"
+   ],
+   "termos": [
+    "Sociobio Mais prazo 2026",
+    "subvenção extrativista Conab",
+    "SociobioNet como enviar"
+   ],
+   "atualizacao": "atualizar se o prazo for prorrogado"
+  },
+  "agro": {
+   "demanda": "Extrativista que vendeu abaixo do preço mínimo e quer a subvenção",
+   "prazo": "até 20/12/2026",
+   "quem": "Extrativistas, associações e cooperativas"
+  }
+ },
+ "descricao_seo": "Conab: extrativistas têm até 20 de dezembro para pedir a subvenção do Sociobio Mais pelo SociobioNet, que só funciona em computador.",
+ "instituicao": "Conab",
+ "editora": "Conab",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota e da página oficial, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: prazo, regras e requisitos copiados das fontes da Conab; a frase literal foi lida na nota; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/sociobio-mais-conab-prazo-20-dezembro-subvencao-extrativistas-preco-minimo-sociobionet.jpg",
+  "credito": "Frédéric Bazille, Paisagem em Chailly (1865), The Art Institute of Chicago",
+  "alt": "Pintura de 1865 com mata fechada, pedras e capim sob céu azul com nuvens",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/c4648834-49dd-3589-6ac3-66d41fd574ef/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/44017"
+ },
+ "publicado_em": "2026-12-15T02:38:34-03:00",
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-15T02:38:34-03:00",
+  "modo": "automatica"
+ }
+}
