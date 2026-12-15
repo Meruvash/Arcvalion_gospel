@@ -1,0 +1,182 @@
+{
+ "slug": "casa-civil-estuda-garantia-safra-regiao-norte-agricultor-familiar-perdas-clima-incendios-el-nino-machiaveli",
+ "data": "2026-12-15",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Governo estuda levar auxílio do Garantia-Safra a agricultores do Norte que perderem lavoura por clima",
+ "lide": "A Casa Civil estuda criar um auxílio para agricultores familiares da Região Norte que perderem a produção por eventos climáticos, como os incêndios agravados pela estiagem do El Niño, disse nesta terça-feira (15) a ministra do Desenvolvimento Agrário, Fernanda Machiaveli, ao Canal Gov, informou a Agência Brasil. O modelo seria o do Garantia-Safra, hoje voltado ao Nordeste.",
+ "por_que_importa": "No Norte, inclusive em Rondônia, o pequeno produtor que perde a roça para o fogo ou a seca não tem hoje o mesmo amparo do Garantia-Safra do semiárido. Se sair do papel, o auxílio cobre parte desse prejuízo.",
+ "numeros": [
+  [
+   "2027",
+   "é quando começa a reforma tributária, que, segundo a ministra, isenta a atividade de 90% dos estabelecimentos rurais",
+   "Agência Brasil"
+  ],
+  [
+   "22 itens",
+   "da cesta básica terão alíquota zero a partir de 1º de janeiro de 2027, segundo a ministra",
+   "Agência Brasil"
+  ]
+ ],
+ "corpo": [
+  "Segundo a ministra, o MDA já atua nas emergências com cestas básicas, venda de alimentos subsidiados para os animais e compra direta da produção pelo Programa de Aquisição de Alimentos. A ideia é expandir o modelo do Garantia-Safra para que agricultores do Norte fiquem amparados quando perdem a produção por eventos climáticos.",
+  "O Garantia-Safra atende agricultores familiares do semiárido que perdem a produção, mediante adesão e verificação das perdas no município, conforme o MDA. A ministra não informou valor, prazo nem fonte de recursos para o novo auxílio. No dia 22, o MDA fará uma conversa no YouTube sobre a reforma tributária para o pequeno produtor."
+ ],
+ "no_brasil": "Por enquanto é só estudo da Casa Civil: não há medida provisória, decreto nem lei criando o auxílio no Norte. Quem está no semiárido continua com o Garantia-Safra atual, com adesão pelas prefeituras.",
+ "critica": [
+  {
+   "fonte": "Fernanda Machiaveli, ministra do Desenvolvimento Agrário, ao Canal Gov, segundo a Agência Brasil",
+   "texto": "A gente quer expandir essa iniciativa para que ela também beneficie agricultores familiares na Região Norte e eles fiquem amparados quando têm perda da produção devido a eventos climáticos.",
+   "citacao": true,
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Sem valor, prazo e orçamento definidos, o anúncio ainda é intenção; o próprio seguro rural teve execução baixa em 2026, o que mostra o risco de a promessa esbarrar na falta de dinheiro.",
+   "citacao": false,
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar"
+  }
+ ],
+ "para_quem": [
+  "Agricultores familiares do Norte, inclusive de Rondônia",
+  "Sindicatos e técnicos de assistência rural da região"
+ ],
+ "nao_e_para": [
+  "Não é benefício em vigor: é estudo da Casa Civil"
+ ],
+ "veredito": "Amparar o pequeno produtor do Norte que perde tudo para o fogo e a seca é justo e chega tarde. Mas anúncio em entrevista não paga conta: o governo precisa dizer quanto, quando e com que dinheiro, para que o agricultor de Rondônia não fique mais um ano só na promessa.",
+ "fontes": [
+  {
+   "nome": "Agência Brasil: Mudanças do Clima: Casa Civil estuda auxílio para agricultura familiar",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar",
+   "data": "15/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Ministério do Desenvolvimento Agrário: Sobre o Garantia-Safra",
+   "url": "https://www.gov.br/mda/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/programa-garantia-safra/sobre-o-garantia-safra",
+   "data": "15/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 54,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Amparo ao agricultor familiar do Norte que perde a produção por clima"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Pode alcançar agricultores familiares de toda a Região Norte; ainda é estudo"
+   },
+   "afinidade": {
+    "pontos": 14,
+    "porque": "Perda de lavoura por clima no Norte, inclusive em Rondônia"
+   },
+   "atualidade": {
+    "pontos": 14,
+    "porque": "A ministra anunciou o estudo da Casa Civil nesta terça, 15/12/2026, depois dos incêndios e da estiagem agravados pelo El Niño no Norte neste ano"
+   },
+   "comprovacao": {
+    "pontos": 10,
+    "porque": "Entrevista relatada pela Agência Brasil e página oficial do Garantia-Safra"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Apontamos a falta de valor, prazo e orçamento"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Proximidade: Norte e Rondônia (2)",
+    "Dinheiro: auxílio por perda (2)",
+    "Ato de quem tem poder: ministra e Casa Civil (2)",
+    "Utilidade: o que já existe hoje (2)",
+    "Personagem com nome: Fernanda Machiaveli (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Mudanças do Clima: Casa Civil estuda auxilio para agricultura familiar",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Clima e perda de safra",
+  "coleta": "2026-12-15",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "conferido na Agência Brasil e na página oficial do Garantia-Safra",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "valor, prazo e fonte de recursos do novo auxílio"
+  },
+  "duplicidade": {
+   "grupo": "Garantia-Safra no Norte",
+   "itens": [
+    "anúncio de 15/12/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-17-garantia-safra-2026-2027-inscricoes-beneficio-1200-agricultor-familiar"
+  },
+  "seo": {
+   "intencao": "saber se haverá auxílio para agricultor do Norte que perdeu lavoura",
+   "entidades": [
+    "Garantia-Safra",
+    "Casa Civil",
+    "MDA",
+    "Fernanda Machiaveli",
+    "Região Norte",
+    "El Niño"
+   ],
+   "termos": [
+    "Garantia Safra Região Norte",
+    "auxílio agricultor familiar incêndio seca 2026",
+    "Rondônia perda lavoura auxílio"
+   ],
+   "atualizacao": "atualizar quando o auxílio for editado em norma"
+  },
+  "agro": {
+   "demanda": "Agricultor familiar do Norte que perdeu a produção por fogo ou seca",
+   "prazo": "sem data; em estudo na Casa Civil",
+   "quem": "Agricultores familiares da Região Norte"
+  }
+ },
+ "descricao_seo": "Casa Civil estuda auxílio no modelo do Garantia-Safra para agricultores familiares do Norte que perderem lavoura por fogo e seca, diz ministra.",
+ "instituicao": "Ministério do Desenvolvimento Agrário",
+ "editora": "Agência Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da reportagem e da página oficial, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: anúncio atribuído à ministra via Agência Brasil; frase literal lida na fonte; a nota deixa claro que é estudo, sem norma; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/casa-civil-estuda-garantia-safra-regiao-norte-agricultor-familiar-perdas-clima-incendios-el-nino-machiaveli.jpg",
+  "credito": "Foto: Rafa Neddermeyer/Agência Brasil",
+  "alt": "Ministra do Desenvolvimento Agrário, Fernanda Machiaveli, fala ao microfone em estúdio",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/13TK_M3Xu13WPZ1BVP7WwBBIsuE=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/15/_raf0124-16.jpg?itok=r6R_66qv",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mudancas-do-clima-casa-civil-estuda-auxilio-para-agricultura-familiar"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-15T14:51:32-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-15T14:51:32-03:00"
+}
