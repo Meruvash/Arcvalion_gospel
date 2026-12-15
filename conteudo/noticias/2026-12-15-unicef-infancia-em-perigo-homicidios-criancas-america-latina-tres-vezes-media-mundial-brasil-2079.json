@@ -1,0 +1,182 @@
+{
+ "slug": "unicef-infancia-em-perigo-homicidios-criancas-america-latina-tres-vezes-media-mundial-brasil-2079",
+ "data": "2026-12-15",
+ "categoria": "familia-e-valores",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Unicef: homicídio de crianças na América Latina é o triplo da média mundial",
+ "lide": "Crianças e adolescentes na América Latina e no Caribe são mortos a uma taxa mais de três vezes maior que a média mundial, segundo o relatório Infância em Perigo, do Unicef, divulgado nesta segunda-feira (14). No Brasil, 2.079 crianças e adolescentes foram assassinados em 2025, informa o órgão da ONU.",
+ "por_que_importa": "Cada número é uma criança que não voltou para casa. O relatório mostra que o crime organizado também recruta, explora e aterroriza meninos e meninas, e que o medo muda a rotina de famílias inteiras, até o caminho para a escola.",
+ "numeros": [
+  [
+   "7 por 100 mil",
+   "é a taxa de homicídios de crianças e adolescentes na região, contra cerca de 2 por 100 mil no mundo",
+   "Agência Brasil, com dados do Unicef"
+  ],
+  [
+   "2.079",
+   "crianças e adolescentes de até 17 anos foram mortos no Brasil em 2025",
+   "Unicef"
+  ],
+  [
+   "190 mil",
+   "estudantes do Rio de Janeiro tiveram o trajeto para a escola afetado pela violência armada entre 2023 e 2025",
+   "Unicef"
+  ]
+ ],
+ "corpo": [
+  "Segundo o Unicef, grupos armados se infiltram em comunidades, escolas e lares e expõem crianças ao recrutamento, à exploração, à violência sexual e ao deslocamento forçado. No Grande Rio, pelo menos 780 crianças e adolescentes foram baleados entre julho de 2016 e junho de 2026, e 344 morreram, de acordo com o Instituto Fogo Cruzado citado no relatório.",
+  "Na Maré, a vacinação de crianças caiu cerca de 90% nos dias de operação policial com postos fechados, em 2024. No Equador, os homicídios de crianças aumentaram mais de seis vezes entre 2021 e 2025. O Unicef pede proteção contra o aliciamento online, trajetos seguros até a escola e investigação das violações."
+ ],
+ "no_brasil": "O relatório não muda leis, mas serve de base para cobrar políticas de segurança e proteção à infância. Denúncias de violência contra crianças podem ser feitas pelo Disque 100, de forma gratuita e anônima.",
+ "critica": [
+  {
+   "fonte": "Roberto Benes, diretor regional do Unicef para a América Latina e o Caribe",
+   "texto": "Nenhuma criança deveria crescer acreditando que a violência é inevitável ou que seu futuro está determinado pelos grupos armados que atuam ao seu redor.",
+   "citacao": true,
+   "url": "https://www.unicef.org/brazil/comunicados-de-imprensa/taxa-de-homicidios-de-criancas-e-adolescentes-na-america-latina-e-no-caribe"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "O relatório atribui a crise a desigualdade, racismo e impunidade; parte dos especialistas em segurança pública dá mais peso ao controle territorial das facções e à fraqueza da punição, e o documento não compara a eficácia de políticas adotadas pelos países.",
+   "citacao": false,
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/assassinatos-de-criancas-superam-media-global-na-america-latina"
+  }
+ ],
+ "para_quem": [
+  "Pais e mães que criam filhos em áreas dominadas pelo crime",
+  "Igrejas, escolas e conselhos tutelares que atuam nas periferias"
+ ],
+ "nao_e_para": [
+  "Não é estatística policial oficial do governo brasileiro, mas relatório do Unicef"
+ ],
+ "veredito": "Criança não é soldado de facção nem alvo de bala perdida. O Estado precisa retomar os territórios do crime e punir quem alicia menores, e a igreja tem papel insubstituível: estar presente nas comunidades, acolher famílias e oferecer aos meninos um caminho que o tráfico não oferece.",
+ "fontes": [
+  {
+   "nome": "Unicef Brasil: Taxa de homicídios de crianças e adolescentes na América Latina e no Caribe é mais de três vezes a média mundial",
+   "url": "https://www.unicef.org/brazil/comunicados-de-imprensa/taxa-de-homicidios-de-criancas-e-adolescentes-na-america-latina-e-no-caribe",
+   "data": "14/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Assassinatos de crianças superam média global na América Latina",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/assassinatos-de-criancas-superam-media-global-na-america-latina",
+   "data": "14/12/2026",
+   "tipo": "oficial"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 60,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "vida",
+   "porque": "Vida e proteção de crianças e adolescentes contra a violência armada"
+  },
+  "origem": {
+   "nome": "Unicef",
+   "url": "https://www.unicef.org/brazil/comunicados-de-imprensa/taxa-de-homicidios-de-criancas-e-adolescentes-na-america-latina-e-no-caribe"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Mais de 2 mil crianças mortas no Brasil em um ano e efeitos sobre escola e saúde"
+   },
+   "afinidade": {
+    "pontos": 15,
+    "porque": "Defesa da vida e das famílias, central para o leitor cristão"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Relatório Infância em Perigo divulgado pelo Unicef em 14/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Comunicado oficial do Unicef e reportagem da Agência Brasil"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Destacamos o recrutamento pelo crime e o papel das comunidades"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 3
+   },
+   "criterios": [
+    "Número concreto: 2.079 mortes (2)",
+    "Documento primário: comunicado do Unicef (2)",
+    "Proximidade: crianças brasileiras (2)",
+    "Utilidade: Disque 100 (2)",
+    "Personagem: caso Bento, 12 anos (2)",
+    "Pede resposta do cristão: presença nas comunidades (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Taxa de homicídios de crianças e adolescentes na América Latina e no Caribe é mais de três vezes a média mundial, alerta UNICEF",
+  "nucleo": "A - Brasil",
+  "categoria": "Vida / Infância e violência",
+  "coleta": "2026-12-15",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no comunicado do Unicef e na Agência Brasil",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "metodologia completa do relatório"
+  },
+  "duplicidade": {
+   "grupo": "Relatório Infância em Perigo",
+   "itens": [
+    "Unicef dezembro 2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber quantas crianças são mortas no Brasil e na América Latina",
+   "entidades": [
+    "Unicef",
+    "Infância em Perigo",
+    "América Latina",
+    "Rio de Janeiro",
+    "Fogo Cruzado"
+   ],
+   "termos": [
+    "homicídios de crianças Brasil 2025",
+    "relatório Unicef violência armada crianças",
+    "Infância em Perigo Unicef"
+   ],
+   "atualizacao": "atualizar com dados oficiais do governo"
+  }
+ },
+ "descricao_seo": "Relatório do Unicef: homicídios de crianças na América Latina são o triplo da média mundial; no Brasil, 2.079 foram mortas em 2025.",
+ "instituicao": "Unicef",
+ "editora": "Unicef",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do comunicado e da reportagem, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números atribuídos ao Unicef e ao Instituto Fogo Cruzado; frase literal lida no comunicado; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/unicef-infancia-em-perigo-homicidios-criancas-america-latina-tres-vezes-media-mundial-brasil-2079.jpg",
+  "credito": "Foto: Tânia Rêgo/Agência Brasil",
+  "alt": "Crianças brincam em gangorra e balanço numa praça de comunidade no Rio de Janeiro (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/b0bjgGANahgcQp-u94ZXqG71z8s=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/30/_rbr0571.jpg?itok=LriWeL53",
+  "pagina": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/assassinatos-de-criancas-superam-media-global-na-america-latina"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-15T02:35:37-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-15T02:35:37-03:00"
+}

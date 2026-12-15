@@ -27,7 +27,7 @@
  ],
  "corpo": [
   "Segundo a Conab, que calcula os percentuais, também tiveram mudança alho em Minas Gerais (2,57%), banana no Rio de Janeiro (0,62%), borracha natural em Minas (3,29%), cana-de-açúcar em Alagoas (1,16%), castanha-de-caju no Ceará (1,27%), laranja em Minas (1,25%) e em São Paulo (3,44%), manga no Distrito Federal (11,82%), mel no Mato Grosso do Sul (13,11%) e mandioca no Rio Grande do Norte (0,06%). Os maiores descontos ficaram com laranja, manga (62,54% em Minas), banana (60,71% em Pernambuco) e feijão-caupi (54,4% no Amapá).",
-  "A Resolução CMN 5.312, em vigor desde 10 de julho, diz que o banco só pode conceder o bônus a quem tiver, na data do pagamento, o Cadastro Nacional da Agricultura Familiar (CAF) ativo e enquadrado no Pronaf, com o pagamento feito até o vencimento. Em parcela prorrogada, o desconto vale sobre o saldo devedor, pelos percentuais da nova data de vencimento."
+  "A Resolução CMN 5.312, em vigor desde 10 de julho, diz que o banco só pode conceder o bônus a quem tiver, na data do pagamento, o Cadastro Nacional da Agricultura Familiar (CAF) ativo e enquadrado no Pronaf, com o pagamento feito até o vencimento. Em parcela prorrogada, o desconto vale sobre o saldo devedor, pelos percentuais da nova data de vencimento. Atualização (9/12): pela Portaria SAF/MDA nº 380, válida de 10/12 a 9/1, o cacau saiu da lista e o milho da Bahia entrou (1,09%); os maiores descontos de dezembro são da laranja em Sergipe (76,6%), da manga em São Paulo (71,18%) e da laranja no Pará (64,53%), segundo a Conab."
  ],
  "no_brasil": "O PGPAF cobre as operações de custeio e investimento do Pronaf que vencem de 10/7/2026 a 9/7/2027, com preços de garantia fixados pela Resolução CMN 5.312. A lista muda todo mês: em novembro, milho e feijão ficaram acima do preço de referência e deixaram de ter bônus.",
  "critica": [
@@ -72,6 +72,12 @@
    "nome": "Diário Oficial da União: Portaria SAF/MDA nº 377, de 6 de novembro de 2026",
    "url": "https://www.in.gov.br/web/dou/-/portaria-saf/mda-n-377-de-6-de-novembro-de-2026-742426003",
    "data": "09/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Conab: Milho passa a integrar relação de produtos com acesso ao bônus do PGPAF no mês de dezembro",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/milho-passa-a-integrar-relacao-de-produtos-com-acesso-ao-bonus-do-pgpaf-no-mes-de-dezembro",
+   "data": "09/12/2026",
    "tipo": "primaria"
   }
  ],
@@ -191,8 +197,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-16T14:49:50-03:00",
+  "data": "2026-12-15T02:32:27-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-11-16T14:49:50-03:00"
+ "publicado_em": "2026-11-16T14:49:50-03:00",
+ "atualizado_em": "2026-12-15T02:32:27-03:00"
 }
