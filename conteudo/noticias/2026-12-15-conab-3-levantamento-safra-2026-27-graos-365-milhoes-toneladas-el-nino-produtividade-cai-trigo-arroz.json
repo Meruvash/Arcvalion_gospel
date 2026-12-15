@@ -1,0 +1,187 @@
+{
+ "slug": "conab-3-levantamento-safra-2026-27-graos-365-milhoes-toneladas-el-nino-produtividade-cai-trigo-arroz",
+ "data": "2026-12-15",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Informativo",
+ "titulo": "Conab prevê safra de 365,3 milhões de toneladas, mas El Niño derruba produtividade",
+ "lide": "A safra brasileira de grãos 2026/27 deve chegar a 365,3 milhões de toneladas, 4,3 milhões a mais que a anterior, segundo o 3º levantamento da Conab, divulgado nesta terça-feira (15). O ganho vem da área plantada, estimada em 85,3 milhões de hectares, porque a produtividade média deve cair 1,1% sob o El Niño.",
+ "por_que_importa": "Colher mais porque plantou mais, e não porque cada hectare rendeu mais, significa custo maior por saca. Com crédito caro e clima instável, a margem do produtor fica apertada mesmo numa safra grande.",
+ "numeros": [
+  [
+   "181,6 milhões de t",
+   "é a estimativa da soja, com área 1,4% maior e produtividade 0,8% menor",
+   "Conab, 3º levantamento"
+  ],
+  [
+   "147,6 milhões de t",
+   "é a previsão do milho nas três safras; a segunda responde por 77% do total",
+   "Conab"
+  ],
+  [
+   "-36,7%",
+   "é a queda do trigo, que deve fechar perto de 5 milhões de toneladas",
+   "Conab"
+  ]
+ ],
+ "corpo": [
+  "A produtividade média nacional deve ficar em 4.281 quilos por hectare, contra 4.327 na safra passada. Segundo a Conab, o El Niño trouxe chuva em excesso no Sul, com erosão e pausas no plantio, e veranicos no Centro-Oeste, no Norte e no Nordeste, que exigiram replantio pontual. A produtividade final da soja depende da chuva em dezembro.",
+  "O arroz deve recuar 5,5%, para 10,5 milhões de toneladas, por redução de área, e o feijão 0,5%, para 2,94 milhões. A Conab diz que ambos atendem a demanda interna. No milho, o consumo doméstico sobe 6,6%, para 104,8 milhões de toneladas, e as exportações devem chegar a 43 milhões."
+ ],
+ "no_brasil": "O levantamento é estimativa e será revisto mês a mês conforme o clima. Para o produtor, os números orientam a comercialização, o seguro e a negociação de crédito da próxima etapa da safra.",
+ "critica": [
+  {
+   "fonte": "Conab, em nota",
+   "texto": "A produtividade final ainda depende da regularidade hídrica em dezembro, período decisivo para a floração e o enchimento de grãos.",
+   "citacao": true,
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-brasileira-de-graos-deve-registrar-365-3-milhoes-de-toneladas-no-ciclo-2026-27-segundo-a-conab"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Estimativas oficiais de safra costumam ser revistas ao longo do ciclo, e consultorias privadas podem divergir; a previsão de alta total também esconde perdas regionais, como no trigo do Sul.",
+   "citacao": false,
+   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/3o-levantamento-safra-2026-27"
+  }
+ ],
+ "para_quem": [
+  "Produtores de soja, milho, arroz, feijão e trigo",
+  "Quem planeja venda e seguro da safra 2026/27"
+ ],
+ "nao_e_para": [
+  "Não é número final: a Conab revisa a estimativa todo mês"
+ ],
+ "veredito": "Safra grande não é sinônimo de produtor folgado. Com produtividade em queda, trigo despencando e crédito caro, o governo precisa garantir seguro rural de verdade e tirar do papel a renegociação das dívidas, ou o recorde de área vira recorde de endividamento.",
+ "fontes": [
+  {
+   "nome": "Conab: Produção brasileira de grãos deve registrar 365,3 milhões de toneladas no ciclo 2026/27",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-brasileira-de-graos-deve-registrar-365-3-milhoes-de-toneladas-no-ciclo-2026-27-segundo-a-conab",
+   "data": "15/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Conab: 3º Levantamento da Safra de Grãos 2026/27",
+   "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/safra-de-graos/boletim-da-safra-de-graos/3o-levantamento-safra-2026-27",
+   "data": "15/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 58,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Previsão oficial da safra de grãos e da produtividade do produtor"
+  },
+  "origem": {
+   "nome": "Conab",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/producao-brasileira-de-graos-deve-registrar-365-3-milhoes-de-toneladas-no-ciclo-2026-27-segundo-a-conab"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Toda a safra de grãos do país, com queda de produtividade e de trigo e arroz"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Produção, clima e renda do produtor"
+   },
+   "atualidade": {
+    "pontos": 15,
+    "porque": "3º levantamento divulgado pela Conab às 9h de 15/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Nota e boletim oficiais da Conab"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Destacamos que o ganho vem da área, não da produtividade"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Número concreto: 365,3 milhões de t (2)",
+    "Documento primário: boletim da Conab (2)",
+    "Gatilho no calendário: divulgado hoje (2)",
+    "Utilidade: números por cultura (2)",
+    "Proximidade: clima do El Niño (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Produção brasileira de grãos deve registrar 365,3 milhões de toneladas no ciclo 2026/27, segundo a Conab",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Safra",
+  "coleta": "2026-12-15",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na nota e na página do boletim da Conab",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "dados por estado, inclusive Rondônia"
+  },
+  "duplicidade": {
+   "grupo": "Levantamento de safra Conab 2026/27",
+   "itens": [
+    "3º levantamento"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber a previsão da safra de grãos 2026/27",
+   "entidades": [
+    "Conab",
+    "safra 2026/27",
+    "soja",
+    "milho",
+    "trigo",
+    "El Niño"
+   ],
+   "termos": [
+    "safra 2026/27 Conab dezembro",
+    "previsão safra grãos 365 milhões",
+    "produtividade soja El Niño 2026"
+   ],
+   "atualizacao": "atualizar com o 4º levantamento em janeiro"
+  },
+  "agro": {
+   "demanda": "Produtor que planeja comercialização, seguro e crédito diante de produtividade menor",
+   "prazo": "estimativa de 15/12/2026; próximo levantamento em janeiro",
+   "quem": "Produtores de grãos de todo o país"
+  }
+ },
+ "descricao_seo": "Conab prevê safra de grãos 2026/27 de 365,3 milhões de toneladas; área cresce, mas El Niño reduz produtividade e trigo cai 36,7%.",
+ "instituicao": "Conab",
+ "editora": "Conab",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota e do boletim oficial, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: todos os números copiados da nota da Conab; frase literal lida na fonte; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/conab-3-levantamento-safra-2026-27-graos-365-milhoes-toneladas-el-nino-produtividade-cai-trigo-arroz.jpg",
+  "credito": "Claude Monet, Medas de trigo (fim do verão) (1890-91), The Art Institute of Chicago",
+  "alt": "Pintura de Monet com duas grandes medas de trigo num campo ao fim do verão",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/a38e2828-ec6f-ece1-a30f-70243449197b/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/64818"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-15T14:46:32-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-15T14:46:32-03:00"
+}
