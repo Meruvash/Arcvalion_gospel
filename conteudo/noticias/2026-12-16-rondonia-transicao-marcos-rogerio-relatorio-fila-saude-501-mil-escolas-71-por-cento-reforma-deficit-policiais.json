@@ -1,0 +1,183 @@
+{
+ "slug": "rondonia-transicao-marcos-rogerio-relatorio-fila-saude-501-mil-escolas-71-por-cento-reforma-deficit-policiais",
+ "data": "2026-12-16",
+ "categoria": "politica-e-sociedade",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Transição de Marcos Rogério aponta 501 mil na fila da saúde de Rondônia",
+ "lide": "O relatório da equipe de transição do governador eleito de Rondônia, Marcos Rogério (PL), apresentado nesta terça-feira (15), aponta 501.822 pessoas à espera de consultas e exames, 71,7% das escolas precisando de reforma e falta de 8.288 policiais militares e civis, informaram o Rondoniagora e O Observador.",
+ "por_que_importa": "Os números mostram o tamanho do desafio que o novo governo assume em janeiro e dão ao cidadão uma régua para cobrar resultados: fila da saúde, estado das escolas e polícia na rua.",
+ "numeros": [
+  [
+   "501.822",
+   "pessoas aguardam consultas e exames; 209.951 delas em Porto Velho",
+   "Relatório da transição, segundo o Rondoniagora"
+  ],
+  [
+   "8.288",
+   "é o déficit de policiais: 3.699 militares e 4.589 civis",
+   "Relatório da transição, segundo o Rondoniagora"
+  ],
+  [
+   "R$ 2,17 bilhões",
+   "é a dívida líquida da Caerd, a companhia estadual de água e esgoto",
+   "Relatório da transição, segundo O Observador"
+  ]
+ ],
+ "corpo": [
+  "Segundo o Rondoniagora, o investimento em saúde caiu de 15,66% em 2023 para 13,28%, e a equipe mostrou fotos de pacientes em colchões na área externa do Hospital João Paulo II. Na educação, o Estado precisaria contratar 2.320 técnicos, e 400 escolas correm risco de desabastecimento. O relatório também cita o contrato emergencial nº 55/2026, de R$ 14,8 milhões, na Seduc.",
+  "O Observador informa déficit orçamentário de R$ 335 milhões, R$ 276 milhões em obrigações a reconhecer e cerca de R$ 2 bilhões em precatórios. A transição foi coordenada pelo deputado federal Lúcio Mosquini (PL-RO). Segundo o levantamento, 511 policiais militares estão cedidos a outros órgãos."
+ ],
+ "no_brasil": "Marcos Rogério toma posse em 1º de janeiro de 2027. O relatório é da equipe do governo eleito e ainda não foi contestado publicamente pelo atual governo nas reportagens consultadas.",
+ "critica": [
+  {
+   "fonte": "O outro lado",
+   "texto": "O relatório é um diagnóstico da equipe do governo que vai assumir, interessada em mostrar a herança recebida; a versão do governo atual sobre os números não aparece nas reportagens, e o Portal não teve acesso à íntegra do documento.",
+   "citacao": false,
+   "url": "https://www.rondoniagora.com/politica/transicao-revela-fila-de-meio-milhao-de-pessoas-na-saude-e-aponta-que-71-7-das-escolas-precisam-de-reforma"
+  },
+  {
+   "fonte": "Rondoniagora",
+   "texto": "Diante do diagnóstico, o futuro chefe do Executivo prometeu adotar medidas para mudar os rumos da administração estadual, priorizando os compromissos assumidos durante a campanha eleitoral.",
+   "citacao": false,
+   "url": "https://www.rondoniagora.com/politica/transicao-revela-fila-de-meio-milhao-de-pessoas-na-saude-e-aponta-que-71-7-das-escolas-precisam-de-reforma"
+  }
+ ],
+ "para_quem": [
+  "Moradores de Rondônia que esperam consulta, exame ou vaga escolar",
+  "Servidores da saúde, da educação e da segurança"
+ ],
+ "nao_e_para": [
+  "Não é auditoria oficial: é diagnóstico da equipe de transição"
+ ],
+ "veredito": "Meio milhão de pessoas na fila e criança estudando em escola caindo aos pedaços não são número de relatório, são famílias esperando. O novo governo assume sabendo o tamanho do problema; agora não terá desculpa. O Paladino vai cobrar, mês a mês, a fila da saúde e a reforma das escolas.",
+ "fontes": [
+  {
+   "nome": "Rondoniagora: Transição revela fila de meio milhão de pessoas na Saúde e aponta que 71,7% das escolas precisam de reforma",
+   "url": "https://www.rondoniagora.com/politica/transicao-revela-fila-de-meio-milhao-de-pessoas-na-saude-e-aponta-que-71-7-das-escolas-precisam-de-reforma",
+   "data": "15/12/2026",
+   "tipo": "reportagem_local"
+  },
+  {
+   "nome": "O Observador: Governador eleito Marcos Rogério revela cenário crítico na Saúde e nas contas de Rondônia",
+   "url": "https://www.oobservador.com/2026/12/governador-eleito-marcos-rogerio-revela.html",
+   "data": "15/12/2026",
+   "tipo": "reportagem_local"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 64,
+  "trilha": "quente",
+  "abrangencia": "rondonia",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Diagnóstico da saúde, educação, segurança e finanças de Rondônia antes da posse do novo governo"
+  },
+  "origem": {
+   "nome": "Rondoniagora",
+   "url": "https://www.rondoniagora.com/politica/transicao-revela-fila-de-meio-milhao-de-pessoas-na-saude-e-aponta-que-71-7-das-escolas-precisam-de-reforma"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 16,
+    "porque": "Afeta toda a população de Rondônia: saúde, escolas, polícia e contas"
+   },
+   "afinidade": {
+    "pontos": 15,
+    "porque": "Rondônia é prioridade do portal; família e serviços básicos"
+   },
+   "atualidade": {
+    "pontos": 16,
+    "porque": "Relatório apresentado em 15/12/2026, a duas semanas da posse"
+   },
+   "comprovacao": {
+    "pontos": 11,
+    "porque": "Duas reportagens locais de veículos diferentes; íntegra do relatório não disponível"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Reunimos os números das duas reportagens e apontamos que é versão do governo eleito"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 6,
+    "viral": 5,
+    "cristao": 1
+   },
+   "criterios": [
+    "Proximidade: Rondônia e Porto Velho (2)",
+    "Número concreto: 501 mil na fila (2)",
+    "Personagem com nome: Marcos Rogério (2)",
+    "Conflito: herança do governo atual (2)",
+    "Utilidade: régua para cobrar (2)",
+    "Gatilho no calendário: posse em janeiro (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Transição revela fila de meio milhão de pessoas na Saúde e aponta que 71,7% das escolas precisam de reforma",
+  "nucleo": "B - Rondônia",
+  "categoria": "Política / Governo de Rondônia",
+  "coleta": "2026-12-16",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "conferido em duas reportagens locais",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "íntegra do relatório e resposta do governo atual"
+  },
+  "duplicidade": {
+   "grupo": "Transição de governo em Rondônia",
+   "itens": [
+    "relatório final da transição 15/12/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que diz o relatório da transição de Marcos Rogério",
+   "entidades": [
+    "Marcos Rogério",
+    "Rondônia",
+    "Lúcio Mosquini",
+    "Hospital João Paulo II",
+    "Caerd",
+    "Seduc"
+   ],
+   "termos": [
+    "relatório transição Marcos Rogério",
+    "fila saúde Rondônia 501 mil",
+    "Caerd dívida 2 bilhões"
+   ],
+   "atualizacao": "atualizar com a resposta do governo atual e a íntegra do relatório"
+  }
+ },
+ "descricao_seo": "Relatório da transição de Marcos Rogério aponta 501 mil na fila da saúde em Rondônia, 71,7% das escolas a reformar e déficit de 8,2 mil policiais.",
+ "instituicao": "Governo eleito de Rondônia",
+ "editora": "Rondoniagora",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das reportagens, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: todos os números atribuídos ao relatório da transição via Rondoniagora e O Observador; a suspeita sobre o contrato 55/2026 não foi repetida; o texto diz que é versão do governo eleito e que falta a resposta do atual. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/rondonia-transicao-marcos-rogerio-relatorio-fila-saude-501-mil-escolas-71-por-cento-reforma-deficit-policiais.jpg",
+  "credito": "Foto: Lucas de Freitas Estevam/Agência Brasil",
+  "alt": "Equipe de saúde caminha por rua de terra numa cidade da Amazônia (foto ilustrativa de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/uoUSFBnXdTcKRZsd099a5UiAVMg=/1170x700/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/13/fnsus.jpeg?itok=Wzu4XMqD",
+  "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/pa-forca-nacional-do-sus-amplia-assistencia-atingidos-por-queimadas"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-16T02:29:48-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-16T02:29:48-03:00"
+}

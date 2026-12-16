@@ -28,7 +28,7 @@
  ],
  "corpo": [
   "Pelo texto, o parente excluído da herança será aquele que promoveu a curatela fraudulenta, e a exclusão depende de decisão judicial definitiva, no próprio processo de curatela ou em ação própria. O projeto passou antes pela Comissão de Defesa dos Direitos da Pessoa Idosa, com substitutivo do deputado Geraldo Resende (União-MS).",
-  "O texto também muda o Estatuto da Pessoa Idosa: a pena pelo crime de se apropriar de bens, pensão ou rendimento do idoso cresce de um terço até a metade quando o crime decorre de curatela movida com motivos sabidamente falsos, abusivos ou fraudulentos. A multa sobe um terço."
+  "O texto também muda o Estatuto da Pessoa Idosa: a pena pelo crime de se apropriar de bens, pensão ou rendimento do idoso cresce de um terço até a metade quando o crime decorre de curatela movida com motivos sabidamente falsos, abusivos ou fraudulentos. A multa sobe um terço. Atualização (14/12): o Plenário da Câmara aprovou a redação final do PL 464-C/2026, e o texto foi enviado ao Senado em 15/12, segundo a tramitação oficial."
  ],
  "no_brasil": "O projeto ainda precisa ser votado no Plenário da Câmara, passar pelo Senado e ser sancionado. Até lá, a família que suspeitar de curatela abusiva pode procurar o Ministério Público, que fiscaliza esses processos, ou a Defensoria Pública.",
  "critica": [
@@ -73,6 +73,12 @@
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/interdicao-fraudulenta-de-idoso-pode-levar-perda-de-heranca",
    "data": "28/11/2026",
    "tipo": "secundaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: autógrafo do PL 464-C/2026 enviado ao Senado",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3216092",
+   "data": "15/12/2026",
+   "tipo": "primaria"
   }
  ],
  "crivo": {
@@ -184,8 +190,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-30T02:30:48-03:00",
+  "data": "2026-12-16T02:27:36-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-11-30T02:30:48-03:00"
+ "publicado_em": "2026-11-30T02:30:48-03:00",
+ "atualizado_em": "2026-12-16T02:27:36-03:00"
 }
