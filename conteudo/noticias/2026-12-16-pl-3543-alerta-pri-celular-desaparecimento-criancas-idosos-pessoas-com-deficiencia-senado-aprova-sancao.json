@@ -1,0 +1,178 @@
+{
+ "slug": "pl-3543-alerta-pri-celular-desaparecimento-criancas-idosos-pessoas-com-deficiencia-senado-aprova-sancao",
+ "data": "2026-12-16",
+ "categoria": "familia-e-valores",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Senado aprova alerta por celular para desaparecimento de crianças, idosos e pessoas com deficiência",
+ "lide": "O Senado aprovou na terça-feira (15) o PL 3543/2025, que obriga as operadoras de telefonia a enviar, de graça, alerta imediato aos celulares da região onde uma criança, um adolescente, um idoso ou uma pessoa com deficiência desaparecer. O chamado Alerta Pri vai à sanção presidencial, informou a Agência Senado.",
+ "por_que_importa": "Nas primeiras horas de um desaparecimento, cada pessoa avisada pode fazer diferença. O texto também manda a investigação começar logo após a comunicação, sem a espera que muitas famílias ainda ouvem nas delegacias.",
+ "numeros": [
+  [
+   "2004",
+   "é o ano em que Priscila Belfort desapareceu no Rio; ela dá nome ao alerta e nunca foi encontrada",
+   "Agência Senado"
+  ],
+  [
+   "1996",
+   "é o ano de criação do Amber Alert, modelo americano que inspirou o projeto",
+   "Agência Senado"
+  ]
+ ],
+ "corpo": [
+  "O projeto, do deputado Delegado Francischini (Solidariedade-PR), teve parecer favorável do senador Eduardo Girão (Novo-CE) e foi aprovado em votação simbólica. Ele altera o ECA, o Estatuto da Pessoa Idosa e o Estatuto da Pessoa com Deficiência. Os órgãos de investigação deverão avisar portos, aeroportos, polícias rodoviárias e empresas de transporte interestadual e internacional.",
+  "O poder público poderá firmar convênios também com aplicativos de mensagens e redes sociais para espalhar os alertas. Uma autoridade designada pelo Executivo vai coordenar, validar e autorizar os avisos, para evitar comunicações falsas e uso indevido do sistema."
+ ],
+ "no_brasil": "O texto vai à sanção do presidente, que tem 15 dias úteis para sancionar ou vetar. Depois de publicada a lei, o governo precisa designar a autoridade que vai validar os alertas. Até lá, desaparecimentos devem ser comunicados à polícia de imediato.",
+ "critica": [
+  {
+   "fonte": "Agência Senado",
+   "texto": "O objetivo é padronizar as informações, evitar falsas comunicações e impedir o uso indevido do sistema.",
+   "citacao": true,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/brasil-tera-alerta-por-celular-para-casos-de-desaparecidos-aprova-senado"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Alertas demais cansam o público e perdem efeito; o sucesso depende de critérios claros para disparo e da rapidez da autoridade que valida o aviso, o que ainda dependerá de regulamentação.",
+   "citacao": false,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/brasil-tera-alerta-por-celular-para-casos-de-desaparecidos-aprova-senado"
+  }
+ ],
+ "para_quem": [
+  "Pais, mães e cuidadores de crianças, idosos e pessoas com deficiência",
+  "Polícias e conselhos tutelares"
+ ],
+ "nao_e_para": [
+  "Não está em vigor: depende da sanção e da regulamentação"
+ ],
+ "veredito": "Boa lei, que coloca a tecnologia a serviço das famílias no pior momento de suas vidas. Que a sanção venha rápido e que o governo regulamente sem burocracia, porque criança desaparecida não pode esperar.",
+ "fontes": [
+  {
+   "nome": "Agência Senado: Brasil terá alerta por celular para casos de desaparecidos, aprova Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/brasil-tera-alerta-por-celular-para-casos-de-desaparecidos-aprova-senado",
+   "data": "15/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos: tramitação do PL 3543/2025",
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=PL&numero=3543&ano=2025",
+   "data": "15/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 62,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Proteção de crianças, idosos e pessoas com deficiência desaparecidos e de suas famílias"
+  },
+  "origem": {
+   "nome": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/15/brasil-tera-alerta-por-celular-para-casos-de-desaparecidos-aprova-senado"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "Lei nacional que vai à sanção e alcança todos os celulares do país"
+   },
+   "afinidade": {
+    "pontos": 16,
+    "porque": "Proteção da família e das crianças"
+   },
+   "atualidade": {
+    "pontos": 14,
+    "porque": "Aprovado pelo Plenário do Senado em 15/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Notícia oficial e tramitação nos dados abertos do Senado"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Explicamos o que falta para o alerta funcionar"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 6,
+    "viral": 5,
+    "cristao": 1
+   },
+   "criterios": [
+    "Ato de quem tem poder: Senado aprova (2)",
+    "Utilidade: como vai funcionar (2)",
+    "Proximidade: toda família (2)",
+    "Personagem: Priscila Belfort (2)",
+    "Documento primário: tramitação (2)",
+    "Gatilho: vai à sanção (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Brasil terá alerta por celular para casos de desaparecidos, aprova Senado",
+  "nucleo": "A - Brasil",
+  "categoria": "Família / Desaparecidos",
+  "coleta": "2026-12-16",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na Agência Senado e nos dados abertos",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data da sanção"
+  },
+  "duplicidade": {
+   "grupo": "Alerta Pri",
+   "itens": [
+    "PL 3543/2025"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-21-damares-cdh-protocolo-nacional-criancas-desaparecidas-edson-davi-rio"
+  },
+  "seo": {
+   "intencao": "saber como vai funcionar o alerta de desaparecidos no celular",
+   "entidades": [
+    "Alerta Pri",
+    "PL 3543/2025",
+    "Eduardo Girão",
+    "Delegado Francischini",
+    "Priscila Belfort",
+    "Amber Alert"
+   ],
+   "termos": [
+    "Alerta Pri celular desaparecidos",
+    "PL 3543 2025 aprovado Senado",
+    "alerta criança desaparecida celular Brasil"
+   ],
+   "atualizacao": "atualizar com a sanção"
+  }
+ },
+ "descricao_seo": "Senado aprova Alerta Pri: operadoras terão de enviar aviso por celular em desaparecimento de crianças, idosos e pessoas com deficiência. Vai à sanção.",
+ "instituicao": "Senado Federal",
+ "editora": "Senado Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da notícia oficial e da tramitação, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: conteúdo do projeto conforme a Agência Senado; frase literal lida na fonte; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-3543-alerta-pri-celular-desaparecimento-criancas-idosos-pessoas-com-deficiencia-senado-aprova-sancao.jpg",
+  "credito": "Foto: Carlos Moura/Agência Senado",
+  "alt": "Plenário do Senado durante a sessão que aprovou o projeto do Alerta Pri",
+  "licenca": "Reprodução livre com citação da Agência Senado e do autor",
+  "origem": "https://www12.senado.leg.br/noticias/materias/2026/12/15/brasil-tera-alerta-por-celular-para-casos-de-desaparecidos-aprova-senado/20261215_06488cm.jpg",
+  "pagina": "https://www12.senado.leg.br/noticias/materias/2026/12/15/brasil-tera-alerta-por-celular-para-casos-de-desaparecidos-aprova-senado"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-16T02:31:33-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-16T02:31:33-03:00"
+}
