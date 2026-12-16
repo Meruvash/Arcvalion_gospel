@@ -28,7 +28,7 @@
  ],
  "corpo": [
   "Entre as diretrizes estão o desenvolvimento sustentável da cadeia para atender o mercado nacional, a competitividade e a rentabilidade da borracha brasileira e a valorização do produto nos mercados interno e externo, com padrões de qualidade. A política também prevê inclusão socioprodutiva e mais autossuficiência do país.",
-  "O plano terá participação de representantes da cadeia, inclusive indígenas e comunidades tradicionais. Para o secretário de Política Agrícola, Guilherme Campos, a borracha é matéria-prima estratégica, da qual o país ainda é muito dependente de importações; o ministro André de Paula disse que a meta é que o desenvolvimento da cadeia se traduza em mais renda para as famílias que vivem da borracha."
+  "O plano terá participação de representantes da cadeia, inclusive indígenas e comunidades tradicionais. Para o secretário de Política Agrícola, Guilherme Campos, a borracha é matéria-prima estratégica, da qual o país ainda é muito dependente de importações; o ministro André de Paula disse que a meta é que o desenvolvimento da cadeia se traduza em mais renda para as famílias que vivem da borracha. Atualização (16/12): o ministro André de Paula se reuniu com a Câmara Setorial da Borracha, e os trabalhos do Plano Borracha+Verde começaram nesta quarta. O presidente da câmara setorial, Antônio Gerin, disse que o produtor é o único elo da cadeia que tem preço, enquanto os demais agregam valor, segundo o Ministério da Agricultura."
  ],
  "no_brasil": "O decreto cria diretrizes; o que muda no bolso do produtor depende do plano Borracha+Verde, que deve sair até o fim de janeiro de 2027, e dos instrumentos que ele trouxer, como crédito, preço mínimo e assistência técnica. Até lá, valem as políticas atuais para a borracha.",
  "critica": [
@@ -67,6 +67,12 @@
    "nome": "Senado Federal, Dados Abertos de Legislação: Decreto nº 13.198, de 07/12/2026",
    "url": "https://legis.senado.leg.br/dadosabertos/legislacao/lista?tipo=DEC&numero=13198&ano=2026",
    "data": "07/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Ministério da Agricultura: Ministro e Câmara Setorial debatem próximos passos da Política Nacional de Fomento da Borracha Natural",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-e-camara-setorial-debatem-proximos-passos-da-politica-nacional-de-fomento-da-borracha-natural",
+   "data": "16/12/2026",
    "tipo": "primaria"
   }
  ],
@@ -182,9 +188,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-09T02:43:51-03:00",
+  "data": "2026-12-16T14:46:15-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-12-09T02:42:48-03:00",
- "atualizado_em": "2026-12-09T02:43:51-03:00"
+ "atualizado_em": "2026-12-16T14:46:15-03:00"
 }
