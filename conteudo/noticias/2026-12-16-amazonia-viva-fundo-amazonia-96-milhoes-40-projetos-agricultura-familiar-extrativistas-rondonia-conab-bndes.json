@@ -1,0 +1,187 @@
+{
+ "slug": "amazonia-viva-fundo-amazonia-96-milhoes-40-projetos-agricultura-familiar-extrativistas-rondonia-conab-bndes",
+ "data": "2026-12-16",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Fundo Amazônia libera R$ 96,6 milhões para 40 projetos de agricultores e extrativistas, Rondônia incluída",
+ "lide": "A Conab e o BNDES assinaram na terça-feira (15) os contratos com 40 organizações selecionadas no programa Amazônia Viva, com R$ 96,6 milhões do Fundo Amazônia para agroindústrias, armazenagem, transporte e venda de produtos da agricultura familiar e da floresta em nove estados, entre eles Rondônia, informou a Conab.",
+ "por_que_importa": "Para o pequeno produtor e o extrativista da Amazônia, o problema muitas vezes não é produzir, mas beneficiar, guardar e levar a produção até o comprador. O dinheiro vai justamente para casas de farinha, câmaras frias e caminhões.",
+ "numeros": [
+  [
+   "4.437",
+   "beneficiários diretos, entre eles 3.390 mulheres e 1.222 jovens",
+   "Conab"
+  ],
+  [
+   "R$ 77,4 milhões",
+   "serão liberados nesta primeira etapa para as propostas aprovadas",
+   "Conab"
+  ],
+  [
+   "9 estados",
+   "Acre, Amapá, Amazonas, Maranhão, Mato Grosso, Pará, Rondônia, Roraima e Tocantins",
+   "Conab"
+  ]
+ ],
+ "corpo": [
+  "Dos 40 projetos, 33 incluem obras ou reformas em estruturas como agroindústrias comunitárias, casas de farinha, unidades de beneficiamento de castanha e frutas, armazéns e frigoríficos. Onze envolvem terras indígenas e outros onze, assentamentos da reforma agrária. Segundo a Conab, mais de R$ 53 milhões vão diretamente para o fomento produtivo.",
+  "As cadeias apoiadas incluem açaí, castanha-do-brasil, mandioca, cacau, café, pirarucu manejado, mel e óleos. O presidente da Conab, Sílvio Porto, disse que houve mais de 500 propostas e mais de 300 habilitadas, e que, com mais recursos, o número de projetos poderia triplicar."
+ ],
+ "no_brasil": "Os recursos são do Fundo Amazônia, gerido pelo BNDES e coordenado pelo Ministério do Meio Ambiente. Só as 40 organizações selecionadas na chamada homologada em julho recebem nesta etapa; a Conab não divulgou na nota a lista de entidades por estado.",
+ "critica": [
+  {
+   "fonte": "Sílvio Porto, presidente da Conab, na cerimônia",
+   "texto": "Recebemos mais de 500 propostas e tivemos mais de 300 projetos habilitados.",
+   "citacao": true,
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/com-r-96-6-milhoes-do-fundo-amazonia-governo-do-brasil-fortalece-producao-sustentavel-na-amazonia-legal"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "O programa atende associações e cooperativas selecionadas; o produtor rural que não está organizado nem ligado a essas entidades fica de fora, e a nota não detalha como os resultados serão medidos.",
+   "citacao": false,
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/aviso-de-pauta-2013-conab-e-bndes-formalizam-contratos-para-execucao-do-projeto-amazonia-viva"
+  }
+ ],
+ "para_quem": [
+  "Associações e cooperativas da agricultura familiar e do extrativismo na Amazônia, inclusive em Rondônia",
+  "Assentados da reforma agrária e comunidades tradicionais"
+ ],
+ "nao_e_para": [
+  "Não é crédito individual: os recursos vão para os 40 projetos selecionados"
+ ],
+ "veredito": "Levar dinheiro para quem produz na Amazônia e não tem como escoar é acerto. Mas o produtor de Rondônia precisa saber quais projetos do estado foram escolhidos e cobrar que o investimento chegue de fato à porteira, e não fique em estudos e consultorias.",
+ "fontes": [
+  {
+   "nome": "Conab: Com R$ 96,6 milhões do Fundo Amazônia, Governo do Brasil fortalece produção sustentável na Amazônia Legal",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/com-r-96-6-milhoes-do-fundo-amazonia-governo-do-brasil-fortalece-producao-sustentavel-na-amazonia-legal",
+   "data": "15/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Conab: aviso de pauta da assinatura dos contratos do projeto Amazônia Viva",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/aviso-de-pauta-2013-conab-e-bndes-formalizam-contratos-para-execucao-do-projeto-amazonia-viva",
+   "data": "11/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Investimento em beneficiamento e comercialização da produção familiar e extrativista na Amazônia, incluindo Rondônia"
+  },
+  "origem": {
+   "nome": "Conab",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/com-r-96-6-milhoes-do-fundo-amazonia-governo-do-brasil-fortalece-producao-sustentavel-na-amazonia-legal"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 10,
+    "porque": "R$ 96,6 milhões para 4.437 beneficiários em nove estados"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Produção rural na Amazônia, com Rondônia entre os estados"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Contratos assinados pela Conab e pelo BNDES na terça, 15/12/2026, com R$ 77,4 milhões liberados nesta primeira etapa"
+   },
+   "comprovacao": {
+    "pontos": 11,
+    "porque": "Nota oficial da Conab de 15/12 e aviso de pauta de 11/12 com a lista dos nove estados e os números de beneficiários"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Destacamos Rondônia e a falta da lista por estado"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 4,
+    "cristao": 0
+   },
+   "criterios": [
+    "Dinheiro: R$ 96,6 milhões (2)",
+    "Proximidade: Rondônia (2)",
+    "Ato de quem tem poder: contratos assinados (2)",
+    "Número concreto: 40 projetos (2)",
+    "Documento primário: Conab (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Com R$ 96,6 milhões do Fundo Amazônia, Governo do Brasil fortalece produção sustentável na Amazônia Legal",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Agricultura familiar na Amazônia",
+  "coleta": "2026-12-16",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido em duas notas oficiais da Conab",
+   "contradicoes": "a nota de 11/12 fala em até R$ 96,5 milhões; a de 15/12, em R$ 96,6 milhões",
+   "sem_confirmacao": "lista das organizações de Rondônia"
+  },
+  "duplicidade": {
+   "grupo": "Amazônia Viva",
+   "itens": [
+    "chamada Florestas e Comunidades: Amazônia Viva"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber quais projetos o Fundo Amazônia vai apoiar na agricultura familiar",
+   "entidades": [
+    "Fundo Amazônia",
+    "Conab",
+    "BNDES",
+    "Amazônia Viva",
+    "Rondônia",
+    "Sílvio Porto"
+   ],
+   "termos": [
+    "Amazônia Viva Conab BNDES projetos",
+    "Fundo Amazônia agricultura familiar 2026",
+    "Rondônia projetos Fundo Amazônia"
+   ],
+   "atualizacao": "atualizar com a lista de projetos de Rondônia"
+  },
+  "agro": {
+   "demanda": "Associação ou cooperativa rural da Amazônia que precisa de estrutura para beneficiar e vender",
+   "prazo": "contratos assinados em 15/12/2026",
+   "quem": "Agricultores familiares, extrativistas e assentados da Amazônia Legal"
+  }
+ },
+ "descricao_seo": "Conab e BNDES assinam R$ 96,6 milhões do Fundo Amazônia para 40 projetos de agricultura familiar e extrativismo em nove estados, Rondônia incluída.",
+ "instituicao": "Conab",
+ "editora": "Conab",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das notas oficiais, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: valores e números copiados das notas da Conab, com a diferença de R$ 96,5 e R$ 96,6 milhões registrada; frase literal lida na fonte; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/amazonia-viva-fundo-amazonia-96-milhoes-40-projetos-agricultura-familiar-extrativistas-rondonia-conab-bndes.jpg",
+  "credito": "Frederic Edwin Church, Vista do Cotopaxi (1857), The Art Institute of Chicago",
+  "alt": "Pintura de 1857 com floresta tropical, rio e vulcão ao fundo na América do Sul",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/33fc29fc-097b-576b-c9e6-c3352d9d3f15/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/76571"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-16T02:33:46-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-16T02:33:46-03:00"
+}
