@@ -1,0 +1,188 @@
+{
+ "slug": "vet-4-2026-lei-cacau-fundo-nacional-ceplac-veto-parcial-congresso-sessao-17-dezembro",
+ "data": "2026-12-16",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Congresso pode votar veto que derrubou fundo do cacau e reforço da Ceplac",
+ "lide": "O veto parcial do presidente Lula à lei que atualizou a Política Nacional de Incentivo à Produção de Cacau de Qualidade está incluído na ordem do dia da sessão do Congresso desta quinta-feira (17), segundo os dados abertos do Senado. Foram vetados o fundo nacional de apoio ao cacau e o trecho que dava à Ceplac o planejamento quinquenal da cultura.",
+ "por_que_importa": "O cacau se espalhou para além da Bahia e do Pará, inclusive em Rondônia. Pesquisa e extensão rural dependem de dinheiro e de quem coordene; os dois trechos vetados tratavam justamente disso.",
+ "numeros": [
+  [
+   "2 trechos",
+   "foram vetados: o fundo nacional e a atribuição da Ceplac",
+   "Mensagem nº 21/2026"
+  ],
+  [
+   "8/1/2026",
+   "é a data da mensagem de veto",
+   "Mensagem nº 21/2026"
+  ]
+ ],
+ "corpo": [
+  "O projeto, PL 4.107/2019, previa como diretriz da política a constituição de um fundo nacional de apoio à pesquisa, à extensão agrícola e à promoção do cacau. O governo vetou por considerar que a criação de fundo viola o artigo 167 da Constituição e a Lei de Diretrizes Orçamentárias.",
+  "Também foi vetado o artigo que tornava a Comissão Executiva do Plano da Lavoura Cacaueira responsável pelo planejamento estratégico quinquenal do cacau e mandava dotá-la de pessoal e recursos. Para o governo, competências da Ceplac devem ser fixadas em atos do Ministério da Agricultura, e projeto de parlamentar não pode alterar a estrutura do Executivo."
+ ],
+ "no_brasil": "O resto da lei já está em vigor desde a sanção, em janeiro. Para derrubar o veto, são necessários votos da maioria absoluta de deputados e de senadores. A sessão conjunta está marcada para o meio-dia de quinta, com pauta extensa.",
+ "critica": [
+  {
+   "fonte": "Presidência da República, na Mensagem nº 21/2026",
+   "texto": "A proposição, de iniciativa parlamentar, altera a estrutura e as atribuições de órgão do Poder Executivo federal.",
+   "citacao": true,
+   "url": "https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/8bda9833-db8b-41d4-a459-6ed3577c6f24"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Produtores e parlamentares de estados cacaueiros cobram há anos mais estrutura para a Ceplac; sem fundo e sem atribuição na lei, o reforço do órgão fica dependendo da vontade do ministério de turno.",
+   "citacao": false,
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=VET&numero=4&ano=2026"
+  }
+ ],
+ "para_quem": [
+  "Cacauicultores, inclusive de Rondônia, do Pará e da Bahia",
+  "Técnicos e pesquisadores da Ceplac"
+ ],
+ "nao_e_para": [
+  "Não suspende a política do cacau, que segue em vigor"
+ ],
+ "veredito": "O cacau virou alternativa de renda para o pequeno produtor da Amazônia, e pesquisa e extensão são o que separa lavoura boa de lavoura doente. O Congresso deveria olhar com atenção esse veto e garantir à Ceplac, por lei ou por orçamento, condições reais de trabalho.",
+ "fontes": [
+  {
+   "nome": "Presidência da República: Mensagem nº 21/2026, veto parcial ao PL 4.107/2019",
+   "url": "https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/8bda9833-db8b-41d4-a459-6ed3577c6f24",
+   "data": "08/01/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos: pauta da sessão do Congresso Nacional de 17/12/2026",
+   "url": "https://legis.senado.leg.br/dadosabertos/plenario/agenda/cn/20261217",
+   "data": "16/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos: tramitação do VET 4/2026",
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=VET&numero=4&ano=2026",
+   "data": "16/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Política do cacau, pesquisa e extensão rural para o cacauicultor"
+  },
+  "origem": {
+   "nome": "Senado Federal",
+   "url": "https://legis.senado.leg.br/dadosabertos/plenario/agenda/cn/20261217"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 10,
+    "porque": "Atinge a cadeia do cacau; depende da votação"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Cacau, cultura em expansão também em Rondônia"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Veto incluído na ordem do dia da sessão do Congresso de 17/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Mensagem de veto, tramitação e pauta oficiais lidos"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Tiramos da pauta de vetos o que interessa ao cacau"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: mensagem de veto (2)",
+    "Ato de quem tem poder: Congresso vota (2)",
+    "Gatilho no calendário: sessão de quinta (2)",
+    "Proximidade: cacau em Rondônia (2)",
+    "Conflito: governo contra Congresso (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Veto parcial ao PL 4.107/2019 (VET 4/2026)",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Cacau",
+  "coleta": "2026-12-16",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na mensagem de veto, na tramitação e na pauta do Congresso",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "número da lei sancionada e se o veto será de fato votado na quinta"
+  },
+  "duplicidade": {
+   "grupo": "Lei do cacau",
+   "itens": [
+    "PL 4.107/2019",
+    "VET 4/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que foi vetado na lei do cacau",
+   "entidades": [
+    "VET 4/2026",
+    "PL 4.107/2019",
+    "Ceplac",
+    "cacau",
+    "Congresso Nacional"
+   ],
+   "termos": [
+    "veto lei do cacau Ceplac",
+    "fundo nacional do cacau veto",
+    "VET 4 2026 cacau"
+   ],
+   "atualizacao": "atualizar com o resultado da sessão do Congresso"
+  },
+  "agro": {
+   "demanda": "Cacauicultor que depende de pesquisa, extensão e da Ceplac",
+   "prazo": "sessão do Congresso em 17/12/2026",
+   "quem": "Cacauicultores e Ceplac"
+  }
+ },
+ "descricao_seo": "Congresso pode votar nesta quinta (17) veto de Lula ao fundo nacional do cacau e ao planejamento quinquenal da Ceplac na lei do cacau.",
+ "instituicao": "Congresso Nacional",
+ "editora": "Senado Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da mensagem de veto, da tramitação e da pauta, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: trechos vetados e razões copiados da mensagem oficial; citação literal lida no documento; o outro lado é análise marcada, sem atribuir fala; a nota diz que a votação depende da pauta. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/vet-4-2026-lei-cacau-fundo-nacional-ceplac-veto-parcial-congresso-sessao-17-dezembro.jpg",
+  "credito": "Foto: Rafa Neddermeyer/Agência Brasil",
+  "alt": "Frutos de cacau abertos sobre sementes secando (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/d41ZuHUCaTJcjwT0e7EVZFpXr0M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/947208-dlsr_-106.jpg?itok=DyS8rlT2",
+  "pagina": "https://agenciabrasil.ebc.com.br/geral/noticia/2021-08/mapa-decreta-emergencia-fitossanitaria-por-praga-em-lavoura-de-cacau"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-16T02:39:06-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-16T02:39:06-03:00"
+}
