@@ -1,0 +1,189 @@
+{
+ "slug": "vet-29-2026-contrato-de-safra-bolsa-familia-safristas-congresso-analisa-veto-total-pl-715",
+ "data": "2026-12-16",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Congresso pode votar nesta quinta veto que impede safrista de manter Bolsa Família",
+ "lide": "O veto total do presidente Lula ao PL 715/2023, que tira o salário do contrato de safra do cálculo da renda familiar para manter benefícios sociais como o Bolsa Família, está na pauta da sessão do Congresso desta quinta-feira (17), segundo os dados abertos do Senado. Deputados e senadores podem manter ou derrubar o veto.",
+ "por_que_importa": "O projeto queria que o trabalhador rural pudesse aceitar o contrato de safra com carteira assinada sem perder benefícios sociais por causa de um ganho temporário. Para o produtor, isso pesa na contratação de gente para a colheita. O veto manteve a regra atual.",
+ "numeros": [
+  [
+   "VET 29/2026",
+   "é o número do veto total, que tranca a pauta do Congresso",
+   "Senado Federal, dados abertos"
+  ],
+  [
+   "10/6/2026",
+   "é a data da mensagem de veto do presidente",
+   "Mensagem nº 520/2026"
+  ]
+ ],
+ "corpo": [
+  "Pelo texto aprovado, a remuneração do contrato de safra, por ser vínculo transitório, não contaria na renda per capita para manter benefícios sociais, e os contratos seriam registrados em campo próprio do eSocial, acessível à gestão do Bolsa Família. Contratos temporários comuns, da Lei 6.019, ficariam de fora.",
+  "Na mensagem de veto, o governo disse que a mudança criaria despesa obrigatória continuada sem estimativa de impacto, sem fonte de recursos e sem compensação, contrariando a Constituição e a Lei de Responsabilidade Fiscal. Os ministérios da Fazenda, do Planejamento, do Trabalho e do Desenvolvimento Social pediram o veto. Para derrubá-lo, é preciso maioria absoluta nas duas Casas."
+ ],
+ "no_brasil": "A sessão conjunta está marcada para o meio-dia de quinta (17), com a LDO, o Orçamento de 2027 e dezenas de vetos, segundo a Agência Senado. Se o veto cair, o texto vira lei; se for mantido, vale a regra atual do Bolsa Família.",
+ "critica": [
+  {
+   "fonte": "Presidência da República, na Mensagem nº 520/2026",
+   "texto": "Ao alterar os critérios materiais de elegibilidade e de permanência para acesso a benefícios sociais para os safristas criaria despesa obrigatória de caráter continuado com a ausência da devida apresentação de estimativa de impacto orçamentário e financeiro.",
+   "citacao": true,
+   "url": "https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/fac2c8bd-14bc-4875-9eb8-47d3f2bc2f41"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Defensores do projeto argumentam que o safrista que hoje fica na informalidade para não perder o benefício já custa ao Estado e ao trabalhador, sem carteira nem previdência; registrar o contrato no eSocial daria controle ao governo.",
+   "citacao": false,
+   "url": "https://legis.senado.leg.br/dadosabertos/plenario/agenda/cn/20261217"
+  }
+ ],
+ "para_quem": [
+  "Produtores que contratam safristas para a colheita",
+  "Trabalhadores rurais que recebem Bolsa Família"
+ ],
+ "nao_e_para": [
+  "Não muda nada antes da votação: hoje a renda da safra conta para o Bolsa Família"
+ ],
+ "veredito": "O veto deixa o safrista entre a carteira assinada e o benefício de que a família ainda precisa, e isso empurra para a informalidade. O Congresso deveria derrubá-lo e, junto, exigir que o governo faça a conta do custo, porque trabalho formal no campo não pode ser punido.",
+ "fontes": [
+  {
+   "nome": "Presidência da República: Mensagem nº 520/2026, veto total ao PL 715/2023",
+   "url": "https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/fac2c8bd-14bc-4875-9eb8-47d3f2bc2f41",
+   "data": "10/06/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos: pauta da sessão do Congresso Nacional de 17/12/2026",
+   "url": "https://legis.senado.leg.br/dadosabertos/plenario/agenda/cn/20261217",
+   "data": "16/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Senado: Governo anuncia prioridades para última semana de votações no Congresso",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/14/governo-anuncia-prioridades-para-ultima-semana-de-votacoes-no-congresso",
+   "data": "14/12/2026",
+   "tipo": "oficial"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 57,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Mão de obra de safra no campo e Bolsa Família do trabalhador rural"
+  },
+  "origem": {
+   "nome": "Senado Federal",
+   "url": "https://legis.senado.leg.br/dadosabertos/plenario/agenda/cn/20261217"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Afeta a contratação de safristas em todo o país; depende da votação"
+   },
+   "afinidade": {
+    "pontos": 14,
+    "porque": "Falta de mão de obra na colheita, queixa antiga do produtor"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Veto na pauta da sessão do Congresso de 17/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Mensagem de veto, texto do projeto e pauta oficial lidos"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Tiramos da lista de 36 vetos o que interessa ao campo"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: mensagem de veto (2)",
+    "Ato de quem tem poder: Congresso vota (2)",
+    "Gatilho no calendário: sessão de quinta (2)",
+    "Conflito: governo contra Congresso (2)",
+    "Utilidade: o que muda se cair (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Veto total ao PL 715/2023 (VET 29/2026)",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Trabalho rural e benefícios",
+  "coleta": "2026-12-16",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na mensagem de veto, no texto do projeto e na pauta do Congresso",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "se o veto será de fato votado na quinta, com pauta extensa"
+  },
+  "duplicidade": {
+   "grupo": "Contrato de safra e Bolsa Família",
+   "itens": [
+    "PL 715/2023",
+    "VET 29/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se safrista pode trabalhar sem perder o Bolsa Família",
+   "entidades": [
+    "VET 29/2026",
+    "PL 715/2023",
+    "Bolsa Família",
+    "contrato de safra",
+    "eSocial",
+    "Congresso Nacional"
+   ],
+   "termos": [
+    "safrista Bolsa Família veto",
+    "contrato de safra renda Bolsa Família",
+    "veto 29 2026 Congresso"
+   ],
+   "atualizacao": "atualizar com o resultado da sessão do Congresso"
+  },
+  "agro": {
+   "demanda": "Produtor que não consegue contratar safrista com carteira por medo de o trabalhador perder benefício",
+   "prazo": "sessão do Congresso em 17/12/2026",
+   "quem": "Produtores rurais e trabalhadores safristas"
+  }
+ },
+ "descricao_seo": "Congresso pode votar nesta quinta (17) o veto de Lula ao PL 715/2023, que tirava o salário da safra do cálculo de renda do Bolsa Família.",
+ "instituicao": "Congresso Nacional",
+ "editora": "Senado Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da mensagem de veto, do projeto e da pauta, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: conteúdo do projeto e razões do veto copiados da mensagem oficial; citação literal lida no documento; o outro lado é análise marcada, sem atribuir fala; a nota diz que a votação depende da pauta. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/vet-29-2026-contrato-de-safra-bolsa-familia-safristas-congresso-analisa-veto-total-pl-715.jpg",
+  "credito": "Jules Breton, A canção da cotovia (1884), The Art Institute of Chicago",
+  "alt": "Pintura de 1884 com uma jovem camponesa segurando uma foice num campo ao nascer do sol",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/48b2de88-ba73-8e19-f448-d1cef4a1c847/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/94841"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-16T02:36:46-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-16T02:36:46-03:00"
+}
