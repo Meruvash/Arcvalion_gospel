@@ -1,0 +1,181 @@
+{
+ "slug": "incra-emater-titulos-definitivos-vilhena-cone-sul-rondonia-254-titulos-regularizacao-fundiaria",
+ "data": "2026-12-16",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Boa notícia",
+ "titulo": "Produtores do Cone Sul de Rondônia recebem 254 títulos definitivos de terra",
+ "lide": "O Incra, a Emater-RO e a Prefeitura de Vilhena entregaram 254 títulos definitivos de propriedade rural a produtores de Vilhena e de outros municípios do Cone Sul de Rondônia, 120 na sexta-feira (11) e 134 na segunda-feira (14), informou o governo do estado. Segundo a Emater-RO, Rondônia passou de três mil títulos entregues em 2026.",
+ "por_que_importa": "Sem título, o produtor não consegue dar a terra em garantia, tem mais dificuldade para obter crédito rural e vive com insegurança sobre a posse. O documento definitivo muda isso e dá tranquilidade para investir.",
+ "numeros": [
+  [
+   "254",
+   "títulos definitivos entregues em duas agendas, em 11 e 14 de dezembro",
+   "Governo de Rondônia"
+  ],
+  [
+   "Mais de 3 mil",
+   "títulos entregues em Rondônia em 2026, segundo a Emater-RO",
+   "Governo de Rondônia"
+  ]
+ ],
+ "corpo": [
+  "As entregas foram conduzidas pelo Incra em parceria com a Emater-RO e a Secretaria Municipal de Agricultura de Vilhena. A região do Cone Sul inclui municípios como Vilhena, Cerejeiras, Colorado do Oeste, Cabixi, Corumbiara, Chupinguaia e Pimenteiras do Oeste, segundo o governo.",
+  "Para o diretor-presidente da Emater-RO, Alessandro Pedralli da Silva, a titulação dá segurança à família rural e abre acesso ao crédito e a novos investimentos. A Emater-RO orienta e atende os agricultores nos processos de regularização, em parceria com o Incra."
+ ],
+ "no_brasil": "Segundo o governo, a titulação facilita o acesso às políticas públicas estaduais e às linhas de crédito rural. Quem ainda espera o documento deve procurar o Incra ou o escritório local da Emater-RO, que orienta os agricultores nos processos de regularização.",
+ "critica": [
+  {
+   "fonte": "Marcos Rocha, governador de Rondônia, segundo o governo do estado",
+   "texto": "A entrega dos títulos definitivos representa dignidade, segurança e respeito às famílias que vivem da terra, garantindo condições para que elas possam investir, ampliar sua produção e construir um futuro com mais oportunidades.",
+   "citacao": true,
+   "url": "https://rondonia.ro.gov.br/entrega-de-titulos-definitivos-fortalece-agricultura-familiar-e-garante-seguranca-juridica-a-produtores-do-cone-sul/"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "A nota oficial não informa quantas famílias ainda esperam o título no Cone Sul nem o tempo médio de espera, dado essencial para medir se o ritmo da regularização é suficiente.",
+   "citacao": false,
+   "url": "https://www.oobservador.com/2026/12/entrega-de-titulos-definitivos.html"
+  }
+ ],
+ "para_quem": [
+  "Agricultores familiares e assentados do Cone Sul de Rondônia",
+  "Produtores que ainda esperam a regularização"
+ ],
+ "nao_e_para": [
+  "Não é programa novo: são entregas de processos de regularização em andamento"
+ ],
+ "veredito": "Título na mão é liberdade para o produtor: é terra que ninguém tira e garantia para buscar crédito. A regularização precisa andar mais rápido, porque ainda há muita família em Rondônia produzindo há anos sem o documento.",
+ "fontes": [
+  {
+   "nome": "Governo de Rondônia: Entrega de títulos definitivos fortalece agricultura familiar e garante segurança jurídica a produtores do Cone Sul",
+   "url": "https://rondonia.ro.gov.br/entrega-de-titulos-definitivos-fortalece-agricultura-familiar-e-garante-seguranca-juridica-a-produtores-do-cone-sul/",
+   "data": "15/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "O Observador: Entrega de títulos definitivos fortalece agricultura familiar no Cone Sul",
+   "url": "https://www.oobservador.com/2026/12/entrega-de-titulos-definitivos.html",
+   "data": "16/12/2026",
+   "tipo": "reportagem_local"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "quente",
+  "abrangencia": "rondonia",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Regularização fundiária e acesso ao crédito do produtor de Rondônia"
+  },
+  "origem": {
+   "nome": "Governo de Rondônia",
+   "url": "https://rondonia.ro.gov.br/entrega-de-titulos-definitivos-fortalece-agricultura-familiar-e-garante-seguranca-juridica-a-produtores-do-cone-sul/"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 9,
+    "porque": "254 famílias tituladas no Cone Sul"
+   },
+   "afinidade": {
+    "pontos": 15,
+    "porque": "Propriedade da terra e crédito para o produtor de Rondônia"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Entregas em 11 e 14/12/2026, divulgadas em 15/12"
+   },
+   "comprovacao": {
+    "pontos": 11,
+    "porque": "Nota oficial do governo de Rondônia e reportagem local"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Apontamos a falta do dado sobre a fila de espera"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 4,
+    "cristao": 0
+   },
+   "criterios": [
+    "Proximidade: Cone Sul de Rondônia (2)",
+    "Número concreto: 254 títulos (2)",
+    "Utilidade: onde procurar (2)",
+    "Ato de quem tem poder: Incra entrega (2)",
+    "Família no campo (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Entrega de títulos definitivos fortalece agricultura familiar e garante segurança jurídica a produtores do Cone Sul",
+  "nucleo": "B - Rondônia",
+  "categoria": "Agro / Regularização fundiária",
+  "coleta": "2026-12-16",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "conferido na nota oficial e em reportagem local",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "número de famílias ainda à espera do título"
+  },
+  "duplicidade": {
+   "grupo": "Títulos Cone Sul dezembro 2026",
+   "itens": [
+    "entregas de 11 e 14/12/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber como conseguir título definitivo de terra em Rondônia",
+   "entidades": [
+    "Incra",
+    "Emater-RO",
+    "Vilhena",
+    "Cone Sul",
+    "título definitivo"
+   ],
+   "termos": [
+    "título definitivo terra Vilhena 2026",
+    "regularização fundiária Rondônia Incra",
+    "Emater-RO títulos Cone Sul"
+   ],
+   "atualizacao": "atualizar com novas entregas"
+  },
+  "agro": {
+   "demanda": "Produtor ou assentado sem título definitivo que precisa regularizar a terra para obter crédito",
+   "prazo": "entregas de dezembro de 2026",
+   "quem": "Agricultores familiares e assentados do Cone Sul de Rondônia"
+  }
+ },
+ "descricao_seo": "Incra, Emater-RO e Prefeitura de Vilhena entregam 254 títulos definitivos a produtores do Cone Sul de Rondônia; estado passa de 3 mil títulos em 2026.",
+ "instituicao": "Governo de Rondônia",
+ "editora": "Governo de Rondônia",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota oficial e da reportagem, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números atribuídos ao governo e à Emater-RO; frase literal lida na fonte; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/incra-emater-titulos-definitivos-vilhena-cone-sul-rondonia-254-titulos-regularizacao-fundiaria.jpg",
+  "credito": "Jean-François Millet, Camponeses levando para casa um bezerro nascido no campo (1864), The Art Institute of Chicago",
+  "alt": "Pintura de 1864 com camponeses carregando um bezerro recém-nascido numa padiola, seguidos pela vaca",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/7b0ea6ca-9424-050e-7e0e-3b67d2289480/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/111648"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-16T14:53:07-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-16T14:53:07-03:00"
+}
