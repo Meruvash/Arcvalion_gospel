@@ -1,0 +1,197 @@
+{
+ "slug": "cmn-resolucao-5360-renegociacao-dividas-rurais-lei-15577-prazo-16-abril-2027-laudo-coletivo-sudam-prorrogacao-30-dias",
+ "data": "2026-12-20",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": true,
+ "opiniao_forte": true,
+ "selo": "Boa notícia",
+ "titulo": "CMN regulamenta renegociação de dívidas rurais: prazo vai até 16 de abril e laudo coletivo vale",
+ "lide": "O Conselho Monetário Nacional aprovou em 17 de dezembro a Resolução 5.360, que põe em prática a Lei 15.577 e abre a renegociação de dívidas rurais até 16 de abril de 2027. A norma aceita laudo coletivo para pequenos e médios produtores e reduz a perda mínima exigida no Norte, no Nordeste e no Centro-Oeste.",
+ "por_que_importa": "Sem a regulamentação, nenhum banco podia contratar as linhas da lei. Agora o produtor endividado por clima ou queda de preço tem data para negociar, e o de Rondônia, na área da Sudam, precisa provar perda menor que no resto do país.",
+ "numeros": [
+  [
+   "16/4/2027",
+   "é o prazo final para contratar as linhas de composição de dívidas",
+   "Resolução CMN 5.360"
+  ],
+  [
+   "25% e 35%",
+   "são as perdas mínimas de renda exigidas nas áreas da Sudam, Sudene e Sudeco, nos dois casos previstos na lei",
+   "Resolução CMN 5.360, art. 1º, § 17"
+  ],
+  [
+   "30 dias",
+   "é a prorrogação permitida para parcelas em dia em 8/12 que vencem até 7/1/2027, para quem pedir a renegociação",
+   "Resolução CMN 5.360, art. 4º"
+  ]
+ ],
+ "corpo": [
+  "A resolução inclui operações de custeio, comercialização e industrialização, parcelas de investimento e capital de giro, inclusive linhas emergenciais para quem sofreu eventos climáticos. Entram dívidas contratadas até 31 de dezembro de 2025 que ficaram inadimplentes a partir de 2021 e seguiam assim em 31 de outubro de 2026, além de operações em dia. Operações coletivas do Pronaf também podem entrar.",
+  "Para micro, mini, pequenos e médios produtores, Pronaf e Pronamp, basta laudo técnico coletivo de entidade ou órgão reconhecido, com área, safra, evento, grau de perda e CPFs dos atingidos. A norma veda a nova linha para dívidas já renegociadas pela MP 1.314/2025, com exceções, e não alcança valores pagos até 8 de dezembro."
+ ],
+ "no_brasil": "A renegociação não é automática: o produtor precisa procurar o banco, provar as perdas e pedir a linha até 16 de abril. Quem tem parcela vencendo até 7 de janeiro pode pedir prorrogação de 30 dias ao solicitar a renegociação. Quem usar laudo ou declaração falsa, com dolo, fica sujeito a penalidades, além de sanções civis e penais.",
+ "critica": [
+  {
+   "fonte": "Resolução CMN 5.360/2026, art. 1º, § 18",
+   "texto": "será admitido, como prova suficiente, laudo técnico coletivo emitido por entidade, associação ou órgão governamental de reconhecida competência técnica na matéria e subscrito por profissional legalmente habilitado",
+   "citacao": true,
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5360"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Os bancos continuam com autonomia para avaliar garantias e capacidade de pagamento; na prática, o produtor mais endividado pode ter dificuldade de ser aceito, e quatro meses podem ser pouco para juntar laudos e negociar.",
+   "citacao": false,
+   "url": "https://souagro.net/noticia/2026/12/cmn-amplia-renegociacao-de-dividas-rurais/"
+  }
+ ],
+ "para_quem": [
+  "Produtores com dívidas rurais em atraso desde 2021 ou em dia com perda comprovada",
+  "Agricultores familiares, cooperativas e sindicatos que podem organizar laudos coletivos"
+ ],
+ "nao_e_para": [
+  "Não é perdão de dívida: é nova linha de crédito para pagar a antiga",
+  "Não vale para valores pagos até 8/12/2026"
+ ],
+ "veredito": "Finalmente a lei sai do papel, e com avanços reais: laudo coletivo e perda mínima menor para a Amazônia ajudam o pequeno produtor de Rondônia. Agora o prazo corre, e sindicatos, cooperativas e técnicos precisam se organizar já, porque abril chega rápido e banco não faz renegociação sozinho.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Resolução CMN nº 5.360, de 17 de dezembro de 2026",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5360",
+   "data": "17/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "SouAgro: CMN amplia renegociação de dívidas rurais",
+   "url": "https://souagro.net/noticia/2026/12/cmn-amplia-renegociacao-de-dividas-rurais/",
+   "data": "18/12/2026",
+   "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Senado: Lula sanciona lei de renegociação de dívidas rurais com três vetos",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/lula-sanciona-lei-de-renegociacao-de-dividas-rurais-com-tres-vetos",
+   "data": "08/12/2026",
+   "tipo": "oficial"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 76,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Regulamentação da renegociação de dívidas rurais da Lei 15.577"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5360"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 19,
+    "porque": "Libera a renegociação de dívidas rurais em todo o país, com regras próprias para a Amazônia"
+   },
+   "afinidade": {
+    "pontos": 19,
+    "porque": "Dívida rural, tema central do produtor e da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 15,
+    "porque": "Resolução aprovada em 17/12 e publicada em 18/12/2026, com prazo correndo"
+   },
+   "comprovacao": {
+    "pontos": 15,
+    "porque": "Texto oficial da resolução lido no Banco Central"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Destacamos a perda mínima menor para a área da Sudam e o laudo coletivo"
+   }
+  },
+  "publico": {
+   "pontos": 15,
+   "eixos": {
+    "valor": 8,
+    "viral": 6,
+    "cristao": 1
+   },
+   "criterios": [
+    "Documento primário: resolução (2)",
+    "Prazo: até 16/4/2027 (2)",
+    "Dinheiro: renegociação de dívidas (2)",
+    "Proximidade: Rondônia na Sudam (2)",
+    "Utilidade: o que fazer (2)",
+    "Ato de quem tem poder: CMN (2)",
+    "Conflito: bancos e produtores (2)",
+    "Gatilho: parcelas vencendo até 7/1 (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Resolução CMN nº 5.360, de 17/12/2026",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Dívida rural",
+  "coleta": "2026-12-20",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no texto oficial da resolução",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "juros e limites, que seguem as regras já fixadas na Resolução 5.330"
+  },
+  "duplicidade": {
+   "grupo": "Renegociação Lei 15.577",
+   "itens": [
+    "Resolução CMN 5.360"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-08-lei-15577-renegociacao-dividas-rurais-sancionada-tres-vetos-ccb-fundos-constitucionais-cmn-120-dias"
+  },
+  "seo": {
+   "intencao": "saber o prazo e as regras da renegociação de dívidas rurais",
+   "entidades": [
+    "CMN",
+    "Resolução 5.360",
+    "Lei 15.577",
+    "Pronaf",
+    "Pronamp",
+    "Sudam"
+   ],
+   "termos": [
+    "renegociação dívidas rurais prazo abril 2027",
+    "Resolução CMN 5360",
+    "laudo coletivo dívida rural"
+   ],
+   "atualizacao": "atualizar com orientações dos bancos e eventuais prorrogações"
+  },
+  "agro": {
+   "demanda": "Produtor com dívida rural por perda de safra ou renda que precisa renegociar",
+   "prazo": "até 16/04/2027; prorrogação de parcelas que vencem até 07/01/2027",
+   "quem": "Produtores rurais e cooperativas, com regras especiais para Pronaf, Pronamp e áreas da Sudam, Sudene e Sudeco"
+  }
+ },
+ "descricao_seo": "CMN regulamenta a Lei 15.577: renegociação de dívidas rurais até 16/4/2027, laudo coletivo para pequenos e perda mínima menor no Norte e Nordeste.",
+ "instituicao": "Conselho Monetário Nacional",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do texto oficial da resolução, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: prazos, percentuais e condições copiados do texto da Resolução 5.360; a citação é literal do § 18; a nota deixa claro que não é automático nem perdão; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/cmn-resolucao-5360-renegociacao-dividas-rurais-lei-15577-prazo-16-abril-2027-laudo-coletivo-sudam-prorrogacao-30-dias.jpg",
+  "credito": "Foto: Fernando Frazão/Agência Brasil",
+  "alt": "Máquinas agrícolas paradas em pátio de fazenda (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/VQdF64eZQB6yv3zH9BmFxkd3K0o=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/10/31/_d6a9325_0.jpg?itok=VzoU7-n8",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-08/cmn-flexibiliza-uso-de-recursos-para-renegociar-dividas-rurais"
+ },
+ "publicado_em": "2026-12-20T14:48:07-03:00",
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-20T14:48:07-03:00",
+  "modo": "automatica"
+ }
+}
