@@ -1,0 +1,186 @@
+{
+ "slug": "pgpaf-precos-de-garantia-2027-pronaf-cmn-resolucao-5355-soja-milho-feijao-mandioca-acai",
+ "data": "2026-12-20",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Informativo",
+ "titulo": "CMN fixa novos preços de garantia da agricultura familiar para parcelas do Pronaf de 2027",
+ "lide": "O Conselho Monetário Nacional aprovou em 17 de dezembro a Resolução 5.355, com os preços de garantia do PGPAF para as parcelas de custeio e investimento do Pronaf que vencem de 10 de janeiro de 2027 a 9 de janeiro de 2028. Quando o preço de mercado fica abaixo dessas referências, o agricultor familiar ganha desconto na parcela.",
+ "por_que_importa": "É a tabela que decide se o agricultor familiar terá bônus no Pronaf em 2027. Em Rondônia e no Norte, entram produtos como milho, feijão-caupi, mandioca, açaí, sorgo e juta, com preços próprios da região.",
+ "numeros": [
+  [
+   "R$ 49,98",
+   "é o preço de garantia da saca de 60 kg de milho no Norte",
+   "Resolução CMN 5.355"
+  ],
+  [
+   "R$ 546,56",
+   "é o preço garantido da tonelada de mandioca no Norte e no Nordeste",
+   "Resolução CMN 5.355"
+  ],
+  [
+   "R$ 2,78",
+   "é o preço garantido do quilo de açaí cultivado no Norte e no Nordeste",
+   "Resolução CMN 5.355"
+  ]
+ ],
+ "corpo": [
+  "A tabela traz, entre outros, soja a R$ 76,34 a saca, feijão a R$ 186,84 e feijão-caupi a R$ 285,06 no Nordeste, no Norte e em Mato Grosso, pimenta-do-reino a R$ 17,86 o quilo, tomate a R$ 1,90 e maracujá a R$ 3,01. O milho tem preços diferentes por região: R$ 38,28 no Centro-Oeste e R$ 58,44 em Santa Catarina e no Rio Grande do Sul.",
+  "O desconto mensal é calculado pela Conab com base nas cotações do mês anterior e divulgado em portaria do MDA. Em dezembro, por exemplo, a laranja de Sergipe teve bônus de 76,6%, segundo a Conab. A nova tabela entra em vigor em 10 de janeiro de 2027."
+ ],
+ "no_brasil": "O bônus é aplicado pelo banco na hora do pagamento da parcela, para os produtos e regiões da tabela, quando o preço de mercado do mês está abaixo do preço de garantia. Café, cacau e borracha não aparecem nesta tabela da resolução.",
+ "critica": [
+  {
+   "fonte": "Resolução CMN 5.355/2026",
+   "texto": "Ficam aprovados os preços de garantia constantes da Tabela 1 - Preços de garantia vigentes sobre as operações de custeio e de investimento com vencimento de 10/1/2027 até 9/1/2028",
+   "citacao": true,
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5355"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Preços de garantia baixos demais quase nunca disparam o bônus e deixam o agricultor exposto; o PGPAF também só vale para quem tem parcela do Pronaf, não para quem vende sem financiamento.",
+   "citacao": false,
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/milho-passa-a-integrar-relacao-de-produtos-com-acesso-ao-bonus-do-pgpaf-no-mes-de-dezembro"
+  }
+ ],
+ "para_quem": [
+  "Agricultores familiares com parcelas do Pronaf vencendo em 2027",
+  "Técnicos e sindicatos que orientam o Pronaf"
+ ],
+ "nao_e_para": [
+  "Não é preço mínimo de compra do governo: é referência para desconto no Pronaf"
+ ],
+ "veredito": "A garantia de preço é uma das poucas proteções reais do pequeno produtor contra a queda do mercado. Vale conferir a tabela e cobrar do banco o desconto quando ele couber, porque muita gente paga a parcela cheia sem saber que tinha direito ao bônus.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Resolução CMN nº 5.355, de 17 de dezembro de 2026",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5355",
+   "data": "17/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Conab: Milho passa a integrar relação de produtos com acesso ao bônus do PGPAF no mês de dezembro",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/milho-passa-a-integrar-relacao-de-produtos-com-acesso-ao-bonus-do-pgpaf-no-mes-de-dezembro",
+   "data": "09/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 55,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Garantia de preço e desconto no Pronaf do agricultor familiar"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5355"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Define o bônus do Pronaf de todo o país em 2027"
+   },
+   "afinidade": {
+    "pontos": 14,
+    "porque": "Crédito e preço para o agricultor familiar, inclusive no Norte"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Resolução aprovada em 17/12/2026, vigente a partir de 10/1/2027"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Texto oficial da resolução e nota da Conab sobre o bônus"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Destacamos os preços do Norte e o que ficou fora da tabela"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: resolução (2)",
+    "Dinheiro: desconto no Pronaf (2)",
+    "Utilidade: tabela por produto (2)",
+    "Proximidade: preços do Norte (2)",
+    "Gatilho: vigência em janeiro (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Resolução CMN nº 5.355/2026: ajusta as normas do PGPAF",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Pronaf e PGPAF",
+  "coleta": "2026-12-20",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no texto oficial da resolução",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "comparação com a tabela anterior"
+  },
+  "duplicidade": {
+   "grupo": "PGPAF 2027",
+   "itens": [
+    "Resolução CMN 5.355"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-16-pgpaf-bonus-novembro-pronaf-cacau-laranja-caf-ativo-ate-9-dezembro"
+  },
+  "seo": {
+   "intencao": "saber os preços de garantia do PGPAF para 2027",
+   "entidades": [
+    "PGPAF",
+    "Pronaf",
+    "CMN",
+    "Resolução 5.355",
+    "Conab"
+   ],
+   "termos": [
+    "preços de garantia PGPAF 2027",
+    "bônus Pronaf 2027 tabela",
+    "Resolução CMN 5355"
+   ],
+   "atualizacao": "atualizar com os bônus mensais de 2027"
+  },
+  "agro": {
+   "demanda": "Agricultor familiar com parcela do Pronaf que pode ter desconto quando o preço cai",
+   "prazo": "tabela vale para vencimentos de 10/1/2027 a 9/1/2028",
+   "quem": "Agricultores familiares do Pronaf"
+  }
+ },
+ "descricao_seo": "CMN aprova preços de garantia do PGPAF para parcelas do Pronaf que vencem de 10/1/2027 a 9/1/2028; veja valores de milho, mandioca e açaí no Norte.",
+ "instituicao": "Conselho Monetário Nacional",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do texto oficial da resolução e da nota da Conab, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: preços copiados da tabela da resolução; citação literal do art. 1º; o funcionamento do bônus segue a nota da Conab; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pgpaf-precos-de-garantia-2027-pronaf-cmn-resolucao-5355-soja-milho-feijao-mandioca-acai.jpg",
+  "credito": "Léon Augustin Lhermitte, Os ceifeiros (1888-89), The Art Institute of Chicago",
+  "alt": "Pintura do século XIX com camponeses amarrando feixes de trigo num campo ao entardecer",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/dac4ead1-77cd-a46f-5c35-9f8b5132525d/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/111746"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-20T14:50:14-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-20T14:50:14-03:00"
+}
