@@ -1,0 +1,185 @@
+{
+ "slug": "pronaf-mais-agroindustria-cmn-resolucao-5357-cooperativas-familiares-custeio-insumos-cotas-partes-pronamp",
+ "data": "2026-12-20",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Pronaf Mais Agroindústria: cooperativa familiar poderá financiar insumos para os cooperados",
+ "lide": "A Resolução 5.357 do Conselho Monetário Nacional, aprovada em 17 de dezembro, rebatiza a linha de agroindústria do Pronaf como Pronaf Mais Agroindústria e permite que cooperativas de agricultores familiares tomem crédito de custeio para comprar insumos e fornecê-los aos cooperados, além de adiantar pagamento pela produção entregue.",
+ "por_que_importa": "Cooperativa forte compra insumo mais barato e paga o produtor mais rápido. A mudança dá às cooperativas da agricultura familiar instrumentos que antes eram mais comuns nas grandes, e ajuda quem vende a produção pela cooperativa.",
+ "numeros": [
+  [
+   "6 anos",
+   "é o prazo máximo, com carência, do crédito para integralizar cotas-partes de cooperativas",
+   "Resolução CMN 5.357"
+  ],
+  [
+   "24 meses",
+   "é o prazo máximo do crédito de industrialização para uva; para os demais produtos, até 12 meses",
+   "Resolução CMN 5.357"
+  ],
+  [
+   "10%",
+   "da subexigibilidade do Pronamp poderá ser cumprida com operações de comercialização a partir de julho de 2027",
+   "Resolução CMN 5.357"
+  ]
+ ],
+ "corpo": [
+  "A linha passa a financiar custeio, para a cooperativa comprar insumos e repassar aos cooperados; comercialização, com estoque de produto final, adiantamento por produto entregue e armazenagem para venda futura; e industrialização, incluindo embalagens, rótulos e matéria-prima. O financiamento de comercialização e industrialização exige comprovar que a matéria-prima foi adquirida de agricultores do Pronaf, por preço não inferior ao mínimo oficial.",
+  "A resolução também exige que os recursos de cotas-partes financiadas sejam aplicados em investimentos da própria cooperativa, com comprovação por perícia em até 15 dias de cada liberação. Para o Pronamp, bancos poderão usar parte da exigibilidade com operações de investimento e de comercialização."
+ ],
+ "no_brasil": "A resolução entra em vigor na data da publicação. Uma das exigências das operações de custeio para cooperativas só passa a valer para contratos a partir de 1º de fevereiro de 2027. O acesso depende da análise do banco.",
+ "critica": [
+  {
+   "fonte": "Resolução CMN 5.357/2026",
+   "texto": "A concessão de financiamento com a finalidade de comercialização ou de industrialização está condicionada à prévia comprovação da aquisição da matéria-prima diretamente dos beneficiários do Programa Nacional de Fortalecimento da Agricultura Familiar",
+   "citacao": true,
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5357"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "A regra só ajuda onde há cooperativa organizada; em boa parte do Norte, o agricultor familiar vende sozinho ou a atravessador, e a resolução não muda isso.",
+   "citacao": false,
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5355"
+  }
+ ],
+ "para_quem": [
+  "Cooperativas de agricultores familiares e agroindústrias familiares",
+  "Produtores que entregam a produção à cooperativa"
+ ],
+ "nao_e_para": [
+  "Não é crédito individual: os financiamentos são para cooperativas e agroindústrias"
+ ],
+ "veredito": "Medida acertada: cooperativa é o caminho do pequeno produtor para ganhar escala, comprar melhor e vender sem atravessador. As cooperativas da agricultura familiar de Rondônia podem aproveitar; falta o banco oferecer a linha na ponta.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Resolução CMN nº 5.357, de 17 de dezembro de 2026",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5357",
+   "data": "17/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Resolução CMN nº 5.355, de 17 de dezembro de 2026",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5355",
+   "data": "17/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 51,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para cooperativas e agroindústrias da agricultura familiar"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5357"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 10,
+    "porque": "Vale para cooperativas e agroindústrias familiares de todo o país"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Crédito rural e cooperativismo do pequeno produtor"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Resolução aprovada pelo CMN em 17/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 11,
+    "porque": "Texto oficial da resolução lido no Banco Central"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Traduzimos a mudança técnica para o produtor"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 0
+   },
+   "criterios": [
+    "Documento primário: resolução (2)",
+    "Dinheiro: crédito para cooperativa (2)",
+    "Utilidade: o que muda (2)",
+    "Proximidade: cooperativas de Rondônia (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Resolução CMN nº 5.357/2026: ajusta regras de créditos a cooperativas e agroindústria familiar",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Pronaf e cooperativas",
+  "coleta": "2026-12-20",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no texto oficial da resolução",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "juros e limites da nova linha"
+  },
+  "duplicidade": {
+   "grupo": "Pronaf Mais Agroindústria",
+   "itens": [
+    "Resolução CMN 5.357"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que é o Pronaf Mais Agroindústria",
+   "entidades": [
+    "Pronaf Mais Agroindústria",
+    "CMN",
+    "Resolução 5.357",
+    "cooperativas",
+    "Pronamp"
+   ],
+   "termos": [
+    "Pronaf Mais Agroindústria",
+    "crédito cooperativa agricultura familiar insumos",
+    "Resolução CMN 5357"
+   ],
+   "atualizacao": "atualizar com juros e limites divulgados pelos bancos"
+  },
+  "agro": {
+   "demanda": "Cooperativa familiar que precisa de capital para insumos, estoque e pagamento ao cooperado",
+   "prazo": "em vigor desde a publicação; uma exigência vale a partir de 1/2/2027",
+   "quem": "Cooperativas e agroindústrias da agricultura familiar"
+  }
+ },
+ "descricao_seo": "CMN cria o Pronaf Mais Agroindústria: cooperativas da agricultura familiar poderão financiar insumos para cooperados e adiantar pagamento da produção.",
+ "instituicao": "Conselho Monetário Nacional",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do texto oficial da resolução, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: finalidades, prazos e condições copiados do texto da Resolução 5.357; citação literal do item 4 do anexo; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pronaf-mais-agroindustria-cmn-resolucao-5357-cooperativas-familiares-custeio-insumos-cotas-partes-pronamp.jpg",
+  "credito": "John Constable, Stoke-by-Nayland (1836), The Art Institute of Chicago",
+  "alt": "Pintura de 1836 com aldeia rural, igreja ao fundo, árvores e carroça puxada por cavalo sob céu nublado",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/400ce9e8-2f67-44e2-dd68-e6c98880d27f/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/4758"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-20T14:51:49-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-20T14:51:49-03:00"
+}
