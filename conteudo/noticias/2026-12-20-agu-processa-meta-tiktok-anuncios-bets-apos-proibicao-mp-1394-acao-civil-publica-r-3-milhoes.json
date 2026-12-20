@@ -1,0 +1,183 @@
+{
+ "slug": "agu-processa-meta-tiktok-anuncios-bets-apos-proibicao-mp-1394-acao-civil-publica-r-3-milhoes",
+ "data": "2026-12-20",
+ "categoria": "familia-e-valores",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "titulo": "AGU processa Meta e TikTok por anúncios pagos de bets depois da proibição",
+ "lide": "A Advocacia-Geral da União entrou na sexta-feira (18) com ação civil pública contra a Meta e o TikTok por veicularem anúncios pagos que impulsionavam sites de apostas depois que a MP 1.394/2026 proibiu as bets. A União pede ao menos R$ 3,14 milhões de volta, danos morais coletivos e bloqueio automático desses anúncios.",
+ "por_que_importa": "A proibição das bets só funciona se a propaganda parar de chegar ao celular das famílias. A ação mira quem cobra para espalhar o anúncio, não só o apostador ou o site, e pode obrigar as plataformas a filtrar antes de publicar.",
+ "numeros": [
+  [
+   "1,77 mil",
+   "anúncios ativos de jogos ilegais achados na Meta entre 13 de outubro e 30 de novembro",
+   "AGU"
+  ],
+  [
+   "1.372",
+   "ocorrências de publicidade de apostas no TikTok só no levantamento de novembro",
+   "AGU"
+  ],
+  [
+   "R$ 1 mil",
+   "é a multa diária mínima pedida por anúncio irregular, se as empresas descumprirem a ordem",
+   "AGU"
+  ]
+ ],
+ "corpo": [
+  "O levantamento foi feito pela Secretaria Nacional de Direitos Digitais do Ministério da Justiça nas bibliotecas de anúncios das duas empresas, com palavras como \"tigrinho\", \"aviator\" e \"fortune tiger\". A AGU diz que os números são só um recorte. A Meta, notificada, afirmou ter removido os conteúdos, mas a última rodada contou 669 novos anúncios ativos.",
+  "No TikTok, a fiscalização diz ter achado anúncios dirigidos a menores de 18 anos e peças de apostas usadas como exemplo na central de criativos da própria plataforma. O pedido de urgência foi feito à Justiça Federal do Distrito Federal, e o dinheiro iria para o Fundo de Defesa de Direitos Difusos."
+ ],
+ "no_brasil": "A ação ainda não foi julgada, nem o pedido de urgência. A MP 1.394, que proibiu as bets, foi prorrogada e o Congresso tem até 4 de março de 2027 para votá-la. Quem vir anúncio de aposta nas redes pode denunciá-lo na própria plataforma.",
+ "critica": [
+  {
+   "fonte": "AGU, na ação civil pública",
+   "texto": "O conjunto desses achados demonstra que a retirada pontual dos anúncios identificados pela Administração não foi acompanhada de resultados preventivos suficientes para impedir a continuidade da publicidade de apostas de quota fixa nas plataformas da Meta.",
+   "citacao": true,
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "A Meta já disse à AGU que revogou autorizações e removeu os anúncios apontados. As empresas ainda vão se defender no processo, e a própria MP 1.394 não foi votada pelo Congresso, o que deixa a base da ação dependente dessa votação.",
+   "citacao": false,
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets"
+  }
+ ],
+ "para_quem": [
+  "Pais e mães de adolescentes que usam Instagram e TikTok",
+  "Famílias que já sofreram com o vício em apostas"
+ ],
+ "nao_e_para": [
+  "Não é decisão da Justiça: é o pedido da União, ainda sem julgamento"
+ ],
+ "veredito": "Ação certa e atrasada. Plataforma que cobra para empurrar o tigrinho ao celular de um adolescente não é neutra. Se a lei proíbe, o filtro tem de vir antes do anúncio, não depois da denúncia.",
+ "fontes": [
+  {
+   "nome": "Agência Gov, via AGU: AGU processa Meta e TikTok por lucrarem com anúncios de bets",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets",
+   "data": "18/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "AGU: ação civil pública da União contra Meta e TikTok (PDF)",
+   "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets/ACPUnioAnnciosBetsEnriquecimentosemcausaMetaeTiktok18.12.2026vf.pdf",
+   "data": "18/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 64,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Propaganda de apostas ilegais chegando a famílias e a menores de 18 anos nas redes sociais"
+  },
+  "origem": {
+   "nome": "Agência Gov",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/agu-processa-meta-e-tiktok-por-lucrarem-com-anuncios-de-bets"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 16,
+    "porque": "Pode obrigar as duas maiores plataformas do país a bloquear anúncios de bets para todos os usuários brasileiros"
+   },
+   "afinidade": {
+    "pontos": 16,
+    "porque": "Vício em apostas e proteção de adolescentes, pauta das famílias cristãs"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Ação ajuizada pela AGU na Justiça Federal do DF na sexta-feira, 18/12/2026, com pedido de urgência ainda pendente"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Nota oficial da AGU e íntegra da ação civil pública em PDF"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Ligamos a ação ao prazo da MP no Congresso e ao que a família pode fazer"
+   }
+  },
+  "publico": {
+   "pontos": 14,
+   "eixos": {
+    "valor": 7,
+    "viral": 5,
+    "cristao": 2
+   },
+   "criterios": [
+    "Ato de quem tem poder: União processa big techs (3)",
+    "Personagem: Meta e TikTok (2)",
+    "Proximidade: celular de cada família (2)",
+    "Números concretos: 1,77 mil anúncios (2)",
+    "Documento primário: íntegra da ação (2)",
+    "Gatilho: menores de 18 anos expostos (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "AGU processa Meta e TikTok por lucrarem com anúncios de bets",
+  "nucleo": "A - Brasil",
+  "categoria": "Família / Apostas",
+  "coleta": "2026-12-20",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na nota da AGU publicada pela Agência Gov",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "resposta das empresas à ação"
+  },
+  "duplicidade": {
+   "grupo": "Bets",
+   "itens": [
+    "MP 1.394/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-12-congresso-prorroga-mp-proibe-bets-ate-marco-2027"
+  },
+  "seo": {
+   "intencao": "saber o que a AGU pede contra Meta e TikTok por anúncios de bets",
+   "entidades": [
+    "AGU",
+    "Meta",
+    "TikTok",
+    "MP 1.394/2026",
+    "Sedigi",
+    "Ministério da Justiça"
+   ],
+   "termos": [
+    "AGU processa Meta TikTok bets",
+    "anúncios de bets proibidos Instagram",
+    "ação civil pública anúncios apostas"
+   ],
+   "atualizacao": "atualizar com a decisão sobre a urgência"
+  }
+ },
+ "descricao_seo": "AGU processa Meta e TikTok por anúncios pagos de bets após a proibição da MP 1.394 e pede R$ 3,14 milhões, danos morais e bloqueio automático.",
+ "instituicao": "Advocacia-Geral da União",
+ "editora": "Advocacia-Geral da União",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota oficial da AGU, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: é pedido da União, não decisão; os números são os da AGU, atribuídos a ela; frase literal lida na nota; o outro lado traz a resposta já dada pela Meta. Sem oferta de serviço nem menção à advocacia do editor.",
+ "selo": "Motivo de alerta",
+ "imagem": {
+  "arquivo": "capas/agu-processa-meta-tiktok-anuncios-bets-apos-proibicao-mp-1394-acao-civil-publica-r-3-milhoes.jpg",
+  "credito": "Paul Cézanne, Estudo para Os jogadores de cartas (1890-92), The Art Institute of Chicago",
+  "alt": "Aquarela de Cézanne com um homem de chapéu sentado à mesa, segurando cartas de baralho",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/36ac482d-4de7-d595-72fd-abee3f56f22f/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/133136"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-20T14:57:44-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-20T14:57:44-03:00"
+}
