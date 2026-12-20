@@ -1,0 +1,187 @@
+{
+ "slug": "cpr-estoque-600-bilhoes-novembro-cedulas-caem-15-ticket-1-78-milhao-lca-cai-7-credito-rural-boletim-mapa",
+ "data": "2026-12-20",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Informativo",
+ "titulo": "CPR passa de R$ 600 bilhões, mas número de cédulas cai 15% e LCA encolhe",
+ "lide": "O estoque de Cédulas de Produto Rural chegou a R$ 603,16 bilhões em novembro, 8% acima de um ano antes, mas com 15% menos cédulas: 339 mil. O tíquete médio subiu para R$ 1,78 milhão, mostra o Boletim de Finanças Privadas do Agro, divulgado pelo Ministério da Agricultura na quarta-feira (16).",
+ "por_que_importa": "A CPR virou a principal porta de dinheiro privado para o campo, mas os números indicam operações maiores e menos numerosas. Ao mesmo tempo, a LCA caiu 7%, e com ela o valor mínimo que os bancos são obrigados a aplicar em crédito rural.",
+ "numeros": [
+  [
+   "R$ 164,15 bi",
+   "em CPRs registradas de julho a novembro, 6% menos que na safra passada",
+   "Mapa"
+  ],
+  [
+   "R$ 563,03 bi",
+   "é o estoque de LCA em novembro, queda de 7% em um ano",
+   "Mapa"
+  ],
+  [
+   "R$ 152,02 bi",
+   "é o mínimo da LCA que os bancos devem manter no crédito rural, contra R$ 162,9 bi um ano antes",
+   "Mapa"
+  ]
+ ],
+ "corpo": [
+  "Pelas regras do Manual de Crédito Rural, 60% do dinheiro captado com LCA deve ir para o financiamento rural, e pelo menos 45% dessa parte para o crédito rural. Com a queda do estoque, o valor obrigatório recuou cerca de R$ 10,9 bilhões em um ano. Os bancos privados fizeram 37,4% das contratações com recursos de LCA nesta safra; as cooperativas de crédito, 32,5%; e os públicos, 30%.",
+  "O CRA ficou em R$ 171,64 bilhões (queda de 1%) e o CDCA em R$ 28,92 bilhões (queda de 10%). Na contramão, os fundos Fiagro somaram R$ 91,35 bilhões de patrimônio em outubro, em 318 fundos."
+ ],
+ "no_brasil": "Os números são nacionais; o boletim não separa estados. Para o produtor de Rondônia, a leitura prática é que a CPR segue disponível, mas a negociação tende a pesar mais o tamanho da operação e as garantias. Quem emite CPR deve conferir prazo, produto e local de entrega antes de assinar.",
+ "critica": [
+  {
+   "fonte": "Mapa, no boletim",
+   "texto": "Esta publicação tem como principal objetivo trazer informações mensais a respeito do desempenho dos principais instrumentos de captação privada de recursos para o financiamento das cadeias produtivas do agronegócio.",
+   "citacao": true,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/politica-agricola/boletim-de-financas-privadas-do-agro/boletim-de-financas-privadas-do-agro-dez.2026/view"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Tíquete maior não prova que o pequeno ficou de fora: pode refletir preços mais altos, operações de cooperativas e empresas que repassam ao produtor. O boletim não traz o perfil de quem emitiu, e o próprio Mapa avisa que os dados mudam diariamente na fonte.",
+   "citacao": false,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/politica-agricola/boletim-de-financas-privadas-do-agro/boletim-de-financas-privadas-do-agro-dez.2026/view"
+  }
+ ],
+ "para_quem": [
+  "Produtores que financiam a safra com CPR",
+  "Cooperativas e revendas que operam CPR com o produtor"
+ ],
+ "nao_e_para": [
+  "Não é análise de risco nem recomendação de investimento em LCA, CRA ou Fiagro"
+ ],
+ "veredito": "O mercado privado já carrega boa parte da safra, mas a queda da LCA tira dinheiro do crédito rural com regra de juros. Para o pequeno e o médio, é sinal de alerta: o crédito do campo depende cada vez mais de quem tem garantia para dar.",
+ "fontes": [
+  {
+   "nome": "Mapa: Estoques de CPR ultrapassam R$ 600 bilhões em novembro",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/estoques-de-cpr-ultrapassam-r-600-bilhoes-em-novembro",
+   "data": "16/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Mapa: Boletim de Finanças Privadas do Agro, dezembro de 2026 (PDF)",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/politica-agricola/boletim-de-financas-privadas-do-agro/boletim-de-financas-privadas-do-agro-dez.2026/view",
+   "data": "16/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 51,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Financiamento privado da safra por CPR e o dinheiro obrigatório da LCA para o crédito rural"
+  },
+  "origem": {
+   "nome": "Ministério da Agricultura e Pecuária",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/estoques-de-cpr-ultrapassam-r-600-bilhoes-em-novembro"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "CPR e LCA financiam boa parte da safra de produtores de todo o país"
+   },
+   "afinidade": {
+    "pontos": 11,
+    "porque": "Produtor que financia a safra com CPR e depende do crédito rural com recursos da LCA"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Boletim mensal divulgado pelo Mapa na quarta-feira, 16/12/2026, com dados de novembro"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Nota oficial e PDF do boletim do Mapa com tabelas de estoque, quantidade e tíquete médio"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Calculamos a queda do mínimo da LCA no crédito rural e destacamos o tíquete maior"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 1
+   },
+   "criterios": [
+    "Números concretos: R$ 600 bilhões (2)",
+    "Documento primário: boletim do Mapa (2)",
+    "Utilidade: o que conferir na CPR (2)",
+    "Gatilho: menos dinheiro obrigatório no crédito rural (2)",
+    "Ato de quem tem poder: dados do ministério (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Estoques de CPR ultrapassam R$ 600 bilhões em novembro",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito",
+  "coleta": "2026-12-20",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "números conferidos na nota e no PDF do boletim",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "perfil dos emitentes de CPR"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Boletim de Finanças Privadas do Agro"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-14-credito-rural-empresarial-cai-17-por-cento-cinco-meses-cpr-metade-lca-norte-45-safra-2026-27"
+  },
+  "seo": {
+   "intencao": "saber quanto há de CPR e LCA no agro em novembro de 2026",
+   "entidades": [
+    "CPR",
+    "LCA",
+    "CRA",
+    "CDCA",
+    "Fiagro",
+    "Ministério da Agricultura"
+   ],
+   "termos": [
+    "estoque CPR novembro 2026",
+    "LCA crédito rural queda",
+    "boletim finanças privadas do agro"
+   ],
+   "atualizacao": "atualizar com o boletim de janeiro"
+  },
+  "agro": {
+   "demanda": "Produtor com CPR vencida ou cobrança de entrega por cédula pode precisar renegociar ou discutir a execução",
+   "prazo": "Sem prazo; boletim mensal",
+   "quem": "Produtores que emitem CPR e cooperativas"
+  }
+ },
+ "descricao_seo": "Estoque de CPR passa de R$ 600 bilhões em novembro, mas cédulas caem 15% e LCA recua 7%, reduzindo o mínimo aplicado no crédito rural.",
+ "instituicao": "Ministério da Agricultura e Pecuária",
+ "editora": "Ministério da Agricultura e Pecuária",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota e do boletim do Mapa, cálculo da diferença do mínimo da LCA e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números atribuídos ao Mapa e conferidos no PDF; a leitura sobre concentração é análise marcada e o outro lado a contesta; sem recomendação de investimento. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/cpr-estoque-600-bilhoes-novembro-cedulas-caem-15-ticket-1-78-milhao-lca-cai-7-credito-rural-boletim-mapa.jpg",
+  "credito": "Constant Troyon, A estrada para o mercado (1858-59), The Art Institute of Chicago",
+  "alt": "Pintura de Troyon com camponeses a cavalo conduzindo um rebanho de ovelhas por uma estrada arborizada rumo ao mercado",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/6aaa3537-abbf-f49e-877f-4d8e8e4d50c2/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/896"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-20T15:07:18-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-20T15:07:18-03:00"
+}
