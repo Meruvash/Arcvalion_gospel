@@ -6,7 +6,7 @@
  "manchete": false,
  "opiniao_forte": false,
  "selo": "Vale acompanhar",
- "titulo": "Congresso pode votar veto que derrubou fundo do cacau e reforço da Ceplac",
+ "titulo": "Congresso mantém veto que derrubou fundo do cacau e reforço da Ceplac",
  "lide": "O veto parcial do presidente Lula à lei que atualizou a Política Nacional de Incentivo à Produção de Cacau de Qualidade está incluído na ordem do dia da sessão do Congresso desta quinta-feira (17), segundo os dados abertos do Senado. Foram vetados o fundo nacional de apoio ao cacau e o trecho que dava à Ceplac o planejamento quinquenal da cultura.",
  "por_que_importa": "O cacau se espalhou para além da Bahia e do Pará, inclusive em Rondônia. Pesquisa e extensão rural dependem de dinheiro e de quem coordene; os dois trechos vetados tratavam justamente disso.",
  "numeros": [
@@ -23,7 +23,7 @@
  ],
  "corpo": [
   "O projeto, PL 4.107/2019, previa como diretriz da política a constituição de um fundo nacional de apoio à pesquisa, à extensão agrícola e à promoção do cacau. O governo vetou por considerar que a criação de fundo viola o artigo 167 da Constituição e a Lei de Diretrizes Orçamentárias.",
-  "Também foi vetado o artigo que tornava a Comissão Executiva do Plano da Lavoura Cacaueira responsável pelo planejamento estratégico quinquenal do cacau e mandava dotá-la de pessoal e recursos. Para o governo, competências da Ceplac devem ser fixadas em atos do Ministério da Agricultura, e projeto de parlamentar não pode alterar a estrutura do Executivo."
+  "Também foi vetado o artigo que tornava a Comissão Executiva do Plano da Lavoura Cacaueira responsável pelo planejamento estratégico quinquenal do cacau e mandava dotá-la de pessoal e recursos. Para o governo, competências da Ceplac devem ser fixadas em atos do Ministério da Agricultura, e projeto de parlamentar não pode alterar a estrutura do Executivo. Atualização (17/12): o Congresso manteve o veto, informou a Agência Senado; o fundo do cacau e a atribuição da Ceplac ficam fora da lei."
  ],
  "no_brasil": "O resto da lei já está em vigor desde a sanção, em janeiro. Para derrubar o veto, são necessários votos da maioria absoluta de deputados e de senadores. A sessão conjunta está marcada para o meio-dia de quinta, com pauta extensa.",
  "critica": [
@@ -66,6 +66,12 @@
    "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=VET&numero=4&ano=2026",
    "data": "16/12/2026",
    "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Senado: Congresso mantém vetos sobre Auxílio Gás, saúde e turismo",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/vetos-sobre-auxilio-gas-saude-e-turismo-sao-mantidos-pelo-congresso",
+   "data": "17/12/2026",
+   "tipo": "oficial"
   }
  ],
  "crivo": {
@@ -181,8 +187,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-16T02:39:06-03:00",
+  "data": "2026-12-20T14:53:28-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-16T02:39:06-03:00"
+ "publicado_em": "2026-12-16T02:39:06-03:00",
+ "atualizado_em": "2026-12-20T14:53:28-03:00"
 }

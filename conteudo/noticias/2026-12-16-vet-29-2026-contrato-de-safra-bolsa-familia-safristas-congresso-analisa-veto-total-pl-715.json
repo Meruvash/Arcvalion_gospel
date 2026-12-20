@@ -5,8 +5,8 @@
  "status": "publicado",
  "manchete": false,
  "opiniao_forte": true,
- "selo": "Vale acompanhar",
- "titulo": "Congresso pode votar nesta quinta veto que impede safrista de manter Bolsa Família",
+ "selo": "Boa notícia",
+ "titulo": "Congresso derruba veto e safrista poderá manter Bolsa Família com renda da colheita",
  "lide": "O veto total do presidente Lula ao PL 715/2023, que tira o salário do contrato de safra do cálculo da renda familiar para manter benefícios sociais como o Bolsa Família, está na pauta da sessão do Congresso desta quinta-feira (17), segundo os dados abertos do Senado. Deputados e senadores podem manter ou derrubar o veto.",
  "por_que_importa": "O projeto queria que o trabalhador rural pudesse aceitar o contrato de safra com carteira assinada sem perder benefícios sociais por causa de um ganho temporário. Para o produtor, isso pesa na contratação de gente para a colheita. O veto manteve a regra atual.",
  "numeros": [
@@ -23,7 +23,7 @@
  ],
  "corpo": [
   "Pelo texto aprovado, a remuneração do contrato de safra, por ser vínculo transitório, não contaria na renda per capita para manter benefícios sociais, e os contratos seriam registrados em campo próprio do eSocial, acessível à gestão do Bolsa Família. Contratos temporários comuns, da Lei 6.019, ficariam de fora.",
-  "Na mensagem de veto, o governo disse que a mudança criaria despesa obrigatória continuada sem estimativa de impacto, sem fonte de recursos e sem compensação, contrariando a Constituição e a Lei de Responsabilidade Fiscal. Os ministérios da Fazenda, do Planejamento, do Trabalho e do Desenvolvimento Social pediram o veto. Para derrubá-lo, é preciso maioria absoluta nas duas Casas."
+  "Na mensagem de veto, o governo disse que a mudança criaria despesa obrigatória continuada sem estimativa de impacto, sem fonte de recursos e sem compensação, contrariando a Constituição e a Lei de Responsabilidade Fiscal. Os ministérios da Fazenda, do Planejamento, do Trabalho e do Desenvolvimento Social pediram o veto. Para derrubá-lo, é preciso maioria absoluta nas duas Casas. Atualização (17/12): o Congresso rejeitou o veto e o texto vai à promulgação, informou a Agência Senado. Segundo o relator no Senado, Jaime Bagattoli (PL-RO), a medida estimulará a formalização do trabalho temporário no campo."
  ],
  "no_brasil": "A sessão conjunta está marcada para o meio-dia de quinta (17), com a LDO, o Orçamento de 2027 e dezenas de vetos, segundo a Agência Senado. Se o veto cair, o texto vira lei; se for mantido, vale a regra atual do Bolsa Família.",
  "critica": [
@@ -65,6 +65,12 @@
    "nome": "Agência Senado: Governo anuncia prioridades para última semana de votações no Congresso",
    "url": "https://www12.senado.leg.br/noticias/materias/2026/12/14/governo-anuncia-prioridades-para-ultima-semana-de-votacoes-no-congresso",
    "data": "14/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Agência Senado: Trabalhador safrista poderá receber benefício social mesmo com renda extra",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/17/trabalhador-safrista-podera-receber-beneficio-social-mesmo-com-renda-extra",
+   "data": "17/12/2026",
    "tipo": "oficial"
   }
  ],
@@ -182,8 +188,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-16T02:36:46-03:00",
+  "data": "2026-12-20T14:53:28-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-16T02:36:46-03:00"
+ "publicado_em": "2026-12-16T02:36:46-03:00",
+ "atualizado_em": "2026-12-20T14:53:28-03:00"
 }
