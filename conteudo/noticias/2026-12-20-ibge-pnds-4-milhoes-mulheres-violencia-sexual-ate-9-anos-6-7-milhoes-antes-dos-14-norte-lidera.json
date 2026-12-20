@@ -1,0 +1,187 @@
+{
+ "slug": "ibge-pnds-4-milhoes-mulheres-violencia-sexual-ate-9-anos-6-7-milhoes-antes-dos-14-norte-lidera",
+ "data": "2026-12-20",
+ "categoria": "familia-e-valores",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "IBGE: 4 milhões de brasileiras sofreram a primeira violência sexual até os 9 anos",
+ "lide": "Pelo menos 6,7 milhões de mulheres de 15 a 49 anos sofreram a primeira violência sexual antes dos 14 anos, e 4 milhões delas tinham até 9 anos. Os dados são da Pesquisa Nacional de Demografia e Saúde 2023, divulgada pelo IBGE na sexta-feira (18). O Norte tem a maior taxa do país.",
+ "por_que_importa": "O abuso começa, na maioria das vezes, dentro da infância e perto de casa. Isso põe a família e a igreja na linha de frente: são elas que convivem com a criança e podem perceber os sinais antes de qualquer órgão público.",
+ "numeros": [
+  [
+   "10,7 milhões",
+   "de mulheres de 15 a 49 anos (19,2%) sofreram violência sexual alguma vez na vida",
+   "IBGE"
+  ],
+  [
+   "2,7 milhões",
+   "sofreram a primeira violência sexual entre 10 e 13 anos",
+   "IBGE"
+  ],
+  [
+   "23,5%",
+   "é a taxa de violência sexual ao longo da vida no Norte, a maior entre as regiões",
+   "IBGE"
+  ]
+ ],
+ "corpo": [
+  "Outras 2,1 milhões de mulheres tiveram a primeira agressão sexual entre 14 e 18 anos, o que leva a 8,8 milhões o total de vítimas antes da idade adulta. Depois do Norte, vêm o Centro-Oeste (22,2%), o Sul (19,1%), o Sudeste (18,9%) e o Nordeste (17,5%).",
+  "A pesquisa também mediu a violência nos 12 meses anteriores à entrevista: 10,9 milhões de mulheres relataram violência psicológica, física ou sexual. Nos casos de violência sexual desse período, o marido ou companheiro, atual ou ex, foi apontado em 54,2% das respostas."
+ ],
+ "no_brasil": "Os números são de 2023 e cobrem mulheres de 15 a 49 anos, então não medem o que acontece hoje com as crianças. Em Rondônia e no resto do Norte, a taxa passa da média nacional. Suspeita de abuso deve ser levada ao conselho tutelar ou à polícia.",
+ "critica": [
+  {
+   "fonte": "IBGE, citado pela Agência Brasil",
+   "texto": "Esses números ressaltam a precocidade da vitimização sexual no país, iniciada em grande parte ainda na infância, em conformidade com os resultados da pesquisa sobre o perfil dos agressores, que revelam o peso expressivo de familiares e pessoas do círculo próximo de convivência da vítima",
+   "citacao": true,
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Pesquisa por entrevista depende de a mulher contar o que viveu, e muitas não contam. O próprio IBGE fala em pelo menos 6,7 milhões, o que indica que o número real pode ser maior, e não menor.",
+   "citacao": false,
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/ao-menos-8-8-milhoes-de-brasileiras-sofreram-violencia-sexual-entre-os-nove-e-os-18-anos"
+  }
+ ],
+ "para_quem": [
+  "Pais, mães e avós",
+  "Pastores, professores de escola bíblica e líderes de ministério infantil"
+ ],
+ "nao_e_para": [
+  "Não é um retrato de 2026: a coleta foi feita em 2023"
+ ],
+ "veredito": "Número de guerra. Quatro milhões de meninas violentadas antes dos 10 anos é uma ferida que a igreja não pode tratar como assunto dos outros. Ministério infantil precisa de regra clara de proteção, e família precisa conversar com os filhos.",
+ "fontes": [
+  {
+   "nome": "IBGE: Pelo menos quatro milhões de mulheres sofreram a primeira violência sexual até os 9 anos de idade",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49127-pelo-menos-quatro-milhoes-de-mulheres-sofreram-a-primeira-violencia-sexual-ate-os-9-anos-de-idade.html",
+   "data": "18/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Gov, via IBGE: Ao menos 8,8 milhões de brasileiras sofreram violência sexual entre os nove e os 18 anos",
+   "url": "https://agenciagov.ebc.com.br/noticias/202612/ao-menos-8-8-milhoes-de-brasileiras-sofreram-violencia-sexual-entre-os-nove-e-os-18-anos",
+   "data": "18/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Agência Brasil: IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos",
+   "data": "18/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 63,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Abuso sexual de meninas na infância, com peso de familiares e pessoas próximas"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-12/ibge-4-milhoes-de-brasileiras-sofreram-violencia-sexual-ate-os-9-anos"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "Pesquisa nacional que representa 55,8 milhões de mulheres e mostra a idade em que sofreram a primeira violência sexual"
+   },
+   "afinidade": {
+    "pontos": 17,
+    "porque": "Proteção da infância, da família e responsabilidade da igreja com as crianças"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "PNDS 2023 divulgada pelo IBGE na sexta-feira, 18/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Divulgação oficial do IBGE, republicada pela Agência Gov, e reportagem da Agência Brasil com os mesmos números"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Destacamos o Norte e o papel da família e da igreja na prevenção"
+   }
+  },
+  "publico": {
+   "pontos": 14,
+   "eixos": {
+    "valor": 6,
+    "viral": 5,
+    "cristao": 3
+   },
+   "criterios": [
+    "Números concretos: 4 milhões até os 9 anos (3)",
+    "Proximidade: Norte lidera, Rondônia incluída (2)",
+    "Documento primário: pesquisa do IBGE (2)",
+    "Utilidade: onde denunciar (2)",
+    "Gatilho: infância violada (3)",
+    "Chamado à igreja: ministério infantil (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "IBGE: 4 milhões de brasileiras sofreram violência sexual até os 9 anos",
+  "nucleo": "A - Brasil",
+  "categoria": "Família / Infância",
+  "coleta": "2026-12-20",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "números conferidos na divulgação do IBGE republicada pela Agência Gov, na API de notícias do IBGE e na Agência Brasil",
+   "contradicoes": "o subtítulo da Agência Gov fala em 58,8 milhões de entrevistadas; o texto do IBGE e a Agência Brasil dizem 55,8 milhões, número usado aqui",
+   "sem_confirmacao": "dados por estado"
+  },
+  "duplicidade": {
+   "grupo": "PNDS 2023",
+   "itens": [
+    "violência sexual na infância"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-16-senado-vota-prazo-20-anos-reparacao-vitimas-abuso-sexual-infancia"
+  },
+  "seo": {
+   "intencao": "saber quantas mulheres sofreram violência sexual na infância segundo o IBGE",
+   "entidades": [
+    "IBGE",
+    "PNDS 2023",
+    "Pesquisa Nacional de Demografia e Saúde",
+    "Região Norte"
+   ],
+   "termos": [
+    "IBGE violência sexual infância",
+    "PNDS 2023 violência contra a mulher",
+    "4 milhões violência sexual até 9 anos"
+   ],
+   "atualizacao": "atualizar se o IBGE divulgar dados por estado"
+  }
+ },
+ "descricao_seo": "Pesquisa do IBGE mostra que 6,7 milhões de mulheres sofreram a primeira violência sexual antes dos 14 anos; 4 milhões até os 9. Norte lidera.",
+ "instituicao": "IBGE",
+ "editora": "IBGE",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da divulgação do IBGE e da reportagem, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: só dados agregados da pesquisa, sem vítima ou agressor identificado; números atribuídos ao IBGE; frase literal lida na Agência Brasil; o outro lado discute o limite da pesquisa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/ibge-pnds-4-milhoes-mulheres-violencia-sexual-ate-9-anos-6-7-milhoes-antes-dos-14-norte-lidera.jpg",
+  "credito": "Pierre-Auguste Renoir, Duas irmãs (No terraço) (1881), The Art Institute of Chicago",
+  "alt": "Pintura de Renoir com uma jovem de chapéu vermelho e uma menina pequena lado a lado num terraço florido",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/3a608f55-d76e-fa96-d0b1-0789fbc48f1e/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/14655"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-20T15:00:55-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-20T15:00:55-03:00"
+}
