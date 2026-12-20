@@ -1,0 +1,180 @@
+{
+ "slug": "proagro-satelite-mda-unb-supervisao-comprovacao-perdas-agricultura-familiar-200-operacoes-soja-milho",
+ "data": "2026-12-20",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Proagro vai usar imagem de satélite para conferir perda declarada pelo agricultor familiar",
+ "lide": "O Ministério do Desenvolvimento Agrário firmou parceria com a Universidade de Brasília para criar, ao longo de 2027, ferramentas que cruzam imagens de satélite e dados de clima com as perdas declaradas no Proagro. O método será testado em 200 operações de soja e milho no Nordeste e no Sul, informou o MDA na sexta-feira (19).",
+ "por_que_importa": "O Proagro só paga se a perda for comprovada. Com satélite e dados de chuva na mesa do técnico, o que o produtor declarou passa a ser comparado com o que aconteceu de fato na área. Quem declara certo ganha prova; quem erra pode cair em análise detalhada.",
+ "numeros": [
+  [
+   "200",
+   "operações do Proagro vão servir de amostra para testar e validar o método",
+   "MDA"
+  ],
+  [
+   "5",
+   "estados nas regiões-piloto: Sergipe, Alagoas, Bahia, Paraná e Santa Catarina",
+   "MDA"
+  ]
+ ],
+ "corpo": [
+  "Segundo o MDA, as ferramentas vão comparar as informações declaradas nas operações com imagens e dados meteorológicos da área e do período em que o evento ocorreu, para apontar inconsistências e indicar os casos que precisam de verificação em campo. As lavouras serão acompanhadas desde a implantação.",
+  "Ao final, o ministério terá relatórios de sensoriamento remoto, uma matriz de decisão com indicadores de alerta e um guia para os técnicos. A parceria continua a retomada da supervisão do Proagro: em março de 2025, o MDA publicou regras para supervisionar os peritos que comprovam perdas, já prevendo o uso de satélite."
+ ],
+ "no_brasil": "Por enquanto é projeto-piloto, sem Rondônia entre as regiões testadas, e não muda a cobertura. Já vale a regra do CMN desde 1º de julho: em cada vistoria, ao menos três fotos coloridas na área financiada, com localização comprovada, uma delas com o agricultor na lavoura.",
+ "critica": [
+  {
+   "fonte": "MDA",
+   "texto": "Isso ajudará a identificar possíveis inconsistências e a indicar os casos que precisam de análise mais detalhada ou de verificação em campo.",
+   "citacao": true,
+   "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/mda-e-unb-firmam-parceria-para-aprimorar-a-supervisao-do-proagro-na-agricultura-familiar"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Imagem de satélite tem limite: nuvem, área pequena e perdas como granizo localizado podem não aparecer bem. Se a ferramenta virar filtro automático, o agricultor familiar corre o risco de ter de provar contra o computador o que perdeu no chão.",
+   "citacao": false,
+   "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/mda-e-unb-firmam-parceria-para-aprimorar-a-supervisao-do-proagro-na-agricultura-familiar"
+  }
+ ],
+ "para_quem": [
+  "Agricultores familiares com custeio amparado pelo Proagro",
+  "Técnicos de assistência e peritos que fazem a comprovação de perdas"
+ ],
+ "nao_e_para": [
+  "Não muda agora a cobertura nem o pagamento do Proagro"
+ ],
+ "veredito": "Usar satélite para conferir perda é bom para o produtor honesto, que passa a ter prova independente. Mas a ferramenta tem de ajudar o perito, não substituir a visita à lavoura. O teste em 200 operações precisa mostrar isso.",
+ "fontes": [
+  {
+   "nome": "MDA: MDA e UnB firmam parceria para aprimorar a supervisão do Proagro na agricultura familiar",
+   "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/mda-e-unb-firmam-parceria-para-aprimorar-a-supervisao-do-proagro-na-agricultura-familiar",
+   "data": "19/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central: Resolução CMN 5.315, de 25 de junho de 2026 (Proagro: comprovação de perdas)",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5315",
+   "data": "25/06/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Comprovação de perdas no Proagro, o seguro do custeio do agricultor familiar"
+  },
+  "origem": {
+   "nome": "MDA",
+   "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/mda-e-unb-firmam-parceria-para-aprimorar-a-supervisao-do-proagro-na-agricultura-familiar"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Pode mudar a forma de conferir perdas de todo agricultor familiar amparado pelo Proagro"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Seguro e crédito do pequeno produtor rural"
+   },
+   "atualidade": {
+    "pontos": 11,
+    "porque": "Parceria divulgada pelo MDA na sexta-feira, 19/12/2026, com trabalho previsto para 2027"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Nota oficial do MDA com amostra de 200 operações e regiões-piloto nomeadas, mais a Resolução CMN 5.315 sobre as fotos da vistoria"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Explicamos o que muda para quem declara perda e o limite do satélite"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 1
+   },
+   "criterios": [
+    "Utilidade: como provar a perda (3)",
+    "Ato de quem tem poder: MDA muda supervisão (2)",
+    "Documento primário: nota do MDA (2)",
+    "Números concretos: 200 operações (1)",
+    "Gatilho: fiscalização por satélite (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "MDA e UnB firmam parceria para aprimorar a supervisão do Proagro na agricultura familiar",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Proagro",
+  "coleta": "2026-12-20",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na nota do MDA",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "valor da parceria e data de início"
+  },
+  "duplicidade": {
+   "grupo": "Proagro",
+   "itens": [
+    "supervisão do Proagro"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-22-temporal-rs-proagro-vistoria-fotos-localizacao-produtor-lavoura-perdas"
+  },
+  "seo": {
+   "intencao": "saber se o Proagro vai usar satélite para conferir perdas",
+   "entidades": [
+    "Proagro",
+    "MDA",
+    "UnB",
+    "sensoriamento remoto"
+   ],
+   "termos": [
+    "Proagro satélite comprovação de perdas",
+    "MDA UnB Proagro",
+    "Proagro agricultura familiar perícia"
+   ],
+   "atualizacao": "atualizar com o resultado do piloto"
+  },
+  "agro": {
+   "demanda": "Produtor com Proagro negado por divergência entre o declarado e a análise técnica pode precisar contestar a perícia",
+   "prazo": "Piloto ao longo de 2027",
+   "quem": "Agricultores familiares com custeio amparado pelo Proagro"
+  }
+ },
+ "descricao_seo": "MDA e UnB vão usar satélite e dados de clima para conferir as perdas declaradas no Proagro; piloto em 200 operações de soja e milho.",
+ "instituicao": "Ministério do Desenvolvimento Agrário",
+ "editora": "Ministério do Desenvolvimento Agrário",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota oficial do MDA, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: é projeto-piloto, descrito conforme a nota do MDA; frase literal lida na fonte; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/proagro-satelite-mda-unb-supervisao-comprovacao-perdas-agricultura-familiar-200-operacoes-soja-milho.jpg",
+  "credito": "Claude Monet, Meda de trigo (efeito de neve, dia nublado) (1890-91), The Art Institute of Chicago",
+  "alt": "Pintura de Monet com uma meda de trigo coberta de neve num campo sob céu nublado",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/db36f74f-47d9-ad08-cdf9-b4b436e6d18c/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/16560"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-20T15:05:22-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-20T15:05:22-03:00"
+}

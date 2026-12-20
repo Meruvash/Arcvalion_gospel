@@ -1050,5 +1050,9 @@
  "ibge-pnds-4-milhoes-mulheres-violencia-sexual-ate-9-anos-6-7-milhoes-antes-dos-14-norte-lidera": {
   "chamada": "IBGE: 4 milhões de brasileiras sofreram a primeira violência sexual até os 9 anos",
   "pergunta": "Sua igreja tem regras de proteção no ministério infantil?"
+ },
+ "proagro-satelite-mda-unb-supervisao-comprovacao-perdas-agricultura-familiar-200-operacoes-soja-milho": {
+  "chamada": "Proagro vai usar imagem de satélite para conferir perda declarada pelo agricultor familiar",
+  "pergunta": "Você já teve perda negada no Proagro?"
  }
 }
