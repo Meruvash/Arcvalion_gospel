@@ -35,7 +35,7 @@
   "Pela planilha, as lavouras de Rondônia caem de R$ 13,76 bilhões em 2025 para R$ 12,32 bilhões em 2026, e o cacau recua 57,4%. A soja sobe 3,2%, para R$ 5,22 bilhões, e o milho cai 3,5%. A pecuária vai de R$ 20,25 bilhões para R$ 22,23 bilhões, puxada pelos bovinos. Os valores são deflacionados pelo IGP-DI e preliminares, com dados até outubro.",
   "No país, segundo o ministério, as lavouras somam R$ 938,1 bilhões, queda de 3,9%, com retrações no cacau (-55,8%), arroz (-22,1%) e café (-10%). O ministério atribui parte do resultado ao excesso de chuvas e às estiagens. Para 2027, a projeção nacional é de alta de 2,6%."
  ],
- "no_brasil": "O VBP nacional de 2026 está estimado em R$ 1,46 trilhão, 2,6% abaixo do recorde de R$ 1,504 trilhão de 2025, segundo o Ministério da Agricultura. Mato Grosso lidera, com 15,7% do total.",
+ "no_brasil": "Na estimativa de novembro, o VBP nacional de 2026 está em R$ 1,49 trilhão, 2,4% abaixo de 2025. Atualização (18/12): na planilha de novembro, Rondônia deixa de ficar estável e cai 2,4%, para R$ 33,76 bilhões; o café conilon recua 29,3%, o leite 20,2%, e a alta dos bovinos baixa para 5,6%.",
  "critica": [
   {
    "fonte": "Ministério da Agricultura, sobre o VBP de 2026",
@@ -72,6 +72,18 @@
    "nome": "Ministério da Agricultura e Pecuária: VBP Regional, outubro de 2026 (planilha)",
    "url": "https://www.gov.br/agricultura/pt-br/assuntos/politica-agricola/valor-bruto-da-producao-agropecuaria-vbp/202610VBPREGIONAL.xlsx",
    "data": "19/11/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Mapa: Valor Bruto da Produção agropecuária está estimado em R$ 1,49 trilhão em novembro",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/valor-bruto-da-producao-agropecuaria-esta-estimado-em-r-1-49-trilhao-em-novembro",
+   "data": "18/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Mapa: VBP regional de novembro de 2026 (planilha)",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/politica-agricola/valor-bruto-da-producao-agropecuaria-vbp/202611VBPREGIONAL.xlsx",
+   "data": "18/12/2026",
    "tipo": "primaria"
   }
  ],
@@ -191,8 +203,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-21T14:53:30-03:00",
+  "data": "2026-12-20T15:08:48-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-11-21T14:53:30-03:00"
+ "publicado_em": "2026-11-21T14:53:30-03:00",
+ "atualizado_em": "2026-12-20T15:08:48-03:00"
 }
