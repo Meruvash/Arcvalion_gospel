@@ -31,7 +31,7 @@
   "O secretário de Assuntos Legislativos do Ministério da Justiça, Paulo Modesto, disse que a pasta segue a orientação do presidente Lula e admite a redução, de forma excepcional, para crimes hediondos, com cumprimento em estabelecimento distinto. O secretário nacional de Segurança Pública, Chico Lucas, alertou para o risco de encarceramento em massa se a redução valer para todos os crimes, informou a Agência Câmara.",
   "Atualização (02/12): Mendonça Filho apresentou o parecer pela redução da maioridade penal para 16 anos em todos os crimes, com cumprimento de pena em estabelecimento separado dos adultos e regras definidas em lei própria em até 180 dias, informou a Agência Brasil. Atualização (08/12): a comissão especial aprovou o parecer por 22 votos a 7; faltam os destaques, e a PEC depois precisa de 308 votos em dois turnos no Plenário, segundo a Agência Brasil."
  ],
- "no_brasil": "No Senado, Davi Alcolumbre tirou de pauta a PEC sobre o mesmo tema para esperar a Câmara, como o portal noticiou em 5/11. Crimes hediondos, pela Lei 8.072/1990, incluem estupro, latrocínio, feminicídio e homicídio qualificado, entre outros.",
+ "no_brasil": "No Senado, Davi Alcolumbre tirou de pauta a PEC sobre o mesmo tema para esperar a Câmara, como o portal noticiou em 5/11. Crimes hediondos, pela Lei 8.072/1990, incluem estupro, latrocínio, feminicídio e homicídio qualificado, entre outros. Atualização (21/12): o presidente da Câmara, Hugo Motta, disse que a PEC 32/2015 fica para 2027, por acordo de líderes, informou a Agência Câmara.",
  "critica": [
   {
    "fonte": "Deputado Mendonça Filho (PL-PE), relator, segundo a Agência Brasil",
@@ -97,6 +97,12 @@
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/comissao-aprova-reducao-da-maioridade-penal-para-16-anos",
    "data": "08/12/2026",
    "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Câmara: Projetos sobre Simples, misoginia e redução da maioridade penal ficam para 2027, diz Motta",
+   "url": "https://www.camara.leg.br/noticias/1331940-projetos-sobre-simples-misoginia-e-reducao-da-maioridade-penal-ficam-para-2027-diz-motta",
+   "data": "21/12/2026",
+   "tipo": "oficial"
   }
  ],
  "crivo": {
@@ -214,9 +220,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-09T02:24:39-03:00",
+  "data": "2026-12-21T14:47:51-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-11-11T02:29:19-03:00",
- "atualizado_em": "2026-12-09T02:24:39-03:00"
+ "atualizado_em": "2026-12-21T14:47:51-03:00"
 }
