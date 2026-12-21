@@ -5,9 +5,9 @@
  "status": "publicado",
  "manchete": false,
  "opiniao_forte": true,
- "selo": "Vale acompanhar",
- "titulo": "Senado vota na quarta prazo de 20 anos para vítima de abuso na infância pedir reparação",
- "lide": "O Plenário do Senado tem na pauta de quarta-feira (18) o PL 4.186/2021, que dá às vítimas de crimes sexuais sofridos na infância ou adolescência 20 anos, contados a partir dos 18 anos, para pedir reparação civil. Hoje a regra geral do Código Civil é de três anos, segundo a Agência Senado.",
+ "selo": "Boa notícia",
+ "titulo": "Vira lei prazo de 20 anos para vítima de abuso na infância pedir reparação",
+ "lide": "O PL 4.186/2021, que dá às vítimas de crimes sexuais sofridos na infância ou na adolescência 20 anos, contados a partir dos 18, para pedir reparação civil, foi aprovado pelo Senado e virou a Lei 15.579/2026, publicada em 10 de dezembro. Antes, a regra geral do Código Civil era de três anos.",
  "por_que_importa": "Muita vítima de abuso só consegue falar do que sofreu anos depois, quando o prazo para pedir indenização já acabou. O projeto amplia a janela de justiça civil e mira o agressor no bolso, além da pena criminal que já existe.",
  "numeros": [
   [
@@ -31,7 +31,7 @@
   "A reparação civil é a indenização por dano moral, psicológico ou material e não se confunde com a punição criminal do agressor, explica a Agência Senado. Para Dorinha, a demora em revelar o abuso vem de mecanismos como vergonha, medo, repressão, dependência e amnésia traumática, e não de negligência da vítima.",
   "Atualização (19/11): o Plenário do Senado aprovou o projeto na quarta-feira (18), em regime de urgência e votação simbólica, e o texto segue para sanção presidencial, informou a Agência Senado. Para a relatora, com o novo prazo \"vamos diminuir a impunidade\"."
  ],
- "no_brasil": "A matéria está na Ordem do Dia de 18 de novembro, pendente da votação do requerimento de urgência. O prazo para emendas no Plenário vai até o dia 18, segundo os dados abertos do Senado.",
+ "no_brasil": "Atualização (10/12): o texto virou a Lei 15.579/2026, publicada no Diário Oficial em 10 de dezembro. A vítima de crime contra a dignidade sexual na infância ou na adolescência tem agora 20 anos, contados a partir dos 18, para pedir indenização na Justiça; antes eram três.",
  "critica": [
   {
    "fonte": "Senadora Professora Dorinha Seabra (União-TO), relatora, à Agência Senado",
@@ -86,6 +86,12 @@
    "url": "https://www12.senado.leg.br/noticias/materias/2026/11/18/prazo-maior-para-pedir-reparacao-por-crime-sexual-na-infancia-vai-a-sancao",
    "data": "18/11/2026",
    "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Senado: Lei estende para 20 anos prazo de reparação civil para abuso sexual",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/10/lei-estende-para-20-anos-prazo-de-reparacao-civil-para-abuso-sexual",
+   "data": "10/12/2026",
+   "tipo": "oficial"
   }
  ],
  "crivo": {
@@ -179,7 +185,7 @@
    "atualizacao": "resultado da votação de 18/11"
   }
  },
- "descricao_seo": "Senado vota em 18/11 o PL 4.186/2021: vítima de abuso sexual na infância terá 20 anos, a partir dos 18, para pedir reparação civil.",
+ "descricao_seo": "Lei 15.579/2026: vítima de abuso sexual na infância passa a ter 20 anos, contados a partir dos 18, para pedir reparação civil na Justiça.",
  "instituicao": "Senado Federal",
  "editora": "Senado Federal",
  "estudos": [],
@@ -199,9 +205,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-19T02:26:21-03:00",
+  "data": "2026-12-21T02:24:31-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-11-16T02:28:02-03:00",
- "atualizado_em": "2026-11-19T02:26:21-03:00"
+ "atualizado_em": "2026-12-21T02:24:31-03:00"
 }
