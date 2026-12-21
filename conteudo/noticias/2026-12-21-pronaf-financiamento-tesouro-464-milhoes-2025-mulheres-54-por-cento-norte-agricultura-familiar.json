@@ -1,0 +1,185 @@
+{
+ "slug": "pronaf-financiamento-tesouro-464-milhoes-2025-mulheres-54-por-cento-norte-agricultura-familiar",
+ "data": "2026-12-21",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Informativo",
+ "titulo": "Pronaf com dinheiro do Tesouro chega a R$ 464,9 milhões, e no Norte mulheres tomam 54%",
+ "lide": "O Pronaf Financiamento, modalidade em que o dinheiro sai direto do orçamento da União e os bancos públicos só repassam, emprestou R$ 464,9 milhões em 2025, o maior valor da série iniciada em 2019, mostra estudo do Tesouro Nacional. No Norte, as mulheres responderam por 54% do valor financiado.",
+ "por_que_importa": "É crédito barato para as famílias mais vulneráveis do campo, como assentados e quilombolas. Saber que o dinheiro existe, que cresceu e que o Norte já leva um quarto dele ajuda o agricultor familiar de Rondônia a procurar o banco com a informação certa.",
+ "numeros": [
+  [
+   "R$ 22,3 mi",
+   "foi o volume financiado com recursos do Tesouro em 2019; em 2024, R$ 164 milhões",
+   "Tesouro Nacional"
+  ],
+  [
+   "26%",
+   "dos desembolsos de 2025 foram para o Norte, mesma fatia do Nordeste",
+   "Tesouro Nacional"
+  ],
+  [
+   "99%",
+   "do volume financiado em 2025 foi para investimento de longo prazo",
+   "Tesouro Nacional"
+  ]
+ ],
+ "corpo": [
+  "Segundo o Tesouro, a agricultura passou de 17% do valor financiado em 2019 para 42% em 2025; a pecuária ficou com 58%. No Sudeste, as mulheres responderam por 57% do valor. Entre 2020 e 2024, elas tomaram mais da metade do valor financiado no país.",
+  "O estudo usa dados do Sicor, o sistema de operações do crédito rural e do Proagro. O Tesouro explica que o empréstimo precisa ser devolvido com juros, mas como as taxas ficam abaixo do mercado e do custo da dívida pública, o programa é classificado como subsídio creditício."
+ ],
+ "no_brasil": "O Pronaf Financiamento atende grupos específicos da agricultura familiar, como assentados da reforma agrária, quilombolas, jovens e mulheres. Quem se enquadra deve procurar o banco público da região com o CAF em dia e perguntar pelas linhas financiadas com recursos da União.",
+ "critica": [
+  {
+   "fonte": "Tesouro Nacional",
+   "texto": "o dinheiro utilizado não vem das instituições financeiras, mas diretamente dos cofres públicos, com um objetivo claro: apoiar a produção no campo",
+   "citacao": true,
+   "url": "https://tesouro.github.io/programas-financiamento/doc1.html"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "O total ainda é pequeno perto do crédito rural do país, e o estudo não mede inadimplência nem resultado na renda das famílias. Crescer o volume não basta se o dinheiro não chega a quem mais precisa.",
+   "citacao": false,
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-divulga-artigo-sobre-financiamentos-do-pronaf-e-destaca-protagonismo-das-mulheres-no-programa"
+  }
+ ],
+ "para_quem": [
+  "Agricultoras e agricultores familiares, assentados e quilombolas",
+  "Técnicos de assistência rural que orientam o crédito"
+ ],
+ "nao_e_para": [
+  "Os números de 2026 ainda não estão no estudo"
+ ],
+ "veredito": "Bom ver a mulher do campo à frente do crédito no Norte. Ela trabalha a terra, cuida da casa e agora assina o contrato. O desafio é que esse dinheiro chegue rápido e sem papelada a quem está longe da agência.",
+ "fontes": [
+  {
+   "nome": "Ministério da Fazenda: Tesouro divulga artigo sobre financiamentos do Pronaf e destaca protagonismo das mulheres no programa",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-divulga-artigo-sobre-financiamentos-do-pronaf-e-destaca-protagonismo-das-mulheres-no-programa",
+   "data": "02/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Tesouro Nacional: Pronaf Financiamento, crédito rural para agricultoras e agricultores familiares (estudo)",
+   "url": "https://tesouro.github.io/programas-financiamento/doc1.html",
+   "data": "12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "atemporal",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural do Pronaf para a agricultura familiar"
+  },
+  "origem": {
+   "nome": "Ministério da Fazenda",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-divulga-artigo-sobre-financiamentos-do-pronaf-e-destaca-protagonismo-das-mulheres-no-programa"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Crédito com dinheiro da União para assentados, quilombolas, jovens e mulheres do campo em todo o país"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Agricultura familiar do Norte e papel da mulher na família rural"
+   },
+   "atualidade": {
+    "pontos": 6,
+    "porque": "Estudo divulgado pelo Tesouro em 2/12/2026 com dados fechados de 2025"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Nota oficial da Fazenda e estudo do Tesouro com base no Sicor"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Destacamos o peso do Norte e o que o agricultor deve levar ao banco"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Números concretos: R$ 464,9 milhões (2)",
+    "Proximidade: Norte com 26% (2)",
+    "Documento primário: estudo do Tesouro (2)",
+    "Utilidade: como procurar o crédito (2)",
+    "Família: a mulher no campo (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Tesouro divulga artigo sobre financiamentos do Pronaf e destaca protagonismo das mulheres no programa",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Pronaf",
+  "coleta": "2026-12-21",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "números conferidos na nota da Fazenda; conceito conferido no estudo do Tesouro",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "dados por estado"
+  },
+  "duplicidade": {
+   "grupo": "Pronaf",
+   "itens": [
+    "Pronaf Financiamento"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-15-pronaf-2026-2027-caf-ativo-grupo-b-60-mil-regularizacao-fundiaria"
+  },
+  "seo": {
+   "intencao": "saber quanto o Pronaf Financiamento emprestou e quem toma o crédito",
+   "entidades": [
+    "Pronaf",
+    "Tesouro Nacional",
+    "Sicor",
+    "agricultura familiar"
+   ],
+   "termos": [
+    "Pronaf Financiamento 2025",
+    "mulheres Pronaf Norte",
+    "Pronaf recursos do Tesouro"
+   ],
+   "atualizacao": "atualizar com os dados de 2026"
+  },
+  "agro": {
+   "demanda": "Agricultor familiar com crédito do Pronaf negado ou atrasado pode questionar o enquadramento",
+   "prazo": "Sem prazo",
+   "quem": "Agricultores familiares enquadrados no Pronaf"
+  }
+ },
+ "descricao_seo": "Estudo do Tesouro mostra que o Pronaf Financiamento emprestou R$ 464,9 milhões em 2025; no Norte, mulheres tomaram 54% do valor.",
+ "instituicao": "Tesouro Nacional",
+ "editora": "Tesouro Nacional",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota da Fazenda e do estudo do Tesouro, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números atribuídos ao Tesouro; frase literal lida no estudo; o outro lado aponta limites do estudo sem acusar ninguém. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pronaf-financiamento-tesouro-464-milhoes-2025-mulheres-54-por-cento-norte-agricultura-familiar.jpg",
+  "credito": "Vincent van Gogh, Camponesa cavando diante de sua casa (c. 1885), The Art Institute of Chicago",
+  "alt": "Pintura de Van Gogh com uma camponesa curvada cavando a terra diante de uma casa de telhado de palha",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/1d3a275d-45dd-6026-b6ed-d7d8df417a3d/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/28862"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-21T02:39:21-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-21T02:39:21-03:00"
+}
