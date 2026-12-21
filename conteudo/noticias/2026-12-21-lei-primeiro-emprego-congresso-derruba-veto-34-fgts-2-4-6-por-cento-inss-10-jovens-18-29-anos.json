@@ -1,0 +1,183 @@
+{
+ "slug": "lei-primeiro-emprego-congresso-derruba-veto-34-fgts-2-4-6-por-cento-inss-10-jovens-18-29-anos",
+ "data": "2026-12-21",
+ "categoria": "politica-e-sociedade",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Congresso derruba veto e cria Lei do Primeiro Emprego com FGTS e INSS menores para jovens",
+ "lide": "O Congresso derrubou na quinta-feira (17) o veto total ao PL 5.228/2019, que vira a Lei do Primeiro Emprego. Quem contratar jovem de 18 a 29 anos no primeiro emprego vai recolher FGTS de 2% a 6%, em vez de 8%, e contribuição previdenciária de 10%, em vez de 20%, informou a Agência Câmara.",
+ "por_que_importa": "Sem experiência, o jovem não é contratado; sem contrato, não ganha experiência. A lei barateia essa primeira vaga e exige que o jovem esteja estudando ou volte para a escola, o que liga trabalho e formação.",
+ "numeros": [
+  [
+   "2%",
+   "é o FGTS da microempresa no contrato de primeiro emprego; 4% na pequena e 6% nas demais",
+   "Agência Câmara"
+  ],
+  [
+   "24 meses",
+   "é o prazo máximo do contrato, com mínimo de seis meses e até três prorrogações",
+   "Agência Câmara"
+  ],
+  [
+   "10 milhões",
+   "de jovens seriam beneficiados, segundo o autor, senador Irajá (PSD-TO)",
+   "Agência Câmara"
+  ]
+ ],
+ "corpo": [
+  "Para ser contratado nessas regras, o jovem precisa ter concluído ou estar matriculado em curso superior, de educação profissional ou de educação de jovens e adultos. Quem estiver fora da escola terá dois meses para apresentar a matrícula ao empregador. A indenização na demissão sem justa causa segue a legislação.",
+  "O texto retoma as regras da Carteira Verde e Amarela, da MP 905/2019, que perdeu a vigência. O texto prevê 44 horas semanais, mas terá de se adaptar à PEC da escala 5x2, informou a Agência Câmara. A lei vai à promulgação."
+ ],
+ "no_brasil": "A regra só vale depois da promulgação e da publicação no Diário Oficial. Até lá, as contratações seguem a CLT comum. O empregador interessado deve acompanhar a publicação e conferir a matrícula escolar do jovem antes de assinar o contrato.",
+ "critica": [
+  {
+   "fonte": "Adriana Ventura (Novo-SP), relatora, à Agência Câmara",
+   "texto": "a única coisa que devolve dignidade para as pessoas, faz com que elas saiam da pobreza, da dependência, é o emprego",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal"
+  },
+  {
+   "fonte": "Erika Kokay (PT-DF), à Agência Câmara",
+   "texto": "Estamos criando uma subcategoria que vai penalizar a própria juventude.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal"
+  }
+ ],
+ "para_quem": [
+  "Jovens de 18 a 29 anos sem o primeiro emprego",
+  "Pequenos empresários, igrejas e entidades sem fins lucrativos que contratam"
+ ],
+ "nao_e_para": [
+  "Não vale ainda: depende da promulgação"
+ ],
+ "veredito": "Trabalho dignifica, e o Congresso acertou em derrubar o veto. Baratear a primeira carteira assinada e amarrar a vaga à escola é melhor do que deixar milhões de jovens entre o benefício e a informalidade.",
+ "fontes": [
+  {
+   "nome": "Agência Câmara: Congresso rejeita vetos a 18 projetos, que serão convertidos em norma legal",
+   "url": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal",
+   "data": "17/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Congresso Nacional, Dados Abertos: VET 34/2026, veto total ao PL 5.228/2019",
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=VET&numero=34&ano=2026",
+   "data": "18/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 63,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Congresso derruba veto e cria regime trabalhista para o primeiro emprego de jovens"
+  },
+  "origem": {
+   "nome": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 17,
+    "porque": "Muda FGTS e contribuição previdenciária na contratação de jovens de 18 a 29 anos em todo o país"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Trabalho, dignidade e futuro dos jovens das famílias"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Veto derrubado na sessão do Congresso de quinta-feira, 17/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Notícia oficial da Câmara e situação do VET 34/2026 nos dados abertos como deliberado pelo Plenário"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Explicamos quem pode ser contratado e o que falta para valer"
+   }
+  },
+  "publico": {
+   "pontos": 13,
+   "eixos": {
+    "valor": 7,
+    "viral": 4,
+    "cristao": 2
+   },
+   "criterios": [
+    "Ato de quem tem poder: Congresso derruba veto (3)",
+    "Utilidade: como contratar (2)",
+    "Números concretos: FGTS de 2% (2)",
+    "Proximidade: jovens e pequenos empresários (2)",
+    "Documento primário: VET 34/2026 (2)",
+    "Contraditório: governo e oposição (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Congresso rejeita vetos a 18 projetos, que serão convertidos em norma legal",
+  "nucleo": "A - Brasil",
+  "categoria": "Brasil / Trabalho",
+  "coleta": "2026-12-21",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na Agência Câmara e nos dados abertos do Congresso",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "número da lei e data da promulgação"
+  },
+  "duplicidade": {
+   "grupo": "Vetos de 17/12/2026",
+   "itens": [
+    "VET 34/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-16-vet-29-2026-safristas-bolsa-familia-renda-colheita-pl-715-veto-total-congresso"
+  },
+  "seo": {
+   "intencao": "saber o que muda com a Lei do Primeiro Emprego",
+   "entidades": [
+    "Lei do Primeiro Emprego",
+    "PL 5.228/2019",
+    "VET 34/2026",
+    "Irajá",
+    "Adriana Ventura",
+    "Carteira Verde e Amarela"
+   ],
+   "termos": [
+    "Lei do Primeiro Emprego FGTS 2%",
+    "veto derrubado primeiro emprego jovens",
+    "contrato primeiro emprego 18 a 29 anos"
+   ],
+   "atualizacao": "atualizar com o número da lei e a promulgação"
+  }
+ },
+ "descricao_seo": "Congresso derruba veto e cria a Lei do Primeiro Emprego: FGTS de 2% a 6% e INSS de 10% para contratar jovens de 18 a 29 anos.",
+ "instituicao": "Congresso Nacional",
+ "editora": "Congresso Nacional",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da notícia oficial e dos dados abertos, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: regras conforme a Agência Câmara; derrubada confirmada nos dados abertos; frases literais lidas na fonte, dos dois lados; sem afirmar vigência antes da promulgação. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/lei-primeiro-emprego-congresso-derruba-veto-34-fgts-2-4-6-por-cento-inss-10-jovens-18-29-anos.jpg",
+  "credito": "Foto: Vinicius Loures/Câmara dos Deputados",
+  "alt": "Plenário da Câmara cheio durante a sessão conjunta do Congresso que votou os vetos",
+  "licenca": "Uso livre e gratuito com crédito no formato Nome do Fotógrafo/Câmara dos Deputados",
+  "origem": "https://www.camara.leg.br/midias/image/2026/12/img20261217165629790.jpg",
+  "pagina": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-21T02:28:11-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-21T02:28:11-03:00"
+}
