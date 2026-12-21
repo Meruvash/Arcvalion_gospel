@@ -1,0 +1,180 @@
+{
+ "slug": "microcredito-rural-rondonia-emater-banco-da-amazonia-300-milhoes-2027-meta-2026-superada-14-mil-familias",
+ "data": "2026-12-21",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Microcrédito rural em Rondônia deve passar de R$ 300 milhões em 2027, prevê Emater",
+ "lide": "A Emater-RO e o Banco da Amazônia renovaram na quarta-feira (16) a parceria do microcrédito rural para a agricultura familiar e projetam ultrapassar R$ 300 milhões em 2027, informou o governo de Rondônia. Em 2026, a meta era R$ 150 milhões, e foram contratados mais de R$ 200 milhões para mais de 14 mil famílias.",
+ "por_que_importa": "Para o pequeno produtor de Rondônia, o microcrédito orientado é muitas vezes a porta de entrada no crédito, porque vem com projeto feito pelo técnico da Emater. Dobrar a meta significa mais famílias investindo na propriedade com juros subsidiados e acompanhamento.",
+ "numeros": [
+  [
+   "14 mil",
+   "famílias foram atendidas pelo microcrédito rural em Rondônia em 2026",
+   "Governo de Rondônia"
+  ],
+  [
+   "40%",
+   "é o desconto do crédito subsidiado citado pelo presidente da Emater-RO",
+   "Governo de Rondônia"
+  ]
+ ],
+ "corpo": [
+  "Segundo o presidente da Emater-RO, Alessandro Pedralli da Silva, a qualidade técnica dos projetos é o que garante o uso correto do dinheiro e a capacidade de pagar as parcelas. A Emater elabora os projetos e acompanha as propriedades depois da liberação do crédito.",
+  "O superintendente do Banco da Amazônia, Carlos Henrique Salvador, apontou potencial de crescimento na região de Porto Velho, informou o News Rondônia. No Baixo Madeira, mutirões já levaram o crédito a produtores de Porto Velho e Guajará-Mirim."
+ ],
+ "no_brasil": "Quem é agricultor familiar em Rondônia deve procurar o escritório local da Emater-RO, que elabora o projeto de microcrédito, com a documentação de agricultor familiar em dia. As condições exatas de cada linha para 2027 dependem do banco e das regras do FNO para o próximo ano.",
+ "critica": [
+  {
+   "fonte": "Alessandro Pedralli da Silva, presidente da Emater-RO",
+   "texto": "Uma notícia muito boa para o produtor rural de Rondônia é o microcrédito rural, um crédito subsidiado, com 40% de desconto, descomplicado e voltado para a agricultura familiar.",
+   "citacao": true,
+   "url": "https://rondonia.ro.gov.br/parceria-entre-governo-de-ro-e-instituicao-financeira-projetam-mais-de-r-300-milhoes-em-microcredito-rural-para-2027/"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Os R$ 300 milhões são projeção, não verba garantida. Crédito barato também é dívida: sem acompanhamento e sem mercado para a produção, o agricultor pode ficar inadimplente e perder o acesso a novos financiamentos.",
+   "citacao": false,
+   "url": "https://newsrondonia.com.br/agro/2026/12/17/microcredito-rural-projeta-mais-de-r-300-milhoes-em-ro"
+  }
+ ],
+ "para_quem": [
+  "Agricultores familiares de Rondônia, inclusive do Baixo Madeira",
+  "Técnicos e escritórios locais da Emater-RO"
+ ],
+ "nao_e_para": [
+  "O valor de 2027 é meta das instituições, não orçamento aprovado"
+ ],
+ "veredito": "Crédito com assistência técnica é o jeito certo de ajudar o pequeno: o dinheiro chega com projeto e acompanhamento. Que a meta de 2027 alcance também o produtor ribeirinho, que mais demora a ser atendido.",
+ "fontes": [
+  {
+   "nome": "Governo de Rondônia: Parceria entre governo de RO e instituição financeira projetam mais de R$ 300 milhões em microcrédito rural para 2027",
+   "url": "https://rondonia.ro.gov.br/parceria-entre-governo-de-ro-e-instituicao-financeira-projetam-mais-de-r-300-milhoes-em-microcredito-rural-para-2027/",
+   "data": "17/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "News Rondônia: Microcrédito rural projeta mais de R$ 300 milhões em RO",
+   "url": "https://newsrondonia.com.br/agro/2026/12/17/microcredito-rural-projeta-mais-de-r-300-milhoes-em-ro",
+   "data": "17/12/2026",
+   "tipo": "reportagem_local"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 55,
+  "trilha": "quente",
+  "abrangencia": "rondonia",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para a agricultura familiar de Rondônia"
+  },
+  "origem": {
+   "nome": "Governo de Rondônia",
+   "url": "https://rondonia.ro.gov.br/parceria-entre-governo-de-ro-e-instituicao-financeira-projetam-mais-de-r-300-milhoes-em-microcredito-rural-para-2027/"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Meta de mais de R$ 300 milhões em crédito para agricultores familiares de todo o estado em 2027"
+   },
+   "afinidade": {
+    "pontos": 14,
+    "porque": "Pequeno produtor rural de Rondônia, inclusive ribeirinhos do Baixo Madeira"
+   },
+   "atualidade": {
+    "pontos": 11,
+    "porque": "Parceria renovada em reunião de 16/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 11,
+    "porque": "Nota oficial do governo de Rondônia e reportagem do News Rondônia com os mesmos números"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Explicamos onde o agricultor procura o crédito e o que ainda é só meta"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 2
+   },
+   "criterios": [
+    "Proximidade: Rondônia e Porto Velho (3)",
+    "Números concretos: R$ 300 milhões (2)",
+    "Utilidade: onde pedir o crédito (2)",
+    "Documento primário: nota do governo (2)",
+    "Família rural (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Parceria entre governo de RO e Instituição Financeira projetam mais de R$ 300 milhões em microcrédito rural para 2027",
+  "nucleo": "B - Rondônia",
+  "categoria": "Agro / Crédito",
+  "coleta": "2026-12-21",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na nota do governo de Rondônia e no News Rondônia",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "condições das linhas para 2027"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural Rondônia",
+   "itens": [
+    "microcrédito rural Emater-RO"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-16-fno-juros-credito-rural-2026-27-norte-rondonia-bonus-adimplencia"
+  },
+  "seo": {
+   "intencao": "saber como pegar microcrédito rural em Rondônia em 2027",
+   "entidades": [
+    "Emater-RO",
+    "Banco da Amazônia",
+    "microcrédito rural",
+    "Governo de Rondônia"
+   ],
+   "termos": [
+    "microcrédito rural Rondônia 2027",
+    "Emater-RO crédito agricultura familiar",
+    "Banco da Amazônia microcrédito"
+   ],
+   "atualizacao": "atualizar com o resultado de 2027"
+  },
+  "agro": {
+   "demanda": "Agricultor familiar com parcela de microcrédito atrasada pode precisar renegociar ou discutir a perda do desconto",
+   "prazo": "Sem prazo; metas para 2027",
+   "quem": "Agricultores familiares de Rondônia"
+  }
+ },
+ "descricao_seo": "Emater-RO e Banco da Amazônia projetam mais de R$ 300 milhões em microcrédito rural em Rondônia em 2027; em 2026 foram R$ 200 milhões.",
+ "instituicao": "Governo de Rondônia",
+ "editora": "Governo de Rondônia",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota oficial e da reportagem local, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números e falas atribuídos ao governo de Rondônia e ao News Rondônia; frase literal lida na nota oficial; o outro lado é análise marcada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/microcredito-rural-rondonia-emater-banco-da-amazonia-300-milhoes-2027-meta-2026-superada-14-mil-familias.jpg",
+  "credito": "Jules Dupré, A casa à beira da estrada, céu de tempestade (c. 1860), The Art Institute of Chicago",
+  "alt": "Pintura de Jules Dupré com uma casa de campo, árvores grandes e uma camponesa na estrada sob céu nublado",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/f4d85da1-5c80-3c7b-38cc-bf324d6ce670/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/891"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-21T02:41:28-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-21T02:41:28-03:00"
+}
