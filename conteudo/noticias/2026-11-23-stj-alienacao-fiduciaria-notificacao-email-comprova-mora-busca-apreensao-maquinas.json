@@ -28,7 +28,7 @@
  ],
  "corpo": [
   "Pela tese, o envio é efetivo quando há registro técnico verificável de que a mensagem foi aceita pelo sistema responsável pelo endereço indicado pelo devedor no contrato ou em atualização cadastral feita por ele. Depois disso, não leitura, classificação como spam ou falta de acesso não afastam a mora, salvo falha imputável ao credor.",
-  "Sem a resposta de aceitação do sistema de destino, não há envio efetivo. Demonstrado o envio, cabe ao devedor alegar e provar vício concreto. O relator foi o ministro João Otávio de Noronha, e o caso foi julgado com os REsps 2.162.311/AL e 2.190.406/AL."
+  "Sem a resposta de aceitação do sistema de destino, não há envio efetivo. Demonstrado o envio, cabe ao devedor alegar e provar vício concreto. O relator foi o ministro João Otávio de Noronha, e o caso foi julgado com os REsps 2.162.311/AL e 2.190.406/AL. Atualização (17/12): por unanimidade, a Segunda Seção reconheceu a relevância do Tema 1.488 e reafirmou a tese: basta o registro técnico de que o sistema de destino aceitou a mensagem; não leitura ou envio para a caixa de spam não afastam a mora, salvo culpa do credor."
  ],
  "no_brasil": "No regime do Decreto-Lei 911/1969, a mora decorre do simples vencimento, e a notificação só a comprova, como registra a ementa. O STJ já admitia carta enviada ao endereço do contrato, mesmo devolvida com \"ausente\" ou \"mudou-se\"; agora estende a lógica ao e-mail, no mesmo sentido do Tema 1.315.",
  "critica": [
@@ -67,6 +67,12 @@
    "nome": "Decreto-Lei 911/1969 (alienação fiduciária), art. 2º, § 2º",
    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0911.htm",
    "data": "01/10/1969",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "STJ: Relevância: notificação eletrônica é válida para comprovar mora de devedor fiduciante, fixa Segunda Seção",
+   "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17122026-Relevancia-notificacao-eletronica-e-valida-para-comprovar-mora-de-devedor-fiduciante--fixa-Segunda-Secao.aspx",
+   "data": "17/12/2026",
    "tipo": "primaria"
   }
  ],
@@ -184,8 +190,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-23T15:32:17-03:00",
+  "data": "2026-12-21T02:30:48-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-11-23T15:32:17-03:00"
+ "publicado_em": "2026-11-23T15:32:17-03:00",
+ "atualizado_em": "2026-12-21T02:30:48-03:00"
 }

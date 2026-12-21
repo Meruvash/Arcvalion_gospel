@@ -1,0 +1,194 @@
+{
+ "slug": "reforma-tributaria-stf-mantem-ibs-cbs-1-janeiro-2027-produtor-rural-pessoa-fisica-cnpj-todos-estados-boa-fe",
+ "data": "2026-12-21",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "STF mantém IBS e CBS em janeiro; produtor rural já tira CNPJ em todo o país",
+ "lide": "O Supremo manteve, por 7 votos a 3, o início da cobrança da CBS e do IBS em 1º de janeiro de 2027 e rejeitou o adiamento pedido por confederações, entre elas as da agricultura e pecuária, informou a Agência Brasil. A Receita já liberou em todos os estados a inscrição do produtor rural pessoa física no CNPJ.",
+ "por_que_importa": "Daqui a dez dias o produtor começa a conviver com os novos tributos sobre o consumo. O cadastro no CNPJ, que antes só existia em São Paulo e Alagoas, passa a ser porta de entrada para cumprir as exigências da CBS e do IBS em qualquer estado.",
+ "numeros": [
+  [
+   "7 a 3",
+   "foi o placar no plenário virtual do STF, concluído em 18 de dezembro",
+   "Agência Brasil"
+  ],
+  [
+   "10,5%",
+   "é a alíquota de referência da CBS, publicada em 10 de dezembro, segundo o voto de Luiz Fux",
+   "Agência Brasil"
+  ],
+  [
+   "412-0",
+   "é a natureza jurídica do Produtor Rural Pessoa Física na inscrição do CNPJ",
+   "Receita Federal"
+  ]
+ ],
+ "corpo": [
+  "Prevaleceu o voto do relator, Dias Toffoli. Luiz Fux, André Mendonça e Nunes Marques queriam adiar a CBS para março, por causa da noventena. A Receita afirma que a inscrição no CNPJ tem finalidade só cadastral e fiscal e não transforma a pessoa física em empresa.",
+  "Pelo Programa Nacional de Conformidade Tributária, regulamentado em 2 de dezembro pela Receita e pelo Comitê Gestor do IBS, quem agir de boa-fé diante de dúvida real sobre as regras não será multado nas obrigações acessórias. A adesão é automática, e aviso do Fisco não significa fiscalização."
+ ],
+ "no_brasil": "A decisão do STF não é definitiva quanto ao mérito das ações. O produtor deve conversar com o contador antes de janeiro, conferir a inscrição no CNPJ e responder no prazo a qualquer aviso do Fisco, condição para continuar protegido pelo programa de conformidade.",
+ "critica": [
+  {
+   "fonte": "Receita Federal",
+   "texto": "A atribuição de número de inscrição no CNPJ não confere à pessoa física a condição de empresário, sociedade empresária ou pessoa jurídica, nem a equipara a empresa.",
+   "citacao": true,
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf"
+  },
+  {
+   "fonte": "Luiz Fux, voto vencido, segundo a Agência Brasil",
+   "texto": "A alíquota da CBS foi publicada só 21 dias antes do início da cobrança, prazo que, para o ministro, fere a proteção constitucional do contribuinte contra surpresas tributárias.",
+   "citacao": false,
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
+  }
+ ],
+ "para_quem": [
+  "Produtores rurais pessoa física que vendem a produção",
+  "Contadores e cooperativas que atendem o produtor"
+ ],
+ "nao_e_para": [
+  "O mérito das ações ainda não foi julgado de forma definitiva"
+ ],
+ "veredito": "O Supremo preferiu o calendário à segurança do contribuinte. Alíquota publicada 21 dias antes da cobrança não é planejamento, é susto. O programa de boa-fé ajuda, mas quem arca com a pressa é o produtor e o contador do interior.",
+ "fontes": [
+  {
+   "nome": "Agência Brasil: STF mantém início da reforma tributária em janeiro de 2027",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027",
+   "data": "18/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Receita Federal: funcionalidades para PFAE e expansão do atendimento ao Produtor Rural (PRPF)",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-disponibiliza-funcionalidades-para-pessoas-fisicas-com-atividade-economica-pfae-e-expansao-do-atendimento-ao-produtor-rural-prpf",
+   "data": "01/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Ministério da Fazenda: Programa de conformidade reconhece boa-fé do contribuinte na transição da Reforma Tributária",
+   "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
+   "data": "02/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 62,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Tributos do campo: início da CBS e do IBS para o produtor rural"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 17,
+    "porque": "Mantém a cobrança de CBS e IBS para todo produtor que vende a partir de 1º de janeiro de 2027"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Tributação da venda da produção rural, tema que a confederação da agropecuária levou ao STF"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Julgamento concluído no plenário virtual em 18/12/2026, a dez dias da cobrança"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Reportagem da Agência Brasil com placar e votos, mais duas notas oficiais da Receita e da Fazenda"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Juntamos a decisão do STF ao que o produtor precisa fazer no cadastro e no programa de boa-fé"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 2
+   },
+   "criterios": [
+    "Ato de quem tem poder: STF decide (3)",
+    "Utilidade: o que fazer antes de janeiro (3)",
+    "Prazo: cobrança em 1º de janeiro (2)",
+    "Documento primário: notas da Receita (2)",
+    "Contraditório: votos vencidos (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "STF mantém início da reforma tributária em janeiro de 2027",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Tributos",
+  "coleta": "2026-12-21",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "placar e votos na Agência Brasil, confirmados pelo News Rondônia; cadastro e programa nas notas oficiais da Receita e da Fazenda",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "acórdão do STF, porque o portal do Supremo bloqueia leitura automática"
+  },
+  "duplicidade": {
+   "grupo": "Reforma tributária e o produtor",
+   "itens": [
+    "CBS e IBS 2027"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-01-plp-300-diferimento-ibs-cbs-venda-produto-agropecuario-audiencia-comissao-agricultura"
+  },
+  "seo": {
+   "intencao": "saber se a reforma tributária começa em janeiro e o que o produtor rural precisa fazer",
+   "entidades": [
+    "STF",
+    "CBS",
+    "IBS",
+    "Receita Federal",
+    "Comitê Gestor do IBS",
+    "Dias Toffoli",
+    "Luiz Fux"
+   ],
+   "termos": [
+    "reforma tributária produtor rural janeiro 2027",
+    "produtor rural pessoa física CNPJ",
+    "STF mantém CBS IBS"
+   ],
+   "atualizacao": "atualizar com o julgamento de mérito"
+  },
+  "agro": {
+   "demanda": "Produtor autuado por divergência nas obrigações do IBS e da CBS pode invocar o programa de boa-fé ou contestar a cobrança",
+   "prazo": "Cobrança a partir de 1º de janeiro de 2027",
+   "quem": "Produtores rurais pessoa física e cooperativas"
+  }
+ },
+ "descricao_seo": "STF mantém, por 7 a 3, CBS e IBS a partir de 1º de janeiro de 2027; Receita libera inscrição do produtor rural pessoa física no CNPJ em todo o país.",
+ "instituicao": "Supremo Tribunal Federal",
+ "editora": "Supremo Tribunal Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da reportagem e das notas oficiais, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: placar e votos atribuídos à Agência Brasil; frase literal lida na nota da Receita; a crítica do veredito mira a decisão e o prazo, não pessoas; sem orientação tributária individual. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/reforma-tributaria-stf-mantem-ibs-cbs-1-janeiro-2027-produtor-rural-pessoa-fisica-cnpj-todos-estados-boa-fe.jpg",
+  "credito": "Foto: Marcello Casal Jr/Agência Brasil",
+  "alt": "Fachada do prédio do Supremo Tribunal Federal, em Brasília, sob céu azul",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/0yqzv30KG7TtRsn93L68PcB99NQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/stf_1908200974.jpg?itok=52_tMlmZ",
+  "pagina": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-mantem-inicio-da-reforma-tributaria-em-janeiro-de-2027"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-21T02:33:25-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-21T02:33:25-03:00"
+}
