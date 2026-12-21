@@ -6,7 +6,7 @@
  "manchete": false,
  "opiniao_forte": true,
  "selo": "Boa notícia",
- "titulo": "Câmara aprova tratores no acostamento e regra do Contran para máquina agrícola grande",
+ "titulo": "Tratores no acostamento: Câmara conclui votação e projeto vai à sanção",
  "lide": "A Câmara dos Deputados aprovou nesta quinta-feira (3) o PL 8841/2017, que muda o Código de Trânsito para autorizar tratores e máquinas que puxam implementos agrícolas a usar, quando necessário, parte da faixa e do acostamento das rodovias, sem invadir a contramão. O texto vai ao Senado.",
  "por_que_importa": "Quem planta não pode depender do humor do fiscal para levar o trator até a lavoura. Mudar de uma propriedade a outra, ou chegar à área arrendada, muitas vezes exige trecho de rodovia; o projeto põe na lei onde a máquina pode andar e manda o Contran regular os veículos agrícolas maiores que o limite comum.",
  "numeros": [
@@ -31,7 +31,7 @@
   "O relator rejeitou emendas que proibiam a circulação de veículos de tração animal, por entender que a proibição sem transição teria impacto sobre quem depende deles. Também rejeitou a troca da proibição de invadir a contramão pela de invadir qualquer faixa adjacente.",
   "O texto inclui temas sem ligação com o campo: a carteira de motorista passa a ser emitida sempre no papel, no formato da carteira de identidade, e também na versão digital; e atividades de apoio a leilões, além de leilões feitos só pela internet, deixam de ser exclusivas de leiloeiros oficiais."
  ],
- "no_brasil": "O texto segue para o Senado, onde pode ser alterado; se mudar, volta à Câmara. Se virar lei, a circulação dos veículos agrícolas maiores que o limite comum ainda dependerá de norma específica do Contran.",
+ "no_brasil": "Atualização (17/12): o Senado aprovou o texto com emendas, e a Câmara rejeitou as mudanças dos senadores; o projeto foi à sanção, informou a Agência Câmara. O presidente tem 15 dias úteis para sancionar ou vetar. A circulação das máquinas agrícolas maiores ainda dependerá de norma do Contran.",
  "critica": [
   {
    "fonte": "Deputado Tião Medeiros (PP-PR), relator, no parecer às emendas de Plenário",
@@ -75,6 +75,12 @@
    "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/2155928/tramitacoes",
    "data": "03/12/2026",
    "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Câmara: Câmara aprova projeto que permite circulação de tratores em acostamento; texto segue para sanção",
+   "url": "https://www.camara.leg.br/noticias/1330807-camara-aprova-projeto-que-permite-circulacao-de-tratores-em-acostamento-texto-segue-para-sancao",
+   "data": "17/12/2026",
+   "tipo": "oficial"
   }
  ],
  "crivo": {
@@ -192,9 +198,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-04T02:38:30-03:00",
+  "data": "2026-12-21T02:35:11-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-12-04T02:33:09-03:00",
- "atualizado_em": "2026-12-04T02:38:30-03:00"
+ "atualizado_em": "2026-12-21T02:35:11-03:00"
 }
