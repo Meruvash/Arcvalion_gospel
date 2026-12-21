@@ -1,0 +1,179 @@
+{
+ "slug": "lei-15574-itr-area-calamidade-publica-safra-frustrada-pastagem-destruida-grau-utilizacao-imovel-rural",
+ "data": "2026-12-21",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "ITR: área de fazenda atingida por calamidade passa a contar como utilizada, diz lei nova",
+ "lide": "A Lei 15.574, publicada em 7 de dezembro, manda considerar como efetivamente utilizada, no cálculo do ITR, a área do imóvel rural situado em local de calamidade pública decretada no ano anterior, quando houver frustração de safra ou destruição de pastagem comprovada. A lei altera a Lei 9.393/1996, segundo a Agência Câmara.",
+ "por_que_importa": "O ITR fica mais caro quando a terra é pouco usada. Sem a regra, o produtor que perdeu a lavoura ou o pasto numa calamidade podia pagar mais imposto justamente no ano em que ficou sem renda. A lei corrige essa injustiça, mas exige prova do prejuízo.",
+ "numeros": [
+  [
+   "15.574",
+   "é o número da lei, sancionada e publicada no Diário Oficial em 7 de dezembro de 2026",
+   "Agência Câmara"
+  ],
+  [
+   "2012",
+   "foi o ano em que o projeto chegou do Senado à Câmara, onde tramitou como PL 3.083/2012",
+   "Agência Câmara"
+  ]
+ ],
+ "corpo": [
+  "Pela regra, a área afetada entra no cálculo do grau de utilização do imóvel mesmo que a calamidade tenha impedido a exploração naquele ano. Vale para áreas em local de calamidade pública decretada pelo poder público no ano anterior ao fato gerador do imposto, desde que os prejuízos sejam comprovados.",
+  "O projeto é do ex-senador Antônio Carlos Valadares. Foi aprovado pela Comissão de Constituição e Justiça da Câmara em junho de 2026 e seguiu para sanção."
+ ],
+ "no_brasil": "Quem teve perdas em município com calamidade decretada deve guardar o decreto, laudos, fotos e documentos da perda da safra ou do pasto. Eles serão a prova na declaração do ITR. A forma de comprovação ainda pode ser detalhada pela Receita Federal.",
+ "critica": [
+  {
+   "fonte": "Agência Câmara",
+   "texto": "áreas afetadas por perda de safra ou destruição de pastagens poderão ser consideradas no cálculo do grau de utilização do imóvel rural, mesmo que os danos causados pela calamidade tenham comprometido sua exploração produtiva",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1327078-lei-altera-calculo-do-itr-para-imoveis-rurais-atingidos-por-calamidade-publica"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "A regra só alcança municípios com calamidade decretada. Perdas fortes em área sem decreto, ou com decreto tardio, ficam de fora, e a exigência de comprovação pode pesar para o pequeno produtor sem laudo técnico.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/noticias/1327078-lei-altera-calculo-do-itr-para-imoveis-rurais-atingidos-por-calamidade-publica"
+  }
+ ],
+ "para_quem": [
+  "Proprietários rurais que perderam safra ou pasto em área de calamidade",
+  "Contadores que preparam a declaração do ITR"
+ ],
+ "nao_e_para": [
+  "A Receita ainda pode detalhar como a perda será comprovada"
+ ],
+ "veredito": "Lei justa e atrasada: levou 14 anos na Câmara para dizer o óbvio, que ninguém deve pagar imposto de terra parada quando foi a calamidade que parou a terra. Agora cabe à Receita não transformar a prova em novo obstáculo.",
+ "fontes": [
+  {
+   "nome": "Agência Câmara: Lei altera cálculo do ITR para imóveis rurais atingidos por calamidade pública",
+   "url": "https://www.camara.leg.br/noticias/1327078-lei-altera-calculo-do-itr-para-imoveis-rurais-atingidos-por-calamidade-publica",
+   "data": "09/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Senado Federal, Dados Abertos: Lei nº 15.574, de 7 de dezembro de 2026 (ementa oficial)",
+   "url": "https://legis.senado.leg.br/dadosabertos/legislacao/44585600",
+   "data": "07/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "atemporal",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Tributo do campo: ITR de imóvel rural atingido por calamidade"
+  },
+  "origem": {
+   "nome": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1327078-lei-altera-calculo-do-itr-para-imoveis-rurais-atingidos-por-calamidade-publica"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Vale para todo imóvel rural em área de calamidade decretada com perda de safra ou pasto comprovada"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Imposto do produtor que perdeu safra ou pasto em calamidade decretada"
+   },
+   "atualidade": {
+    "pontos": 7,
+    "porque": "Lei publicada em 7/12/2026, em vigor para as próximas declarações do ITR"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Notícia oficial da Câmara e ementa da Lei 15.574 nos dados abertos do Senado"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Explicamos o que o produtor deve guardar para provar a perda"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 2,
+    "cristao": 1
+   },
+   "criterios": [
+    "Utilidade: o que guardar para a declaração (3)",
+    "Ato de quem tem poder: lei sancionada (2)",
+    "Documento primário: ementa da lei (2)",
+    "Proximidade: produtor atingido por calamidade (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Lei altera cálculo do ITR para imóveis rurais atingidos por calamidade pública",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / ITR",
+  "coleta": "2026-12-21",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na Agência Câmara e na ementa oficial",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "regulamentação da Receita sobre a prova"
+  },
+  "duplicidade": {
+   "grupo": "ITR",
+   "itens": [
+    "Lei 15.574/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-01-pl-783-itr-area-invadida-isenta-valor-terra-nua-laudo-tecnico-relator-rondonia-comissao-agricultura"
+  },
+  "seo": {
+   "intencao": "saber como a calamidade afeta o ITR do imóvel rural",
+   "entidades": [
+    "ITR",
+    "Lei 15.574/2026",
+    "Lei 9.393/1996",
+    "Receita Federal"
+   ],
+   "termos": [
+    "ITR calamidade pública área utilizada",
+    "Lei 15.574 ITR",
+    "ITR perda de safra pastagem"
+   ],
+   "atualizacao": "atualizar se a Receita regulamentar a prova"
+  },
+  "agro": {
+   "demanda": "Produtor com ITR lançado sobre área atingida por calamidade pode pedir revisão com base na lei nova",
+   "prazo": "Próxima declaração do ITR",
+   "quem": "Proprietários rurais em municípios com calamidade decretada"
+  }
+ },
+ "descricao_seo": "Lei 15.574 manda contar como utilizada, no ITR, a área rural em calamidade pública com perda de safra ou pasto comprovada.",
+ "instituicao": "Congresso Nacional",
+ "editora": "Congresso Nacional",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da notícia oficial e da ementa da lei, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: regra descrita conforme a Agência Câmara e a ementa oficial; frase literal lida na fonte; sem orientação tributária individual. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/lei-15574-itr-area-calamidade-publica-safra-frustrada-pastagem-destruida-grau-utilizacao-imovel-rural.jpg",
+  "credito": "Rosa Bonheur, Gado em repouso numa encosta dos Alpes (1885), The Art Institute of Chicago",
+  "alt": "Pintura de Rosa Bonheur com bois deitados no pasto de uma encosta de montanha",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/efdd5540-5579-8761-fd1d-af318f65a0a6/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/39542"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-21T02:36:59-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-21T02:36:59-03:00"
+}

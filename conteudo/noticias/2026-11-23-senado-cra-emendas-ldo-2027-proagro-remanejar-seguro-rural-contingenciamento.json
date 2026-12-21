@@ -6,7 +6,7 @@
  "manchete": false,
  "opiniao_forte": true,
  "selo": "Vale acompanhar",
- "titulo": "Emendas do Senado à LDO 2027 permitem tirar dinheiro do Proagro para o seguro rural",
+ "titulo": "LDO 2027 aprovada protege seguro rural e defesa agropecuária contra bloqueio de verba",
  "lide": "A Comissão de Agricultura do Senado aprovou, na quarta-feira (18), 19 emendas ao projeto da LDO 2027. Entre elas, texto da senadora Tereza Cristina (PP-MS) permite reforçar a subvenção ao seguro rural com dinheiro remanejado do Proagro, desde que preservada a capacidade do programa, e outras emendas blindam a subvenção contra bloqueios de verba.",
  "por_que_importa": "Cobertor curto não esquenta duas lavouras. Seguro rural e Proagro protegem o mesmo produtor contra a mesma seca; tirar de um para pôr no outro só ajuda se o Proagro não ficar no limite, e desde janeiro o programa pode travar novos contratos por município quando o orçamento aperta.",
  "numeros": [
@@ -30,7 +30,7 @@
   "A emenda sobre o Proagro diz que o remanejamento deve preservar a capacidade operacional, financeira e atuarial do programa, sem cortar recursos a ponto de comprometer sua execução ou as operações já contratadas. Outras emendas da senadora tiram a subvenção ao seguro rural da limitação de empenho, citando a Lei 15.526, e impedem que essas verbas sirvam de fonte para cancelamentos.",
   "A comissão também aprovou emenda que protege da limitação de empenho a assistência técnica e extensão rural do Ministério da Agricultura. O relator das emendas foi o senador Zequinha Marinho. Os textos seguem para a Comissão Mista de Orçamento, que decide o que entra no relatório."
  ],
- "no_brasil": "Em audiência na Comissão Mista de Orçamento, também em 18 de novembro, a assessora da CNA Isabel Mendes de Faria atribuiu parte da alta da inadimplência à redução dos recursos para o seguro agrícola. Pela Resolução CMN 5.275, o Proagro pode bloquear novos enquadramentos por município quando perdas e riscos passam de 80% do orçamento do programa.",
+ "no_brasil": "Atualização (17/12): o Congresso aprovou a LDO 2027 e incluiu entre as despesas que não podem ser contingenciadas o seguro rural, a defesa agropecuária e a pesquisa da Embrapa, informou a Agência Câmara. O texto vai à sanção, e o presidente pode vetar trechos.",
  "critica": [
   {
    "fonte": "Emenda CRA001 ao PLDO 2027, da senadora Tereza Cristina (PP-MS)",
@@ -86,6 +86,12 @@
    "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=5275",
    "data": "18/12/2025",
    "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Câmara: Congresso aprova os projetos da LDO e do Orçamento de 2027",
+   "url": "https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027",
+   "data": "17/12/2026",
+   "tipo": "oficial"
   }
  ],
  "crivo": {
@@ -200,8 +206,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-23T15:11:38-03:00",
+  "data": "2026-12-21T02:36:10-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-11-23T15:11:38-03:00"
+ "publicado_em": "2026-11-23T15:11:38-03:00",
+ "atualizado_em": "2026-12-21T02:36:10-03:00"
 }
