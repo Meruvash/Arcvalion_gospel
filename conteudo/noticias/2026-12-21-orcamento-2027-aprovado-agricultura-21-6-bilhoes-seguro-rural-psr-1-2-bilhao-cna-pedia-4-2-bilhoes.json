@@ -1,0 +1,194 @@
+{
+ "slug": "orcamento-2027-aprovado-agricultura-21-6-bilhoes-seguro-rural-psr-1-2-bilhao-cna-pedia-4-2-bilhoes",
+ "data": "2026-12-21",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Orçamento de 2027 aprovado reserva R$ 1,2 bilhão ao seguro rural; CNA pedia R$ 4,2 bilhões",
+ "lide": "O Congresso aprovou na quinta-feira (17) o Orçamento de 2027. Pelo relatório setorial da Comissão Mista de Orçamento, as áreas de agricultura, agricultura familiar e pesca somam R$ 21,6 bilhões, e a subvenção ao seguro rural tem R$ 1,2 bilhão, informou a CNN Brasil. A CNA havia pedido mais R$ 3 bilhões.",
+ "por_que_importa": "O seguro rural é o que segura o produtor quando o clima destrói a safra, e a própria regra de renegociação de custeio passou a exigir seguro ou Proagro. Com verba abaixo do que o setor pede, a subvenção pode acabar antes de chegar a todos que querem contratar.",
+ "numeros": [
+  [
+   "R$ 13,58 bi",
+   "vão para o Ministério da Agricultura; R$ 7,65 bi para o MDA e R$ 392,9 mi para a Pesca",
+   "CNN Brasil, relatório setorial"
+  ],
+  [
+   "10%",
+   "é quanto o valor do seguro rural supera o previsto na proposta de 2026",
+   "CNN Brasil"
+  ],
+  [
+   "R$ 207,9 mi",
+   "é a verba de modernização da defesa agropecuária; a CNA pedia R$ 450 milhões",
+   "CNN Brasil"
+  ]
+ ],
+ "corpo": [
+  "O relatório setorial acolheu 332 de 333 emendas e acrescentou R$ 1,43 bilhão à área. A Embrapa fica com cerca de R$ 6 bilhões. Os números ainda podiam mudar no relatório-geral do senador Eduardo Braga (MDB-AM), aprovado com a lei.",
+  "Na LDO de 2027, aprovada na mesma sessão, o seguro rural, a defesa agropecuária e a pesquisa da Embrapa entraram na lista de despesas que não podem ser contingenciadas, informou a Agência Câmara. As duas leis vão à sanção."
+ ],
+ "no_brasil": "O valor final por programa só fica certo com a sanção e a publicação da lei orçamentária. O produtor que pretende contratar seguro com subvenção deve procurar a seguradora ou o banco logo no início da safra, antes que a verba se esgote.",
+ "critica": [
+  {
+   "fonte": "Agência Câmara",
+   "texto": "O texto aprovado também incluiu despesas com regulação e fiscalização no âmbito das agências reguladoras; ações de pesquisa e manutenção da infraestrutura da Embrapa; defesa agropecuária e seguro rural.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "O governo trabalha com limite de despesas apertado, e o valor do seguro já é 28% maior que o autorizado para 2026, segundo a CNN Brasil. Mais dinheiro para a subvenção exigiria cortar outra despesa.",
+   "citacao": false,
+   "url": "https://www.cnnbrasil.com.br/agro/congresso-vota-orcamento-de-2027-com-r-216-bi-para-agricultura-e-pesca/"
+  }
+ ],
+ "para_quem": [
+  "Produtores que contratam seguro rural com subvenção",
+  "Cooperativas e corretoras de seguro agrícola"
+ ],
+ "nao_e_para": [
+  "O valor final do seguro depende da lei sancionada e publicada"
+ ],
+ "veredito": "Blindar o seguro rural contra bloqueio foi acerto. Mas R$ 1,2 bilhão para um país que planta em todas as estações é pouco. Com El Niño no horizonte, economizar no seguro hoje pode custar renegociação de dívida amanhã.",
+ "fontes": [
+  {
+   "nome": "CNN Brasil: Congresso vota Orçamento de 2027 com R$ 21,6 bi para Agricultura e Pesca",
+   "url": "https://www.cnnbrasil.com.br/agro/congresso-vota-orcamento-de-2027-com-r-216-bi-para-agricultura-e-pesca/",
+   "data": "17/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Agência Câmara: Congresso aprova os projetos da LDO e do Orçamento de 2027",
+   "url": "https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027",
+   "data": "17/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Congresso Nacional, Dados Abertos: PLN 24/2026 (Orçamento de 2027), aprovado o substitutivo",
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=PLN&numero=24&ano=2026",
+   "data": "17/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 56,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Verba do seguro rural e da política agrícola no Orçamento de 2027"
+  },
+  "origem": {
+   "nome": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/agro/congresso-vota-orcamento-de-2027-com-r-216-bi-para-agricultura-e-pesca/"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 16,
+    "porque": "Define quanto a União paga do prêmio do seguro rural para produtores de todo o país em 2027"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Seguro rural e Proagro, proteção do produtor contra perdas de safra"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Orçamento aprovado pelo Congresso em 17/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 10,
+    "porque": "Aprovação nos dados abertos e na Agência Câmara; valores do relatório setorial pela CNN Brasil"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Juntamos a verba da LOA à blindagem da LDO e ao que o produtor deve fazer"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 1
+   },
+   "criterios": [
+    "Números concretos: R$ 1,2 bilhão (2)",
+    "Ato de quem tem poder: Congresso aprova (3)",
+    "Utilidade: quando contratar o seguro (2)",
+    "Contraditório: CNA e limite fiscal (2)",
+    "Documento primário: PLN 24/2026 (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Congresso vota Orçamento de 2027 com R$ 21,6 bi para Agricultura e Pesca",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Seguro rural",
+  "coleta": "2026-12-21",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "aprovação conferida nos dados abertos e na Agência Câmara; valores do relatório setorial pela CNN Brasil",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "valor final do PSR no autógrafo da lei"
+  },
+  "duplicidade": {
+   "grupo": "Seguro rural 2027",
+   "itens": [
+    "PSR 2027",
+    "LOA 2027"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-23-senado-cra-emendas-ldo-2027-proagro-remanejar-seguro-rural-contingenciamento"
+  },
+  "seo": {
+   "intencao": "saber quanto o Orçamento de 2027 reserva para o seguro rural",
+   "entidades": [
+    "PSR",
+    "seguro rural",
+    "Orçamento 2027",
+    "CNA",
+    "Comissão Mista de Orçamento",
+    "Eduardo Braga"
+   ],
+   "termos": [
+    "seguro rural 2027 orçamento",
+    "PSR 1,2 bilhão",
+    "orçamento agricultura 2027"
+   ],
+   "atualizacao": "atualizar com a lei sancionada"
+  },
+  "agro": {
+   "demanda": "Produtor sem subvenção por falta de verba pode ter dificuldade para cumprir a exigência de seguro na renegociação de custeio",
+   "prazo": "Safra 2027",
+   "quem": "Produtores que contratam seguro rural"
+  }
+ },
+ "descricao_seo": "Orçamento de 2027 aprovado pelo Congresso reserva R$ 1,2 bilhão à subvenção do seguro rural e R$ 21,6 bilhões à agricultura e à pesca.",
+ "instituicao": "Congresso Nacional",
+ "editora": "Congresso Nacional",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das reportagens e dos dados abertos, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: valores atribuídos ao relatório setorial via CNN Brasil, com a ressalva de que podem ter mudado; aprovação conferida em fonte oficial; frase literal lida na Agência Câmara. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/orcamento-2027-aprovado-agricultura-21-6-bilhoes-seguro-rural-psr-1-2-bilhao-cna-pedia-4-2-bilhoes.jpg",
+  "credito": "Claude Monet, Medas de trigo (fim do dia, outono) (1890-91), The Art Institute of Chicago",
+  "alt": "Pintura de Monet com medas de trigo num campo ao fim do dia, com luz de outono",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/4c364c64-2108-4e19-5fc5-1ab26ba924a7/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/14624"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-21T02:43:35-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-21T02:43:35-03:00"
+}
