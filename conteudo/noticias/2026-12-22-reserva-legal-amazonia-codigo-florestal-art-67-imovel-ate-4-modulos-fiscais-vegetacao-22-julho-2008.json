@@ -1,0 +1,181 @@
+{
+ "slug": "reserva-legal-amazonia-codigo-florestal-art-67-imovel-ate-4-modulos-fiscais-vegetacao-22-julho-2008",
+ "data": "2026-12-22",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Informativo",
+ "titulo": "Reserva legal na Amazônia: sítio de até 4 módulos mantém a mata que tinha em 2008",
+ "lide": "Na Amazônia Legal, a regra geral do Código Florestal manda manter 80% do imóvel em área de floresta como reserva legal. Mas o artigo 67 da Lei 12.651/2012 abre exceção: imóveis que tinham até 4 módulos fiscais em 22 de julho de 2008 cumprem a reserva com a vegetação nativa que existia naquela data.",
+ "por_que_importa": "Quem imagina que terá de reflorestar o sítio até chegar aos 80% deve conferir a data de 2008. Para quem se enquadra, a lei diz que vale a mata daquela época, sem obrigação de recompor o resto. Conhecer a regra evita gasto e ajuda na regularização exigida para o crédito.",
+ "numeros": [
+  [
+   "80%",
+   "é a reserva legal mínima de imóvel em área de floresta na Amazônia Legal; 35% no cerrado e 20% em campos gerais",
+   "Lei 12.651/2012, art. 12"
+  ],
+  [
+   "4 módulos",
+   "fiscais é o limite de tamanho do imóvel, medido em 22 de julho de 2008, para usar a exceção",
+   "Lei 12.651/2012, art. 67"
+  ]
+ ],
+ "corpo": [
+  "A exceção vale para quem tinha vegetação nativa abaixo do percentual do artigo 12. A reserva passa a ser a área com mata existente em 22 de julho de 2008, e ficam proibidas novas conversões para lavoura ou pasto. O tamanho e a situação de 2008 é que contam, não os de hoje.",
+  "O artigo 68 trata de outro caso: quem desmatou respeitando o percentual exigido na época fica dispensado de recompor até o percentual atual. Essas situações podem ser provadas com documentos, como registros de comercialização e descrição histórica da ocupação."
+ ],
+ "no_brasil": "A regularização passa pelo Cadastro Ambiental Rural. O produtor deve informar no CAR a situação do imóvel em 22 de julho de 2008, com documentos e imagens daquela época, e não fazer nova abertura na área de mata remanescente.",
+ "critica": [
+  {
+   "fonte": "Lei 12.651/2012, art. 67",
+   "texto": "a Reserva Legal será constituída com a área ocupada com a vegetação nativa existente em 22 de julho de 2008, vedadas novas conversões para uso alternativo do solo",
+   "citacao": true,
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2012/lei-12651-25-maio-2012-613076-normaatualizada-pl.html"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "O marco de 2008 é criticado por quem o vê como perdão a desmatamento antigo. A lei, porém, só reconhece a situação daquela data e proíbe qualquer nova abertura na mata que restou.",
+   "citacao": false,
+   "url": "https://crusoe.com.br/entretenimento/reserva-legal-amazonia-sitio-2008/"
+  }
+ ],
+ "para_quem": [
+  "Pequenos produtores e sitiantes da Amazônia Legal, inclusive de Rondônia",
+  "Técnicos que fazem o CAR e a regularização ambiental"
+ ],
+ "nao_e_para": [
+  "Não autoriza novo desmatamento: a mata de 2008 tem de ser mantida"
+ ],
+ "veredito": "Lei boa é a que o produtor conhece. A exceção de 2008 dá segurança ao pequeno que já ocupava a terra antes do Código atual. Cabe aos órgãos ambientais aplicá-la sem exigir reflorestamento que a lei não pede.",
+ "fontes": [
+  {
+   "nome": "Lei 12.651/2012 (Código Florestal), texto atualizado no portal da Câmara dos Deputados",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2012/lei-12651-25-maio-2012-613076-normaatualizada-pl.html",
+   "data": "25/05/2012",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Revista Crusoé: Família que regulariza um sítio na Amazônia Legal precisa olhar para 2008",
+   "url": "https://crusoe.com.br/entretenimento/reserva-legal-amazonia-sitio-2008/",
+   "data": "22/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 51,
+  "trilha": "atemporal",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Regularização ambiental do imóvel rural, exigida para o crédito, na Amazônia Legal"
+  },
+  "origem": {
+   "nome": "Revista Crusoé",
+   "url": "https://crusoe.com.br/entretenimento/reserva-legal-amazonia-sitio-2008/"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Vale para todos os imóveis de até 4 módulos fiscais da Amazônia Legal com mata abaixo de 80%"
+   },
+   "afinidade": {
+    "pontos": 14,
+    "porque": "Pequeno produtor de Rondônia e da Amazônia Legal em regularização"
+   },
+   "atualidade": {
+    "pontos": 5,
+    "porque": "Norma em vigor desde 2012, retomada em reportagem de 22/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Texto dos artigos 12, 67 e 68 da Lei 12.651/2012 lido no portal da Câmara"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Explicamos a exceção de 2008 para o pequeno produtor de Rondônia"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 7,
+    "viral": 2,
+    "cristao": 1
+   },
+   "criterios": [
+    "Utilidade: o que vale para o sítio (3)",
+    "Proximidade: Amazônia Legal e Rondônia (3)",
+    "Documento primário: texto da lei (2)",
+    "Números concretos: 80% e 4 módulos (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Família que regulariza um sítio na Amazônia Legal precisa olhar para 2008 antes de aplicar a regra dos 80% de reserva legal",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Código Florestal",
+  "coleta": "2026-12-22",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "artigos conferidos no texto da lei",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "regras estaduais de Rondônia sobre o PRA"
+  },
+  "duplicidade": {
+   "grupo": "Código Florestal e CAR",
+   "itens": [
+    "art. 67 da Lei 12.651/2012"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-09-meu-imovel-rural-car-cna-senar-mgi-acordo-orientacao-produtores-pre-requisitos-credito-rural"
+  },
+  "seo": {
+   "intencao": "saber quanto de reserva legal o pequeno imóvel da Amazônia precisa ter",
+   "entidades": [
+    "Código Florestal",
+    "Lei 12.651/2012",
+    "reserva legal",
+    "Amazônia Legal",
+    "CAR",
+    "módulo fiscal"
+   ],
+   "termos": [
+    "reserva legal 80% Amazônia pequeno produtor",
+    "artigo 67 Código Florestal 2008",
+    "reserva legal 4 módulos fiscais"
+   ],
+   "atualizacao": "atualizar se houver mudança no Código Florestal"
+  },
+  "agro": {
+   "demanda": "Produtor autuado ou com CAR pendente por exigência de recompor reserva além da regra de 2008 pode contestar a exigência",
+   "prazo": "Sem prazo",
+   "quem": "Imóveis de até 4 módulos fiscais na Amazônia Legal"
+  }
+ },
+ "descricao_seo": "Código Florestal: imóvel de até 4 módulos fiscais na Amazônia Legal cumpre a reserva legal com a mata que tinha em 22 de julho de 2008.",
+ "instituicao": "Congresso Nacional",
+ "editora": "Congresso Nacional",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do texto da lei, organização das regras e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: regras transcritas do texto da lei, sem orientação para caso individual; frase literal lida na lei; o outro lado apresenta a crítica ambientalista como posição geral, sem atribuir a pessoa. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/reserva-legal-amazonia-codigo-florestal-art-67-imovel-ate-4-modulos-fiscais-vegetacao-22-julho-2008.jpg",
+  "credito": "Édouard Vuillard, Paisagem: janela com vista para o bosque (1899), The Art Institute of Chicago",
+  "alt": "Pintura de Vuillard com uma casa de campo, lavouras e um bosque denso numa paisagem de colinas",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/a1dc6109-6e0c-7801-ebe8-8c95fec2c4e4/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/109926"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-22T02:32:13-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-22T02:32:13-03:00"
+}
