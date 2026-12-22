@@ -1,0 +1,189 @@
+{
+ "slug": "stf-gilmar-homologa-acordo-uniao-rondonia-1-bilhao-divida-transposicao-servidores-ex-territorio-aco-3193",
+ "data": "2026-12-22",
+ "categoria": "politica-e-sociedade",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "STF homologa acordo que tira R$ 1 bilhão da dívida de Rondônia com a União",
+ "lide": "O ministro Gilmar Mendes, do STF, homologou o acordo em que a União paga R$ 1 bilhão a Rondônia, abatendo da dívida do estado, pelos salários de servidores do antigo Território Federal que o estado bancou enquanto esperavam a transposição, informou a Agência Brasil na segunda-feira (21). O processo envolve mais de 5 mil servidores.",
+ "por_que_importa": "É dinheiro que Rondônia gastou por anos com servidores que eram responsabilidade da União. Em vez de virar precatório, o valor reduz as parcelas da dívida até 2048, o que pode abrir espaço no orçamento do estado para saúde, educação e segurança.",
+ "numeros": [
+  [
+   "R$ 2,86 bi",
+   "é o saldo devedor do contrato de refinanciamento da dívida de Rondônia com a União",
+   "AGU"
+  ],
+  [
+   "1,6 mil",
+   "termos de opção pela transposição ainda pendentes, que a União deve analisar até 31 de julho de 2028",
+   "AGU"
+  ],
+  [
+   "2 milhões",
+   "de lançamentos de folha de pagamento foram analisados pela AGU para chegar ao valor",
+   "AGU"
+  ]
+ ],
+ "corpo": [
+  "O acordo foi assinado em 10 de dezembro, em Brasília, pela AGU, pelo Ministério da Gestão e pelo governo de Rondônia, e encerra a fase de cumprimento da Ação Cível Originária 3.193. A ação chegou ao STF em 2018, e a União foi condenada de forma definitiva em fevereiro de 2024 a concluir as análises e ressarcir o estado.",
+  "Segundo a AGU, o valor cobre as obrigações vencidas e as que ainda venceriam, e a redução vale de forma uniforme para as parcelas até 2048."
+ ],
+ "no_brasil": "Para os servidores do ex-território que ainda aguardam a transposição, o compromisso da União é concluir a análise dos pedidos pendentes até julho de 2028. Quem tem termo de opção em andamento deve acompanhar o processo no Ministério da Gestão.",
+ "critica": [
+  {
+   "fonte": "AGU",
+   "texto": "Em vez de gerar precatórios ou desembolso imediato em espécie, o crédito será utilizado para amortizar o contrato de refinanciamento da dívida de Rondônia com a União, cujo saldo devedor supera R$ 2,86 bilhões.",
+   "citacao": true,
+   "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/uniao-e-rondonia-celebram-acordo-de-r-1-bilhao-sobre-transposicao-de-servidores"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Abater a dívida alivia as parcelas, mas não põe dinheiro novo no caixa agora. E o prazo de 2028 para os 1,6 mil pedidos pendentes prolonga a espera de servidores que aguardam a transposição há anos.",
+   "citacao": false,
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia"
+  }
+ ],
+ "para_quem": [
+  "Servidores do antigo Território Federal de Rondônia e suas famílias",
+  "Contribuintes de Rondônia"
+ ],
+ "nao_e_para": [
+  "Não é dinheiro novo em caixa: o valor abate parcelas da dívida até 2048"
+ ],
+ "veredito": "Acordo sensato: Rondônia recebe o que pagou no lugar da União, sem fila de precatório, e usa para diminuir dívida. Agora a União precisa cumprir o prazo de 2028 e encerrar de vez a espera dos servidores.",
+ "fontes": [
+  {
+   "nome": "AGU: União e Rondônia celebram acordo sobre reenquadramento de servidores",
+   "url": "https://www.gov.br/agu/pt-br/comunicacao/noticias/uniao-e-rondonia-celebram-acordo-de-r-1-bilhao-sobre-transposicao-de-servidores",
+   "data": "10/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: STF aprova acordo de R$ 1 bilhão entre União e Rondônia",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia",
+   "data": "21/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Governo de Rondônia: Governo de RO garante R$ 1 bilhão em acordo entre Estado e União",
+   "url": "https://rondonia.ro.gov.br/governo-de-ro-garante-r-1-bilhao-em-acordo-entre-estado-e-uniao-apos-atuacao-juridica-sobre-transposicao-de-servidores/",
+   "data": "11/12/2026",
+   "tipo": "oficial"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 60,
+  "trilha": "quente",
+  "abrangencia": "rondonia",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Dívida pública de Rondônia e direitos de servidores do ex-território"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 16,
+    "porque": "R$ 1 bilhão abatido da dívida estadual e mais de 5 mil servidores envolvidos"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Contas públicas de Rondônia, tema direto do leitor local"
+   },
+   "atualidade": {
+    "pontos": 13,
+    "porque": "Homologação pelo STF noticiada em 21/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Nota oficial da AGU com os termos do acordo, nota do governo de Rondônia e reportagem da Agência Brasil sobre a homologação"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Explicamos o que muda para os servidores que ainda esperam a transposição"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 7,
+    "viral": 4,
+    "cristao": 1
+   },
+   "criterios": [
+    "Proximidade: Rondônia (3)",
+    "Números concretos: R$ 1 bilhão (2)",
+    "Ato de quem tem poder: STF homologa (3)",
+    "Documento primário: nota da AGU (2)",
+    "Utilidade: prazo dos servidores (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "STF aprova acordo de R$ 1 bilhão entre União e Rondônia",
+  "nucleo": "B - Rondônia",
+  "categoria": "Política / Rondônia",
+  "coleta": "2026-12-22",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "termos conferidos na AGU e no governo de Rondônia; homologação na Agência Brasil, repetida pelo Rondoniaovivo e O Observador",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data exata da decisão de homologação, porque o portal do STF bloqueia leitura automática"
+  },
+  "duplicidade": {
+   "grupo": "Dívida de Rondônia",
+   "itens": [
+    "ACO 3.193"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-16-rondonia-transicao-marcos-rogerio-relatorio-fila-saude-501-mil-escolas-71-por-cento-reforma-deficit-policiais"
+  },
+  "seo": {
+   "intencao": "saber o que é o acordo de R$ 1 bilhão entre Rondônia e a União",
+   "entidades": [
+    "STF",
+    "Gilmar Mendes",
+    "AGU",
+    "Jorge Messias",
+    "Marcos Rocha",
+    "ACO 3.193",
+    "Território Federal de Rondônia"
+   ],
+   "termos": [
+    "acordo União Rondônia 1 bilhão",
+    "transposição servidores ex-território Rondônia",
+    "dívida Rondônia União abatimento"
+   ],
+   "atualizacao": "atualizar com o andamento das transposições"
+  }
+ },
+ "descricao_seo": "Gilmar Mendes homologa acordo em que a União abate R$ 1 bilhão da dívida de Rondônia pelos salários de servidores do ex-território.",
+ "instituicao": "Supremo Tribunal Federal",
+ "editora": "Supremo Tribunal Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das notas oficiais e da reportagem, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: termos do acordo conforme a AGU; homologação atribuída à Agência Brasil; frase literal lida na nota da AGU; sem crítica a pessoas. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/stf-gilmar-homologa-acordo-uniao-rondonia-1-bilhao-divida-transposicao-servidores-ex-territorio-aco-3193.jpg",
+  "credito": "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil (arquivo)",
+  "alt": "Estátua da Justiça diante do prédio do Supremo Tribunal Federal, em Brasília",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/_ySG1aHdaiHYYOOqRdSCtKACC3Y=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/11042023-pzzb9223.jpg?itok=WHuCJnUV",
+  "pagina": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/stf-aprova-acordo-de-r-1-bilhao-entre-uniao-e-rondonia"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-22T02:29:10-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-22T02:29:10-03:00"
+}
