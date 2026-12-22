@@ -6,13 +6,13 @@
  "manchete": false,
  "opiniao_forte": true,
  "selo": "Vale acompanhar",
- "titulo": "STF mantém IBS e CBS em janeiro; produtor rural já tira CNPJ em todo o país",
- "lide": "O Supremo manteve, por 7 votos a 3, o início da cobrança da CBS e do IBS em 1º de janeiro de 2027 e rejeitou o adiamento pedido por confederações, entre elas as da agricultura e pecuária, informou a Agência Brasil. A Receita já liberou em todos os estados a inscrição do produtor rural pessoa física no CNPJ.",
- "por_que_importa": "Daqui a dez dias o produtor começa a conviver com os novos tributos sobre o consumo. O cadastro no CNPJ, que antes só existia em São Paulo e Alagoas, passa a ser porta de entrada para cumprir as exigências da CBS e do IBS em qualquer estado.",
+ "titulo": "Cobrança de IBS e CBS passa para março após acordo no STF; produtor já tira CNPJ",
+ "lide": "Depois de manter, por 7 a 3, o início da reforma tributária em janeiro, o STF mudou o calendário: o ministro Dias Toffoli homologou na segunda-feira (21) acordo entre governo e confederações, entre elas as da agropecuária, e a cobrança da CBS e do IBS passa a 1º de março de 2027, informou a Agência Brasil.",
+ "por_que_importa": "O produtor ganha dois meses antes de conviver com os novos tributos sobre o consumo. O cadastro no CNPJ, que antes só existia em São Paulo e Alagoas, passa a ser a porta de entrada para cumprir as exigências da CBS e do IBS em qualquer estado.",
  "numeros": [
   [
-   "7 a 3",
-   "foi o placar no plenário virtual do STF, concluído em 18 de dezembro",
+   "1º de março",
+   "é a nova data de início da cobrança da CBS, do IBS e do Imposto Seletivo, pelo acordo homologado em 21/12",
    "Agência Brasil"
   ],
   [
@@ -27,10 +27,10 @@
   ]
  ],
  "corpo": [
-  "Prevaleceu o voto do relator, Dias Toffoli. Luiz Fux, André Mendonça e Nunes Marques queriam adiar a CBS para março, por causa da noventena. A Receita afirma que a inscrição no CNPJ tem finalidade só cadastral e fiscal e não transforma a pessoa física em empresa.",
+  "Até o fim de fevereiro seguem PIS, Cofins, IPI, ICMS e ISS. Flávio Dino pediu destaque, e o caso irá ao plenário físico, mas o adiamento continua valendo. A Receita afirma que a inscrição do produtor no CNPJ tem finalidade só cadastral e fiscal e não transforma a pessoa física em empresa.",
   "Pelo Programa Nacional de Conformidade Tributária, regulamentado em 2 de dezembro pela Receita e pelo Comitê Gestor do IBS, quem agir de boa-fé diante de dúvida real sobre as regras não será multado nas obrigações acessórias. A adesão é automática, e aviso do Fisco não significa fiscalização."
  ],
- "no_brasil": "A decisão do STF não é definitiva quanto ao mérito das ações. O produtor deve conversar com o contador antes de janeiro, conferir a inscrição no CNPJ e responder no prazo a qualquer aviso do Fisco, condição para continuar protegido pelo programa de conformidade.",
+ "no_brasil": "Atualização (21/12): o adiamento para março vale desde já, mas o plenário ainda pode rever a decisão, e o mérito das ações não foi julgado. O produtor deve conversar com o contador, conferir a inscrição no CNPJ e responder no prazo a qualquer aviso do Fisco.",
  "critica": [
   {
    "fonte": "Receita Federal",
@@ -50,9 +50,9 @@
   "Contadores e cooperativas que atendem o produtor"
  ],
  "nao_e_para": [
-  "O mérito das ações ainda não foi julgado de forma definitiva"
+  "O plenário do STF ainda vai analisar o acordo, em data a definir"
  ],
- "veredito": "O Supremo preferiu o calendário à segurança do contribuinte. Alíquota publicada 21 dias antes da cobrança não é planejamento, é susto. O programa de boa-fé ajuda, mas quem arca com a pressa é o produtor e o contador do interior.",
+ "veredito": "O vaivém do calendário mostra o problema: alíquota publicada em cima da hora e data de cobrança decidida por acordo às vésperas do prazo. Dois meses a mais ajudam, mas quem planeja safra precisa de regra estável, não de susto em dezembro.",
  "fontes": [
   {
    "nome": "Agência Brasil: STF mantém início da reforma tributária em janeiro de 2027",
@@ -71,6 +71,12 @@
    "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria",
    "data": "02/12/2026",
    "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Dino pede destaque, e STF levará reforma tributária ao plenário físico",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
+   "data": "21/12/2026",
+   "tipo": "reportagem"
   }
  ],
  "crivo": {
@@ -97,7 +103,7 @@
    },
    "atualidade": {
     "pontos": 13,
-    "porque": "Julgamento concluído no plenário virtual em 18/12/2026, a dez dias da cobrança"
+    "porque": "Placar de 7 a 3 em 18/12/2026 e acordo homologado por Toffoli em 21/12/2026, que adiou a cobrança para março"
    },
    "comprovacao": {
     "pontos": 12,
@@ -163,11 +169,11 @@
   },
   "agro": {
    "demanda": "Produtor autuado por divergência nas obrigações do IBS e da CBS pode invocar o programa de boa-fé ou contestar a cobrança",
-   "prazo": "Cobrança a partir de 1º de janeiro de 2027",
+   "prazo": "Cobrança a partir de 1º de março de 2027, pelo acordo homologado",
    "quem": "Produtores rurais pessoa física e cooperativas"
   }
  },
- "descricao_seo": "STF mantém, por 7 a 3, CBS e IBS a partir de 1º de janeiro de 2027; Receita libera inscrição do produtor rural pessoa física no CNPJ em todo o país.",
+ "descricao_seo": "Acordo homologado no STF adia para 1º de março de 2027 a cobrança de CBS e IBS; Receita já inscreve produtor rural pessoa física no CNPJ.",
  "instituicao": "Supremo Tribunal Federal",
  "editora": "Supremo Tribunal Federal",
  "estudos": [],
@@ -187,8 +193,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-21T02:33:25-03:00",
+  "data": "2026-12-22T02:27:04-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-21T02:33:25-03:00"
+ "publicado_em": "2026-12-21T02:33:25-03:00",
+ "atualizado_em": "2026-12-22T02:27:04-03:00"
 }
