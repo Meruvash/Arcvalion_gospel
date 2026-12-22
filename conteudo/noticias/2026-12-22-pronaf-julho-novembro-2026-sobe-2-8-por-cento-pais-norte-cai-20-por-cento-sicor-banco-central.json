@@ -1,0 +1,186 @@
+{
+ "slug": "pronaf-julho-novembro-2026-sobe-2-8-por-cento-pais-norte-cai-20-por-cento-sicor-banco-central",
+ "data": "2026-12-22",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Pronaf cresce 2,8% no país nesta safra, mas cai 20% na Região Norte",
+ "lide": "A agricultura familiar contratou R$ 35,86 bilhões pelo Pronaf de julho a novembro de 2026, alta de 2,8% sobre o mesmo período de 2025, mostram dados do Banco Central levantados pelo portal. No Norte, o valor caiu 20,3%, de R$ 2,73 bilhões para R$ 2,17 bilhões, e o número de contratos recuou 12,6%.",
+ "por_que_importa": "O Pronaf é o crédito de juro baixo da família do campo. Enquanto Sul e Nordeste ampliaram o volume, o Norte ficou com R\\$ 555 milhões a menos nos cinco primeiros meses da safra. É sinal de que o atendimento na região precisa de atenção.",
+ "numeros": [
+  [
+   "-6%",
+   "foi a queda no número de contratos do Pronaf no país, de 970.701 para 912.459",
+   "Banco Central, Sicor"
+  ],
+  [
+   "+8,1%",
+   "foi a alta do valor no Nordeste; no Sul, +5,6%; no Centro-Oeste, -5%",
+   "Banco Central, Sicor"
+  ],
+  [
+   "R$ 39,3 mil",
+   "é o valor médio por contrato em 2026, contra R$ 35,9 mil em 2025",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma, para o programa Pronaf, as operações registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. O custeio subiu 6,1%, para R$ 17,83 bilhões, e o investimento, 1,7%, para R$ 16,80 bilhões.",
+  "Com menos contratos e valor maior, o crédito médio subiu. O Sul continua com mais da metade do dinheiro do programa: R$ 19,41 bilhões no período, segundo os mesmos dados."
+ ],
+ "no_brasil": "Em Rondônia, o valor do Pronaf caiu 16% no período, mas o número de contratos subiu, sinal de operações menores, como o microcrédito. O agricultor familiar com o CAF em dia pode procurar o banco ou a Emater para custeio e investimento da próxima safra.",
+ "critica": [
+  {
+   "fonte": "Banco Central, sobre a Matriz de Dados do Crédito Rural",
+   "texto": "Como a base de dados é atualizada diariamente com novos registros e revisões, os valores reportados podem variar dependendo da data da consulta.",
+   "citacao": true,
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Cinco meses ainda são parte da safra, e a contratação no Norte depende do calendário de chuvas e de plantio, que muda de um ano para outro. A comparação final só será possível em junho de 2027.",
+   "citacao": false,
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural"
+  }
+ ],
+ "para_quem": [
+  "Agricultores familiares, especialmente do Norte",
+  "Técnicos de Emater e cooperativas que elaboram projetos do Pronaf"
+ ],
+ "nao_e_para": [
+  "Dados parciais da safra, sujeitos a revisão pelo Banco Central"
+ ],
+ "veredito": "O Pronaf cresceu no total, mas o Norte ficou para trás. A política agrícola precisa olhar para o mapa, não só para o número nacional, e descobrir por que o crédito da família do campo encolheu justamente aqui.",
+ "fontes": [
+  {
+   "nome": "Banco Central, Sicor (dados abertos do crédito rural): contratações do Pronaf por região e UF",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF?$filter=cdPrograma%20eq%20'0001'&$format=json",
+   "data": "22/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central: Matriz de Dados do Crédito Rural",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural",
+   "data": "22/12/2026",
+   "tipo": "oficial"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 55,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito do Pronaf para a agricultura familiar na safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Quase R$ 36 bilhões em crédito para cerca de 912 mil contratos da agricultura familiar"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Crédito da família do campo e queda no Norte, região do leitor"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados do Sicor até novembro de 2026, consultados em 22/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados pelo portal, com método descrito"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Levantamento próprio do Pronaf por região, que o boletim oficial da agricultura empresarial não traz"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 1
+   },
+   "criterios": [
+    "Números concretos: queda de 20,3% no Norte (3)",
+    "Proximidade: Região Norte (2)",
+    "Exclusividade: levantamento próprio (3)",
+    "Documento primário: dados do Banco Central (2)",
+    "Utilidade: onde pedir o crédito (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio nos dados abertos do Sicor (Banco Central)",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Pronaf",
+  "coleta": "2026-12-22",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "soma feita sobre o endpoint RegiaoUF do Sicor com o código de programa 0001 (Pronaf), julho a novembro de 2025 e 2026",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "valores corrigidos pela inflação e revisões futuras"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Sicor Pronaf jul-nov"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-22-credito-rural-rondonia-cai-28-por-cento-julho-novembro-safra-2026-27-custeio-38-pecuaria-pronamp-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber quanto a agricultura familiar contratou pelo Pronaf na safra 2026/27",
+   "entidades": [
+    "Pronaf",
+    "Banco Central",
+    "Sicor",
+    "Região Norte",
+    "agricultura familiar"
+   ],
+   "termos": [
+    "Pronaf safra 2026 27 contratações",
+    "Pronaf Norte queda",
+    "crédito agricultura familiar 2026"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Agricultor familiar com Pronaf negado ou atrasado pode questionar o enquadramento ou a exigência do banco",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Agricultores familiares, sobretudo do Norte"
+  }
+ },
+ "descricao_seo": "Dados do Banco Central: Pronaf soma R$ 35,86 bilhões de julho a novembro, alta de 2,8%, mas cai 20,3% no Norte do país.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "consulta aos dados abertos do Sicor, soma por ano e região e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números calculados a partir de dados públicos, com método e ressalva de revisão; frase literal lida na página do Banco Central; sem crítica a pessoas. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pronaf-julho-novembro-2026-sobe-2-8-por-cento-pais-norte-cai-20-por-cento-sicor-banco-central.jpg",
+  "credito": "Camille Pissarro, Mulher e criança no poço (1882), The Art Institute of Chicago",
+  "alt": "Pintura de Pissarro com uma camponesa e uma criança junto a um poço, no campo",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/a2ddbd89-d864-8877-37bc-cd3dce12c37c/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/81552"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-22T02:49:23-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-22T02:49:23-03:00"
+}
