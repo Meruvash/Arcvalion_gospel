@@ -1,0 +1,192 @@
+{
+ "slug": "balanco-mapa-2023-2026-plano-safra-525-bilhoes-1-8-trilhao-anunciado-credito-contratado-cai-17",
+ "data": "2026-12-22",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Para refletir",
+ "titulo": "Balanço do Ministério da Agricultura: Plano Safra anunciado chega a R$ 525 bilhões em quatro anos",
+ "lide": "Ao apresentar o balanço de 2023 a 2026, o Ministério da Agricultura informou na sexta-feira (18) que o Plano Safra passou de R$ 325 bilhões para mais de R$ 525 bilhões e que os quatro planos somaram mais de R$ 1,8 trilhão anunciados. O ministério também cita 736 mercados abertos no exterior.",
+ "por_que_importa": "Dinheiro anunciado não é dinheiro no bolso do produtor. O próprio ministério mostrou, no começo do mês, que a agricultura empresarial contratou 17,3% menos crédito rural nos primeiros cinco meses desta safra. O número que interessa ao campo é o contratado, não o anunciado.",
+ "numeros": [
+  [
+   "R$ 182,2 bi",
+   "foi o crédito rural contratado pela agricultura empresarial de julho a novembro, queda de 17,3% sobre a safra anterior",
+   "Mapa, boletim de 9/12"
+  ],
+  [
+   "40",
+   "culturas passaram a ter Zoneamento Agrícola de Risco Climático, segundo o balanço",
+   "Mapa"
+  ],
+  [
+   "R$ 7,5 bi",
+   "foi o valor do Funcafé no último ano, segundo o ministério",
+   "Mapa"
+  ]
+ ],
+ "corpo": [
+  "O balanço destaca o seguro rural com subvenção, o Zarc e os instrumentos de apoio à comercialização da Conab. Na infraestrutura, o Promaq atendeu 2.290 municípios com mais de 5.375 máquinas, e o programa de estradas rurais somou mais de 4.100 quilômetros, segundo o ministério.",
+  "Na área ambiental, o ministério informa 30,61 milhões de hectares recuperados no Plano ABC+ e a meta de converter 40 milhões de hectares de pastagens degradadas em dez anos, no programa Caminho Verde Brasil."
+ ],
+ "no_brasil": "O balanço fecha o ciclo de 2023 a 2026 do ministério. Para o produtor, o que vale é o que o banco libera: as condições do Plano Safra 2026/27 seguem em vigor até junho de 2027.",
+ "critica": [
+  {
+   "fonte": "André de Paula, ministro da Agricultura",
+   "texto": "Foram avanços em crédito, sustentabilidade, inovação, defesa agropecuária e desenvolvimento das cadeias produtivas, transformando políticas públicas em resultados para o campo e para o país",
+   "citacao": true,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-destaca-avancos-no-setor-agropecuario-em-seu-mandato-e-enfatiza-crescimento-exponencial-do-agro-nos-ultimos-quatro-anos"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "O valor anunciado cresceu, mas o crédito bancário contratado pela agricultura empresarial caiu, e a Cédula de Produto Rural já responde por metade do dinheiro, segundo o boletim do próprio ministério.",
+   "citacao": false,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027"
+  }
+ ],
+ "para_quem": [
+  "Produtores que dependem do crédito do Plano Safra",
+  "Cooperativas e técnicos que acompanham a política agrícola"
+ ],
+ "nao_e_para": [
+  "Os números do balanço são do próprio ministério, sem auditoria independente"
+ ],
+ "veredito": "Anunciar trilhão é fácil; difícil é o dinheiro chegar ao balcão com juro que o produtor consiga pagar. Com crédito contratado em queda e dívida rural em renegociação, o próximo governo herda menos festa e mais conta.",
+ "fontes": [
+  {
+   "nome": "Ministério da Agricultura: Ministro André de Paula destaca avanços no setor agropecuário",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-destaca-avancos-no-setor-agropecuario-em-seu-mandato-e-enfatiza-crescimento-exponencial-do-agro-nos-ultimos-quatro-anos",
+   "data": "18/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Canal Rural: Mapa apresenta balanço com 736 aberturas de mercado e expansão do crédito rural",
+   "url": "https://www.canalrural.com.br/politica/mapa-apresenta-balanco-com-736-aberturas-de-mercado-e-expansao-do-credito-rural/",
+   "data": "18/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Ministério da Agricultura: Crédito rural para a agricultura empresarial soma R$ 182,2 bilhões nos cinco primeiros meses da safra 2026/2027",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027",
+   "data": "09/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 51,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural e Plano Safra no balanço da gestão do Ministério da Agricultura"
+  },
+  "origem": {
+   "nome": "Ministério da Agricultura",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-destaca-avancos-no-setor-agropecuario-em-seu-mandato-e-enfatiza-crescimento-exponencial-do-agro-nos-ultimos-quatro-anos"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Resume quatro Planos Safra que somam mais de R$ 1,8 trilhão anunciados para o campo"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Crédito rural e seguro, pauta direta do produtor"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Balanço apresentado em 18/12/2026, no fim da gestão"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Nota oficial do ministério, reportagem do Canal Rural e boletim oficial de crédito contratado"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Comparamos o anunciado com o contratado, pelos números do próprio ministério"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 1
+   },
+   "criterios": [
+    "Números concretos: R$ 525 bilhões e R$ 182,2 bilhões (3)",
+    "Ato de quem tem poder: balanço do ministério (2)",
+    "Contraditório: anunciado contra contratado (3)",
+    "Documento primário: notas do Mapa (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Ministro André de Paula destaca avanços no setor agropecuário e enfatiza crescimento exponencial do agro nos últimos quatro anos",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito",
+  "coleta": "2026-12-22",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "números conferidos na nota do Mapa e no Canal Rural; queda do crédito no boletim do Mapa",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "valor efetivamente contratado nos quatro anos"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "balanço Mapa 2023-2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-14-credito-rural-empresarial-cai-17-por-cento-cinco-meses-cpr-metade-lca-norte-45-safra-2026-27"
+  },
+  "seo": {
+   "intencao": "saber o balanço do Ministério da Agricultura e do Plano Safra de 2023 a 2026",
+   "entidades": [
+    "Ministério da Agricultura",
+    "André de Paula",
+    "Plano Safra",
+    "Zarc",
+    "Funcafé",
+    "Promaq"
+   ],
+   "termos": [
+    "balanço Ministério da Agricultura 2026",
+    "Plano Safra 525 bilhões",
+    "crédito rural anunciado contratado"
+   ],
+   "atualizacao": "atualizar com o balanço final da safra"
+  },
+  "agro": {
+   "demanda": "Produtor com crédito negado ou contratado em condição pior que a anunciada no Plano Safra pode questionar o enquadramento",
+   "prazo": "Plano Safra 2026/27 vale até 30 de junho de 2027",
+   "quem": "Produtores rurais que dependem de crédito oficial"
+  }
+ },
+ "descricao_seo": "Balanço do Ministério da Agricultura diz que o Plano Safra passou de R$ 325 bi para R$ 525 bi; crédito contratado caiu 17,3% nesta safra.",
+ "instituicao": "Ministério da Agricultura e Pecuária",
+ "editora": "Ministério da Agricultura e Pecuária",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das notas oficiais e da reportagem, comparação dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números atribuídos ao ministério; frase literal lida na nota oficial; a crítica mira a política e os números, não pessoas. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/balanco-mapa-2023-2026-plano-safra-525-bilhoes-1-8-trilhao-anunciado-credito-contratado-cai-17.jpg",
+  "credito": "Jean Charles Cazin, Paisagem (c. 1895), The Art Institute of Chicago",
+  "alt": "Pintura de Cazin com casas simples à beira de uma estrada de terra e campos verdes sob céu carregado",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/3a34f988-f779-2e96-1786-8945b6b9c87d/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/874"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-22T02:34:22-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-22T02:34:22-03:00"
+}
