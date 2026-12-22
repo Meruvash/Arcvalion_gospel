@@ -1,0 +1,193 @@
+{
+ "slug": "credito-rural-rondonia-cai-28-por-cento-julho-novembro-safra-2026-27-custeio-38-pecuaria-pronamp-sicor-banco-central",
+ "data": "2026-12-22",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Motivo de alerta",
+ "titulo": "Crédito rural em Rondônia cai 28% nos cinco primeiros meses da safra; pecuária perde mais",
+ "lide": "Os produtores de Rondônia contrataram R$ 2,04 bilhões em crédito rural de julho a novembro de 2026, contra R$ 2,83 bilhões no mesmo período de 2025, queda de 27,8%, mostram dados do Banco Central levantados pelo portal. O custeio caiu 38,3%, e o crédito para a pecuária, 35,5%.",
+ "por_que_importa": "Menos crédito de custeio significa menos dinheiro para insumo, ração e manejo na hora certa. Para comparar, a agricultura empresarial do país, sem o Pronaf, contratou 17,3% menos no mesmo período. Em Rondônia, onde o boi responde pela maior parte do valor da produção, a pecuária foi a mais atingida.",
+ "numeros": [
+  [
+   "+25,6%",
+   "foi a alta no número de contratos, de 14.165 para 17.797, puxada pelo Pronaf",
+   "Banco Central, Sicor"
+  ],
+  [
+   "-47,1%",
+   "foi a queda do Pronamp, o crédito do médio produtor, de R$ 656,4 milhões para R$ 347,1 milhões",
+   "Banco Central, Sicor"
+  ],
+  [
+   "-16%",
+   "foi a queda do valor do Pronaf, mesmo com 48,6% mais contratos",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma as operações registradas no Sicor, o sistema do crédito rural do Banco Central, para Rondônia, em valores nominais. O investimento caiu menos, 8,9%, para R$ 810,7 milhões. O crédito sem programa específico recuou 23,9%. A atividade agrícola foi a exceção e subiu 6%.",
+  "O número de contratos do Pronaf saltou de 10.507 para 15.618, mas o valor total caiu, sinal de operações menores. O governo do estado informou que o microcrédito rural com a Emater-RO passou de R$ 200 milhões em 2026."
+ ],
+ "no_brasil": "Os dados do Banco Central são atualizados com frequência e podem ser revistos. O produtor que precisa de custeio para a próxima safra deve procurar o banco com antecedência e conferir se a dívida antiga pode entrar na renegociação aberta até 16 de abril.",
+ "critica": [
+  {
+   "fonte": "Banco Central, sobre a Matriz de Dados do Crédito Rural",
+   "texto": "Como a base de dados é atualizada diariamente com novos registros e revisões, os valores reportados podem variar dependendo da data da consulta.",
+   "citacao": true,
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Parte da queda pode refletir produtores que trocaram o banco pela Cédula de Produto Rural, que já é metade do crédito da agricultura empresarial no país, segundo o Ministério da Agricultura. Os dados do Sicor não captam esse dinheiro.",
+   "citacao": false,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027"
+  }
+ ],
+ "para_quem": [
+  "Pecuaristas e produtores de leite de Rondônia",
+  "Médios produtores que dependem do Pronamp"
+ ],
+ "nao_e_para": [
+  "São dados parciais da safra, de julho a novembro, sujeitos a revisão"
+ ],
+ "veredito": "O dado mostra o que o produtor de Rondônia sente no balcão: o dinheiro encolheu, sobretudo para quem cria gado e para o médio. Renegociar dívida antiga é necessário, mas sem crédito novo de custeio a próxima safra começa no vermelho.",
+ "fontes": [
+  {
+   "nome": "Banco Central, Sicor (dados abertos do crédito rural): contratações por UF",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF?$filter=nomeUF%20eq%20'RO'&$format=json",
+   "data": "22/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central: Matriz de Dados do Crédito Rural",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural",
+   "data": "22/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Ministério da Agricultura: Crédito rural para a agricultura empresarial soma R$ 182,2 bilhões nos cinco primeiros meses da safra 2026/2027",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/credito-rural-para-a-agricultura-empresarial-soma-r-182-2-bilhoes-nos-cinco-primeiros-meses-da-safra-2026-2027",
+   "data": "09/12/2026",
+   "tipo": "oficial"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 60,
+  "trilha": "quente",
+  "abrangencia": "rondonia",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural contratado pelos produtores de Rondônia na safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "Quase R$ 800 milhões a menos em crédito rural em cinco meses para os produtores de Rondônia"
+   },
+   "afinidade": {
+    "pontos": 15,
+    "porque": "Custeio da pecuária e do médio produtor, base da economia rural de Rondônia"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados do Sicor até novembro de 2026, consultados em 22/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados pelo portal, com o método descrito no texto"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Levantamento próprio, sem divulgação oficial do recorte de Rondônia"
+   }
+  },
+  "publico": {
+   "pontos": 13,
+   "eixos": {
+    "valor": 8,
+    "viral": 4,
+    "cristao": 1
+   },
+   "criterios": [
+    "Proximidade: Rondônia (3)",
+    "Números concretos: queda de 27,8% (3)",
+    "Documento primário: dados do Banco Central (2)",
+    "Exclusividade: levantamento próprio (3)",
+    "Utilidade: renegociação até abril (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio nos dados abertos do Sicor (Banco Central)",
+  "nucleo": "B - Rondônia",
+  "categoria": "Agro / Crédito",
+  "coleta": "2026-12-22",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "soma feita sobre o endpoint RegiaoUF do Sicor para RO, meses de julho a novembro de 2025 e 2026; códigos de programa e atividade conferidos no próprio serviço",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "valores corrigidos pela inflação e revisões futuras da base"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Sicor Rondônia jul-nov"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-14-credito-rural-empresarial-cai-17-por-cento-cinco-meses-cpr-metade-lca-norte-45-safra-2026-27"
+  },
+  "seo": {
+   "intencao": "saber quanto caiu o crédito rural em Rondônia na safra 2026/27",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "Pronamp",
+    "Rondônia",
+    "crédito rural"
+   ],
+   "termos": [
+    "crédito rural Rondônia 2026",
+    "queda crédito rural pecuária Rondônia",
+    "Pronamp Rondônia queda"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor sem crédito novo por dívida antiga pode precisar renegociar para voltar a contratar",
+   "prazo": "Renegociação até 16 de abril de 2027",
+   "quem": "Pecuaristas e médios produtores de Rondônia"
+  }
+ },
+ "descricao_seo": "Dados do Banco Central mostram queda de 27,8% no crédito rural em Rondônia de julho a novembro; custeio cai 38% e pecuária, 35,5%.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "consulta aos dados abertos do Sicor, soma dos valores por ano, programa e atividade, e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números calculados a partir de dados públicos, com o método e a ressalva de revisão; frase literal lida na página do Banco Central; a hipótese da CPR aparece como possibilidade; sem crítica a pessoas. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/credito-rural-rondonia-cai-28-por-cento-julho-novembro-safra-2026-27-custeio-38-pecuaria-pronamp-sicor-banco-central.jpg",
+  "credito": "Constant Troyon, Pasto na Normandia (1852), The Art Institute of Chicago",
+  "alt": "Pintura de Troyon com vacas pastando num campo verde sob céu claro",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/5ae91cbf-66c5-cf9b-f355-629e458cb063/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/897"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-22T02:43:12-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-22T02:43:12-03:00"
+}
