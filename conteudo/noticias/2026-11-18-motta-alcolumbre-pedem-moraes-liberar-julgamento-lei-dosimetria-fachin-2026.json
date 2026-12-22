@@ -29,7 +29,7 @@
  "corpo": [
   "Segundo a nota conjunta divulgada pelos dois presidentes, Moraes ouviu os argumentos e informou que dará retorno sobre o pedido assim que possível. A lei está suspensa desde maio, quando Moraes, relator das ações, entendeu que não poderia aplicar a redução de penas caso a caso enquanto o STF não decidisse se o texto é constitucional, informou a Agência Brasil.",
   "Perguntado por jornalistas se pretende julgar o caso neste ano, Fachin respondeu que sim, mas a data depende de Moraes liberar o processo. A lei faz valer só a pena mais grave quando golpe de Estado e abolição violenta do Estado Democrático de Direito ocorrem no mesmo contexto, em vez de somar as duas.",
-  "Atualização (20/11): Moraes liberou o caso, e o julgamento das quatro ações contra a Lei 15.402/2026 foi marcado para o plenário virtual a partir de 4 de dezembro, segundo a Agência Brasil. O portal Claudio Dantas informa que a sessão virtual vai até 15 de dezembro. Atualização (21/12): o plenário validou a lei em 15/12, e Moraes já revisou para baixo as penas de 134 condenados pelo 8 de janeiro, informou a Agência Brasil."
+  "Atualização (20/11): Moraes liberou o caso, e o julgamento das quatro ações contra a Lei 15.402/2026 foi marcado para o plenário virtual a partir de 4 de dezembro, segundo a Agência Brasil. O portal Claudio Dantas informa que a sessão virtual vai até 15 de dezembro. Atualização (22/12): o plenário validou a lei em 15/12, e Moraes já revisou para baixo as penas de 220 condenados pelo 8 de janeiro até 22/12, informou a Agência Brasil."
  ],
  "no_brasil": "As ações que contestam a lei foram apresentadas pela Associação Brasileira de Imprensa e pela federação PSOL-Rede. O projeto original é do deputado Marcelo Crivella. A defesa de Jair Bolsonaro, condenado a 27 anos e três meses, calcula redução de dois anos e cinco meses a três anos, segundo o portal Claudio Dantas. Atualização (15/12): com o voto de Cármen Lúcia, o placar chegou a 7 a 0 pela validade da Lei 15.402/2026, informou a Agência Brasil.",
  "critica": [
@@ -133,6 +133,12 @@
    "nome": "Agência Brasil: Moraes reduz penas de mais 27 condenados por atos golpistas",
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-reduz-penas-de-mais-27-condenados-por-atos-golpistas",
    "data": "21/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Agência Brasil: Moraes reduz pena de mais 50 condenados por tentativa de golpe",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe",
+   "data": "22/12/2026",
    "tipo": "reportagem"
   }
  ],
@@ -250,9 +256,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-21T14:45:56-03:00",
+  "data": "2026-12-22T14:45:57-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-11-18T02:30:18-03:00",
- "atualizado_em": "2026-12-21T14:45:56-03:00"
+ "atualizado_em": "2026-12-22T14:45:57-03:00"
 }
