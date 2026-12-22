@@ -1,0 +1,181 @@
+{
+ "slug": "stj-resp-2226768-trator-alugado-infracao-ambiental-apreensao-perdimento-independe-ma-fe-proprietario",
+ "data": "2026-12-22",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Motivo de alerta",
+ "titulo": "Trator alugado usado em desmate pode ser perdido mesmo sem culpa do dono, decide STJ",
+ "lide": "A Segunda Turma do STJ decidiu, por maioria, que a apreensão e a perda de máquina usada em infração ambiental não dependem de má-fé do proprietário, mesmo quando o bem foi alugado a terceiros. O caso, um trator usado no desmate de cerca de 100 hectares numa reserva no Maranhão, foi citado pelo tribunal entre os destaques de 2026.",
+ "por_que_importa": "Para quem aluga trator, retroescavadeira ou caminhão a terceiros, a decisão pesa: pela tese, se o equipamento for usado em infração ambiental, o dono pode perdê-lo mesmo sem ter participado. O contrato de locação deixa de ser proteção suficiente.",
+ "numeros": [
+  [
+   "100 ha",
+   "foi a área desmatada na Reserva Biológica do Gurupi, no Maranhão, com o trator do caso",
+   "Revista Cultivar"
+  ],
+  [
+   "2.226.768",
+   "é o número do recurso especial julgado pela Segunda Turma",
+   "Revista Cultivar"
+  ]
+ ],
+ "corpo": [
+  "O voto vencedor, da ministra Maria Thereza de Assis Moura, se apoia no artigo 25 da Lei de Crimes Ambientais, que manda apreender os instrumentos da infração sem condicionar a medida à culpa do dono. O relator, Marco Aurélio Bellizze, ficou vencido: defendia a devolução a quem provasse não saber do uso ilícito.",
+  "O STJ separou apreensão de perdimento. O agente pode apreender a máquina na fiscalização, mas a perda definitiva depende de processo administrativo com direito de defesa do proprietário, segundo a Revista Cultivar. A decisão cassou acórdão do TRF-1 que tinha liberado o trator."
+ ],
+ "no_brasil": "Quem aluga máquina deve pôr no contrato para qual serviço e em qual área ela será usada, pedir documentos ambientais da obra e acompanhar o serviço. Se a máquina for apreendida, é preciso participar do processo administrativo desde o começo.",
+ "critica": [
+  {
+   "fonte": "Ministra Maria Thereza de Assis Moura, voto vencedor, citado pelo STJ",
+   "texto": "Permitir a não imposição da apreensão do veículo e do posterior perdimento do bem nos casos em que houver contrato de locação, ou exigir a má-fé do proprietário do veículo para a aplicação das medidas restritivas, contraria a finalidade da própria norma que busca garantir a efetividade da proteção ao meio ambiente",
+   "citacao": true,
+   "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Questoes-tributarias--beneficios-previdenciarios-e-prompt-injection-estao-entre-os-destaques-no-direito-publico.aspx"
+  },
+  {
+   "fonte": "Marco Aurélio Bellizze, relator vencido, segundo a Revista Cultivar",
+   "texto": "Para o relator, deveria prevalecer a presunção de boa-fé do proprietário, com devolução do bem a quem provasse que não sabia nem tinha como saber do uso ilícito.",
+   "citacao": false,
+   "url": "https://revistacultivar.com.br/noticias/stj-decide-perda-de-trator-usado-em-infracao-ambiental"
+  }
+ ],
+ "para_quem": [
+  "Produtores e prestadores de serviço que alugam máquinas agrícolas",
+  "Locadoras de equipamentos pesados no interior"
+ ],
+ "nao_e_para": [
+  "Decisão de turma, por maioria, sem efeito vinculante para todos os casos"
+ ],
+ "veredito": "Proteger a floresta é justo, mas punir o patrimônio de quem não sabia do crime vai longe demais. O mínimo é que o processo administrativo ouça o dono de verdade e devolva a máquina a quem prove boa-fé.",
+ "fontes": [
+  {
+   "nome": "STJ: Questões tributárias, benefícios previdenciários e prompt injection estão entre os destaques no direito público (retrospectiva 2026)",
+   "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Questoes-tributarias--beneficios-previdenciarios-e-prompt-injection-estao-entre-os-destaques-no-direito-publico.aspx",
+   "data": "13/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Revista Cultivar: STJ decide perda de trator usado em infração ambiental",
+   "url": "https://revistacultivar.com.br/noticias/stj-decide-perda-de-trator-usado-em-infracao-ambiental",
+   "data": "22/07/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "atemporal",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Decisão do STJ sobre o patrimônio do produtor que aluga máquinas"
+  },
+  "origem": {
+   "nome": "STJ",
+   "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13122026-Questoes-tributarias--beneficios-previdenciarios-e-prompt-injection-estao-entre-os-destaques-no-direito-publico.aspx"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Alcança todo dono de máquina alugada a terceiros que a use em infração ambiental"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Trator e máquina, patrimônio central do produtor rural"
+   },
+   "atualidade": {
+    "pontos": 6,
+    "porque": "Julgado em julho e destacado pelo STJ na retrospectiva de 13/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Notícia oficial do STJ com a tese e reportagem com o número do recurso"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Explicamos o que o produtor deve pôr no contrato de locação"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 1
+   },
+   "criterios": [
+    "Utilidade: cuidados no aluguel da máquina (3)",
+    "Ato de quem tem poder: STJ decide (3)",
+    "Documento primário: notícia do STJ (2)",
+    "Contraditório: voto vencido (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "STJ decide perda de trator usado em infração ambiental",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Justiça",
+  "coleta": "2026-12-22",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "tese e frase conferidas na notícia do STJ; detalhes do caso na Revista Cultivar",
+   "contradicoes": "a retrospectiva do STJ situa o julgamento em junho; a Revista Cultivar o noticia em 22 de julho",
+   "sem_confirmacao": "íntegra do acórdão"
+  },
+  "duplicidade": {
+   "grupo": "Fiscalização ambiental e máquinas",
+   "itens": [
+    "REsp 2.226.768"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-24-projeto-proibe-destruicao-lavouras-maquinas-fiscalizacao-rural-pl-3539"
+  },
+  "seo": {
+   "intencao": "saber se o dono perde a máquina alugada usada em crime ambiental",
+   "entidades": [
+    "STJ",
+    "REsp 2.226.768",
+    "Maria Thereza de Assis Moura",
+    "Marco Aurélio Bellizze",
+    "ICMBio",
+    "Lei 9.605/1998"
+   ],
+   "termos": [
+    "trator alugado apreendido crime ambiental STJ",
+    "perdimento máquina boa-fé proprietário",
+    "apreensão maquinário desmatamento"
+   ],
+   "atualizacao": "atualizar se a Seção do STJ uniformizar a tese"
+  },
+  "agro": {
+   "demanda": "Dono de máquina apreendida por uso de terceiro em infração ambiental precisa se defender no processo administrativo",
+   "prazo": "Prazo de defesa do auto de infração",
+   "quem": "Produtores e locadores de máquinas"
+  }
+ },
+ "descricao_seo": "STJ decide que trator alugado e usado em desmate pode ser apreendido e perdido mesmo sem má-fé do dono; perda exige processo administrativo.",
+ "instituicao": "Superior Tribunal de Justiça",
+ "editora": "Superior Tribunal de Justiça",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da notícia do STJ e da reportagem, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: tese conforme o STJ; proprietária do caso não identificada; frase literal lida na notícia do STJ; o voto vencido aparece como posição do relator; a crítica do veredito mira a tese, não pessoas. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/stj-resp-2226768-trator-alugado-infracao-ambiental-apreensao-perdimento-independe-ma-fe-proprietario.jpg",
+  "credito": "Pieter Dupont, Bois arando (gravura), The Art Institute of Chicago",
+  "alt": "Gravura de Pieter Dupont com uma junta de bois puxando o arado num campo",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/506ac9f6-0048-1cab-e8a9-517cb2c313f9/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/77556"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-22T02:37:12-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-22T02:37:12-03:00"
+}
