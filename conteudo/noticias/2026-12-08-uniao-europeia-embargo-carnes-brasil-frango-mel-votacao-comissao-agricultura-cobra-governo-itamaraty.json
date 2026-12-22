@@ -36,7 +36,7 @@
   "A comissão também aprovou um convite ao chanceler Mauro Vieira, que no pedido original era convocação, e uma moção de repúdio às declarações do presidente francês, Emmanuel Macron, que chamou a carne brasileira de \"dopada\". Em nota, o governo brasileiro disse que a fala dissemina desinformação e que preocupa a \"clara natureza política\" das restrições europeias.",
   "Segundo a TV Sim Brasil, o adiamento de novembro foi pedido pela Avec, entidade dos processadores europeus de aves, concorrente direta do frango brasileiro. Atualização (9/12): o comitê europeu não aprovou a volta, e o caso vai a um comitê de apelação por volta de 11 de janeiro, segundo a Safras & Mercado. Em nota, o governo brasileiro repudiou o que chamou de interesses protecionistas e disse avaliar medidas cabíveis."
  ],
- "no_brasil": "Enquanto a lista não muda, frango, mel e carne bovina brasileiros seguem fora do mercado europeu. Os pedidos de informação dão aos ministros 30 dias para responder. A audiência de hoje está marcada para as 16h, no plenário 14 da Câmara.",
+ "no_brasil": "Enquanto a lista não muda, frango, mel e carne bovina brasileiros seguem fora do mercado europeu. Atualização (21/12): a UE manteve a suspensão, e Davi Alcolumbre enviou à Casa Civil ofício de 12 senadores que pede reação com base na Lei de Reciprocidade Econômica, informou a Agência Senado.",
  "critica": [
   {
    "fonte": "Governo brasileiro, em nota publicada pelo Ministério da Agricultura",
@@ -104,6 +104,12 @@
    "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/votacao-sobre-a-retomada-das-exportacoes-brasileiras-de-carne-de-aves-e-mel-a-uniao-europeia",
    "data": "09/12/2026",
    "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Senado: Carne brasileira: Davi envia ao governo pedido de resposta a restrições da UE",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/21/carne-brasileira-davi-envia-ao-governo-pedido-de-resposta-a-restricoes-da-ue",
+   "data": "21/12/2026",
+   "tipo": "oficial"
   }
  ],
  "crivo": {
@@ -223,9 +229,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-14T02:40:57-03:00",
+  "data": "2026-12-22T02:23:48-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-12-08T02:42:33-03:00",
- "atualizado_em": "2026-12-14T02:40:57-03:00"
+ "atualizado_em": "2026-12-22T02:23:48-03:00"
 }

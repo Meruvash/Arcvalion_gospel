@@ -1,0 +1,197 @@
+{
+ "slug": "mp-1408-brb-emprestimo-caixa-3-bilhoes-estatal-assume-depositos-judiciais-precatorios-banco-master",
+ "data": "2026-12-22",
+ "categoria": "politica-e-sociedade",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "MP do BRB: Caixa poderá emprestar R$ 3 bilhões e estatal nova assume depósitos judiciais",
+ "lide": "A Medida Provisória 1.408, publicada no sábado (19), autoriza a Caixa a emprestar R$ 3 bilhões ao Banco de Brasília, em dez anos, e transfere a uma empresa pública a ser criada pelo Distrito Federal as obrigações do BRB com depósitos judiciais, precatórios e RPVs. A MP põe em prática acordo homologado pelo STF.",
+ "por_que_importa": "O BRB guarda dinheiro de processos judiciais de cinco estados. A MP protege quem espera receber esses valores, mas monta o socorro com crédito de banco federal e garantias do próprio DF. Se a conta não fechar, quem paga é o contribuinte do Distrito Federal.",
+ "numeros": [
+  [
+   "R$ 24 bi",
+   "é a estimativa das obrigações transferidas, segundo o ministro da Fazenda, Dario Durigan, citado pela Agência Câmara",
+   "Agência Câmara"
+  ],
+  [
+   "5",
+   "tribunais de Justiça mantêm contratos com o BRB: Distrito Federal, Alagoas, Bahia, Maranhão e Paraíba",
+   "Agência Câmara"
+  ],
+  [
+   "100% do CDI",
+   "é o teto dos juros do empréstimo da Caixa ao banco",
+   "Agência Câmara"
+  ]
+ ],
+ "corpo": [
+  "A nova estatal recebe do BRB os ativos de operações com instituições do conglomerado Banco Master, pelo valor contábil, sem descontar as provisões para perdas. A Caixa fará os pagamentos, e os tribunais terão de firmar com ela contratos de no mínimo 15 anos. Um comitê com CNJ, Caixa e governo distrital, coordenado pelo CNJ, vai gerir a empresa.",
+  "O DF deve adotar medidas de ajuste fiscal e pode dar como garantia parcelas do FPE e do FPM num segundo empréstimo. Segundo a Agência Câmara, a MP diz que a União não assume as obrigações do governo distrital, do BRB ou da nova estatal."
+ ],
+ "no_brasil": "A MP já vale, mas perde a validade se o Congresso não a aprovar em até 120 dias. Quem tem depósito judicial no BRB não precisa fazer nada agora: o valor e a destinação não mudam, e os saques dependem dos novos contratos com a Caixa.",
+ "critica": [
+  {
+   "fonte": "Celina Leão, governadora do DF, segundo a Agência Brasil",
+   "texto": "mantém o BRB como nosso banco",
+   "citacao": true,
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "Tirar do balanço os ativos ligados ao Master pelo valor cheio, sem as provisões para perda, melhora o banco no papel, mas não faz o prejuízo sumir: ele passa para uma estatal sustentada por dividendos, bens públicos e garantias do DF.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/noticias/1331796-medida-provisoria-preve-emprestimo-de-r-3-bilhoes-ao-banco-de-brasilia-e-protecao-a-depositos-judiciais"
+  }
+ ],
+ "para_quem": [
+  "Quem tem depósito judicial ou precatório pago pelo BRB",
+  "Contribuintes do Distrito Federal"
+ ],
+ "nao_e_para": [
+  "A MP ainda depende de votação do Congresso",
+  "A implementação exige adesão do BRB, do DF e dos cinco tribunais"
+ ],
+ "veredito": "Proteger o depósito de quem ganhou na Justiça é dever. Mas o socorro esconde a pergunta que importa: quem decidiu comprar o que o Master vendia? Sem essa resposta, o DF paga a conta e o erro fica sem dono.",
+ "fontes": [
+  {
+   "nome": "Agência Câmara: Medida Provisória prevê empréstimo de R$ 3 bilhões ao Banco de Brasília e proteção a depósitos judiciais",
+   "url": "https://www.camara.leg.br/noticias/1331796-medida-provisoria-preve-emprestimo-de-r-3-bilhoes-ao-banco-de-brasilia-e-protecao-a-depositos-judiciais",
+   "data": "21/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Congresso Nacional, Dados Abertos: MPV 1.408/2026",
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=MPV&numero=1408&ano=2026",
+   "data": "19/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Senado: Medida provisória autoriza empréstimo de R$ 3 bilhões para socorrer BRB",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/21/medida-provisoria-autoriza-emprestimo-de-r-3-bilhoes-para-socorrer-brb",
+   "data": "21/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Agência Brasil: Governo federal edita Medida Provisória para proteger depósitos no BRB",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
+   "data": "20/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 64,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Socorro com crédito federal a banco público atingido pelo caso Master"
+  },
+  "origem": {
+   "nome": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1331796-medida-provisoria-preve-emprestimo-de-r-3-bilhoes-ao-banco-de-brasilia-e-protecao-a-depositos-judiciais"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 19,
+    "porque": "Cerca de R$ 24 bilhões em obrigações e depósitos judiciais de cinco tribunais de Justiça"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Uso de dinheiro e garantias públicas e responsabilidade no caso Master"
+   },
+   "atualidade": {
+    "pontos": 14,
+    "porque": "MP publicada em 19/12/2026, detalhada pelas agências do Congresso em 21/12"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Notícias oficiais da Câmara e do Senado e tramitação da MPV 1.408 nos dados abertos"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Explicamos o que muda para quem tem depósito judicial e onde fica o risco"
+   }
+  },
+  "publico": {
+   "pontos": 13,
+   "eixos": {
+    "valor": 7,
+    "viral": 5,
+    "cristao": 1
+   },
+   "criterios": [
+    "Ato de quem tem poder: Presidência edita MP (3)",
+    "Números concretos: R$ 3 bilhões e R$ 24 bilhões (2)",
+    "Personagem: Banco Master (2)",
+    "Utilidade: quem tem depósito judicial (2)",
+    "Documento primário: MPV 1.408 (2)",
+    "Contraditório: governadora e críticos (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Medida Provisória prevê empréstimo de R$ 3 bilhões ao Banco de Brasília e proteção a depósitos judiciais",
+  "nucleo": "A - Brasil",
+  "categoria": "Política / BRB",
+  "coleta": "2026-12-22",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na Agência Câmara, na Agência Senado, na Agência Brasil e nos dados abertos",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "valor exato das obrigações, que é estimativa da Fazenda"
+  },
+  "duplicidade": {
+   "grupo": "Caso Master",
+   "itens": [
+    "MPV 1.408/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-20-caso-master-fachin-envia-pgr-citacoes-moraes-mendonca-nunes-marques-toffoli"
+  },
+  "seo": {
+   "intencao": "entender a MP do BRB e o que acontece com os depósitos judiciais",
+   "entidades": [
+    "MP 1.408/2026",
+    "BRB",
+    "Caixa",
+    "Banco Master",
+    "Luiz Fux",
+    "Celina Leão",
+    "CNJ"
+   ],
+   "termos": [
+    "MP 1408 BRB",
+    "empréstimo Caixa BRB 3 bilhões",
+    "depósitos judiciais BRB"
+   ],
+   "atualizacao": "atualizar com a votação da MP"
+  }
+ },
+ "descricao_seo": "MP 1.408 autoriza a Caixa a emprestar R$ 3 bilhões ao BRB e cria estatal no DF para assumir depósitos judiciais e precatórios do banco.",
+ "instituicao": "Presidência da República",
+ "editora": "Presidência da República",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das notícias oficiais e da tramitação, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: regras da MP conforme as agências do Congresso; caso Master descrito só como operações e investigação já públicas, sem imputar crime a pessoa; o veredito cobra responsabilidade de decisão institucional, sem nomear culpado; frase literal lida na Agência Brasil. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/mp-1408-brb-emprestimo-caixa-3-bilhoes-estatal-assume-depositos-judiciais-precatorios-banco-master.jpg",
+  "credito": "Gustave Courbet, Mère Grégoire (1855, retrabalhada em 1857-59), The Art Institute of Chicago",
+  "alt": "Pintura de Courbet com uma senhora atrás de um balcão, com moedas e um livro de contas",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/2e6d08c8-dac0-4f1c-3e56-de3539ceb905/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/4428"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-22T02:25:13-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-22T02:25:13-03:00"
+}
