@@ -1,0 +1,192 @@
+{
+ "slug": "funcafe-cresce-7-5-por-cento-pais-rondonia-recebe-3-5-milhoes-cafe-conilon-sicor-julho-novembro-2026",
+ "data": "2026-12-23",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Para refletir",
+ "titulo": "Funcafé cresce no país, mas cafeicultor de Rondônia contrata só R$ 3,5 milhões",
+ "lide": "As operações do Funcafé, o fundo do café, somaram R$ 5,35 bilhões de julho a novembro de 2026, alta de 7,5% sobre o mesmo período de 2025, mostram dados do Banco Central levantados pelo portal. Em Rondônia, o valor caiu 55,5%, de R$ 7,9 milhões para R$ 3,5 milhões, num estado cujo café conilon vale R$ 3,15 bilhões por ano.",
+ "por_que_importa": "O Funcafé é o crédito com juro controlado feito para o café. Se quase tudo fica em Minas Gerais e no Espírito Santo, o cafeicultor de Rondônia, que já perdeu receita em 2026, financia a lavoura com dinheiro mais caro ou fica sem financiamento.",
+ "numeros": [
+  [
+   "R$ 3,29 bi",
+   "foram para Minas Gerais, 61% do total do fundo no período",
+   "Banco Central, Sicor"
+  ],
+  [
+   "R$ 972,9 mi",
+   "foram para o Espírito Santo, alta de 18,3%",
+   "Banco Central, Sicor"
+  ],
+  [
+   "-29,3%",
+   "é a queda estimada do valor da produção de café conilon em Rondônia em 2026",
+   "Ministério da Agricultura, VBP de novembro"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma as operações do Funcafé registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. A maior parte do fundo não vai ao custeio da lavoura: o custeio ficou estável em R$ 1,23 bilhão, e o resto se divide entre comercialização e capital de giro da indústria.",
+  "O Norte inteiro contratou R$ 8,5 milhões, 21,8% a menos. O Sudeste, onde estão Minas, Espírito Santo e São Paulo, ficou com R$ 5,03 bilhões, 94% do total."
+ ],
+ "no_brasil": "Os dados são parciais da safra e podem ser revistos. O cafeicultor de Rondônia pode perguntar ao banco ou à cooperativa pelas linhas do Funcafé para custeio e colheita, que têm juro controlado, antes de recorrer a crédito livre.",
+ "critica": [
+  {
+   "fonte": "Banco Central, sobre a Matriz de Dados do Crédito Rural",
+   "texto": "Como a base de dados é atualizada diariamente com novos registros e revisões, os valores reportados podem variar dependendo da data da consulta.",
+   "citacao": true,
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "O fundo segue a demanda de bancos e cooperativas credenciados, e a concentração no Sudeste reflete onde estão as maiores lavouras e indústrias de café do país. O cafeicultor de Rondônia também usa o Pronaf e outras linhas.",
+   "citacao": false,
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural"
+  }
+ ],
+ "para_quem": [
+  "Cafeicultores de Rondônia, sobretudo os de conilon",
+  "Cooperativas de café de Rondônia"
+ ],
+ "nao_e_para": [
+  "Dados parciais de julho a novembro, sujeitos a revisão"
+ ],
+ "veredito": "Rondônia produz um dos melhores conilons do mundo e recebe migalha do fundo do café. Se o dinheiro do Funcafé não chega aqui, a bancada e o governo do estado precisam perguntar por quê, e cobrar bancos credenciados na região.",
+ "fontes": [
+  {
+   "nome": "Banco Central, Sicor (dados abertos do crédito rural): contratações do Funcafé por região e UF",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF?$filter=cdPrograma%20eq%20'0070'&$format=json",
+   "data": "23/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central: Matriz de Dados do Crédito Rural",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural",
+   "data": "23/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Ministério da Agricultura: VBP regional de novembro de 2026 (planilha)",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/politica-agricola/valor-bruto-da-producao-agropecuaria-vbp/202611VBPREGIONAL.xlsx",
+   "data": "18/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 56,
+  "trilha": "quente",
+  "abrangencia": "rondonia",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito do Funcafé para o cafeicultor de Rondônia"
+  },
+  "origem": {
+   "nome": "Banco Central",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Fundo de R$ 5,35 bilhões em cinco meses, com fatia mínima para Rondônia"
+   },
+   "afinidade": {
+    "pontos": 15,
+    "porque": "Café conilon, uma das principais culturas de Rondônia"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados do Sicor até novembro de 2026, consultados em 23/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados pelo portal e planilha oficial do VBP"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Levantamento próprio do Funcafé por estado, comparado com o valor do café de Rondônia"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 7,
+    "viral": 4,
+    "cristao": 1
+   },
+   "criterios": [
+    "Proximidade: café de Rondônia (3)",
+    "Números concretos: R$ 3,5 milhões (2)",
+    "Exclusividade: levantamento próprio (3)",
+    "Documento primário: dados do Banco Central (2)",
+    "Contraste com a produção (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio nos dados abertos do Sicor (Banco Central)",
+  "nucleo": "B - Rondônia",
+  "categoria": "Agro / Café",
+  "coleta": "2026-12-23",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "soma feita sobre o endpoint RegiaoUF do Sicor com o código de programa 0070 (Funcafé), julho a novembro de 2025 e 2026; valor do conilon na planilha do VBP de novembro",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "motivo da queda em Rondônia"
+  },
+  "duplicidade": {
+   "grupo": "Café de Rondônia",
+   "itens": [
+    "Sicor Funcafé jul-nov"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-03-funcafe-851-milhoes-auditoria-tcu-comissao-agricultura-aprova-cafeicultura-plano-safra"
+  },
+  "seo": {
+   "intencao": "saber quanto do Funcafé chega a Rondônia",
+   "entidades": [
+    "Funcafé",
+    "Banco Central",
+    "Sicor",
+    "café conilon",
+    "Rondônia"
+   ],
+   "termos": [
+    "Funcafé Rondônia 2026",
+    "crédito café conilon Rondônia",
+    "Funcafé safra 2026 27"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Cafeicultor sem acesso ao Funcafé pode questionar o banco credenciado sobre a linha",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Cafeicultores de Rondônia"
+  }
+ },
+ "descricao_seo": "Dados do Banco Central: Funcafé soma R$ 5,35 bilhões de julho a novembro de 2026; Rondônia contrata só R$ 3,5 milhões, queda de 55,5%.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "consulta aos dados abertos do Sicor, soma por estado, comparação com o VBP e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números calculados a partir de dados públicos, com método e ressalva de revisão; frase literal lida na página do Banco Central; o veredito cobra explicação das instituições, sem acusar ninguém. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/funcafe-cresce-7-5-por-cento-pais-rondonia-recebe-3-5-milhoes-cafe-conilon-sicor-julho-novembro-2026.jpg",
+  "credito": "Camille Pissarro, Jovem camponesa tomando café (1881), The Art Institute of Chicago",
+  "alt": "Pintura de Pissarro com uma jovem camponesa sentada à mesa, segurando uma xícara de café",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/335a59a4-3f5b-b9db-b8e8-861467d211ef/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/81548"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-23T02:43:03-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-23T02:43:03-03:00"
+}
