@@ -36,6 +36,7 @@ Os números e as análises completas estão em `PADRAO_CASEIRO.md`, seções 1 e
 ## 3. Mapa dos arquivos
 
 ### Regras (ler nesta ordem)
+0. `docs/video/SISTEMA_COPY.md`: resumo do sistema de copy que funcionou, com os 4 roteiros que deram certo na íntegra (23/12/2026).
 1. `CLAUDE.md` (raiz): resumo de todas as regras, com datas.
 2. `docs/video/PADRAO_CASEIRO.md`: roteiro que viraliza. A seção 4 é o Crivo do Caseiro (nota da pauta); a 5.3 traz os
    5 moldes de gancho.
