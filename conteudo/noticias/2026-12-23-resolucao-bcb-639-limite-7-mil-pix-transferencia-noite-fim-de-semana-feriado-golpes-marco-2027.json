@@ -1,0 +1,180 @@
+{
+ "slug": "resolucao-bcb-639-limite-7-mil-pix-transferencia-noite-fim-de-semana-feriado-golpes-marco-2027",
+ "data": "2026-12-23",
+ "categoria": "familia-e-valores",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Banco Central limita a R$ 7 mil repasse de dinheiro recebido à noite",
+ "lide": "A partir de 1º de março de 2027, dinheiro recebido por Pix ou outro pagamento entre 20h e 6h, nos fins de semana e nos feriados só poderá ser repassado até R$ 7 mil antes do próximo dia útil, no caso de pessoas físicas. A regra está na Resolução BCB 639, publicada na sexta-feira (18) contra golpes.",
+ "por_que_importa": "Em muitos golpes, o dinheiro roubado de madrugada ou no fim de semana passa por várias contas em minutos e some antes que o banco perceba. Segurar o valor até o dia útil dá tempo para bloquear a fraude e devolver o dinheiro à família lesada.",
+ "numeros": [
+  [
+   "R$ 30 mil",
+   "é o limite para empresas não autorizadas a funcionar pelo Banco Central",
+   "Banco Central"
+  ],
+  [
+   "20h às 6h",
+   "é o período noturno da regra, que vale também em fins de semana e feriados",
+   "Banco Central"
+  ],
+  [
+   "1º de março",
+   "de 2027 é a data em que a regra passa a ser obrigatória",
+   "Banco Central"
+  ]
+ ],
+ "corpo": [
+  "O limite vale só para o dinheiro recebido nesses períodos: o saldo que já estava na conta não é afetado. O excedente pode ser movimentado a partir das 6h do primeiro dia útil seguinte. Transações agendadas também contam, para evitar que o limite seja driblado com valores fracionados, e cheque especial não conta como saldo.",
+  "Quem precisar de mais pode pedir aumento ao banco, que deve avaliar o risco, consultar as bases de indícios de fraude e registrar a decisão. Entre 1º de janeiro e 28 de fevereiro de 2027, os bancos devem avisar os clientes e permitir a adesão antecipada."
+ ],
+ "no_brasil": "Quem recebe dinheiro à noite ou no fim de semana por trabalho, como comerciante, motorista ou igreja em culto noturno, deve conferir com o banco antes de março se precisará pedir limite maior. Para o resto, nada muda no dia a dia.",
+ "critica": [
+  {
+   "fonte": "Banco Central",
+   "texto": "As mudanças buscam dificultar a rápida movimentação de recursos obtidos em fraudes, especialmente à noite, nos fins de semana e nos feriados",
+   "citacao": true,
+   "url": "https://www.bcb.gov.br/detalhenoticia/21369/nota"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "A trava pode atrapalhar quem vive de vendas e serviços fora do horário comercial, e o aumento do limite depende da avaliação de cada banco. Golpes feitos em horário comercial continuam fora do alcance da regra.",
+   "citacao": false,
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639"
+  }
+ ],
+ "para_quem": [
+  "Famílias e idosos, alvo frequente de golpes por Pix",
+  "Comerciantes e igrejas que recebem valores à noite ou no fim de semana"
+ ],
+ "nao_e_para": [
+  "A regra só passa a ser obrigatória em 1º de março de 2027"
+ ],
+ "veredito": "Medida sensata, que protege quem mais sofre com golpe: o idoso e a família que perde a economia de anos numa madrugada. O cuidado agora é que os bancos atendam rápido quem precisa de limite maior para trabalhar.",
+ "fontes": [
+  {
+   "nome": "Banco Central: Resolução BCB nº 639, de 18 de dezembro de 2026",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=639",
+   "data": "18/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central: BC reforça regras de prevenção a fraudes em transações de pagamento",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21369/nota",
+   "data": "18/12/2026",
+   "tipo": "oficial"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 66,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Proteção das famílias e dos idosos contra golpes financeiros"
+  },
+  "origem": {
+   "nome": "Banco Central",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21369/nota"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 21,
+    "porque": "Vale para todos os clientes de bancos e instituições de pagamento que recebem dinheiro à noite, no fim de semana ou no feriado"
+   },
+   "afinidade": {
+    "pontos": 14,
+    "porque": "Defesa da família e do idoso contra golpes por Pix"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Resolução publicada em 18/12/2026, com vigência em 1º/3/2027"
+   },
+   "comprovacao": {
+    "pontos": 14,
+    "porque": "Texto da Resolução BCB 639 e nota oficial do Banco Central"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Explicamos quem precisa pedir limite maior antes de março"
+   }
+  },
+  "publico": {
+   "pontos": 13,
+   "eixos": {
+    "valor": 7,
+    "viral": 5,
+    "cristao": 1
+   },
+   "criterios": [
+    "Utilidade: o que muda no Pix (3)",
+    "Proximidade: toda família (2)",
+    "Ato de quem tem poder: Banco Central (2)",
+    "Números concretos: R$ 7 mil (2)",
+    "Documento primário: resolução (2)",
+    "Gatilho: golpe de madrugada (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "BC reforça regras de prevenção a fraudes em transações de pagamento",
+  "nucleo": "A - Brasil",
+  "categoria": "Família / Golpes",
+  "coleta": "2026-12-23",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido no texto da Resolução BCB 639 e na nota do Banco Central",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "como cada banco vai tratar os pedidos de aumento"
+  },
+  "duplicidade": {
+   "grupo": "Pix e golpes",
+   "itens": [
+    "Resolução BCB 639"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-20-agu-processa-meta-tiktok-anuncios-bets-apos-proibicao-mp-1394-acao-civil-publica-r-3-milhoes"
+  },
+  "seo": {
+   "intencao": "saber o novo limite do Pix à noite e no fim de semana",
+   "entidades": [
+    "Banco Central",
+    "Resolução BCB 639",
+    "Pix"
+   ],
+   "termos": [
+    "limite Pix noite 7 mil",
+    "Pix fim de semana limite 2027",
+    "Resolução BCB 639 golpes"
+   ],
+   "atualizacao": "atualizar quando a regra entrar em vigor"
+  }
+ },
+ "descricao_seo": "Resolução BCB 639 limita a R$ 7 mil o repasse de dinheiro recebido à noite, no fim de semana e no feriado, a partir de março de 2027.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da resolução e da nota oficial, organização das regras e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: regras transcritas da resolução e da nota do Banco Central; frase literal lida na nota; sem crítica a pessoas ou instituições específicas. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/resolucao-bcb-639-limite-7-mil-pix-transferencia-noite-fim-de-semana-feriado-golpes-marco-2027.jpg",
+  "credito": "Foto: Bruno Peres/Agência Brasil",
+  "alt": "Tela de celular com o menu do Pix aberto, com as opções de extrato, cobranças e chaves",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/wWDau0FcOoT_bnOAYd652LlLLxY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8274.jpg?itok=XSGCF7OS",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-23T02:26:37-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-23T02:26:37-03:00"
+}
