@@ -1,0 +1,192 @@
+{
+ "slug": "renovagro-credito-recuperar-pastagem-praticas-sustentaveis-cai-34-por-cento-julho-novembro-2026-norte-51-sicor",
+ "data": "2026-12-23",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Para refletir",
+ "titulo": "Crédito para recuperar pastagem e produzir de forma sustentável cai 34% nesta safra",
+ "lide": "Os produtores contrataram R$ 1,48 bilhão pelo RenovAgro, a linha de crédito rural para recuperar pastagens degradadas e adotar práticas sustentáveis, de julho a novembro de 2026, contra R$ 2,23 bilhões no mesmo período de 2025, queda de 33,9%, mostram dados do Banco Central levantados pelo portal. Os contratos caíram 46,2%.",
+ "por_que_importa": "Recuperar pasto degradado é a forma de produzir mais sem abrir área nova, objetivo que o Ministério da Agricultura apresentou no programa Caminho Verde Brasil. Se o crédito para isso encolhe justamente no Norte, a meta fica mais distante e o produtor da Amazônia perde a ferramenta.",
+ "numeros": [
+  [
+   "-51,5%",
+   "foi a queda no Norte, de R$ 246,3 milhões para R$ 119,5 milhões",
+   "Banco Central, Sicor"
+  ],
+  [
+   "-83,8%",
+   "foi a queda no Pará, de R$ 108,6 milhões para R$ 17,6 milhões",
+   "Banco Central, Sicor"
+  ],
+  [
+   "+16,8%",
+   "foi a alta em Mato Grosso, o único grande estado com crescimento",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma as operações do programa RenovAgro registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. Os contratos caíram de 1.954 para 1.052. O Sul perdeu 46,7%; o Nordeste, 45,8%; o Sudeste, 27,7%; e o Centro-Oeste, 14,4%.",
+  "Em Rondônia, a queda foi menor, de 8,8%, para R$ 20,4 milhões. No balanço de 18 de dezembro, o Ministério da Agricultura citou a meta de converter 40 milhões de hectares de pastagens de baixa produtividade em dez anos."
+ ],
+ "no_brasil": "Os dados são parciais da safra e podem ser revistos. Quem tem pasto degradado e quer recuperar deve levar ao banco um projeto técnico e conferir antes as exigências ambientais e documentais da linha.",
+ "critica": [
+  {
+   "fonte": "Banco Central, sobre a Matriz de Dados do Crédito Rural",
+   "texto": "Como a base de dados é atualizada diariamente com novos registros e revisões, os valores reportados podem variar dependendo da data da consulta.",
+   "citacao": true,
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "A contratação pode variar ao longo do ano conforme o calendário de chuvas e de projetos, e parte do produtor pode ter usado outras linhas de investimento. A comparação final só será possível no fim da safra, em junho de 2027.",
+   "citacao": false,
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural"
+  }
+ ],
+ "para_quem": [
+  "Pecuaristas com pasto degradado, sobretudo na Amazônia Legal",
+  "Técnicos que elaboram projetos de recuperação de áreas"
+ ],
+ "nao_e_para": [
+  "Dados parciais de julho a novembro, sujeitos a revisão"
+ ],
+ "veredito": "Produzir mais na mesma terra é o melhor argumento do agro brasileiro contra quem o acusa de desmatar. Cortar o crédito que financia isso, sobretudo no Norte, é tiro no pé da política agrícola e ambiental.",
+ "fontes": [
+  {
+   "nome": "Banco Central, Sicor (dados abertos do crédito rural): contratações do RenovAgro por região e UF",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF?$filter=cdPrograma%20eq%20'0222'&$format=json",
+   "data": "23/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central: Matriz de Dados do Crédito Rural",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural",
+   "data": "23/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Ministério da Agricultura: Ministro André de Paula destaca avanços no setor agropecuário",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/ministro-andre-de-paula-destaca-avancos-no-setor-agropecuario-em-seu-mandato-e-enfatiza-crescimento-exponencial-do-agro-nos-ultimos-quatro-anos",
+   "data": "18/12/2026",
+   "tipo": "oficial"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 54,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para recuperação de pastagens e práticas sustentáveis"
+  },
+  "origem": {
+   "nome": "Banco Central",
+   "url": "https://www.bcb.gov.br/estabilidadefinanceira/micrrural"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "R$ 755 milhões a menos em crédito para recuperar áreas e adotar práticas sustentáveis em cinco meses"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Pecuarista da Amazônia e recuperação de pasto degradado"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados do Sicor até novembro de 2026, consultados em 23/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados pelo portal, com método descrito"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Levantamento próprio do RenovAgro por região e estado, comparado com a meta oficial"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 1
+   },
+   "criterios": [
+    "Números concretos: queda de 33,9% (2)",
+    "Exclusividade: levantamento próprio (3)",
+    "Proximidade: Norte e Amazônia (2)",
+    "Documento primário: dados do Banco Central (2)",
+    "Contraste com a meta oficial (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio nos dados abertos do Sicor (Banco Central)",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito",
+  "coleta": "2026-12-23",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "soma feita sobre o endpoint RegiaoUF do Sicor com o código de programa 0222 (RenovAgro), julho a novembro de 2025 e 2026",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "valores corrigidos pela inflação e revisões futuras"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Sicor RenovAgro jul-nov"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-22-balanco-mapa-2023-2026-plano-safra-525-bilhoes-1-8-trilhao-anunciado-credito-contratado-cai-17"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito do RenovAgro para recuperar pastagens",
+   "entidades": [
+    "RenovAgro",
+    "Banco Central",
+    "Sicor",
+    "Caminho Verde Brasil",
+    "pastagens degradadas"
+   ],
+   "termos": [
+    "RenovAgro queda 2026",
+    "crédito recuperação de pastagem 2026 27",
+    "RenovAgro Norte Pará"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor com projeto de recuperação negado pode questionar exigências ambientais do banco",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Pecuaristas com pastagem degradada"
+  }
+ },
+ "descricao_seo": "Dados do Banco Central: RenovAgro, crédito para recuperar pastagens, cai 33,9% de julho a novembro de 2026; no Norte, 51,5%.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "consulta aos dados abertos do Sicor, soma por ano, região e estado e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números calculados a partir de dados públicos, com método e ressalva de revisão; frase literal lida na página do Banco Central; o veredito mira a política, não pessoas. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/renovagro-credito-recuperar-pastagem-praticas-sustentaveis-cai-34-por-cento-julho-novembro-2026-norte-51-sicor.jpg",
+  "credito": "George Inness, Nascer da lua (1891), The Art Institute of Chicago",
+  "alt": "Pintura de George Inness com um homem num pasto ao entardecer, sob uma lua alaranjada e árvores escuras",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/4425984b-e241-6413-1404-cdac0fb06518/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/64754"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-23T02:39:29-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-23T02:39:29-03:00"
+}
