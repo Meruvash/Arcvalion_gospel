@@ -1118,5 +1118,9 @@
  "resolucao-bcb-639-limite-7-mil-pix-transferencia-noite-fim-de-semana-feriado-golpes-marco-2027": {
   "chamada": "Banco Central limita a R$ 7 mil repasse de dinheiro recebido à noite",
   "pergunta": "Você já recebeu tentativa de golpe por Pix de madrugada?"
+ },
+ "pix-neon-pagamentos-471-mil-chaves-dados-expostos-banco-central-27-incidente-cpf-conta": {
+  "chamada": "Dados de 471 mil chaves Pix de clientes da Neon ficaram expostos, informa o BC",
+  "pergunta": "Você sabe como o banco avisa sobre vazamento de dados?"
  }
 }

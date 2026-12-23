@@ -1,0 +1,174 @@
+{
+ "slug": "pix-neon-pagamentos-471-mil-chaves-dados-expostos-banco-central-27-incidente-cpf-conta",
+ "data": "2026-12-23",
+ "categoria": "economia-e-negocios",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Dados de 471 mil chaves Pix de clientes da Neon ficaram expostos, informa o BC",
+ "lide": "O Banco Central informou na terça-feira (22) um incidente de segurança com dados cadastrais de 471.843 chaves Pix de clientes da Neon Pagamentos, por falhas em sistemas da instituição. Nome, CPF, agência e conta ficaram expostos de 1º de agosto a 27 de novembro, segundo a Agência Brasil. Senhas e saldos não foram afetados.",
+ "por_que_importa": "Com nome, CPF e dados da conta, fica mais fácil montar o golpe do falso funcionário do banco com cara de verdade. O dado exposto não movimenta dinheiro, mas pode enganar a vítima. O aviso oficial chega só pelo aplicativo do banco.",
+ "numeros": [
+  [
+   "27º",
+   "é o incidente com chaves Pix desde o lançamento do sistema, em novembro de 2020; o sétimo de 2026",
+   "Agência Brasil"
+  ],
+  [
+   "4 meses",
+   "durou a exposição, de 1º de agosto a 27 de novembro de 2026",
+   "Agência Brasil"
+  ]
+ ],
+ "corpo": [
+  "Segundo o BC, ficaram expostos nome, CPF, instituição, agência, número e tipo da conta, estatísticas de fraude do usuário e a chave Pix. São dados cadastrais, que não permitem movimentar recursos nem acessar a conta. O BC diz que apura o caso e aplicará as sanções previstas, que vão de multa à exclusão do Pix.",
+  "O Banco Central afirma que não era obrigado a divulgar o caso, pelo baixo impacto potencial, mas o fez por transparência. Os clientes atingidos serão avisados só pelo aplicativo ou pelo internet banking da instituição."
+ ],
+ "no_brasil": "Quem é cliente da Neon deve conferir o aplicativo. Ligação, SMS, e-mail ou mensagem dizendo falar do vazamento não é do banco nem do BC: desligue e não passe senha, código ou dado pessoal a ninguém.",
+ "critica": [
+  {
+   "fonte": "Banco Central",
+   "texto": "Nem o BC nem as instituições participantes usarão quaisquer outros meios de comunicação aos usuários afetados, tais como aplicativos de mensagens, chamadas telefônicas, SMS ou e-mail.",
+   "citacao": true,
+   "url": "https://www.bcb.gov.br/detalhenoticia/21372/nota"
+  },
+  {
+   "fonte": "O outro lado",
+   "texto": "O BC afirma que os dados são apenas cadastrais, que não permitem movimentar recursos, e que o impacto potencial para os usuários é baixo, a ponto de a comunicação nem ser obrigatória.",
+   "citacao": false,
+   "url": "https://www.bcb.gov.br/detalhenoticia/21372/nota"
+  }
+ ],
+ "para_quem": [
+  "Clientes da Neon",
+  "Famílias e idosos, alvo frequente do golpe do falso atendente"
+ ],
+ "nao_e_para": [
+  "A apuração do BC sobre a falha ainda não terminou"
+ ],
+ "veredito": "Vinte e sete incidentes em seis anos não é acaso. Quem guarda o CPF de milhões tem de guardar direito, e a multa precisa doer. Enquanto isso, a regra da família vale: banco não liga pedindo senha.",
+ "fontes": [
+  {
+   "nome": "Banco Central: BC comunica ocorrência em instituição",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21372/nota",
+   "data": "22/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: BC comunica exposição de dados de 471 mil chaves Pix",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+   "data": "22/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 60,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Proteção das famílias contra golpes com dados vazados"
+  },
+  "origem": {
+   "nome": "Banco Central",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21372/nota"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "Dados cadastrais de 471.843 chaves Pix expostos por quatro meses"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Segurança da família e do idoso contra golpes"
+   },
+   "atualidade": {
+    "pontos": 16,
+    "porque": "Incidente comunicado pelo Banco Central em 22/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Nota oficial do Banco Central e reportagem da Agência Brasil com o detalhamento"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Explicamos como o dado vazado vira golpe e como se proteger"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 7,
+    "viral": 4,
+    "cristao": 1
+   },
+   "criterios": [
+    "Utilidade: como se proteger (3)",
+    "Números concretos: 471 mil chaves (2)",
+    "Ato de quem tem poder: Banco Central (2)",
+    "Documento primário: nota do BC (2)",
+    "Gatilho: dados expostos (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "BC comunica ocorrência em instituição",
+  "nucleo": "A - Brasil",
+  "categoria": "Economia / Pix",
+  "coleta": "2026-12-23",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "conferido na nota do Banco Central; número de chaves e período na Agência Brasil",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "sanção que será aplicada"
+  },
+  "duplicidade": {
+   "grupo": "Pix e golpes",
+   "itens": [
+    "incidente Neon"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-23-resolucao-bcb-639-limite-7-mil-pix-transferencia-noite-fim-de-semana-feriado-golpes-marco-2027"
+  },
+  "seo": {
+   "intencao": "saber se meus dados do Pix na Neon vazaram e o que fazer",
+   "entidades": [
+    "Banco Central",
+    "Neon Pagamentos",
+    "Pix"
+   ],
+   "termos": [
+    "vazamento chaves Pix Neon",
+    "471 mil chaves Pix expostas",
+    "incidente Pix dezembro 2026"
+   ],
+   "atualizacao": "atualizar com a sanção"
+  }
+ },
+ "descricao_seo": "Banco Central informa exposição de dados cadastrais de 471 mil chaves Pix de clientes da Neon; senhas e saldos não foram afetados.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota do Banco Central e da reportagem, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: falha atribuída ao Banco Central, que a descreve como pontual; sem acusar a instituição de dolo; frase literal lida na nota do BC; o veredito cobra a segurança dos dados em geral. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pix-neon-pagamentos-471-mil-chaves-dados-expostos-banco-central-27-incidente-cpf-conta.jpg",
+  "credito": "Foto: Bruno Peres/Agência Brasil",
+  "alt": "Tela de celular com a Central Pix aberta, com as opções de pagar e receber",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/P-zCx90jaTHdMHRK9alpvPk78mM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8276.jpg?itok=6_otKxR4",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-23T02:28:29-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-23T02:28:29-03:00"
+}
