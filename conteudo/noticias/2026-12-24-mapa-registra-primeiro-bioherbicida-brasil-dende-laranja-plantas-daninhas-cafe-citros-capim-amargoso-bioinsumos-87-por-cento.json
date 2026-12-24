@@ -1,0 +1,174 @@
+{
+ "slug": "mapa-registra-primeiro-bioherbicida-brasil-dende-laranja-plantas-daninhas-cafe-citros-capim-amargoso-bioinsumos-87-por-cento",
+ "data": "2026-12-24",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Mapa registra o primeiro bioherbicida do país, feito com extrato de dendê e laranja",
+ "lide": "O Ministério da Agricultura registrou o primeiro herbicida biológico do Brasil, formulado com extratos de dendê e de laranja, para controlar plantas daninhas em pós-emergência, informou o ministério na terça-feira (23). Até agora, não havia produto biológico registrado no país contra mato na lavoura.",
+ "por_que_importa": "Herbicida responde por quase metade dos ingredientes ativos de defensivos comercializados no país, e a resistência de plantas como o capim-amargoso é um desafio, segundo o ministério. Uma ferramenta com modo de ação diferente ajuda a variar o manejo, se usada no momento certo.",
+ "numeros": [
+  [
+   "46,5%",
+   "dos ingredientes ativos de defensivos comercializados no Brasil em 2025 foram herbicidas",
+   "Ministério da Agricultura"
+  ],
+  [
+   "87,4%",
+   "foi o crescimento da venda de bioinsumos de 2024 para 2025, de 90.107 para 168.865 toneladas de ingrediente ativo",
+   "Ministério da Agricultura, dados enviados à FAO"
+  ]
+ ],
+ "corpo": [
+  "O produto age por contato: danifica a cutícula e as membranas das folhas e desidrata a planta daninha. O registro autoriza o uso com até duas folhas no mato. Em café e citros, a aplicação é em jato dirigido, sem atingir a cultura, contra corda-de-viola, trapoeraba e leiteiro. No manejo outonal, em área total, o alvo inclui capim-amargoso, capim-pé-de-galinha, braquiária e caruru.",
+  "Na avaliação toxicológica, ficou na Categoria 5, de produtos improváveis de causar dano agudo, e, na ambiental, na Classe IV, de pouco perigosos. O ministério diz que os estudos mostraram melhor resultado nas fases iniciais do mato e que o produto deve entrar no manejo junto com outras medidas. O nome comercial e o fabricante não foram informados na nota."
+ ],
+ "no_brasil": "A Lei dos Bioinsumos, de 2024, prevê crédito rural em condições diferenciadas para quem adota esses produtos. Para o cafeicultor de Rondônia, interessa o uso em jato dirigido no café. Antes de comprar, peça o receituário agronômico ao técnico.",
+ "critica": [
+  {
+   "fonte": "André de Paula, ministro da Agricultura, em nota do ministério",
+   "texto": "O registro do primeiro bioherbicida do país é resultado da nossa aposta na ciência, na inovação e na tecnologia nacional",
+   "citacao": true,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-registra-primeiro-bioherbicida-do-brasil"
+  }
+ ],
+ "para_quem": [
+  "Cafeicultores e citricultores",
+  "Produtores com capim-amargoso resistente"
+ ],
+ "nao_e_para": [
+  "Não substitui sozinho o manejo de plantas daninhas"
+ ],
+ "veredito": "É uma boa notícia de ciência brasileira e mais uma ferramenta para o produtor. A prova de fogo é no campo: preço, disponibilidade nas revendas e resultado contra o capim resistente vão dizer se o bioherbicida vira rotina ou curiosidade.",
+ "fontes": [
+  {
+   "nome": "Ministério da Agricultura e Pecuária: Mapa registra primeiro bioherbicida do Brasil",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-registra-primeiro-bioherbicida-do-brasil",
+   "data": "23/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Senado Federal, legislação: Lei 15.070/2024 (Lei dos Bioinsumos)",
+   "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2024-12-23;15070",
+   "data": "23/12/2024",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 55,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Primeira alternativa biológica registrada contra plantas daninhas na lavoura"
+  },
+  "origem": {
+   "nome": "Ministério da Agricultura e Pecuária",
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/mapa-registra-primeiro-bioherbicida-do-brasil"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Nova classe de produto para café, citros e manejo de capim-amargoso no país"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Manejo de lavoura e custo de produção do produtor"
+   },
+   "atualidade": {
+    "pontos": 16,
+    "porque": "Registro anunciado pelo ministério em 23/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 10,
+    "porque": "Nota oficial do Ministério da Agricultura com classificação e indicações de uso"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Destacamos o uso em café, relevante para Rondônia, e o cuidado com receituário"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 6,
+    "viral": 4,
+    "cristao": 1
+   },
+   "criterios": [
+    "Novidade: primeiro do país (3)",
+    "Utilidade: quando e onde aplicar (3)",
+    "Documento primário: nota do ministério (2)",
+    "Números concretos: 87,4% (2)",
+    "Perto de casa: café de Rondônia (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Mapa registra primeiro bioherbicida do Brasil",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Insumos",
+  "coleta": "2026-12-24",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "dados e indicações lidos na nota oficial do ministério",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "nome comercial, fabricante, preço e data de chegada às revendas"
+  },
+  "duplicidade": {
+   "grupo": "Bioinsumos",
+   "itens": [
+    "Primeiro bioherbicida"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que é o primeiro bioherbicida registrado no Brasil e onde usar",
+   "entidades": [
+    "Ministério da Agricultura e Pecuária",
+    "André de Paula",
+    "Lei 15.070/2024",
+    "FAO"
+   ],
+   "termos": [
+    "primeiro bioherbicida Brasil",
+    "herbicida biológico café capim-amargoso",
+    "bioinsumos crescimento 2025"
+   ],
+   "atualizacao": "atualizar com nome comercial e fabricante quando divulgados"
+  },
+  "agro": {
+   "demanda": "Produtor que quer usar o bioherbicida ou outro bioinsumo pode buscar as condições diferenciadas de crédito previstas na Lei dos Bioinsumos",
+   "prazo": "Sem prazo; vale para o planejamento da próxima safra",
+   "quem": "Cafeicultores, citricultores e produtores de grãos com manejo outonal"
+  }
+ },
+ "descricao_seo": "Mapa registra o primeiro bioherbicida do Brasil, de dendê e laranja, para mato em café, citros e capim-amargoso. Veja como funciona.",
+ "instituicao": "Ministério da Agricultura e Pecuária",
+ "editora": "Ministério da Agricultura e Pecuária",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota do ministério, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: dados e classificações atribuídos ao ministério; nenhuma promessa de eficácia além do que a nota afirma; nenhuma empresa nomeada; frase literal lida na nota oficial. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/mapa-registra-primeiro-bioherbicida-brasil-dende-laranja-plantas-daninhas-cafe-citros-capim-amargoso-bioinsumos-87-por-cento.jpg",
+  "credito": "Claude Monet, Campo de papoulas (Giverny), 1890-91, The Art Institute of Chicago",
+  "alt": "Pintura de Claude Monet: campo coberto de papoulas, com álamos e morros azulados ao fundo",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/db94c894-a24c-c2e0-9db9-0506567a0152/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/4783"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-24T02:42:13-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-24T02:42:13-03:00"
+}
