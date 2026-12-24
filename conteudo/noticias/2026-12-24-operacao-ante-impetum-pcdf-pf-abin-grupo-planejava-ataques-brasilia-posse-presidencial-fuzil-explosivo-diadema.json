@@ -1,0 +1,182 @@
+{
+ "slug": "operacao-ante-impetum-pcdf-pf-abin-grupo-planejava-ataques-brasilia-posse-presidencial-fuzil-explosivo-diadema",
+ "data": "2026-12-24",
+ "categoria": "politica-e-sociedade",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Motivo de alerta",
+ "titulo": "Polícia prende suspeito com fuzil e explosivo em operação contra plano de ataques na posse",
+ "lide": "A Polícia Civil do Distrito Federal deflagrou na quarta-feira (23), com apoio da Polícia Federal e da Abin, a Operação Ante Impetum contra 15 suspeitos de planejar ataques violentos em Brasília perto da posse presidencial. Um deles foi preso em flagrante em Diadema (SP) com um fuzil e artefatos explosivos, informou a Agência Brasil.",
+ "por_que_importa": "Atentado na posse não serve a ninguém: nem ao país, nem à fé de quem ora pelas autoridades. A investigação mostra grupos que se organizam pela internet para recrutar, treinar e armar pessoas, e a prevenção chegou antes do estrago.",
+ "numeros": [
+  [
+   "8",
+   "estados tiveram mandados cumpridos: SP, GO, MG, PR, PE, MT, RJ e SC",
+   "Agência Brasil"
+  ],
+  [
+   "5 metros",
+   "é o raio mínimo de estrago de um dos artefatos, montado com pregos e parafusos, segundo análise preliminar da polícia",
+   "Agência Brasil"
+  ]
+ ],
+ "corpo": [
+  "Segundo a polícia, os grupos de mensagens citavam o Congresso, o Senado, o Palácio do Planalto, aeroportos e o metrô de Brasília. A investigação aponta mobilização, recrutamento, financiamento, treinamento e compra de armas. O preso, cujo nome não foi divulgado, se apresentava como instrutor de tiro sem registro na PF.",
+  "A Polícia Federal informou que deu apoio com sua inteligência e com dados do laboratório cibernético do Ministério da Justiça e da Abin. Os demais 14 investigados foram alvo de buscas autorizadas pela Justiça; o material apreendido ainda será periciado."
+ ],
+ "no_brasil": "A investigação continua e ninguém foi julgado. A posse está marcada para 1º de janeiro, e as forças de segurança dizem estar mobilizadas. Quem vir ameaça ou convite para violência nas redes deve denunciar à polícia, sem compartilhar o conteúdo.",
+ "critica": [
+  {
+   "fonte": "Polícia Federal",
+   "texto": "De caráter preventivo, a operação demonstra a efetividade do trabalho integrado das instituições na identificação antecipada de potenciais ameaças, permitindo a adoção de medidas antes que eventuais ações violentas se concretizem.",
+   "citacao": true,
+   "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/atuacao-integrada-das-forcas-de-seguranca-antecipa-riscos-e-reforca-seguranca-da-posse-presidencial"
+  },
+  {
+   "fonte": "Maurílio Coelho, coordenador de Inteligência da Polícia Civil do DF, à Agência Brasil",
+   "texto": "Eram explosivos com potencial danoso gigantesco",
+   "citacao": true,
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo"
+  }
+ ],
+ "para_quem": [
+  "Quem vai a Brasília para a posse",
+  "Pais de jovens expostos a grupos extremistas nas redes"
+ ],
+ "nao_e_para": [
+  "Os suspeitos não foram julgados; a investigação segue"
+ ],
+ "veredito": "Violência política não tem lado bom. Quem planeja atentado contra pessoas e prédios públicos merece a lei inteira, e a polícia acertou ao agir antes. O cristão ora pelas autoridades e repudia a bomba, venha de onde vier.",
+ "fontes": [
+  {
+   "nome": "Polícia Federal: Atuação integrada das forças de segurança antecipa riscos e reforça segurança da posse presidencial",
+   "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/atuacao-integrada-das-forcas-de-seguranca-antecipa-riscos-e-reforca-seguranca-da-posse-presidencial",
+   "data": "23/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Operação busca 15 suspeitos de planejar ataques em Brasília",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia",
+   "data": "23/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Agência Brasil: Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo",
+   "data": "23/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 64,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Segurança da posse presidencial e repúdio à violência política"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/operacao-busca-15-suspeitos-de-planejar-ataques-em-brasilia"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 18,
+    "porque": "Plano de ataques a Congresso, Planalto, aeroportos e metrô na posse presidencial, com mandados em oito estados"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Ordem pública, oração pelas autoridades e repúdio à violência"
+   },
+   "atualidade": {
+    "pontos": 18,
+    "porque": "Operação deflagrada em 23/12/2026, a nove dias da posse"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Nota oficial da Polícia Federal e duas reportagens da Agência Brasil com dados da Polícia Civil"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Orientação sobre o que fazer diante de ameaças nas redes"
+   }
+  },
+  "publico": {
+   "pontos": 13,
+   "eixos": {
+    "valor": 6,
+    "viral": 6,
+    "cristao": 1
+   },
+   "criterios": [
+    "Ato de quem tem poder: polícia prende (3)",
+    "Gatilho: explosivo na posse (3)",
+    "Números concretos: oito estados (2)",
+    "Documento primário: nota da PF (2)",
+    "Utilidade: como denunciar (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Suspeito de planejar ataques em Brasília é preso com fuzil e explosivo",
+  "nucleo": "A - Brasil",
+  "categoria": "Política / Segurança",
+  "coleta": "2026-12-24",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "operação confirmada na nota da PF; detalhes da Polícia Civil pela Agência Brasil",
+   "contradicoes": "a PF escreve Ante Impetum e a Agência Brasil, Anti Impetum; usamos o nome da nota oficial",
+   "sem_confirmacao": "identidade e motivação dos investigados"
+  },
+  "duplicidade": {
+   "grupo": "Posse presidencial 2027",
+   "itens": [
+    "Operação Ante Impetum"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber sobre a operação contra plano de ataques na posse presidencial",
+   "entidades": [
+    "Polícia Civil do DF",
+    "Polícia Federal",
+    "Abin",
+    "Operação Ante Impetum",
+    "posse presidencial"
+   ],
+   "termos": [
+    "operação Ante Impetum posse",
+    "plano de ataque posse Lula Brasília",
+    "preso fuzil explosivo Diadema posse"
+   ],
+   "atualizacao": "atualizar com denúncias ou novas fases"
+  }
+ },
+ "descricao_seo": "Operação Ante Impetum mira 15 suspeitos de planejar ataques em Brasília na posse presidencial; um foi preso em Diadema com fuzil e explosivos.",
+ "instituicao": "Polícia Civil do Distrito Federal",
+ "editora": "Polícia Civil do Distrito Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota da PF e das reportagens, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: suspeitos não identificados e tratados como investigados; fatos atribuídos à polícia; nenhuma ideologia ou grupo político atribuído sem fonte; frases literais lidas na nota da PF e na Agência Brasil. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/operacao-ante-impetum-pcdf-pf-abin-grupo-planejava-ataques-brasilia-posse-presidencial-fuzil-explosivo-diadema.jpg",
+  "credito": "Foto: Antonio Cruz/Agência Brasil (arquivo)",
+  "alt": "Fachada do Palácio do Planalto, em Brasília",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/X-3sB8rDIgo3-FrLqdST09u8B3Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fachada_do_palacio_do_planalto_antcrz_abr_2709221136.jpg?itok=NVaW4Guh",
+  "pagina": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-24T02:27:11-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-24T02:27:11-03:00"
+}
