@@ -59,3 +59,18 @@ def rastro(n,b):
     if not ex(n): return
     i=pre(R(n)); m=b//2+2 if n[:2]!="w_" else 0; f=cv2.copyMakeBorder(i,0,0,m,m,cv2.BORDER_CONSTANT) if m else i; f=cv2.blur(f,(b|1,1),borderType=cv2.BORDER_REFLECT if not m else cv2.BORDER_CONSTANT); f=f[:,m:f.shape[1]-m] if m else f; cv2.imwrite(f"tx/r_{n}.png",des(f))
 for n,b in (("go_susto",190),("so_susto",190),("do_novela",170),("w_cart",80),("n_balcao",240)): rastro(n,b)
+
+borra("do_novela","d_do_novela",7); borra("n_balcao","d_n_balcao",8)
+# golpista andando: corpo + perna de apoio (A) separados da perna no ar (B), e o ponto do pé de cada uma, para travar o apoio no piso
+DIV=[[(292,540),(292,780),(297,850),(304,900)],[(295,540),(295,760),(296,800),(300,880)],[(292.5,540),(292.5,640),(296,780)],[(294,540),(295,800),(303,850),(310,905)],
+[(296,540),(296,840),(290,890)],[(294,540),(303.5,600),(309,640),(309,660),(305.5,700),(292,740),(289,800),(287,885)],[(303,540),(303,600),(298,680),(297,720),(297,775)],[(296.5,540),(299,600),(296.5,640),(291.5,680),(291.5,862)]]   # linha que separa as duas pernas em cada desenho
+def pernas():
+    J=[]
+    for i in range(8):
+        im=R(f"mv_go_{i}"); H,W=im.shape[:2]; X,Y=np.meshgrid(np.arange(W)+.5,np.arange(H)+.5); dv=np.interp(Y[:,0],[p[1] for p in DIV[i]],[p[0] for p in DIV[i]])[:,None]; yb=DIV[i][-1][1]
+        m=((X>dv)&(X<380) if i<4 else (X<dv)&(X>235))&(Y>545)&(Y<yb); B=im.copy(); B[...,3]=B[...,3]*m
+        n,l,st,_=cv2.connectedComponentsWithStats((B[...,3]>20).astype(np.uint8)); B[l!=1+st[1:,4].argmax(),3]=0
+        A=im.copy(); A[m&(Y>551),3]=0; y2=np.where((B[...,3]>128).any(1))[0].max(); xb=np.where((B[y2-6:y2,:,3]>128).any(0))[0].mean()
+        a=(A[...,3]>128); a[:,:236]=0; a[:,380:]=0; ys=np.where(a.any(1))[0].max(); xs=np.where(a[ys-6:ys].any(0))[0].mean(); J.append(dict(W=W,H=H,ap=[float(xs),float(ys)],ar=[float(xb),float(y2)])); cv2.imwrite(f"tx/mv_goA_{i}.png",A); cv2.imwrite(f"tx/mv_goB_{i}.png",B)
+    json.dump(J,open("tmp/d/pernas.json","w")); print([(j["ap"],j["ar"]) for j in J])
+pernas()

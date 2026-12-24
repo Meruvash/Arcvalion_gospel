@@ -54,3 +54,11 @@ Contrato e montagem: `tools/video/blender-cenas/surdo/mov/`. Prontos para reutil
 | Correção depois de ver a entrega | mais 58 min | a medir |
 
 Conclusão: a equipe não encurtou a produção. O gargalo é o render, que usa os mesmos 4 processadores, e escrever o contrato e conferir o trabalho de todos também gasta tempo. O ganho a confirmar é de qualidade: menos volta depois da entrega. Próxima vez: equipe menor (desenho, cenas, revisores) e movimentos prontos antes do render final.
+
+## Auditoria de coerência entre quadros (pedido do editor, 24/12/2026)
+Obrigatória antes de entregar qualquer animação. No vídeo do surdo, a revisão por folhas soltas aprovou o que quatro auditores de fora reprovaram: 30 achados, mais de dez visíveis para o público.
+1. **Auditor não produziu nada do vídeo**, não recebe a opinião de quem fez e cuida de no máximo 15 segundos. Pedido pronto: `tools/video/blender-cenas/surdo/aud/PEDIDO.md`; ferramentas `folha.py` (quadros seguidos, com recorte) e `mede.py` (saltos de imagem, câmera e luz).
+2. Olha quadros **seguidos**, não amostras, e compara também um plano com o vizinho: roupa, objeto na mão, lado da tela, quem está presente, altura do personagem, mesa.
+3. Cada achado vai para o dono da cena. Só se renderiza de novo o que mudou.
+4. Os mesmos auditores conferem a versão corrigida: RESOLVIDO, EM PARTE ou NÃO, e dizem se o conserto criou defeito novo.
+5. **Erros que mais apareceram, para evitar já na produção:** objeto que muda de cara entre poses (papel, prancheta); troca seca entre dois desenhos; personagem que muda de lado ou de altura no corte; cenário espelhado que repete o sol; pé que patina; deformação por malha em paletó; quem está presente some no plano seguinte.

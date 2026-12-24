@@ -46,33 +46,44 @@ def f():
         else: m=mola(t,3.0,7); d.scale=(lerp(1.02,1,m),1,lerp(.975,1,m)); d.location.x=-.008
         w=out(t/.35) if q>=q0 else 0; return qd(lerp(lerp(1.72,1.62,q/q0),1.34,w) if q<q0 or w<1 else lerp(1.34,1.30,(k-.8)/.2),lerp(.36,.46,w),.0,45,lerp(-.35,.12,ez(k)),.10,lerp(-.03,.015,w))
     return g
-# ---------- 8c os dois entram, o velho no meio: golpista primeiro, sócio depois, e a mesa sente o peso
-GZ,SZ,VZ=-.21,-.10,-.40
+# ---------- 8c, 9a, 9b e 10b dividem a MESMA mesa: golpista à esquerda, produtor no meio (mesma proporção do 8b), sócio à direita, TV ligada na ponta direita
+GO,SO,GA,SA=-.55,.49,1.50,1.50   # x e altura dos dois
+GZ,SZ,VZ,VA=-.15,-.155,-.16,1.16
+def cena_mesa():
+    st=carta("sombra",.09,(.66,-.325,-.025),None); st.scale=(8.5,1,1); tv=carta("zc_tv",.50,(.66,-.33,.018),None); me=mesa(1.75,0,-.32,"zc_mesatv"); T=[(o,o.location.z) for o in (st,tv,me)]
+    def treme(dz):
+        for o,z in T: o.location.z=z+dz
+    return treme
 @pl(8,3.15,9)
 def f():
-    coz(0); go=carta("go_fala",1.27,(-.42,.28,GZ),"tudo",True); so=carta("so_ri",1.145,(.44,.34,SZ),"tudo"); ve=carta("do_novela",.98,(0,0,VZ),None); me=mesa(2.1); mz=me.location.z
+    coz(0); go=carta("go_fala",GA,(GO,.28,GZ),"tudo",True); so=carta("so_ri",SA,(SO,.34,SZ),"tudo"); ve=carta("do_novela",VA,(0,0,VZ),None); tr=cena_mesa(); si=so.data.materials[0].node_tree.nodes["img"]; S0,S1=[bpy.data.images.load(TXP(n),check_existing=True) for n in("so_ri","zc_so_ri")]
     def g(k,q):
-        t=q/24; a=mola(t+.04,1.7,7); b=mola(t-.29,1.7,7) if t>.29 else 0; j=t-.44; w=math.exp(-j*6)*s_(j*42) if j>0 else 0
-        go.location.x=lerp(-1.4,-.42,a); so.location.x=lerp(1.6,.44,b); go["rol"]=.10*(1-a)+.03*s_(q*.28)*min(1,t); so["rol"]=-.12*(1-b)*(b>0)+.035*s_(q*.62)*(t>.7); so.scale=(1,1,1+.014*s_(q*1.24)*(t>.7)); so.location.z=SZ-.02*w
-        me.location.z=mz+.022*w; ve.location.z=VZ+.018*w; ve.scale=(1,1,1+.005*s_(q*.3)); return qd(lerp(2.12,1.96,ez(k)),lerp(.43,.45,k)+.008*w,0,42,lerp(.18,-.12,ez(k)),.12,0)
+        si.image=S1 if q>=12 else S0   # troca com os dedos escondidos atrás do produtor
+        t=q/24; a=mola(t+.04,1.7,7); b=mola(t-.29,1.7,8) if t>.29 else 0; j=t-.44; w=math.exp(-j*6)*s_(j*42) if j>0 else 0; r=ez((t-.75)*4)
+        go.location.x=lerp(-1.6,GO,a); so.location.x=lerp(1.75,SO,b); go["rol"]=.10*(1-a)+.02*s_(q*.28)*min(1,t); so["rol"]=0; so.scale=(1,1,1+.014*s_(q*1.24)*r); so.location.z=SZ-.02*w
+        tr(.018*w); ve.location.z=VZ+.014*w; ve.scale=(1,1,1+.005*s_(q*.3)); return qd(lerp(2.42,2.34,ez(k)),lerp(.60,.61,k)+.008*w,0,42,lerp(.14,-.08,ez(k)),.08,0)
     return g
-# ---------- 9a "O velho tá surdo!": aponta com o polegar, inclina-se para o sócio, e o sócio ri com o corpo
+# ---------- 9a "O velho tá surdo!": aponta com o polegar, inclina-se para o sócio, e o sócio ri no sobe e desce
 @pl(9,0,1.42)
 def f():
-    coz(0); me=mesa(2.1); mz=me.location.z; fb=Fala("go_fala",1.27,(-.42,.28,GZ),9,0,giro="tudo",espelho=True); so=carta("so_ri",1.145,(.44,.34,SZ),"tudo"); ve=carta("do_novela",.98,(0,0,VZ),None); go=fb.o
+    coz(0); fb=Fala("go_fala",GA,(GO,.28,GZ),9,0,giro="tudo",espelho=True); so=carta("zc_so_ri",SA,(SO,.34,SZ),"tudo"); ve=carta("do_novela",VA,(0,0,VZ),None); tr=cena_mesa(); go=fb.o
     def g(k,q):
-        fb.poe(q); t=q/24; i=mola(t-.06,2.0,6) if t>.06 else 0; u=mola(t-.62,2.2,6) if t>.62 else 0; go.location=(-.42+.02*i+.02*u,.28,GZ+.17*i-.03*u); go["rol"]=LEAN*(.06*i+.09*u)+.012*s_(q*.5)
-        r=ez((t-.66)*5); h=abs(s_(q*.60)); so.location.z=SZ+.045*h*r; so["rol"]=(.03+.05*r)*s_(q*.60); so.scale=(1+.02*r*h,1,1-.03*r*(1-h)); me.location.z=mz-.008*r*(1-h); ve.scale=(1,1,1+.006*s_(q*.35)); ve.location.x=.012*s_(q*.25)
-        return qd(lerp(1.96,1.90,ez(k)),lerp(.45,.50,ez(k*2)),0,42,lerp(-.12,.10,k),.12,0)
+        fb.poe(q); t=q/24; i=mola(t-.06,2.0,6) if t>.06 else 0; u=mola(t-.62,2.2,6) if t>.62 else 0; go.location=(GO+.02*i+.02*u,.28,GZ+.13*i-.03*u); go["rol"]=LEAN*(.05*i+.05*u)+.010*s_(q*.5)
+        r=ez((t-.66)*5); h=abs(s_(q*.60)); so.location.z=SZ+.030*h*r; so["rol"]=0; so.scale=(1,1,1-.025*r*(1-h)); tr(-.006*r*(1-h)); ve.scale=(1,1,1+.006*s_(q*.35))
+        return qd(lerp(2.34,2.28,ez(k)),lerp(.61,.63,ez(k*2)),0,42,lerp(-.08,.08,k),.08,0)
     return g
-# ---------- 9b "Amanhã eu vendo tudo pro Osmar": o velho, na frente, escuta e olha para nós
+# ---------- 9b "Amanhã eu vendo tudo pro Osmar": mesmos lugares, câmera mais perto; em "Osmar" o foco passa do golpista para o produtor, que pisca
 @pl(9,1.42,9)
 def f():
-    coz(.25); fb=Fala("go_fala",1.30,(.24,.0,-.42),9,1.42,giro=None); so=None
-    vd=carta("zc_do_novela_d" if tem("zc_do_novela_d") else "do_novela",.70,(-.140,-.45,-.27),None); vo=carta("zc_do_orelha_d" if tem("zc_do_orelha_d") else "do_orelha",.70,(-.140,-.45,-.27),None)
+    coz(0); fb=Fala("go_fala",GA,(GO,.28,GZ),9,1.42,giro=None); fb.o.hide_render=True; so=carta("so_ri",SA,(.83,.34,SZ),None)
+    IG=lambda n:bpy.data.images.load(TXP(n),check_existing=True)
+    def folga(n,alt,pos,esp=False):   # carta com margem para o desfoque, sem mudar o tamanho do desenho
+        h=IG(n).size[1]; e=alt/(h-60); return carta(n,h*e,(pos[0],pos[1],pos[2]-30*e),None,esp)
+    go=folga("zc_f_go_fala_X_0",GA,(GO,.28,GZ),True); ve=folga("zc_f_do_novela_4",VA,(0,0,VZ)); vz=ve.location.z; cena_mesa(); ig=go.data.materials[0].node_tree.nodes["img"]; iv=ve.data.materials[0].node_tree.nodes["img"]; gz=go.location.z
     def g(k,q):
-        fb.poe(q); t=q/24+1.42; j=t-2.50; e=ez(k); fb.o.location.x=lerp(.27,.215,out(k*3))+.012*s_(q*.23); vo.hide_render=j<0; vd.hide_render=j>=0
-        s=1+.0*k; p=mola(j,2.6,7) if j>=0 else 0; vo.scale=(lerp(1.05,1,p),1,lerp(.94,1,p)); vd.scale=(1,1,1+.006*s_(q*.3)); return qd(lerp(1.42,1.26,e),lerp(.28,.30,e),.0,45,lerp(.05,-.04,e),.04,lerp(.02,-.01,e))
+        fb.poe(q); t=q/24+1.42; e=ez(k); n=max(0,min(4,q-24)); b=os.path.basename(fb.im.image.filepath)[:-4]; ig.image=IG(f"zc_f_{b}_{n}")
+        pis=q>=30; iv.image=IG(f"zc_f_do_orelha_0" if pis else f"zc_f_do_novela_{4-n}"); go.scale=(1,1,1+.006*s_(q*.45)); go.location.x=GO+.10+.010*s_(q*.23); go.location.z=gz+.008*s_(q*.33); ve.scale=(1,1,1+.005*s_(q*.3)); so.scale=(1,1,1+.006*s_(q*.4))
+        return qd(lerp(1.90,1.72,e),lerp(.66,.685,e),-.13,45,lerp(-.03,.03,e),.05,0)
     return g
 # ---------- 10a "Novela?"
 @pl(10,0,1.2)
@@ -80,14 +91,14 @@ def f():
     coz(.2,3.6,-1.2); fb=Fala("do_novela",1.16,(0,0,-.42),10,0,giro=None)
     def g(k,q): fb.poe(q); t=q/24; m=mola(t,2.2,6); fb.o.location.z=lerp(-.50,-.42,m); return qd(lerp(1.02,.90,ez(k)),lerp(.30,.32,k),0,50,lerp(.12,-.05,k),.0,lerp(.04,0,ez(k)))
     return g
-# ---------- 10b "Eu gosto!": TV e neta
+# ---------- 10b "Eu gosto!": a câmera abre para a TV que já estava na mesa; a neta surge atrás dela; o golpista, na beirada, acreditou
 @pl(10,1.2,9)
 def f():
-    pa=coz(0,4.2,-1.55,1.5,(.86,.84,.92)); lz=carta("zc_luz",2.0,(.35,.9,-.35),None,False,.15,(.55,.78,1)); ne=carta("ne_ri",.86,(.36,.16,-.6),None); fb=Fala("do_novela",1.10,(-.21,.05,-.22),10,1.2,giro=None); st=carta("sombra",.09,(.375,-.325,-.025),None); st.scale=(8.5,1,1); tv=carta("zc_tv",.50,(.375,-.33,.018),None); mesa(1.75,0,-.32,"zc_mesatv"); la=carta("zc_luz",.9,(.12,-.2,-.1),None,False,.12,(.55,.80,1))
+    coz(0); go=carta("go_fala",GA,(-.36,.28,GZ),"tudo",True); ne=carta("ne_ri",.86,(.665,.16,-.6),None); fb=Fala("do_novela",VA,(0,.0,VZ),10,1.2,giro=None); cena_mesa()
     def g(k,q):
-        fb.poe(q); t=q/24; f=.5+.5*s_(q*.9)*s_(q*.37+1); f=.35+.65*f; cor(fb.o,(1-.10*f,1-.03*f,1+.10*f)); lz.scale=(1+.10*f,1,1+.10*f); la.scale=(1+.15*f,1,1+.15*f)
-        s=mola(t-.34,2.0,6) if t>.34 else 0; ne.location.z=lerp(-.62,.10,s); ne.location.x=.36+.006*s_(q*1.9)*(t>.7)
-        return qd(lerp(1.66,1.90,out(k*1.6)),lerp(.40,.41,k),0,42,lerp(-.10,.12,ez(k)),.12,0)
+        fb.poe(q); t=q/24; f=.5+.5*s_(q*.9)*s_(q*.37+1); f=.35+.65*f; cor(fb.o,(1-.07*f,1-.02*f,1+.05*f)); go["rol"]=.05+.02*s_(q*.42); go.location.z=GZ+.05-.02*abs(s_(q*.42))
+        s=mola(t-.34,2.0,8) if t>.34 else 0; ne.location.z=lerp(-.62,.10,s); ne.location.x=.665+.006*s_(q*1.9)*(t>.7)
+        return qd(lerp(2.16,2.28,out(k*1.6)),lerp(.58,.60,k),.24,42,lerp(-.06,.08,ez(k)),.08,0)
     return g
 # ---------- 11a o carimbo desce
 @pl(11,0,1.55)
@@ -100,7 +111,8 @@ def f():
 def f():
     chata("b_estr",26,(0,0,-.05),1.57,1,(.42,.28,.26)); chata("w_mesa",8.2,(.57,0,-.02)); a=chata("p_proc",1.9,(0,0,.02),.03); b=chata("p_proc_c",1.9,(0,0,.02),.03); so=sombra((.12,-.12),2.5,3.1,.55); so.location.z=.005; m=chata("zc_mao",2.5,(0,0,.3)); sm=sombra((.2,-.3),2.0,2.0,.5)
     def g(k,q):
-        a.hide_render=q>=1; b.hide_render=q<1; t=max(0,q-3)/24; u=min(1,t/.42); u=u*u*(3-2*u); m.location=(.55+2.5*u,-.75-2.5*u,.25+.9*u); m.rotation_euler=(0,0,-.35*u); sm.location=(.8+2.7*u,-1.0-2.7*u,.03); sm.scale=(1+.5*u,1+.5*u,1)
+        l=ez((q-3)/4); u=max(0,q-5)/9; u=min(1,u); u=u*u*(3-2*u); a.hide_render=q>=4; b.hide_render=q<4   # aperta 3 quadros, sobe, só então sai de lado
+        m.location=(.28+2.9*u,-.90-2.9*u,.06+.55*l+.5*u); m.rotation_euler=(0,0,.24-.5*u); sm.location=(.45+.25*l+3.1*u,-1.1-.25*l-3.1*u,.03); sm.scale=(1+.5*u,1+.5*u,1)
         tr=.05*math.exp(-q*.32)*s_(q*2.5); e=out(k); return cam(vl((.25,-1.6,3.9),(0,-.35,3.85),e)+V(tr,tr+.17,0),V(0,.05,0),lerp(35,41,e),lerp(-.10,-.02,e)+tr*.4)
     return g
 # ---------- 11c tela dividida na diagonal
@@ -108,11 +120,11 @@ def f():
 def f():
     # plano da frente (y=0) com H=2: x de -.5625 a .5625, z de -1 a 1
     w=3.2*2/3; parede("zc_w_escr_d" if tem("zc_w_escr_d") else "w_escr",-w/2-.1,w/2-.1,-1.5,1.7,.6); d=carta("dr_tel",1.25,(-.16,.3,-.60),None); mv=movel("n_mesaesc",1.75,-.1,.2,.62); mv.location.z-=.50
-    za,zb=-.24,.24; X=.8; L=lambda x:lerp(za,zb,(x+.5625)/1.125); T="zc_zc_mercado_d" if tem("zc_zc_mercado_d") else ("zc_mercado" if tem("zc_mercado") else "w_salao")
-    uv=lambda x,z:((x+.8)/1.6,(z+1.55)/2.4); pt=[(-X,-1.4),(X,-1.4),(X,L(X)),(-X,L(-X))]; pn=malha([(x,.1,z) for x,z in pt],[(0,1,2,3)],[uv(*p) for p in pt],mat(T)); h=.016; fx=malha([(-X,.09,L(-X)-h),(X,.09,L(X)-h),(X,.09,L(X)+h),(-X,.09,L(-X)+h)],[(0,1,2,3)],[(0,0),(1,0),(1,1),(0,1)],mat("zc_cor",1,(1,.80,.12)))
+    za,zb=-.24,.24; X=1.6; L=lambda x:lerp(za,zb,(x+.5625)/1.125); T="zc_zc_mercado_d" if tem("zc_zc_mercado_d") else ("zc_mercado" if tem("zc_mercado") else "w_salao")
+    uv=lambda x,z:((x+.8)/1.6,(z+1.55)/2.4); pt=[(-X,-1.4),(X,-1.4),(X,L(X)),(-X,L(-X))]; pn=malha([(x,.1,z) for x,z in pt],[(0,1,2,3)],[uv(*p) for p in pt],mat(T,1,(1,1,1),True)); h=.016; fx=malha([(-X,.09,L(-X)-h),(X,.09,L(X)-h),(X,.09,L(X)+h),(-X,.09,L(-X)+h)],[(0,1,2,3)],[(0,0),(1,0),(1,1),(0,1)],mat("zc_cor",1,(1,.80,.12)))
     o=carta("n_osmar",1.10,(.17,0,-1.08),None)
     def g(k,q):
-        t=q/24+2.7; j=t-3.14; s=mola(q/24,1.9,11); dx=(1-s)*1.5; pn.location=(dx,0,dx*.44); fx.location=pn.location; o.location.x=.17+dx; p=mola(j,3.2,7) if j>=0 else 0; o.scale=(lerp(1,1.06,p),1,lerp(1,1.07,p)) if j>=0 else (1,1,1); o["rol"]=0; o.location.z=-1.08; d.location.z=-.60+.006*s_(q*.4); tr=.018*math.exp(-j*8)*s_(j*60) if j>=0 else 0
+        t=q/24+2.7; j=t-3.14; s=mola((q+.6)/24,1.7,12); D_=(1-s)*.86; dx,dz=.393*D_,-.920*D_; pn.location=(dx,0,dz); fx.location=pn.location; o.location.x=.17+dx; p=mola(j,3.2,7) if j>=0 else 0; o.scale=(lerp(1,1.06,p),1,lerp(1,1.07,p)) if j>=0 else (1,1,1); o["rol"]=0; o.location.z=-1.08+dz; d.location.z=-.60+.006*s_(q*.4); tr=.018*math.exp(-j*8)*s_(j*60) if j>=0 else 0
         return qd(lerp(2.03,1.95,k),0,tr,60,0,0,0)
     return g
 principal()

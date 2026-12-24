@@ -18,4 +18,15 @@ cv2.imwrite("tx/zc_cor.png",np.full((8,8,4),255,np.uint8))
 desf("w_coz",3.5); desf("w_escr",4); desf("zc_mercado",5)
 desf("do_novela",9,40); desf("do_orelha",5,40)
 cv2.imwrite("tx/zc_tv.png",le("n_tv")[352:1240])  # sem antena (tapava a neta) e sem pés
-m=le("n_mesacafe").copy(); X0=551; m[:248,X0:,3]=0; r=m[248:274,X0:].copy()[::-1]; k=r[...,3]>0; t=m[222:248,X0:]; t[k]=r[k]; q=m[219:224,X0:975]; q[...]=(12,8,20,255); cv2.imwrite("tx/zc_mesatv.png",m)
+m=le("n_mesacafe").copy(); X0=706; m[:248,X0:,3]=0; r=m[248:274,X0:].copy()[::-1]; k=r[...,3]>0; t=m[222:248,X0:]; t[k]=r[k]; q=m[219:224,X0:975]; q[...]=(12,8,20,255); cv2.imwrite("tx/zc_mesatv.png",m)  # sem a tigela e o pote: ali fica a TV
+# 9b: passagem de foco. cinco graus de desfoque, todos com a mesma margem (o desenho não muda de lugar)
+import glob
+MG=30; SIG=(0,1.5,3,4.5,6)
+def graus(orig,nome):
+    im=cv2.imread(orig,-1)
+    if im.shape[2]==3: im=np.dstack([im,np.full(im.shape[:2],255,np.uint8)])
+    for i,sg in enumerate(SIG): cv2.imwrite(f"tx/{nome}_{i}.png",bord(im,sg,MG) if sg else cv2.copyMakeBorder(im,MG,MG,MG,MG,cv2.BORDER_CONSTANT,value=(0,0,0,0)))
+for f in glob.glob("tx/b/go_fala_*.png"): graus(f,"zc_f_"+os.path.basename(f)[:-4])
+graus("tx/do_novela.png","zc_f_do_novela"); graus("tx/do_orelha.png","zc_f_do_orelha")
+# sócio sem as pontas dos dedos que sobravam ao lado da manga do produtor (o resto da mão fica atrás dele)
+s=le("so_ri"); x0,x1,y0,y1=290,440,660,990; s[y0:y1,x0:x1]=np.median(s[700:900,470:560].reshape(-1,4),0).astype(np.uint8); s[330:,:170,3]=0; cv2.imwrite("tx/zc_so_ri.png",s)  # e sem o cotovelo que aparecia no vão entre o braço e o pescoço do produtor

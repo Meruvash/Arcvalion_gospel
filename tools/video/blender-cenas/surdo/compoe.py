@@ -14,7 +14,7 @@ G=lambda l,s: INI[l]/FPS+s                      # segundo da fala -> segundo do 
 CHICOTE={4:1,5:-1,8:1,11:-1,12:1,16:-1}         # só onde muda o lugar
 J,C_="../filho/Jost.ttf","../filho/Cinzel.ttf"; PRETO=(20,12,16,255)
 COR={"narrador":(255,214,40,255),"editor":(255,255,255,255),"golpista":(255,184,112,255),"produtor":(255,240,200,255)}
-NOTA=[(G(2,4.66),G(2,6.85),"Código Civil, art. 661, § 1º"),(G(5,1.7),G(5,3.0),"Lei 8.935/1994, art. 8º"),(G(5,4.0),G(5,5.375),"Código Civil, art. 686"),(G(11,1.6),G(11,3.5),"Código Civil, art. 682, I")]
+NOTA=[(G(2,4.66),G(2,5.5),"Código Civil, art. 661, § 1º"),(G(5,1.7),G(5,3.0),"Lei 8.935/1994, art. 8º"),(G(5,4.0),G(5,5.375),"Código Civil, art. 686"),(G(11,1.6),G(11,3.5),"Código Civil, art. 682, I")]
 RELOGIO=[(G(3,3.54),1.3,24,24),(G(5,3.075),.87,24,20),(G(8,.32),1.3,20,16),(G(11,.05),1.3,16,15),(G(12,.04),1.3,15,0)]   # início, duração, de, para
 for a,b,_ in NOTA:
     for r in RELOGIO: assert b<=r[0]+1e-6 or a>=r[0]+r[1]-1e-6,("nota e relógio juntos",a,r)
@@ -60,31 +60,35 @@ for l in T:
     ct=ct[::-1]
     for i,j in zip(ct,ct[1:]): LG.append(dict(l=l,p=ps[i:j],t=[INI[l]+max(0,round(tm[k][1]*FPS-.6)) for k in range(i,j)],fim=INI[l]+math.ceil(tm[j-1][2]*FPS)+11))
 for i,b in enumerate(LG): b["a"]=b["t"][0]; f=INI[b["l"]]+T[b["l"]]["n"]; b["b"]=min(b["fim"] if b["l"]!=15 else f,f,LG[i+1]["t"][0] if i+1<len(LG) and LG[i+1]["l"]==b["l"] else f)
+CORTES=[p["ini"] for p in json.load(open("aud/planos.json"))]
+for b in LG:                                     # a legenda não sobra 1 a 4 quadros no plano seguinte
+    for c in CORTES:
+        if b["a"]<c-6 and 0<b["b"]-c<=4: b["b"]=c
 for i in range(len(LG)-1): assert LG[i]["b"]<=LG[i+1]["a"],LG[i]
 def legenda(q,i):
     for b in LG:
         if b["a"]<=i<b["b"]:
             L=linhas(b["p"]); cor=COR[T[b["l"]]["quem"]]; f=fonte(J,TAM,PESO); esp=ESP; k=0
             for n,ps in enumerate(L):
-                x=540-larg(ps)/2; y=(1690 if 223<=b['a']<240 else 1545)+(n-(len(L)-1)/2)*ALT
+                x=540-larg(ps)/2; y=(1600 if 223<=b['a']<240 else 1545)+(n-(len(L)-1)/2)*ALT
                 for p in ps:
                     w=f.getlength(p); d=i-b["t"][k]; k+=1
                     if d>=0: cola(q,texto(p,J,TAM,PESO,cor,BORDA),x+w/2,y,(1.10,1.05,1.0)[min(d,2)])
                     x+=w+esp
     return q
 # ---------- relógio de bolso desenhado: ponteiro gira, número corre e salta ao chegar ----------
-def mostrador(v):
+def mostrador(v,fase):
     S=3; D=236; im=Image.new("RGBA",(D*S,D*S)); q=ImageDraw.Draw(im); c=D*S/2; R=lambda r:(c-r*S,c-r*S,c+r*S,c+r*S); cy=12*S
     def ci(r,**k): b=R(r); q.ellipse((b[0],b[1]+cy,b[2],b[3]+cy),**k)
     q.rounded_rectangle((c-15*S,2*S,c+15*S,34*S),6*S,fill=(226,160,52),outline=PRETO,width=5*S)
     for s in(-1,1): q.ellipse((c+s*62*S-24*S,24*S,c+s*62*S+24*S,72*S),fill=(226,160,52),outline=PRETO,width=5*S)
     ci(101,fill=PRETO); ci(95,fill=(236,172,60)); ci(83,fill=PRETO); ci(79,fill=(255,246,222))
-    cor=(214,40,34) if v<=16 else (240,130,30) if v<=20 else (70,150,80); b=R(75)
+    cor=((70,150,80),(240,130,30),(214,40,34))[fase]; b=R(75)
     if v>.05: q.pieslice((b[0],b[1]+cy,b[2],b[3]+cy),-90,-90+360*v/24,fill=cor+(255,))
     ci(48,fill=(255,246,222))
     for k in range(12):
         a=k*math.pi/6; r0=(60 if k%3 else 54)*S; q.line([(c+math.sin(a)*r0,c+cy-math.cos(a)*r0),(c+math.sin(a)*74*S,c+cy-math.cos(a)*74*S)],fill=PRETO,width=(4 if k%3 else 7)*S)
-    for a,r,w in((v/24*2*math.pi,66,9),(v*2*math.pi,40,11)):
+    for a,r,w in((v/24*2*math.pi,66,9),(v/8*2*math.pi,40,11)):
         p=[(c-math.sin(a)*12*S,c+cy+math.cos(a)*12*S),(c+math.sin(a)*r*S,c+cy-math.cos(a)*r*S)]; q.line(p,fill=PRETO,width=w*S)
     ci(10,fill=(214,40,34),outline=PRETO,width=4*S); return pm(im.resize((D,D),Image.LANCZOS))
 def relogio(q,s):
@@ -93,11 +97,11 @@ def relogio(q,s):
         if not 0<=t<dur: continue
         op=min(1,(dur-t)/.10); ent=mola((t+.04)/.22); ch=(.48 if dur>1 else .32) if de!=pa else .20; g=suave((t-ch*.25)/(ch*.75)); v=de+(pa-de)*g
         salto=1+.16*math.exp(-(t-ch)*9)*abs(math.cos((t-ch)*16)) if t>=ch else 1; n=int(round(v)); fim=pa==0 and t>=ch; n=max(n,2)
-        cor=(255,92,70,255) if n<=16 and t>=ch or pa==0 and t>.2 else (255,178,60,255) if n<=20 else (255,244,214,255)
+        fase=2 if n<=16 else 1 if n<=20 else 0; cor=((255,244,214,255),(255,178,60,255),(255,92,70,255))[fase]
         A=texto("ACABOU" if fim else "FALTAM",J,56,800,(255,255,255,255),9); B=texto("O TEMPO" if fim else f"{n} HORAS" if n!=1 else "1 HORA",J,98,900,cor,12)
         tr=math.sin(t*70)*5*math.exp(-max(0,t-ch)*7) if t>=ch else math.sin(t*70)*2
         xt=650; cola(q,A,xt,150-(1-ent)*60,1,op); cola(q,B,xt,242-(1-ent)*60,ent*salto*(1 if t>=ch else .94),op)
-        m=mostrador(v); M=cv2.getRotationMatrix2D((118,118),tr,1); m=cv2.warpAffine(m,M,(236,236),flags=cv2.INTER_LINEAR); cola(q,m,222,212-(1-ent)*60,ent*(1+(salto-1)*.5),op)
+        m=mostrador(v,fase); M=cv2.getRotationMatrix2D((118,118),tr,1); m=cv2.warpAffine(m,M,(236,236),flags=cv2.INTER_LINEAR); cola(q,m,222,212-(1-ent)*60,ent*(1+(salto-1)*.5),op)
     return q
 def nota(q,s):
     for a,b,t in NOTA:

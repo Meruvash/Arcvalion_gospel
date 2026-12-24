@@ -31,36 +31,59 @@ class Gesto:
         for a,(w,(jx,jy)) in zip(angs,s.P): x,y=s.X-jx,s.Y-jy; dx=dx+w*(x*c_(a)-y*s_(a)-x); dy=dy+w*(x*s_(a)+y*c_(a)-y)
         s.me.vertices.foreach_set("co",np.stack([s.x0+(s.X+dx)*s.e,0*dx,s.z1-(s.Y+dy)*s.e],1).astype(np.float32).ravel()); s.me.update()
 FIM_=[((516,250),190,290,(516,500)),((830,1060),190,190,(1000,1260))]   # dr_fim: cabeça; mão aberta com antebraço
-SEN_=[((534,190),110,165,(534,345))]                                    # cad_5 e dr_sentac: cabeça
+SEN_=[((534,190),80,125,(534,345))]                                    # cad_5 e dr_sentac: cabeça
 def golpe(t,W,a=1,d=.16):   # empurrão em cada palavra forte: sobe rápido, volta devagar
     v=0
     for w in W: x=t-w+.06; v=max(v,(ez(x/.12) if x<.12 else math.exp(-(x-.12)/d/1.6)) if x>0 else 0)
     return a*v
 def balcao(x,y,alt=1.02,tom=(1,1,1),esp=False): o=carta(T_("n_balcao","w_horta"),alt,(x,y,0),None,esp,1,tom); sombra((x,y-.05),alt*2.4,.5,.5); return o
 # ---------- 12 a virada
+class Andar:
+    """golpista de frente: o corpo avança sem parar; a sola do pé de apoio fica presa a UM ponto do piso o passo inteiro (as pernas se ajustam)"""
+    FASE=(0,0,1,1,1,2,2,3,3,3); N=10       # quadros de cada fase dentro do passo
+    def __init__(s,alt,s_passo,y0,xf):
+        s.J=json.load(open("tmp/d/pernas.json")); s.alt=alt; s.W,s.H=s.J[0]["W"],s.J[0]["H"]; s.e=alt/s.H; s.P=s_passo; s.y0=y0; s.xf=xf; nx,ny=28,109; s.nx,s.ny=nx,ny; X,Y=np.meshgrid(np.linspace(0,s.W,nx+1),np.linspace(0,s.H,ny+1)); s.X,s.Y=X.ravel(),Y.ravel(); s.A=s.novo("mv_goA_0",0); s.B=s.novo("mv_goB_0",.004); s.so=sombra((0,0),1.05,.42,.55); s.sp=sombra((0,0),.36,.17,.95); s.loc=V(0,0,0)
+    def novo(s,t,_):
+        w=s.nx+1; f=[((j+1)*w+k,(j+1)*w+k+1,j*w+k+1,j*w+k) for j in range(s.ny) for k in range(s.nx)]; o=malha([(0,0,0)]*len(s.X),f,[(a/s.W,1-b/s.H) for a,b in zip(s.X,s.Y)],mat(t)); o.rotation_mode="QUATERNION"; o["g"]="z"; o["rol"]=0.; CARTAS.append(o); return o
+    def chao(s,n): y=s.y0-s.P*(n+.5); return V(s.xf(y)+(-.030 if n%2==0 else .030),y+.02,0)      # onde pousa o pé do passo n
+    def px(s,F,p):   # em que pixel do desenho cai o ponto F do piso, visto da câmera p
+        d=p-s.loc; n=V(d.x,d.y,0).normalized(); rx=V(-n.y,n.x,0); t=(s.loc-p).dot(n)/(F-p).dot(n); X=p+(F-p)*t; return (X-s.loc).dot(rx)/s.e+300,s.base-(X.z-s.loc.z)/s.e
+    base=1025
+    def poe(s,q,p):
+        n=q//s.N; j=q%s.N; fa=s.FASE[j]; i=fa+4*(n%2); y=s.y0-s.P*q/s.N; s.loc=V(s.xf(y),y,0); J=s.J[i]; F=s.chao(n); ax,ay=J["ap"]; tx,ty=s.px(F,p); da=(tx-ax,ty-ay)
+        bx,by=J["ar"]; db=(0,0)
+        if fa==0: u=(.62,.30)[j]; gx,gy=s.px(s.chao(n-1),p); db=((gx-bx)*u,(gy-by)*u)                 # pé que acabou de sair do chão
+        if fa==3: u=(.30,.58,.84)[j-7]; gx,gy=s.px(s.chao(n+1),p); db=((gx-bx)*u,(gy-by)*u)            # pé que vai pousar
+        for o,t,(dx,dy),yt in((s.A,f"mv_goA_{i}",da,930),(s.B,f"mv_goB_{i}",db,by-95)):
+            troca(o,t); g=np.clip((s.Y-566)/(yt-566),0,1); lado=np.clip((s.X-236)/6,0,1)*np.clip((386-s.X)/6,0,1) if o is s.A else 1.; g=g*lado
+            zz=(s.base-(s.Y+dy*g))*s.e; xx=(s.X-300+dx*g)*s.e; o.data.vertices.foreach_set("co",np.stack([xx,0*xx+(.004 if o is s.B else 0),zz],1).astype(np.float32).ravel()); o.data.update(); o.location=p+(s.loc-p)*.84; o.scale=(.84,)*3   # chega para perto da câmera (mesmo tamanho na tela): o piso não corta a ponta do sapato
+        s.so.location=(s.loc.x,y+.02,.010); s.sp.location=(F.x,F.y+.05,.014); s.reg=(F,s.loc.copy())
 @pl(12,0,2.55)
 def f():
-    sala(3.4); ve=carta(T_("do_novela","do_fr"),1.12,(-.80,2.45,.70)); balcao(-1.02,2.3,1.0)
-    g_=carta("mv_go_0",1.988,(.4,2.2,0)); sb=sombra((.4,2.2),1.15,.55,.7)
+    sala(3.4); ve=carta(T_("do_novela","do_fr"),1.12,(-.80,2.45,.70)); balcao(-1.02,2.3,1.0); xg=lambda y:lerp(.36,.10,(2.1-y)/3.12); go=Andar(1.988,.51,2.1,xg)
+    if tem("so_entra"): so=carta("so_entra",1.62,(1,2.9,0)); ss=sombra((1,2.9),1.0,.34,.75)
     def g(k,q):
-        e=k**1.15; y=lerp(2.1,-1.40,e); x=lerp(.62,.24,e); ps=q*.46; g_.location=(x+.025*s_(ps),y,.022*abs(s_(ps))-.03); g_["rol"]=.028*s_(ps); g_.scale=(1,1,1+.012*abs(s_(ps))); sb.location=(x,y-.02,.012); ve["rol"]=.01*s_(q*.13)
-        troca(g_,f"mv_go_{(q//3)%8}"); f_=((q%12)/12); g_.location=(x-.036+.014*(1 if (q//12)%2 else -1)*s_(f_*3.14),y,-.10); g_["rol"]=0; g_.scale=(1,1,1)
-        return cam(vl((-.35,-3.75,1.62),(-.12,-3.75,1.30),e),vl((-.02,2,.98),(.12,0,1.04),e),lerp(42,38,e),lerp(-.03,.045,e))
+        ve["rol"]=.01*s_(q*.13); e=k**1.15; C=cam(vl((-.35,-3.75,1.62),(-.12,-3.75,1.30),e),vl((-.02,2,.98),(.12,0,1.04),e),lerp(42,38,e),lerp(-.03,.045,e)); go.poe(q,V(*C[0]))
+        if tem("so_entra"):
+            m=(q+5)/10; n=int(m); u=m-n; y=3.0-.24*m; so.location=(1.16-.055*m+.02*(1 if n%2 else -1)*s_(u*math.pi),y,.035*s_(u*math.pi)); so["rol"]=.035*(1 if n%2 else -1)*s_(u*math.pi); so.scale=(-1 if n%2 else 1,1,1); ss.location=(so.location.x,y-.01,.011)
+        return C
     return g
 ALT_C=1.62; CX=.0; CY=.6
-def pe(): sombra((CX,CY-.02),1.25,.62,.9); sombra((CX+.35,CY+.14),1.9,.6,.45)
+def pe(): sombra((CX,CY+.06),1.25,.55,.9); sombra((CX+.35,CY+.20),1.9,.6,.45)
 def poltrona(tex,**k):
-    G=json.load(open("tmp/d/giro.json")); o=carta(tex,ALT_C,(CX,CY,-.05),"z",**k); pe(); return o
+    G=json.load(open("tmp/d/giro.json")); o=carta(tex,ALT_C,(CX,CY,.004),"z",**k); pe(); return o
+def fundo12():   # a ponta do balcão e o velho continuam lá atrás, à esquerda, fora de foco
+    v=carta("d_do_novela",1.12*1.02,(-1.02,2.45,.70),tom=(.93,.90,.93)); carta("d_n_balcao",1.02,(-1.42,2.3,-.02),None,False,1,(.93,.90,.93)); sombra((-1.42,2.25),2.4,.5,.4); return v
 def cam12(k):   # câmera única de 12b e 12c: o corte some, só a cadeira gira
     return vl((-.16,-3.05,1.30),(0,-2.20,1.16),k),vl((-.06,.6,.98),(0,.6,1.02),k)
 @pl(12,2.55,4.76)
 def f():
-    sala(3.4); poltrona("giro/g00"); go=carta("d_go_co",1.86,(.80,-1.05,-.02),"z",tom=(.62,.56,.66))
+    sala(3.4); fundo12(); poltrona("giro/g00"); go=carta("d_go_co",1.86,(.80,-1.05,-.02),"z",tom=(.62,.56,.66))
     def g(k,q): e=ez(k)*.6+k*.4; p,a=cam12(e); go.location.x=lerp(.40,.66,e**1.6)+.006*s_(q*.2); go["rol"]=.012*s_(q*.11); return cam(p,a,lerp(37,40,e),lerp(.03,0,e))
     return g
 @pl(12,4.76,9)
 def f():
-    sala(3.4); o=poltrona("giro/g00"); im=o.data.materials[0].node_tree.nodes["img"]
+    sala(3.4); fundo12(); o=poltrona("giro/g00"); im=o.data.materials[0].node_tree.nodes["img"]
     def g(k,q):
         im.image=bpy.data.images.load(D+f"tx/giro/g{min(38,q):02d}.png",check_existing=True); w=max(0,q-27); o["rol"]=.014*math.exp(-w*.35)*s_(w*.9) if w else 0
         p,a=cam12(1); return cam(p+V(0,.16*k,0),a+V(0,0,.01*k),40,0)
@@ -69,13 +92,13 @@ def f():
 def dr13(n,t0,alt,z,**k): return Fala(n,alt,(CX,CY,z),13,t0,**k)
 @pl(13,0,1.0)
 def f():
-    sala(3.4); pe(); fb=Fala(T_("cad_5","dr_fr"),ALT_C,(CX,CY,-.05),13,0); G=Gesto(fb.o,SEN_)
-    def g(k,q): fb.poe(q); fb.o["rol"]=0; G.poe([.05*golpe(q/24,(.10,.40),1,.2)-.012]); e=out(k); return cam(vl((.10,-1.55,1.16),(.03,-1.28,1.22),e),vl((0,.6,1.09),(0,.6,1.13),e),lerp(42,44,e),lerp(.03,.015,e))
+    sala(3.4); pe(); fb=Fala(T_("cad_5","dr_fr"),ALT_C,(CX,CY,.004),13,0); G=Gesto(fb.o,SEN_)
+    def g(k,q): fb.poe(q); fb.o["rol"]=0; fb.o.scale=(1,1,1); G.poe([.020*golpe(q/24,(.10,.40),1,.2)]); e=out(k); return cam(V(0,-1.45,1.19),V(0,.6,1.11),lerp(41,46,e),0)
     return g
 @pl(13,1.0,9)
 def f():
-    sala(3.4); pe(); fb=Fala(T_("dr_sentac","dr_senta_papel"),ALT_C,(CX,CY,-.05),13,1.0); G=Gesto(fb.o,SEN_)
-    def g(k,q): fb.poe(q); fb.o["rol"]*=.35; t=1+q/24; G.poe([.045*golpe(t,(1.42,2.8))-.04*golpe(t,(2.2,),1,.3)]); return quadro(k,1.50,.205,1.72,1.45,.0,.0,8,-3,-.03,.012,44,-.10,CY)
+    sala(3.4); pe(); fb=Fala(T_("dr_sentac","dr_senta_papel"),ALT_C,(CX,CY,.004),13,1.0); G=Gesto(fb.o,SEN_)
+    def g(k,q): fb.poe(q); fb.o["rol"]=0; fb.o.scale=(1,1,1); t=1+q/24; G.poe([.018*golpe(t,(1.42,2.8))-.016*golpe(t,(2.2,),1,.3)]); H=lerp(1.90,1.76,ez(k)*.7+k*.3); return cam(V(0,CY-2.25,1.55+.19*1.83-.5*1.83),V(0,CY,1.55+.19*1.83-.5*1.83),36*2.25/H,0)
     return g
 # ---------- 14 o golpista cai em si
 def gotas(n,xs): return [(carta("d_gota",.085,(0,0,0),"z"),x) for x in xs[:n]]
@@ -83,8 +106,8 @@ def pinga(L,q,x,y,z):
     for i,(o,(dx,vz)) in enumerate(L): t=((q+i*5)%13)/13; o.location=(x+dx*(1+1.5*t),y-.03,z+vz*t-.62*t*t); o["rol"]=math.atan2(dx,.12)*-.8; o.scale=(1-.4*t,)*3
 @pl(14,0,1.3)
 def f():
-    sala(3.4,(.92,.86,.96)); sg=T_("go_susto","co_fr"); a=1.30 if sg=="go_susto" else 1.75; z=1.78-a; so=carta(T_("so_susto","co_tq"),1.15,(.95,1.6,.40),tom=(.8,.75,.85)); fb=Fala(sg,a,(0,0,z),14,0); L=gotas(4,[(-.20,.30),(.21,.33),(-.24,.16),(.25,.12)])
-    def g(k,q): fb.poe(q); tr=.008*s_(q*2.4); fb.o.location.x=tr; pinga(L,q,0,-.02,1.62); return quadro(out(k),1.78,.20,1.50,1.02,0,0,-6,3,.10,.055,40,-.10)
+    sala(3.4,(.92,.86,.96)); sg=T_("go_susto","co_fr"); a=1.30 if sg=="go_susto" else 1.75; z=1.78-a; so=carta(T_("so_susto","co_tq"),1.22,(-.47,.3,.44)); fb=Fala(sg,a,(0,0,z),14,0); L=gotas(4,[(-.20,.30),(.21,.33),(-.24,.16),(.25,.12)])
+    def g(k,q): fb.poe(q); tr=.008*s_(q*2.4); so.location.x=-.47+.006*s_(q*2.1); fb.o.location.x=tr; pinga(L,q,0,-.02,1.62); return quadro(out(k),1.78,.20,1.58,1.16,-.09,-.08,-4,2,.08,.045,40,-.10)
     return g
 @pl(14,1.3,9)
 def f():

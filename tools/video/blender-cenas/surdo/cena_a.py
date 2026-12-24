@@ -26,10 +26,10 @@ class Passo:
 # ---------- 1 gancho: o cartório
 GZ,SZ=.05,-.10
 def cartorio():
-    parede("w_cart",4.6,5.2,8.8,-3.3); c=carta("cad_1",1.18,(-.02,2.7,1.50)); s=carta("so_ri",2.38,(-.55,1.10,SZ)); g=carta("go_fala",2.32,(.47,1.0,GZ)); d=carta("do_orelha",1.46,(-.02,0,.42)); b=carta("n_balcao",1.20,(0,-.40,-.12),None)
+    parede("w_cart",4.6,5.2,8.8,-3.3); c=carta("cad_1",1.18,(-.02,2.7,1.50)); s=carta("so_ri",2.38,(-.55,1.10,SZ)); g=carta("mv_gof_X",2.32,(.47,1.0,GZ)); d=carta("do_orelha",1.46,(-.02,0,.42)); b=carta("n_balcao",1.20,(0,-.40,-.12),None)
     return c,g,s,d,b
 def ri(g,s,q):
-    b="b/go_fala_"+"DCDB"[int(q//3)%4]
+    b="mv_gof_"+"DCDB"[int(q//3)%4]
     if os.path.exists(D+f"tx/{b}.png"): g.data.materials[0].node_tree.nodes["img"].image=bpy.data.images.load(D+f"tx/{b}.png",check_existing=True)   # gargalhada
     g.location.z=GZ+.020*abs(s_(q*.75)); g["rol"]=.03*s_(q*.38); s.location.z=SZ+.026*abs(s_(q*.82+1)); s["rol"]=.035*s_(q*.41+1)
 @pl(1,0,9)
@@ -38,6 +38,8 @@ def f():
     def g(k,q):   # um plano só: chega devagar até 1,0 s e decide depois
         t=q/24; ri(g_,s,q); vivo(d,q,.3,.014,.008); e=.10*t+.767*ez((t-.9)/1.35); return cam(vl((.24,-2.85,1.66),(-.02,-2.0,1.64),e),vl((.03,0,1.42),(-.01,0,1.50),e),lerp(35,40,e),lerp(-.03,.02,e))
     return g
+TEMG=all(os.path.exists(D+f"tx/mv_g{c}_{j}.png") for c in 'mb' for j in(0,1)); GH=.46   # galinhas correndo de asa aberta
+TEMN=os.path.exists(D+"tx/mv_ne_7.png"); NALT,NZ=1.25*1580/1409,-.0586     # neta em 8 fases: altura da tela do desenho e chão
 # ---------- 2 o golpe
 @pl(2,0,1.4)
 def f():
@@ -46,8 +48,8 @@ def f():
     return g
 @pl(2,1.4,2.6)
 def f():
-    PANO[0]='w_pano2'; mundo(gira=1.2); carta("w_casa",3.9,(-.5,2.9,-.25),"z"); carta("w_manga_d",5.2,(5.4,8,-.1)); d=carta("do_assina",1.55,(0,0,.45)); tufos([(-2.0,1.3,.7,0),(2.1,1.4,.7,1)])
-    def g(k,q): e=out(k); vivo(d,q,.34,.018,.008); d.location.x=.006*s_(q*1.5); return busto(k,.45,1.92,1.74,0,.02,-16,2,-.05,.01,42,e)
+    PANO[0]='w_pano2'; mundo(gira=1.2); carta("w_casa",3.9,(-.5,2.9,-.25),"z"); carta("w_manga_d",5.2,(5.4,8,-.1)); pa=Passo([f"mv_assina_{i}" for i in range(12)],1.552,(0,0,.45),2); d=pa.o; tufos([(-2.0,1.3,.7,0),(2.1,1.4,.7,1)])
+    def g(k,q): e=out(k); pa.poe(q); return busto(k,.45,1.92,1.74,0,.02,-16,2,-.05,.01,42,e)
     return g
 VX,VY=.5,.50   # centro da palavra VENDER no papel (fração da largura, fração da altura a partir de baixo)
 @pl(2,2.6,4.15)
@@ -59,7 +61,7 @@ def f():
     return g
 @pl(2,4.15,5.5)
 def f():
-    PANO[0]='w_pano2'; mundo(gira=1.0); n0=len(CARTAS); fundao(3,1); FU=[(o,o.location.copy()) for o in CARTAS[n0:]]; carta("w_vila_d",4,(7,22,-.1)); GA=[(carta(n_,a,(x,y,-.02),"z",e),sombra((x,y),a*1.1,a*.4,.55),x,y,v) for n_,a,x,y,v,e in (("ag5_gal1",.36,-.36,-.70,-1,True),("ag5_gal3",.34,.30,-.55,1,True),("ag5_gal2",.40,.72,.9,1,True))]; FO=[carta("ag5_folha",.11+.03*(i%3),(0,-.4,0),"tudo") for i in range(12)]; P2=[carta("c_poeira",1.1,(0,2.6,0),"z",bool(i%2)) for i in range(4)]; n=carta("n_vendida",1.95,(0,0,3)); sb=sombra((0,0),1.6,.6,.6); chao_('w_chao'); tufos(MATO); tufos([(-.50,-.07,.20,0),(.50,-.07,.20,1),(-.40,-.10,.20,0),(.60,-.10,.17,1)]); P_=[carta("c_poeira",.75,(0,-.1+.05*i,-.05),"z",bool(i%2)) for i in range(6)]
+    PANO[0]='w_pano2'; mundo(gira=1.0); n0=len(CARTAS); fundao(3,1); FU=[(o,o.location.copy()) for o in CARTAS[n0:]]; carta("w_vila_d",4,(7,22,-.1)); GA=[(carta(n_,a,(x,y,-.02),"z",e),sombra((x,y),a*1.1,a*.4,.55),x,y,v) for n_,a,x,y,v,e in (("ag5_gal1",.36,-.36,-.70,-1,True),("ag5_gal3",.34,.30,-.55,1,True),("ag5_gal1" if TEMG else "ag5_gal2",.40,.72,.9,1,not TEMG))]; GR=[[carta(f"mv_g{c}_{j}",GH,(x,y,-.02),"z",v<0) for j in(0,1)] for c,x,y,v in (("m",-.36,-.70,-1),("b",.30,-.55,1),("m",.72,.9,1))] if TEMG else []; FO=[carta("ag5_folha",.11+.03*(i%3),(0,-.4,0),"tudo") for i in range(12)]; P2=[carta("c_poeira",1.1,(0,2.6,0),"z",bool(i%2)) for i in range(4)]; n=carta("n_vendida",1.95,(0,0,3)); sb=sombra((0,0),1.6,.6,.6); chao_('w_chao'); tufos(MATO); tufos([(-.50,-.07,.20,0),(.50,-.07,.20,1),(-.40,-.10,.20,0),(.60,-.10,.17,1)]); P_=[carta("c_poeira",.75,(0,-.1+.05*i,-.05),"z",bool(i%2)) for i in range(6)]
     def g(k,q):
         q0=7; e=min(1,q/q0); e=e*e; n.location.z=lerp(1.9,-.10,e); w=max(0,q-q0)/24; n["rol"]=lerp(-.22,.0,e)+(.10*math.exp(-w*5)*s_(w*26) if w else 0); sb.scale=(.4+.6*e,.4+.6*e,1)
         for i,o in enumerate(P_): u=out(w/.75); s=(-1 if i%2 else 1); o.hide_render=w<=0; o.location=(s*(.15+u*(.55+.28*(i//2))),-.15-.08*i,-.06+.16*u*(i//2)); z=.5+1.0*u; o.scale=(z,z,z); opac(o,max(0,.95*(1-w/.85)))
@@ -67,6 +69,10 @@ def f():
             u=w-l.y*.012; o.location=l+V(.05*math.copysign(1,l.x)*out(u/.3) if u>0 else 0,0,.13*math.exp(-u*7)*abs(s_(u*22)) if u>0 else 0)
         for i,(o,so,x,y,v) in enumerate(GA):   # galinhas: susto, salto e fuga para fora
             u=max(0,w-.03*i); j=min(1,u/.10); xx=x+v*(1.75*u+.7*u*u); h=.30*abs(s_(min(u,.26)*12.1))+.05*abs(s_(u*26))*(u>.26); o.location=(xx,y,h-.02); o["rol"]=-v*.45*j*(1 if u<.26 else .35)+.12*s_(q*1.7)*j; so.location=(xx,y,.02); so.scale=(1-.8*h,1-.8*h,1)
+            if GR:
+                cor=q>q0; o.hide_render=cor; h2=.16*s_(math.pi*min(1,u/.22)) if u<.22 else 0.
+                for j2,p in enumerate(GR[i]): p.hide_render=not(cor and (q//2)%2==j2); p.location=(xx,y,h2-.02); p["rol"]=0.
+                if cor: so.scale=(1.2-h2,1.2-h2,1)
         for i,o in enumerate(FO):
             a=i*2.399; u=max(0,w); o.hide_render=w<=0; o.location=(1.25*c_(a)*out(u/.6)+.06*s_(q*.5+i),-.30+.5*s_(a),max(.03,.05+(1.5+.5*(i%4)/3)*u*2.1-(3.0+.25*(i%3))*u*u)); o["rol"]=a+q*.28*(-1 if i%2 else 1)
         for i,o in enumerate(P2): u=max(0,w-.12); s=(-1 if i%2 else 1); z=.6+.9*u; o.hide_render=u<=0; o.location=(s*(.9+1.3*(i//2)+.9*u),2.6+.3*i,-.1); o.scale=(z,z,z); opac(o,.6*(1-u/1.0))
@@ -74,33 +80,32 @@ def f():
     return g
 @pl(2,5.5,9)
 def f():
-    PANO[0]='w_pano1'; mundo(chao="w_chao2",gira=1.0); fundao(2,1); chao_("w_chao2"); pn=Passo(("ne_corre1","ne_corre2"),1.25,(0,0,0),5); n=pn.o; sn=sombra((0,0),.9,.4); tufos([(-1.9,1.6,.7,0),(2.0,2.0,.7,1),(-3.6,3.2,.8,1),(3.8,3.4,.8,0)]); tufos([(-1.15,-1.5,.42,0),(1.25,-1.4,.42,1)],"_d"); pl_=chata("mv_placa_s",3.75,(0,0,.02),0,.0,(.03,.02,.07)); im=[x for x in pl_.data.vertices]
+    PANO[0]='w_pano1'; mundo(chao="w_chao2",gira=1.0); fundao(2,1); chao_("w_chao2"); pn=Passo([f"mv_ne_{i}" for i in range(8)],NALT,(0,0,0),2) if TEMN else Passo(("ne_corre1","ne_corre2"),1.25,(0,0,0),5); n=pn.o; sn=sombra((0,0),.9,.4); tufos([(-1.9,1.6,.7,0),(2.0,2.0,.7,1),(-3.6,3.2,.8,1),(3.8,3.4,.8,0)]); tufos([(-1.15,-1.5,.42,0),(1.25,-1.4,.42,1)],"_d"); pl_=chata("mv_placa_s",3.75,(0,0,.02),0,.0,(.03,.02,.07)); im=[x for x in pl_.data.vertices]
     def g(k,q):
-        pn.poe(q); h=pn.salto(q,.13); y=lerp(1.5,-.15,out(k)); x=lerp(-.55,.05,out(k)); n.location=(x,y,h); n["rol"]=.04*s_(math.pi*q/5); sn.location=(x,y,.03); sn.scale=(1-.8*h,1-.8*h,1)
+        pn.poe(q); h=0. if TEMN else pn.salto(q,.13); y=lerp(1.5,-.15,out(k)); x=lerp(-.55,.05,out(k)); n.location=(x,y,h+(NZ if TEMN else 0)); n["rol"]=0. if TEMN else .04*s_(math.pi*q/5); hs=(.18 if (q//2)%4==3 else 0.) if TEMN else .8*h; sn.location=(x,y,.03); sn.scale=(1-hs,1-hs,1)
         w=ez((k-.34)/.42); pl_.location=(lerp(1.9,.05,w),lerp(-3.2,-.35,w),.02); pl_.rotation_euler=(0,0,lerp(.5,.08,w)); pl_.scale=(1,1.35,1); opac(pl_,.62*min(1,w*3)); t=ez((k-.5)/.28); tinta(n,(lerp(1,.50,t),lerp(1,.42,t),lerp(1,.66,t)))
         e=ez(k); return cam(vl((.45,-3.0,.95),(-.12,-3.0,1.75),e),vl((-.1,.2,.72),(0,0,.50),e),lerp(40,42,e),lerp(-.05,.02,e))
     return g
 # ---------- 3 rasgou a cópia
 @pl(3,0,1.35)
 def f():
-    PANO[0]='w_pano2'; mundo(gira=1.85); carta("w_casa",3.9,(-.6,3.4,-.25),"z"); carta("w_manga_d",5.2,(5.4,8,-.1)); d=carta("do_rasga",1.55,(0,0,.42)); tufos([(-2.0,1.5,.8,0),(2.1,1.6,.8,1)])
-    k0=dict(ax=.5,ay=.5); pi=carta("p_proc",.74,(0,-.12,1.05),"z",**k0); pe=carta("p_proc_e",.74,(0,-.12,1.05),"z",**k0); pd=carta("p_proc_d",.74,(0,-.13,1.05),"z",**k0); PI=[carta("c_papel",.035+.012*(i%3),(0,-.16,1),"tudo",ax=.5,ay=.5) for i in range(16)]
+    PANO[0]='w_pano2'; mundo(gira=1.85); carta("w_casa",3.9,(-.6,3.4,-.25),"z"); carta("w_manga_d",5.2,(5.4,8,-.1)); pr=Passo([f"mv_ra_{i}" for i in range(4)],1.552,(0,0,.42),1); d=pr.o; tufos([(-2.0,1.5,.8,0),(2.1,1.6,.8,1)])
+    PI=[carta(f"mv_pic_{i%4}",.045+.014*(i%3),(0,-.16,1),"tudo",ax=.5,ay=.5) for i in range(14)]
     def g(k,q):
         t=q/24; t0=.50; a=ez(t/.42); u=max(0,t-t0); rs=u>0; tr=s_(q*2.6)*.012*a*(not rs)                       # força, treme
         y=math.exp(-u*7)*math.cos(u*17) if rs else 0; ch=ez((u-.22)/.40)                                          # tranco; depois o queixo sobe
         d.scale=((1-.07*a if not rs else 1+.10*y+.015*ch),1,(1-.045*a if not rs else 1+.03*(1-y)*min(1,u*8)-.03+.035*ch)+.004*s_(q*.3)); d["rol"]=.035*a*(not rs)+tr+(-.03*y-.035*ch if rs else 0); d.location.z=.42-.03*a*(not rs)
-        pi.hide_render=rs; pi.location=(tr,-.12,1.04-.03*a); pi["rol"]=.035*a+tr*2; pi.scale=(1-.10*a,1,1)
-        for o,s in((pe,-1),(pd,1)): o.hide_render=not rs; o.location=(s*(.20*out(u/.12)+.75*u),-.36-.25*u,1.02+.5*u-4.6*u*u); o["rol"]=s*(.35*out(u/.12)+2.2*u)
-        for i,o in enumerate(PI): b=i*2.399; o.hide_render=not rs; o.location=((-1 if i%2 else 1)*(.18+.62*abs(c_(b)))*out(u/.35)+.02*s_(q*.6+i),-.20-.2*abs(s_(b)),1.10+(.5+.75*abs(s_(b*1.7)))*u*1.9-1.9*u*u); o["rol"]=b+q*.35*(-1 if i%2 else 1)
+        pr.poe(0 if not rs else 1 if u<.07 else 2 if u<.15 else 3)          # um papel só: inteiro, abre no topo, abre mais, uma metade em cada mão
+        for i,o in enumerate(PI): b=i*2.399; o.hide_render=not rs; o.location=((-1 if i%2 else 1)*(.04+(.27+.23*abs(c_(b)))*out(u/.30))+.02*s_(q*.6+i),-.20-.2*abs(s_(b)),1.12+(.6+.8*abs(s_(b*1.7)))*u*2.0-3.6*u*u); o["rol"]=b+q*.35*(-1 if i%2 else 1)
         w=.45*ez(t/.5)+.55*out(u/.35); im=.035*math.exp(-u*9)*s_(u*50) if rs else 0; return busto(k,.42,2.06,1.86,.02,0,12,-2,.05,-.01+im,42,w)
     return g
 @pl(3,1.35,2.4)
 def f():
-    PANO[0]='w_pano1'; mundo(gira=1.2); fundao(1,1); chao_('w_chao'); tufos([(-1.5,2.0,.6,0),(1.6,2.3,.6,1),(-2.9,3.4,.8,1),(3.0,3.6,.8,0)]); a=chata("p_proc_e",.62,(0,0,1)); b=chata("p_proc_d",.62,(0,0,1)); sa=sombra((0,0),.62,1.05,.6); sb=sombra((0,0),.62,1.05,.6)
+    PANO[0]='w_pano1'; mundo(gira=1.2); fundao(1,1); chao_('w_chao'); tufos([(-1.5,2.0,.6,0),(1.6,2.3,.6,1),(-2.9,3.4,.8,1),(3.0,3.6,.8,0)]); a=chata("p_proc_e",.62,(0,0,1)); b=chata("p_proc_d",.62,(0,0,1)); sa=sombra((0,0),.60,1.12,.5); sb=sombra((0,0),.60,1.12,.5)
     def g(k,q):
         for o,so,s,d in((a,sa,-1,0.),(b,sb,1,.10)):
             alto=.02*(s>0)
-            u=min(1,max(0,(k-d)/.72)); f_=1-u; x=s*(.13+.20*s_(u*3.14)); y=-.15*s+.25*s_(u*3.14*1.4)*f_; z=.03+alto+1.75*(f_**1.25); o.location=(x,y,z); o.rotation_euler=(.95*f_*(.7+.3*c_(u*7)),s*.6*f_*s_(u*7+.6),s*(-.16+1.1*f_*c_(u*3))); so.location=(x+s*.10+.04+.25*z,y-.04,.012); c=1/(1+.5*z); so.scale=(c,c,1)
+            u=min(1,max(0,(k-d)/.72)); f_=1-u; x=s*(.13+.20*s_(u*3.14)); y=-.15*s+.25*s_(u*3.14*1.4)*f_; z=.03+alto+1.75*(f_**1.25); o.location=(x,y,z); o.rotation_euler=(.95*f_*(.7+.3*c_(u*7)),s*.6*f_*s_(u*7+.6),s*(-.16+1.1*f_*c_(u*3))); h_=min(1,(z-.03-alto)/1.2); ro=o.rotation_euler.z; so.location=(x+s*.13*c_(ro)+.035,y+s*.13*s_(ro)-.035,.012); so.rotation_euler=(0,0,ro); so.scale=(1+.9*h_,1+.6*h_,1); opac(so,.80*(1-h_)**1.5+.04)   # embaixo da metade: larga e fraca no alto, firme no pouso
         e=ez(k); return cam(vl((.35,-2.5,2.0),(.0,-1.45,1.95),e),vl((0,.1,.85),(0,.0,0),ez(k/.75)),lerp(33,35,k),lerp(-.08,.03,e))
     return g
 @pl(3,2.4,9)
