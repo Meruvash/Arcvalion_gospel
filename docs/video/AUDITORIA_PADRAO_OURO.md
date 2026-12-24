@@ -12,7 +12,7 @@ irmão vendeu sem avisar. Esse último bateu 5.000 visualizações."
 
 | Vídeo | Visualizações (informadas pelo editor) | Nota automática nesta auditoria |
 |---|---|---|
-| **"O irmão vendeu sem avisar"** (herança, CC arts. 1.794, 1.795, 1.314, 1.322) | **quase 9.000** (editor, 20/11/2026; eram 5.000 em 19/11) | **23/23** |
+| **"O irmão vendeu sem avisar"** (herança, CC arts. 1.794, 1.795, 1.314, 1.322) | **cerca de 38 mil** (ligação de 24/12/2026, a confirmar; quase 9.000 em 20/11) | **23/23** |
 | **"O irmão vira dono da herança?"** (herdeiro, roteiro feito já com esta auditoria) | **cerca de 2.000** (editor, 20/11/2026; passou de 1.000 no teste do Instagram); 1 no YouTube (arquivo com áudio em 96 kHz) | **23/23** |
 | **"O caseiro e o vizinho"** (usucapião, CC arts. 1.198, 1.208, 1.238, 1.239) | **2.200** | **23/23** |
 | "O gado do vizinho comeu a sua roça" | o mais fraco dos 100% animação | 15/23 |
@@ -164,3 +164,41 @@ testado nos nossos vídeos.
 - **Removedor de "marcas de IA" e notas de gancho:** são calibrados em inglês.
 - **As 100 fórmulas da rediumvex:** sem dado. Podem servir de inspiração para variações do gancho, mas cada variação
   passa pela Parte 1.
+
+## 7. Por que "O irmão vendeu sem avisar" foi tão mais longe (24/12/2026)
+**Números:** cerca de 38 mil visualizações, citadas na ligação de 24/12/2026 (a confirmar por escrito; eram quase 9.000 em 20/11). No YouTube, o mesmo vídeo tem 616 (consulta pública de 24/12/2026). Então o salto não veio do YouTube.
+
+| No YouTube, em 24/12/2026 | Visualizações |
+|---|---|
+| Caseiro | 1.601 |
+| Gado do vizinho | 1.272 |
+| **Irmão vendeu** | **616** |
+| Irmão vira dono | 291 |
+| Leilão sem juiz | 253 |
+| CCIR | 223 |
+| Multa do Ibama | 210 |
+| Escritura | 84 |
+| Dívidas no Senado | 28 |
+| Sítio em garantia | 4 |
+
+**O que só ele tem, entre 15 roteiros medidos:**
+| Medida | Irmão | Os outros 14 |
+|---|---|---|
+| Fala 1 entrega um poder a quem assiste ("você pode tomar o negócio pra você") | sim | a cerca chega perto ("pode desfazer você mesmo"); os outros avisam ou ameaçam |
+| Termos de direito a cada 100 palavras | 1,2 | 3,5 a 7,4 (só o gado tem 0) |
+| "Estranho" como terceiro da briga | 4 vezes | 0 a 2 |
+| Ação completa: o que fazer, quanto e até quando | depositar o mesmo valor em até 180 dias | quase nenhum junta as três |
+
+**O tema família não basta.** "O irmão vira dono da herança?" fez cerca de 2.000, e a viúva flopou. No primeiro, a resposta é "depende do juiz". No segundo, quem assiste só ouve o que não pode fazer, e a vítima é a mãe.
+
+**Mecanismo:** traição de alguém próximo + um estranho que ganha com ela + um poder que quem assiste não sabia que tinha + um prazo curto.
+
+**Correção da regra 5.2.1 do `PADRAO_CASEIRO.md`** ("nunca colocar a família contra a família"): família entra quando **quem assiste é o traído e tem uma saída**. Não entra quando a outra parte é vítima (a mãe viúva) ou quando a resposta é "depende".
+
+**Teste do irmão (4 perguntas; com 4 sim, a pauta passa na frente):**
+1. Alguém próximo passou quem assiste para trás?
+2. Tem alguém de fora que sai ganhando?
+3. A 1ª fala entrega um poder ("você pode...")?
+4. Dá para dizer o que fazer e até quando, sem palavra de advogado?
+
+**Limite:** é um vídeo só, sem retenção nem origem das visualizações. A contagem de termos usa uma lista nossa. O efeito pode vir também do momento da postagem ou de um compartilhamento grande.
