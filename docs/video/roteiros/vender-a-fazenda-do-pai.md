@@ -86,20 +86,20 @@ Tela, para não perder a precisão: "acima de 30 salários mínimos" (fala 3); "
 | 0.1 | NARRADOR | E se você tentasse vender a fazenda do seu pai sem ele saber? | Você e o comprador apertam as mãos; atrás, o pai cochila na varanda e a mãe olha pela janela | normal |
 | 3.1 | NARRADOR | Ele vive dizendo que dali só sai no caixão. Então você assina um contrato na mesa do bar, e liga pro advogado. | O contrato debaixo do copo; você ao telefone | "caixão" mais baixo, como fofoca |
 | 8.8 | VOCÊ | Doutor, vendi! | Você, sorrindo, falando baixo | sussurro alegre |
-| 10.3 | DR. PELICIONI | Vendeu nada. Terra só passa com escritura no cartório, e depois registro. | Dr. Pelicioni nem levanta os olhos. Tela: acima de 30 salários mínimos | seco |
-| 14.2 | NARRADOR | Então você corre pro cartório. Mas eles querem ver o dono. Então você leva o seu tio, de chapéu e bigode do seu pai. | O tio, igualzinho. SEM FALA: o bigode descola devagar e cai no balcão | "Mas" sobe; depois, silêncio + 1,8 s sem fala |
-| 21.5 | DR. PELICIONI | Rapaz, isso é crime! Ou vai o seu pai, ou vai uma procuração dele. | Dr. Pelicioni de pé. Tela: CP, art. 307 | sobe o tom |
-| 24.9 | NARRADOR | Então você revira a gaveta, e acha uma, de quando ele operou o joelho. | Papéis voando; pela janela, alguém vem vindo | mais rápido |
-| 28.2 | VOCÊ | Essa serve? | O papel na frente da câmera | 2 palavras |
-| 29.1 | DR. PELICIONI | Não. Tem que estar escrito nela que pode vender. | A lupa: a palavra não está lá | calmo |
-| 31.3 | VOCÊ | E essa aqui? Feita há dez anos. No meu nome. | O dedo tira a poeira; você estranha | desacelera |
-| 36.7 | DR. PELICIONI | E ele nunca cancelou? Então serve. Mas fala com o seu pai! | Dr. Pelicioni aponta para a câmera | surpresa, depois sério |
-| 39.5 | NARRADOR | Mas a porta abre. | SEM FALA: a maçaneta gira, uma bota entra, você prende o ar | curto; depois, silêncio + 1,5 s sem fala |
-| 41.7 | MÃE | Tá procurando o quê, meu filho? | Não é o pai: é a mãe, de braços cruzados | doce e desconfiada |
-| 43.4 | DR. PELICIONI | E casado, quase sempre, só vende se ela assinar. | A voz sai do telefone na sua mão. Tela: salvo separação absoluta | baixo |
-| 46.1 | NARRADOR | Então você conta tudo. E ela assina, segurando o riso. | A caneta; a boca dela aperta | mais lento em "segurando o riso" |
-| 48.9 | VOCÊ | Vendi! Cadê o dinheiro? | Sua conta: R$ 0,00 | eufórico |
-| 51.0 | DR. PELICIONI | Com o seu pai. Quem vende com procuração presta contas pro dono. | SEM FALA: o pai na porta, com o extrato. Olha o papel. Olha você. Tira o chapéu | seco; depois, o maior silêncio do vídeo + 2,8 s sem fala |
-| 56.6 | PAI | Faz dez anos que eu fiz essa procuração. Eu achei que você queria ficar! | O pai ri; a mãe solta o riso atrás dele | lento, quase rindo |
-| 62.0 | NARRADOR | E na sua família, alguém já perguntou quem quer ficar com a terra? | Os três na varanda do 1º quadro | calmo |
-| 65.0 | DR. PELICIONI | Eu sou o Dr. Pelicioni, advogado. Me segue pra proteger a terra da sua família. | Dr. Pelicioni na porteira | firme |
+| 11.5 | DR. PELICIONI | Vendeu nada. Terra só passa com escritura no cartório, e depois registro. | Dr. Pelicioni nem levanta os olhos. Tela: acima de 30 salários mínimos | seco |
+| 15.3 | NARRADOR | Então você corre pro cartório. Mas eles querem ver o dono. Então você leva o seu tio, de chapéu e bigode do seu pai. | O tio, igualzinho. SEM FALA: o bigode descola devagar e cai no balcão | "Mas" sobe; depois, silêncio + 1,8 s sem fala |
+| 22.6 | DR. PELICIONI | Rapaz, isso é crime! Ou vai o seu pai, ou vai uma procuração dele. | Dr. Pelicioni de pé. Tela: CP, art. 307 | sobe o tom |
+| 26.0 | NARRADOR | Então você revira a gaveta, e acha uma, de quando ele operou o joelho. | Papéis voando; pela janela, alguém vem vindo | mais rápido |
+| 29.3 | VOCÊ | Essa serve? | O papel na frente da câmera | 2 palavras |
+| 30.2 | DR. PELICIONI | Não. Tem que estar escrito nela que pode vender. | A lupa: a palavra não está lá | calmo |
+| 32.4 | VOCÊ | E essa aqui? Feita há dez anos. No meu nome. | O dedo tira a poeira; você estranha | desacelera |
+| 37.8 | DR. PELICIONI | E ele nunca cancelou? Então serve. Mas fala com o seu pai! | Dr. Pelicioni aponta para a câmera | surpresa, depois sério |
+| 40.6 | NARRADOR | Mas a porta abre. | SEM FALA: a maçaneta gira, uma bota entra, você prende o ar | curto; depois, silêncio + 1,5 s sem fala |
+| 42.8 | MÃE | Tá procurando o quê, meu filho? | Não é o pai: é a mãe, de braços cruzados | doce e desconfiada |
+| 44.5 | DR. PELICIONI | E casado, quase sempre, só vende se ela assinar. | A voz sai do telefone na sua mão. Tela: salvo separação absoluta | baixo |
+| 47.2 | NARRADOR | Então você conta tudo. E ela assina, segurando o riso. | A caneta; a boca dela aperta | mais lento em "segurando o riso" |
+| 50.0 | VOCÊ | Vendi! Cadê o dinheiro? | Sua conta: R$ 0,00 | eufórico |
+| 52.1 | DR. PELICIONI | Com o seu pai. Quem vende com procuração presta contas pro dono. | SEM FALA: o pai na porta, com o extrato. Olha o papel. Olha você. Tira o chapéu | seco; depois, o maior silêncio do vídeo + 2,8 s sem fala |
+| 57.7 | PAI | Faz dez anos que eu fiz essa procuração. Eu achei que você queria ficar! | O pai ri; a mãe solta o riso atrás dele | lento, quase rindo |
+| 63.1 | NARRADOR | E na sua família, alguém já perguntou quem quer ficar com a terra? | Os três na varanda do 1º quadro | calmo |
+| 66.1 | DR. PELICIONI | Eu sou o Dr. Pelicioni, advogado. Me segue pra proteger a terra da sua família. | Dr. Pelicioni na porteira | firme |
