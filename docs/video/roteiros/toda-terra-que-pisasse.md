@@ -146,3 +146,5 @@ Fontes: Código Civil, arts. 1.208, 1.239, 1.419 e 1.475; Código Tributário Na
 
 ## Produção
 Blender em todos os planos (`tools/video/blender-cenas/`), bocas pelo Rhubarb Lip Sync, personagens e cenário da `tools/video/biblioteca/`. Narrador Marcio (eleven_multilingual_v2, atempo 1,08), Dr. Pelicioni no clone (S neutro, atempo 1,04), vizinho Roberto Barbieri, morador Jairo Moraes e filho João Pedro (eleven_v3). Trilha agronejo nova para cada versão.
+
+**Versão 2 aprovada pelo editor em 24/12/2026** (abertura da bota gigante, animações com o caminho livre). Arquivos no ramo `entregas-videos`, pasta `terra-pisada/`.
