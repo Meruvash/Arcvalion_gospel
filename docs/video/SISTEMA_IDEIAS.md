@@ -1,5 +1,7 @@
 # Motor de ideias (versão 2, 24/12/2026)
 
+> **Aviso (24/12/2026):** este motor foi tirado de números, sem leitura prévia, e o roteiro que saiu dele foi reprovado. Vale primeiro `pesquisa-jenny/PADROES.md`, escrito depois de ler e assistir. A nota de leitores de IA não prova qualidade: eles deram 8,5 ao roteiro reprovado.
+
 **Ideia não é formato.** O formato ("E se...?", desenho animado, Dr. Pelicioni na virada) já está escolhido. Este arquivo só escolhe **o que acontece** no vídeo.
 
 **Por que a versão 1 foi descartada:** ela partia de uma ideia pronta, o crivo foi montado em torno dela e quem dava nota era quem tinha a ideia. As 100 premissas eram a mesma frase com outra mágica. O editor cobrou, com razão.

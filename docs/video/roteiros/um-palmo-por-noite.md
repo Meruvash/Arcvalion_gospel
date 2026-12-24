@@ -1,4 +1,4 @@
-# "E se você roubasse a terra do vizinho, um palmo por noite?" (roteiro v1, 24/12/2026, aguardando aprovação do editor)
+# "E se você roubasse a terra do vizinho, um palmo por noite?" (roteiro v1, 24/12/2026, REPROVADO pelo editor: sem lição de valor)
 
 **Um trabalho, dois vídeos:** Instagram, cerca de 67 s; Shorts, só as falas "as duas", cerca de 59 s (208 palavras; conferir com a voz pronta).
 **Ideia:** padrão "segredo + pessoa próxima" (`docs/video/SISTEMA_IDEIAS.md`). Substitui a proposta da terra que escreve o nome.
