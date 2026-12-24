@@ -71,3 +71,9 @@ Quadros de estilo: `img/construiu-q1.webp` (fala 1) e `img/construiu-q2.webp` (f
 
 
 Julgamento: M1 a M6 e M8, sim. M7: uma variável nova (personagens e traço). A3: não há "estranho"; o adversário já é o vizinho.
+
+## Mudanças pedidas pelo editor (24/12/2026)
+- **Blender só como câmera** (`tools/video/zelva-blender/`): camadas pintadas no espaço 3D e personagens recortados com relevo.
+- **Cenário no estilo do Zelva** (o editor recusou a 1ª versão, modelada em 3D): fundo pintado, macio, fora de foco e sem traço; céu quase vazio; poucos elementos; só o personagem tem contorno nítido. A profundidade vem das camadas, da névoa e do desfoque.
+- **Dr. Pelicioni como personagem,** desenhado a partir da foto que o editor mandou, com a voz clonada dele. Ele entra na virada (falas 7 e 8) e volta no fecho (fala 10). Narrador nas falas 1 a 6 e na 9.
+- Isso derruba o item I1 da auditoria (editor só no fecho), por decisão do editor.
