@@ -143,9 +143,9 @@ def f():
     return g
 @pl(7,1.76,3.36)
 def f():
-    PANO[0]='w_pano2'; mundo(gira=.3); fundao(1,-1); pf=carta("n_prefeito",1.42,(.15,0,0)); sombra((.15,0),1.0,.5); tufos(MATO); bo=carta("do_bx",4.6,(-1.15,-1.7,-.2),"z",True)
+    PANO[0]='w_pano2'; mundo(gira=.3); fundao(1,-1); pf=carta("n_prefeito",1.42,(.15,0,0)); sombra((.15,0),1.0,.5); tufos(MATO); carta('w_poco',1.7,(-1.9,2.6,-.05)); carta('w_varal',1.6,(2.2,3.0,-.05)); carta('w_flor',.6,(1.15,.9,-.05),'z',True); carta('w_flor',.6,(-.95,.8,-.05)); bo=carta("do_bx",4.6,(-1.15,-1.7,-.2),"z",True)
     bo.hide_render=True
-    def g(k,q): e=ez(k); pf["rol"]=.022*s_(q*.9); pf.location.x=.15+.008*s_(q*1.7); return cam(vl((-.9,-2.1,3.5),(-.15,-2.35,2.25),e),vl((.1,0,.75),(.13,0,.98),e),lerp(33,37,e),lerp(.12,-.03,e))
+    def g(k,q): e=ez(k); pf["rol"]=.022*s_(q*.9); pf.location.x=.15+.008*s_(q*1.7); return cam(vl((-1.1,-2.9,2.9),(-.15,-2.75,1.75),e),vl((.1,.5,.72),(.13,.1,.92),e),lerp(33,37,e),lerp(.12,-.03,e))
     return g
 @pl(7,3.36,9)
 def f():

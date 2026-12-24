@@ -45,10 +45,10 @@ def quadro(i):
     q=(q-128)*1.05+128+1; q*=VIN
     s=i/24
     for a,t,l2,b in LG:
-        if a-1<=i<b: e=min(1,(i-a+1.5)/3); q=cola(q,texto(t,J,86,800,COR.get(QM[l2],(255,190,120,255)),10),540,1545,.92+.08*e,e)
+        if a-1<=i<(b-1 if b<N else b): e=min(1,(i-a+1.5)/3); q=cola(q,texto(t,J,86,800,COR.get(QM[l2],(255,190,120,255)),10),540,(1325 if l2==19 and 'embargo' in t else 1545),.92+.08*e,e)
     if l in NOTA:
         t,t0=NOTA[l]; e=min(1,max(0,(k/24-t0)/.18)); 
-        if e>0: q=cola(q,texto(t,J,44 if l==18 else 42,700,(255,244,224,255),3,(24,14,20,215)),540,(330 if l==18 else 285)-(1-e)*20,1,e)
+        if e>0: q=cola(q,texto(t,J,44 if l==18 else 42,700,(255,244,224,255),3,(24,14,20,215)),540,(205 if l==18 else 195)-(1-e)*20,1,e)
     if l==33:
         e=min(1,max(0,(k/24-.15)/.25)); 
         if e>0: q=cola(q,texto("Dr. Pelicioni",C_,96,800,(255,214,70,255),8),540,215,1.1-.1*e,e)

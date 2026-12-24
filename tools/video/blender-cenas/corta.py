@@ -5,5 +5,5 @@ def corta(n):
 for p in sorted(glob.glob("img/n_*.png")+glob.glob("img/dr_p_tq_fecha.png")+glob.glob("img/do_anda.png")+glob.glob("img/c_arv.png")+glob.glob("img/c_coq.png")+glob.glob("img/c_moinho.png")+[p for p in glob.glob("img/w_*.png") if not any(k in p for k in("pano","mesa","banco","salao"))]):
     n=os.path.basename(p)[:-4]
     if not os.path.exists(f"tx/{n}.png"): print(n,*corta(n))
-for n in("b_mapa","b_sala","b_estr","w_pano1","w_pano2","w_mesa","w_banco","w_salao"):
+for n in("b_sala","b_estr","w_pano1","w_pano2","w_mesa","w_banco","w_salao"):
     if os.path.exists(f"img/{n}.png"): cv2.imwrite(f"tx/{n}.png",cv2.cvtColor(cv2.imread(f"img/{n}.png"),cv2.COLOR_BGR2BGRA))
