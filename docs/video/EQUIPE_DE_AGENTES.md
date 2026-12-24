@@ -44,3 +44,13 @@ Ação de corpo inteiro (andar, correr, gesto importante) sai em **8 desenhos**,
 4. O passo sonoro acompanha a fase de contato.
 5. A comparação vai ao editor **em vídeo**, lado a lado, nunca em imagem parada.
 Contrato e montagem: `tools/video/blender-cenas/surdo/mov/`. Prontos para reutilizar: `tools/video/biblioteca/movimentos/`.
+
+## Tempo medido (24/12/2026)
+| Etapa | Terra pisada, sem equipe | Surdo, com 10 agentes |
+|---|---|---|
+| Aprovação até o começo do render final | 24 min | 21 min |
+| Render final | 54 min, 2.227 quadros (1,5 s por quadro) | 57 min, 1.431 quadros (2,4 s por quadro) |
+| Aprovação até a primeira entrega | 90 min (92 s e 58 s) | 107 min (59,6 s), com a prévia e a troca dos 3 movimentos no meio |
+| Correção depois de ver a entrega | mais 58 min | a medir |
+
+Conclusão: a equipe não encurtou a produção. O gargalo é o render, que usa os mesmos 4 processadores, e escrever o contrato e conferir o trabalho de todos também gasta tempo. O ganho a confirmar é de qualidade: menos volta depois da entrega. Próxima vez: equipe menor (desenho, cenas, revisores) e movimentos prontos antes do render final.
