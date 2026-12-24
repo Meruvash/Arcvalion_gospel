@@ -74,7 +74,7 @@ def f():
     return g
 @pl(2,5.5,9)
 def f():
-    PANO[0]='w_pano1'; mundo(chao="w_chao2",gira=1.0); fundao(2,1); chao_("w_chao2"); pn=Passo(("ne_corre1","ne_corre2"),1.25,(0,0,0),5); n=pn.o; sn=sombra((0,0),.9,.4); tufos([(-1.9,1.6,.7,0),(2.0,2.0,.7,1),(-3.6,3.2,.8,1),(3.8,3.4,.8,0)]); tufos([(-1.15,-1.5,.42,0),(1.25,-1.4,.42,1)],"_d"); pl_=chata("n_vendida",3.3,(0,0,.02),0,.0,(.03,.02,.07)); im=[x for x in pl_.data.vertices]
+    PANO[0]='w_pano1'; mundo(chao="w_chao2",gira=1.0); fundao(2,1); chao_("w_chao2"); pn=Passo(("ne_corre1","ne_corre2"),1.25,(0,0,0),5); n=pn.o; sn=sombra((0,0),.9,.4); tufos([(-1.9,1.6,.7,0),(2.0,2.0,.7,1),(-3.6,3.2,.8,1),(3.8,3.4,.8,0)]); tufos([(-1.15,-1.5,.42,0),(1.25,-1.4,.42,1)],"_d"); pl_=chata("mv_placa_s",3.75,(0,0,.02),0,.0,(.03,.02,.07)); im=[x for x in pl_.data.vertices]
     def g(k,q):
         pn.poe(q); h=pn.salto(q,.13); y=lerp(1.5,-.15,out(k)); x=lerp(-.55,.05,out(k)); n.location=(x,y,h); n["rol"]=.04*s_(math.pi*q/5); sn.location=(x,y,.03); sn.scale=(1-.8*h,1-.8*h,1)
         w=ez((k-.34)/.42); pl_.location=(lerp(1.9,.05,w),lerp(-3.2,-.35,w),.02); pl_.rotation_euler=(0,0,lerp(.5,.08,w)); pl_.scale=(1,1.35,1); opac(pl_,.62*min(1,w*3)); t=ez((k-.5)/.28); tinta(n,(lerp(1,.50,t),lerp(1,.42,t),lerp(1,.66,t)))
@@ -83,7 +83,7 @@ def f():
 # ---------- 3 rasgou a cópia
 @pl(3,0,1.35)
 def f():
-    PANO[0]='w_pano2'; mundo(gira=1.2); carta("w_casa",3.9,(-.6,3.4,-.25),"z"); carta("w_manga_d",5.2,(5.4,8,-.1)); d=carta("do_rasga",1.55,(0,0,.42)); tufos([(-2.0,1.5,.8,0),(2.1,1.6,.8,1)])
+    PANO[0]='w_pano2'; mundo(gira=1.85); carta("w_casa",3.9,(-.6,3.4,-.25),"z"); carta("w_manga_d",5.2,(5.4,8,-.1)); d=carta("do_rasga",1.55,(0,0,.42)); tufos([(-2.0,1.5,.8,0),(2.1,1.6,.8,1)])
     k0=dict(ax=.5,ay=.5); pi=carta("p_proc",.74,(0,-.12,1.05),"z",**k0); pe=carta("p_proc_e",.74,(0,-.12,1.05),"z",**k0); pd=carta("p_proc_d",.74,(0,-.13,1.05),"z",**k0); PI=[carta("c_papel",.035+.012*(i%3),(0,-.16,1),"tudo",ax=.5,ay=.5) for i in range(16)]
     def g(k,q):
         t=q/24; t0=.50; a=ez(t/.42); u=max(0,t-t0); rs=u>0; tr=s_(q*2.6)*.012*a*(not rs)                       # força, treme
@@ -116,11 +116,11 @@ def f():
 @pl(4,0,9)
 def f():
     PANO[0]='w_pano2'; mundo(gira=.6); carta("w_vila",4.3,(-6.4,3.4,-.05),None); carta("w_vila",4.3,(16.5,3.6,-.05),None,True); carta("w_vila_d",6.0,(-2,11,-.05),None); carta("w_vila_d",6.0,(14,11.5,-.05),None,True); carta("w_manga_d",4.2,(1.0,7.5,-.1)); 
-    F=carta("w_fachada" if os.path.exists(D+"tx/w_fachada.png") else "w_casa",3.5,(4.7,2.2,-.05),None); sombra((4.7,2.0),5,.8,.5); pd=Passo(("do_corre1","do_corre2"),1.75,(0,0,0),4,giro=None); d=pd.o; sb=sombra((0,0),1.2,.45); tufos([(-3.4,1.5,.6,0),(-.6,1.7,.55,1)]); fr=[carta("w_flor_dd",.62,(x,-1.75,-.12),"z",bool(i%2)) for i,x in enumerate((-3.2,-.6,1.6))]; P_=[carta("c_poeira",.5,(0,0,-.05),"z",bool(i%2)) for i in range(5)]
+    F=carta("w_fachada" if os.path.exists(D+"tx/w_fachada.png") else "w_casa",3.5,(4.7,2.2,-.05),None); sombra((4.7,2.0),5,.8,.5); pd=Passo([f"mv_co_{i}" for i in range(8)],1.97,(0,0,0),2,giro=None); d=pd.o; sb=sombra((0,0),1.2,.45); tufos([(-3.4,1.5,.6,0),(-.6,1.7,.55,1)]); fr=[carta("w_flor_dd",.62,(x,-1.75,-.12),"z",bool(i%2)) for i,x in enumerate((-3.2,-.6,1.6))]; P_=[carta("c_poeira",.5,(0,0,-.05),"z",bool(i%2)) for i in range(5)]
     def g(k,q):
-        X=lambda k:lerp(-3.4,3.75,1-(1-k)**1.45); x=X(k); pd.poe(q); h=pd.salto(q,.14) if (q//4)%2==0 else 0.   # voa na passada larga, pisa na outra
-        d.location=(x,0,h); d["rol"]=0; d.rotation_quaternion=Matrix.Rotation(.03*s_(math.pi*q/4)+.06*(1-k),3,"Y").to_quaternion(); sb.location.x=x; sb.scale=(1-h,1-h,1)
+        X=lambda k:lerp(-3.4,3.75,1-(1-k)**1.45); x=X(k); pd.poe(q); h=.16 if (q//2)%4==3 else 0.   # o voo já está no desenho; aqui só encolhe a sombra
+        d.location=(x,0,-.049); d["rol"]=0; d.rotation_quaternion=Matrix.Rotation(.05*(1-k),3,"Y").to_quaternion(); sb.location.x=x; sb.scale=(1-h,1-h,1)
         for i,o in enumerate(P_): t=(q/10+i/5)%1; o.location=(X(max(0,k-t*10/37))-.45,.08,-.05+.1*t); z=.35+.8*t; o.scale=(z,z,z); opac(o,.8*(1-t)*min(1,t*6)*min(1,q/4))
-        cx=x*.93+lerp(.30,.18,k); return cam(V(cx-.1,-4.0,lerp(1.0,1.25,k)),V(cx,0,lerp(1.02,1.12,k)),lerp(37,38,k),.010*s_(math.pi*q/4))
+        cx=x*.93+lerp(.30,.18,k); return cam(V(cx-.1,-4.0,lerp(1.0,1.25,k)),V(cx,0,lerp(1.02,1.12,k)),lerp(37,38,k),.006*s_(math.pi*q/8))
     return g
 principal()

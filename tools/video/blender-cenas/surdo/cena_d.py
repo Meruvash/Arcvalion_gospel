@@ -41,10 +41,10 @@ def balcao(x,y,alt=1.02,tom=(1,1,1),esp=False): o=carta(T_("n_balcao","w_horta")
 @pl(12,0,2.55)
 def f():
     sala(3.4); ve=carta(T_("do_novela","do_fr"),1.12,(-.80,2.45,.70)); balcao(-1.02,2.3,1.0)
-    g_=carta(T_("go_entra","co_fr"),1.84,(.4,2.2,0)); sb=sombra((.4,2.2),1.15,.55,.7)
+    g_=carta("mv_go_0",1.988,(.4,2.2,0)); sb=sombra((.4,2.2),1.15,.55,.7)
     def g(k,q):
         e=k**1.15; y=lerp(2.1,-1.40,e); x=lerp(.62,.24,e); ps=q*.46; g_.location=(x+.025*s_(ps),y,.022*abs(s_(ps))-.03); g_["rol"]=.028*s_(ps); g_.scale=(1,1,1+.012*abs(s_(ps))); sb.location=(x,y-.02,.012); ve["rol"]=.01*s_(q*.13)
-        if tem("go_entra1") and tem("go_entra2"): troca(g_,"go_entra1" if (q//7)%2==0 else "go_entra2"); f_=(q%7)/7; g_.location=(x+.018*(1 if (q//7)%2 else -1)*s_(f_*3.14),y,-.03-.035*(1-f_)**2*(1 if q>6 else 0)); g_["rol"]=0; g_.scale=(1,1,1)
+        troca(g_,f"mv_go_{(q//3)%8}"); f_=((q%12)/12); g_.location=(x-.036+.014*(1 if (q//12)%2 else -1)*s_(f_*3.14),y,-.10); g_["rol"]=0; g_.scale=(1,1,1)
         return cam(vl((-.35,-3.75,1.62),(-.12,-3.75,1.30),e),vl((-.02,2,.98),(.12,0,1.04),e),lerp(42,38,e),lerp(-.03,.045,e))
     return g
 ALT_C=1.62; CX=.0; CY=.6
@@ -98,9 +98,9 @@ def f():
 @pl(15,0,9)
 def f():   # mesmo quadro do fim da fala 1 (cena_a.py, cartorio()), agora com a cadeira virada e os dois apavorados
     i=bpy.data.images.load(TXP("w_cart"),check_existing=True); a=8.8; b=a*i.size[0]/i.size[1]; malha([(-b/2,4.6,-3.3),(b/2,4.6,-3.3),(b/2,4.6,-3.3+a),(-b/2,4.6,-3.3+a)],[(0,1,2,3)],[(0,0),(1,0),(1,1),(0,1)],mat("w_cart"))
-    go=carta(T_("go_susto","co_fr"),2.12,(.49,1.0,.18)); so=carta(T_("so_susto","co_tq"),2.0,(-.56,1.10,.22)); fb=Fala(T_("do_orelha","do_fr"),1.46,(-.02,0,.42),15,0); ne=carta(T_("ne_pisca","do_tq"),.60,(.27,-.22,.40),"z"); carta(T_("n_balcao","w_horta"),1.20,(0,-.40,-.12),None)
+    go=carta(T_("go_susto","co_fr"),2.46,(.53,1.0,-.12)); so=carta(T_("so_susto","co_tq"),2.32,(-.60,1.10,-.09)); fb=Fala(T_("do_orelha","do_fr"),1.46,(-.02,0,.42),15,0); he=carta("mv_he_4",1.51,(-.033,-.002,.387)); ne=carta(T_("ne_pisca","do_tq"),.60,(.27,-.22,.40),"z"); carta(T_("n_balcao","w_horta"),1.20,(0,-.40,-.12),None)
     def g(k,q):
-        fb.poe(q); j=math.exp(-q*.42)*c_(q*1.25); fb.o.scale=(1-.035*j,1,1+.06*j); fb.o["rol"]=.02*math.exp(-q*.25)*s_(q*.9); go.location.x=.49+.006*s_(q*2.2); so.location.x=-.56+.006*s_(q*2.5); u=back_(min(1,max(0,(q-6)/8))) if q>6 else 0; ne.location.z=lerp(-.10,.60,u); e=ez(k)
+        fb.poe(q); he.hide_render=q>2; fb.o.hide_render=q<=2; q_=max(0,q-3); j=.6*math.exp(-q_*.42)*c_(q_*1.25); fb.o.scale=(1-.035*j,1,1+.06*j); fb.o["rol"]=.02*math.exp(-q*.25)*s_(q*.9); go.location.x=.53+.006*s_(q*2.2); so.location.x=-.60+.006*s_(q*2.5); u=back_(min(1,max(0,(q-6)/8))) if q>6 else 0; ne.location.z=lerp(-.10,.60,u); e=ez(k)
         return cam(vl((-.02,-2.0,1.64),(-.02,-1.90,1.64),e),V(-.01,0,1.50),40,lerp(.02,.0,e))
     return g
 # ---------- 16 assinatura

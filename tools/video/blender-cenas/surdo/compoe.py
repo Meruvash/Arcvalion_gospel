@@ -14,7 +14,7 @@ G=lambda l,s: INI[l]/FPS+s                      # segundo da fala -> segundo do 
 CHICOTE={4:1,5:-1,8:1,11:-1,12:1,16:-1}         # só onde muda o lugar
 J,C_="../filho/Jost.ttf","../filho/Cinzel.ttf"; PRETO=(20,12,16,255)
 COR={"narrador":(255,214,40,255),"editor":(255,255,255,255),"golpista":(255,184,112,255),"produtor":(255,240,200,255)}
-NOTA=[(G(2,4.2),G(2,6.85),"Código Civil, art. 661, § 1º"),(G(5,1.7),G(5,3.0),"Lei 8.935/1994, art. 8º"),(G(5,4.0),G(5,5.375),"Código Civil, art. 686"),(G(11,1.6),G(11,3.5),"Código Civil, art. 682, I")]
+NOTA=[(G(2,4.66),G(2,6.85),"Código Civil, art. 661, § 1º"),(G(5,1.7),G(5,3.0),"Lei 8.935/1994, art. 8º"),(G(5,4.0),G(5,5.375),"Código Civil, art. 686"),(G(11,1.6),G(11,3.5),"Código Civil, art. 682, I")]
 RELOGIO=[(G(3,3.54),1.3,24,24),(G(5,3.075),.87,24,20),(G(8,.32),1.3,20,16),(G(11,.05),1.3,16,15),(G(12,.04),1.3,15,0)]   # início, duração, de, para
 for a,b,_ in NOTA:
     for r in RELOGIO: assert b<=r[0]+1e-6 or a>=r[0]+r[1]-1e-6,("nota e relógio juntos",a,r)
@@ -66,7 +66,7 @@ def legenda(q,i):
         if b["a"]<=i<b["b"]:
             L=linhas(b["p"]); cor=COR[T[b["l"]]["quem"]]; f=fonte(J,TAM,PESO); esp=ESP; k=0
             for n,ps in enumerate(L):
-                x=540-larg(ps)/2; y=1545+(n-(len(L)-1)/2)*ALT
+                x=540-larg(ps)/2; y=(1690 if 223<=b['a']<240 else 1545)+(n-(len(L)-1)/2)*ALT
                 for p in ps:
                     w=f.getlength(p); d=i-b["t"][k]; k+=1
                     if d>=0: cola(q,texto(p,J,TAM,PESO,cor,BORDA),x+w/2,y,(1.10,1.05,1.0)[min(d,2)])

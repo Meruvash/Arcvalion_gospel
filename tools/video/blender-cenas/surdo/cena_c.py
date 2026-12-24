@@ -39,11 +39,11 @@ def f():
 # ---------- 8b a mão na orelha
 @pl(8,1.9,3.15)
 def f():
-    coz(.1); n=carta("zc_neutro" if tem("zc_neutro") else "do_novela",1.16,(0,0,-.16),None); d=carta("do_novela",1.16,(0,0,-.16),None); mesa(); q0=17
+    coz(.1); d=carta("mv_he_0",1.192,(0,0,-.186),None); mesa(); q0=17; im=d.data.materials[0].node_tree.nodes["img"]; IM=[bpy.data.images.load(TXP(f"mv_he_{i}"),check_existing=True) for i in range(8)]
     def g(k,q):
-        d.hide_render=q<q0; n.hide_render=q>=q0; t=(q-q0)/24
-        if q<q0: a=ez((q-q0+5)/5); n.scale=(1+.03*a,1,1-.05*a+.004*s_(q*.4)); n.location.x=-.03*a
-        else: m=mola(t,3.0,7); d.scale=(lerp(1.05,1,m),1,lerp(.93,1,m)); d.location.x=lerp(-.05,.02,m)
+        t=(q-q0)/24; im.image=IM[0 if q<11 else 1 if q<13 else 2 if q<15 else 3 if q<17 else 4 if q<20 else 5]
+        if q<q0: d.scale=(1,1,1+(.004*s_(q*.4) if q<11 else 0)); d.location.x=-.008
+        else: m=mola(t,3.0,7); d.scale=(lerp(1.02,1,m),1,lerp(.975,1,m)); d.location.x=-.008
         w=out(t/.35) if q>=q0 else 0; return qd(lerp(lerp(1.72,1.62,q/q0),1.34,w) if q<q0 or w<1 else lerp(1.34,1.30,(k-.8)/.2),lerp(.36,.46,w),.0,45,lerp(-.35,.12,ez(k)),.10,lerp(-.03,.015,w))
     return g
 # ---------- 8c os dois entram, o velho no meio: golpista primeiro, sócio depois, e a mesa sente o peso

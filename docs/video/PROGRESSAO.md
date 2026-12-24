@@ -13,4 +13,5 @@ Cada etapa de estudo termina com um roteiro na mão do editor. Mesma história s
 | 4d | O advogado vira a única saída | mesmo arquivo, v2, 67 s, com áudio-guia | sozinho, o produtor não resolve; o plano é do Dr. Pelicioni | faltou clareza |
 | 4e | Teste de compreensão e auditoria pelos 12 padrões | mesmo arquivo, v3, 67 s, com áudio-guia | furos fechados; 6 padrões batem, 4 em parte, 1 não | "já tinha gostado dessa versão" |
 | 4f | Três correções da auditoria | mesmo arquivo, v4, 59 s, com áudio-guia | motivo (a neta), golpista chegando com relógio, menos de 60 s | **aprovado para produção** |
-| 5 | Produção com 10 agentes | vídeo de 59,6 s | - | a preencher |
+| 5 | Produção com 10 agentes | vídeo de 59,6 s (`entregas-videos`, `surdo-de-mentira/`) | desenho conferido contra a ficha; revisores acharam defeitos antes da entrega | a preencher |
+| 5b | Movimento em 8 desenhos (método do SpriteForge, feito com o Codex) | andar, corrida e "Hein?" trocados no mesmo vídeo | perna troca de verdade, gesto com antecipação | "ficou bem melhor mesmo, vale a pena" |

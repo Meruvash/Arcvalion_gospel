@@ -35,3 +35,12 @@ Pedido do editor (24/12/2026): dar aos agentes funções realmente úteis e mant
 - lado da luz;
 - área chapada contra área com degradê;
 - e olha de perto: "parece de outro desenhista" reprova.
+
+## Movimento desenhado em fases (aprovado pelo editor em 24/12/2026: "ficou bem melhor mesmo, vale a pena")
+Ação de corpo inteiro (andar, correr, gesto importante) sai em **8 desenhos**, não em 2 poses balançando. O método vem do `agent-sprite-forge`; aqui é feito com o Codex, sem custo.
+1. O desenho aprovado vai como referência em toda geração. Cada fase é descrita por inteiro (qual pé apoia, onde está cada mão).
+2. Uma escala só. Alinhar pelo quadril ou pelo cinto e pelo chão, nunca pela caixa do recorte.
+3. Gesto tem antecipação, passa do ponto e assenta. Andar: 3 quadros por fase. Corrida: 2.
+4. O passo sonoro acompanha a fase de contato.
+5. A comparação vai ao editor **em vídeo**, lado a lado, nunca em imagem parada.
+Contrato e montagem: `tools/video/blender-cenas/surdo/mov/`. Prontos para reutilizar: `tools/video/biblioteca/movimentos/`.
