@@ -61,11 +61,11 @@ class Andar:
 @pl(12,0,2.55)
 def f():
     sala(3.4); ve=carta(T_("do_novela","do_fr"),1.12,(-.80,2.45,.70)); balcao(-1.02,2.3,1.0); xg=lambda y:lerp(.36,.10,(2.1-y)/3.12); go=Andar(1.988,.51,2.1,xg)
-    if tem("so_entra"): so=carta("so_entra",1.62,(1,2.9,0)); ss=sombra((1,2.9),1.0,.34,.75)
+    if tem("so_entra"): so=carta("mv_so_0",1.669,(1,2.9,0)); ss=sombra((1,2.9),1.0,.34,.75)
     def g(k,q):
         ve["rol"]=.01*s_(q*.13); e=k**1.15; C=cam(vl((-.35,-3.75,1.62),(-.12,-3.75,1.30),e),vl((-.02,2,.98),(.12,0,1.04),e),lerp(42,38,e),lerp(-.03,.045,e)); go.poe(q,V(*C[0]))
         if tem("so_entra"):
-            m=(q+5)/10; n=int(m); u=m-n; y=3.0-.24*m; so.location=(1.16-.055*m+.02*(1 if n%2 else -1)*s_(u*math.pi),y,.035*s_(u*math.pi)); so["rol"]=.035*(1 if n%2 else -1)*s_(u*math.pi); so.scale=(-1 if n%2 else 1,1,1); ss.location=(so.location.x,y-.01,.011)
+            m=(q+5)/10; troca(so,f"mv_so_{int(q*.4+2)%8}"); y=3.0-.24*m; so.location=(1.16-.055*m,y,-.031); so["rol"]=0; ss.location=(so.location.x,y-.01,.011)
         return C
     return g
 ALT_C=1.62; CX=.0; CY=.6
