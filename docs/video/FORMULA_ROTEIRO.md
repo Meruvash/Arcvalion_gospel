@@ -1,61 +1,100 @@
-# Fórmula de roteiro para histórias (24/12/2026)
+# Fórmula de roteiro para histórias (versão 2, 24/12/2026)
 
-Pedido do editor: tirar de um vídeo de sucesso o padrão de roteiro daqui para a frente, em fórmulas que dão base e deixam espaço para criar.
+Pedido do editor: tirar do canal IFNation o padrão de roteiro, em fórmulas que dão base e deixam espaço para criar.
+A versão 1 saiu de um vídeo só. Esta foi conferida em mais quatro, os de melhor resultado em menos tempo, e em um que foi mal.
 
-**Referência:** "What If You Were a God Pretending to Be a Normal Student?", canal IFNation, https://youtu.be/crhAQXO3EdQ. Lido em 24/12/2026: 1.198 s, publicado em 21/12, 408.142 visualizações, 2.462 curtidas, canal com 92.100 inscritos.
-**Como foi medido:** transcrição com tempos (Virlo), 3.131 palavras, por código. A posição é a fração do texto; nos pontos conferidos com o tempo real, o desvio foi de até 14 s em 1.198.
-**Limites:** é um vídeo só, sem retenção. O download foi bloqueado pelo YouTube, então imagem, câmera e som não foram analisados. A fórmula descreve o que ele faz; não prova que é por isso que funciona.
+## 1. O que foi medido
+| Vídeo | Publicado | Visualizações em 24/12 | Por dia |
+|---|---|---|---|
+| Cozinhar melhor que qualquer chef (`dAjwozSOUTg`) | 15/12 | 1.970.596 | 219 mil |
+| Entender todas as línguas (`HaCMFaSJQmA`) | 09/12 | 3.231.156 | 215 mil |
+| 1% do poder do Goku por manhã (`-yBc7YJExM8`) | 17/12 | 1.118.974 | 160 mil |
+| QI infinito no abrigo (`cPw3qkLoPjQ`) | 27/11 | 3.366.130 | 125 mil |
+| Deus fingindo ser aluno (`crhAQXO3EdQ`, versão 1) | 21/12 | 408.356 | 136 mil |
+| **Fraco, para contraste:** confiança infinita (`eaAKrgErJDY`) | 16/12 | 85.911 | 11 mil |
 
-## 1. As sete fórmulas
-`T` = duração em segundos. `p` = posição (0 a 1). O tempo de cada batida é `t = p × T`.
+"Renascer com dinheiro infinito" empata com o abrigo por dia (126 mil); ficou o abrigo, que tem o maior total.
+**Método:** transcrição com tempos (Virlo); posição = fração do texto, medida por código a partir de frases escolhidas por leitura. Desvio contra o tempo real, no trecho conferível: até 27 s nos cinco.
+**Limites:** sem retenção (só o dono do canal vê) e sem análise de imagem e som. Por dia favorece vídeo novo.
 
-**F1. Relógio das viradas**
-| p | Batida | Na referência |
-|---|---|---|
-| 0 | Cena zero: ação já em curso, com injustiça | a bola no rosto |
-| 0,037 | Premissa em uma frase | "você é um deus fingindo ser aluno" |
-| 0,045 | Começa a escada | o telefone da amiga |
-| 0,194 | Sobe de nível | "então fica maior" |
-| 0,357 | Adversário junta as pistas | o homem do terno cinza |
-| 0,454 | Ruptura: perde o controle | as janelas explodem |
-| 0,504 | Custo íntimo | "o que você é?" |
-| 0,532 | Solução errada | apaga a memória do amigo |
-| 0,691 | O inocente paga | acusam o amigo |
-| 0,799 | Escolha: a saída segura existe e é recusada | "ninguém veria" |
-| 0,877 | Revelação em público | "sempre fui eu" |
-| 0,920 | Gesto pequeno | a mãe fecha o casaco dele |
-| 0,940 | Colheita | o que foi plantado volta |
-| 0,996 | Pergunta | "você ia querer?" |
+## 2. Relógio das viradas (F1)
+`T` = duração em segundos; o tempo da batida é `t = p × T`.
 
-**F2. Escada:** `E(k+1) > E(k)`, sempre. Alcance na referência: 1 pessoa, 1 casa, a escola, a cidade, vários estados, 31 crianças, 50 mil pessoas. Intervalo médio entre degraus: 39 s.
-Número de degraus: `N = 3 + 2,3 × ln(T/60)`, no mínimo 3 (dá 10 na referência). O piso de 3 é escolha nossa.
+| Batida | p médio | Faixa nos 5 | No fraco | O que acontece |
+|---|---|---|---|---|
+| Cena zero | 0 | 0 | 0 | ação em curso, já mostra o poder |
+| Premissa | 0,028 | 0,023–0,037 | 0,029 | o impossível em uma frase |
+| "No começo é incrível" | 0,032 | 0,025–0,041 | 0,031 | vitórias pequenas: casa e escola |
+| "Então fica maior" | 0,201 | 0,180–0,242 | 0,167 | vitórias públicas: cidade, país, mundo |
+| Virada | 0,371 | 0,311–0,415 | 0,353 | o mesmo dom começa a cobrar |
+| Ferida | 0,487 | 0,427–0,527 | 0,446 | quem ele ama se machuca ou se afasta |
+| Erro | 0,599 | 0,532–0,735 | 0,619 | resolve do jeito errado e se isola |
+| Fundo | 0,705 | 0,669–0,747 | 0,678 | a relação quebra em uma frase curta |
+| Convocação | 0,733 | 0,711–0,765 | 0,681 | dia e lugar do grande evento |
+| Palco | 0,768 | 0,743–0,794 | 0,705 | multidão e o mundo assistindo |
+| Escolha | 0,857 | 0,814–0,891 | 0,814 | larga a vitória pública por uma pessoa |
+| Gesto pequeno | 0,910 | 0,885–0,923 | 0,828 | um gesto de casa responde ao maior momento |
+| Colheita | 0,937 | 0,926–0,957 | 0,930 | uma linha para cada personagem |
+| Pergunta | 0,996 | 0,996–0,997 | 0,997 | "então, você ia querer...?" |
 
-**F3. Preço:** `ganho(k) → preço(k)`. Cada vitória para os outros cobra algo do protagonista logo depois (tira C, tira D, leva a bolada, finge não saber). Degrau sem preço é corte.
+Em cinco partes: **20% sonho, 17% sonho gigante, 34% o preço, 18% o palco, 11% volta para casa.**
 
-**F4. Plantar e colher:** `pares = 1 + 1,33 × ln(T/60)`, no mínimo 1 (5 na referência: 41 inscritos, idade do sol, "me deixa ganhar", carro sem gasolina, bolada). Planta em `p ≤ 0,65`, colhe em `p ≥ 0,94`, com o **sentido trocado** (41 vira 41 milhões). A última cena repete a primeira.
+## 3. O que se comprovou, o que mudou e o que caiu
+**Fixo (5 de 5):**
+- As frases-dobradiça "At first, it's amazing", "Then it gets bigger" e "So, would you want...?" aparecem com as mesmas palavras nos cinco.
+- O dom que dá a alegria é o mesmo que cobra: o chef não gosta mais de comida, quem entende tudo ouve os amigos falando dele, o forte não pode abraçar.
+- Elenco: protagonista no 6º ou 7º ano da escola, mãe, melhor amigo. Os outros são poucos, com nome, e voltam no fim.
+- O clímax é uma renúncia: ele larga o troféu, a leitura, o segredo ou a mentira por alguém.
+- O gesto é doméstico: meio cachorro-quente, "coma alguma coisa", o abraço "como um ovo", a mãe que janta, a jaqueta.
+- Ele **fica com o poder** e aprende a medida. Não perde o dom como castigo.
+- A cena zero volta mudada no fim.
 
-**F5. Contraste do clímax:** `maior escala ÷ menor gesto → máximo`. Trinta mil pessoas de joelhos, e a mãe pergunta do casaco. O maior momento nunca é respondido com outro maior.
+**Mudou:**
+- "Adversário" virou **virada**: só um dos cinco tem perseguidor. O inimigo normal é o próprio dom.
+- "Inocente paga" virou **fundo**: a quebra com quem ele ama está nos cinco; o falso acusado, só em um.
+- "Revelação" virou **escolha**: confessar em público aparece em dois; largar a vitória por alguém, nos cinco.
+- Mais degraus e mais pares do que a versão 1 dizia (seção 4).
 
-**F6. Linguagem:** média de 8 palavras por frase; 73% das frases com até 10; só 2% com mais de 20; 34% falam com "você"; quase nenhum advérbio ou adjetivo forte. Mostra o fato, não diz o que sentir.
+**Caiu:** a **ruptura** (perder o controle) como obrigação. Só aparece em dois dos cinco.
 
-**F7. Âncoras de verdade:** 1 fato real com fonte a cada 300 s, posto no momento em que a cena precisa dele. Data ou hora a cada 33 s para o tempo andar sem explicação.
+## 4. As outras fórmulas
+- **F2. Escada:** `N = 3 + 3,6 × ln(T/60)`, mínimo 3. Nos cinco foram 10, 13, 14, 14 e 17 degraus, um a cada 23 a 40 s, sempre maiores. Primeiro bloco em casa e na escola; segundo, no mundo.
+- **F3. Preço:** `o que ele ganha = o que ele perde`. O preço sai do próprio dom e cresce: estranho, amigo, irmão, mãe.
+- **F4. Plantar e colher:** `pares = 1 + 2 × ln(T/60)`, mínimo 1. Planta nos primeiros 60%, a maioria se colhe depois de 0,74, com sentido trocado. Um volta antes, no fundo: "Fora da minha cozinha" é do chef no começo e do menino contra a mãe.
+- **F5. Contraste:** `maior público ÷ menor gesto → máximo`. De 30 mil pessoas a 3 bilhões assistindo; o gesto cabe em uma mão.
+- **F6. Linguagem:** 8,5 palavras por frase; 70% das frases com até 10; 3% com mais de 20; 39% com "você"; 158 palavras por minuto; quase nenhum "mas". O sentimento é mostrado por silêncio e olhar, sem nome.
+- **F7. Verdade:** 3 a 6 fatos reais, cada um colado à cena que precisa dele. Marca de dia ou mês a cada 30 s.
 
-## 2. Pontuação do roteiro (decisão nossa)
-`Nota = 2·F1 + 2·F2 + 2·F3 + 2·F4 + 2·F5 + F6 + F7`, cada fator de 0 a 1. Máximo 12, aprovação com 9.
-F2 a F5 pesam dobrado por serem a emoção. F6 pesa menos porque **não separou os nossos acertos dos erros**: "O irmão vendeu sem avisar" (quase 9.000) e a viúva (flopou) tiraram 3 de 6 na mesma medida.
+Os números de F2 e F4 e a contagem de fatos vieram de leitura, não de código.
 
-## 3. O que é livre
-Personagem, lugar, tipo de poder ou problema, adversário, objeto plantado, gesto final e tom. A batida pode andar ±0,05 em `p`.
+## 5. A fórmula sozinha não faz o vídeo dar certo
+O vídeo fraco usa **a mesma estrutura, as mesmas frases e a mesma linguagem**, e fez 85 mil. O que muda é a ideia:
+- Entre os 80 vídeos do canal com 7 dias ou mais (sem as compilações), a mediana é 264 mil, e 17 passaram de 1 milhão.
+- "QI infinito" foi feito 10 vezes: de 29 mil a 3,3 milhões. O mesmo poder, com outro cenário.
+- "E se você pudesse ver quem..." (10 vídeos): nenhum passou de 257 mil.
 
-## 4. O que não entra
-- **Os 20 minutos:** o formato longo é dele. A fórmula usa posições, então serve a qualquer duração.
-- **Protagonista que é Deus e multidão ajoelhada para ele:** conflita com a linha do editor. Fica só o mecanismo do segredo.
-- **Apagar a memória dos outros sem reparo:** na nossa versão, o erro é assumido e consertado em cena.
-- **Premissa só aos 44 s:** no curto, vem nos primeiros 5 s (`p` = 0,05).
-- **Personagens, falas e cenas dele:** nada se copia.
+**Hipótese nossa para o fraco** (um caso, não é prova): o poder é abstrato, difícil de desenhar; quem sofre são só os outros, e ele não sente; o gesto vem cedo demais (0,828); e a cena zero não volta no fim.
 
-## 5. Uso por formato
-- **História (Arcvalion, bíblica, novela):** fórmula inteira. 90 s é melhor que 60: em 60 s, 11 batidas dão cerca de 5 s cada.
-- **Agro:** continua valendo a `AUDITORIA_PADRAO_OURO.md`. Desta fórmula entram F2, F3, F4 e F5. Premissa e lei ficam no gancho.
+**Teste da ideia, antes do roteiro (4 perguntas, precisa de 4 sim):**
+1. Dá para desenhar o dom em uma imagem?
+2. Quem assiste já desejou isso?
+3. O preço sai do próprio dom?
+4. O preço chega em quem ele ama **e** nele?
+
+## 6. Pontuação do roteiro (decisão nossa)
+Primeiro o teste da ideia. Depois `Nota = 2·F1 + 2·F2 + 2·F3 + 2·F4 + 2·F5 + F6 + F7`, cada fator de 0 a 1. Máximo 12, aprovação com 9.
+F6 pesa pouco porque não separa acerto de erro, nem lá nem nos nossos vídeos.
+
+## 7. O que é livre
+Personagem, lugar, dom, objeto plantado, evento do palco, gesto e tom. A batida pode andar dentro da faixa da tabela.
+
+## 8. O que não entra
+- **Os 19 minutos:** a fórmula usa posições e serve a qualquer duração.
+- **Protagonista que é Deus e multidão ajoelhada para ele:** conflita com a linha do editor.
+- **Personagens, falas e cenas dele:** nada se copia, nem as frases-dobradiça ao pé da letra. Fica a função delas.
+
+## 9. Uso por formato
+- **História (Arcvalion, bíblica, novela):** fórmula inteira. No curto, fundo e convocação se juntam às vizinhas; 90 s é melhor que 60. Na bíblica, a ordem e os fatos do texto mandam na fórmula.
+- **Agro:** continua valendo a `AUDITORIA_PADRAO_OURO.md`. Desta fórmula entram F2, F3, F4 e F5.
 
 Ferramenta: `python3 tools/video/formula_roteiro.py plano 90` e `python3 tools/video/formula_roteiro.py medir roteiro.txt 90`.
