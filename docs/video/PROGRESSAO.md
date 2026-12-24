@@ -9,5 +9,6 @@ Cada etapa de estudo termina com um roteiro na mão do editor. Mesma história s
 | 3 | Comparação fala a fala com a Jenny | mesmo arquivo, v2, 69 s | a explicação entra na conversa; 42 palavras a menos | "já melhorou um pouco" (24/12) |
 | 4 | Som dos 15 vídeos medido fala por fala: pausas, tom, volume | mesmo arquivo, v3, 69 s, com áudio-guia | três silêncios; personagens falam; entrada da mãe refeita | "faltou" ética: o filho passa a perna no pai |
 | 4b | Correção ética pedida pelo editor | mesmo arquivo, v4, 77 s, com áudio-guia | venda cancelada; Dr. Pelicioni protege e resolve | conclusão ruim, esqueceu as regras da Jenny |
-| 4c | A esperteza passa para o lado do produtor; final sem sermão | `roteiros/surdo-de-mentira.md`, 60 s, com áudio-guia | golpista cai na própria armadilha; cada regra devolve um golpe | a preencher |
+| 4c | A esperteza passa para o lado do produtor; final sem sermão | `roteiros/surdo-de-mentira.md`, 60 s, com áudio-guia | golpista cai na própria armadilha; cada regra devolve um golpe | pediu o advogado mais central |
+| 4d | O advogado vira a única saída | mesmo arquivo, v2, 67 s, com áudio-guia | sozinho, o produtor não resolve; o plano é do Dr. Pelicioni | a preencher |
 | 5 | Quadros desenhados | storyboard | - | - |

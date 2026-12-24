@@ -1,4 +1,4 @@
-# "E se você fingisse que é surdo pra quem quer tomar a sua fazenda?" (roteiro v1, 24/12/2026, aguardando aprovação do editor)
+# "E se você fingisse que é surdo pra quem quer tomar a sua fazenda?" (24/12/2026; vale a v2, no fim, aguardando aprovação do editor)
 
 60 s no áudio-guia. Substitui o roteiro da procuração do filho. **Pedido do editor:** "Esperteza dá certo e engaja bem mais, o foco sempre tem que ser proteger o produtor rural". Aqui quem é esperto é o produtor, e quem cai é o golpista.
 
@@ -50,3 +50,37 @@
 ## Cuidados
 - História inventada. O homem não representa empresa nem profissão. Surdez não é motivo de riso: quem passa vergonha é quem subestima o produtor.
 - Procuração para assinar escritura também precisa ser pública (art. 657): na imagem, o homem leva o papel pronto e quer levar o produtor ao cartório.
+
+## Versão 2 (pedido do editor: o advogado no centro), aguardando aprovação
+67 s no áudio-guia. **O que mudou:** o produtor já assinou a procuração e tenta resolver sozinho (rasga a cópia, liga para o homem): não adianta. Só o Dr. Pelicioni sabe que cancelar não basta e que falta avisar o comprador. Por isso o disfarce de surdo é plano dele.
+**Teste:** tire o Dr. Pelicioni e a fazenda é vendida.
+
+| Tempo | Voz | Fala | Imagem | Som |
+|---|---|---|---|---|
+| 0.1 | NARRADOR | E se você fingisse que é surdo pra quem quer tomar a sua fazenda? | Balcão do cartório: você com a mão na orelha, piscando para a câmera; ao lado, o homem de terno, pálido | normal |
+| 2.9 | NARRADOR | Porque ontem você assinou um papel, achando que era coisa do banco. Mas era uma procuração, e nela está escrito: vender. | O papel no capô da caminhonete; a palavra VENDER cresce | "vender" separado, grave |
+| 9.2 | NARRADOR | Então você rasga a sua cópia. Mas a dele continua valendo. Então você liga pra ele. | Você rasga, aliviado; do outro lado, a cópia dele inteira | rápido |
+| 13.5 | HOMEM | Assinou, tá assinado, vovô! | Ele ri e desliga; tela: vende amanhã | debochado, telefone |
+| 16.7 | NARRADOR | Agora só tem um jeito: você corre pro Dr. Pelicioni. | O escritório; o Dr. Pelicioni lê o papel até o fim | "Agora" sobe |
+| 19.3 | DR. PELICIONI | Dá pra cancelar hoje, no cartório. Mas só isso não salva: se o comprador não for avisado, ele pode ficar com a fazenda. | Ele carimba CANCELADA; do outro lado do mapa, um comprador sem rosto segura a caneta | firme |
+| 25.2 | VOCÊ | E quem é o comprador, doutor? | Você, sem chão | baixo |
+| 27.6 | DR. PELICIONI | É isso que a gente vai descobrir. A partir de agora, o senhor é surdo. | Ele põe um aparelho no seu ouvido | baixo, de plano |
+| 31.1 | NARRADOR | Então o homem volta, pra ver a terra, e cochicha pro sócio bem na sua frente: | Você sorri, de mão na orelha | rápido |
+| 34.9 | HOMEM | O comprador é o Osmar, da cerealista. Amanhã, às nove, no cartório. | Legenda pequenininha, só do cochicho | cochicho |
+| 40.4 | VOCÊ | Pomar? Tem, sim! É de laranja! | Você aponta as laranjeiras, simpático | alto, inocente |
+| 43.2 | DR. PELICIONI | Osmar, da cerealista. Nove horas. Peguei. | A câmera sai do aparelho e chega à mesa do Dr. Pelicioni, que anota e pega o chapéu | som de telefone, calmo |
+| 45.3 | NARRADOR | No outro dia, às nove, o homem chega de terno, com a caneta na mão. | O quadro da abertura | mais lento |
+| 48.7 | ESCREVENTE | Senhor, essa procuração foi cancelada. | SEM FALA: a caneta para no ar; ele olha para o lado: a cadeira do comprador está vazia | clara; depois, o maior silêncio |
+| 53.4 | HOMEM | Cadê o Osmar? | Ele procura | assustado |
+| 54.7 | DR. PELICIONI | Avisei ontem. | A porta abre: Dr. Pelicioni, com o aviso assinado pelo Osmar | 2 palavras |
+| 56.1 | HOMEM | Mas... quem contou? O velho é surdo! | Ele se vira para você, devagar | nervoso |
+| 59.2 | VOCÊ | Hein? | A mão na orelha, a piscada do 1º quadro | 1 palavra, e corta |
+| 60.1 | DR. PELICIONI | Eu sou o Dr. Pelicioni, advogado. Assinou procuração errada? Procura um advogado no mesmo dia. Me segue pra proteger a sua terra. | Dr. Pelicioni e você na porteira | firme |
+
+**Lei lida na fonte (Código Civil, Câmara, 24/12/2026):**
+- **Art. 661, § 1º:** com poder expresso para vender, o procurador vende.
+- **Art. 682, I:** a procuração acaba com a revogação ("cancelar", na fala).
+- **Art. 686:** a revogação avisada só ao procurador não vale contra terceiros de boa-fé que a ignoravam. É a razão do plano.
+- **Exceções, para a legenda:** a revogação não resolve todo caso (procuração em causa própria ou ligada a negócio já em andamento; art. 686, parágrafo único). Por isso o fecho manda procurar um advogado.
+
+**Encurtar para o Shorts:** hoje passa de 60 s. Cortes possíveis: falas 7 e 15.

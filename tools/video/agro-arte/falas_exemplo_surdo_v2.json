@@ -1,0 +1,21 @@
+[
+ {"id": 1, "quem": "narrador", "texto": "E se você fingisse que é surdo pra quem quer tomar a sua fazenda?", "pausa": 0.15, "imagem": "Balcão do cartório: você com a mão na orelha, piscando para a câmera; ao lado, o homem de terno, pálido", "som": "normal"},
+ {"id": 2, "quem": "narrador", "texto": "Porque ontem você assinou um papel, achando que era coisa do banco. Mas era uma procuração, e nela está escrito: vender.", "pausa": 0.15, "imagem": "O papel no capô da caminhonete; a palavra VENDER cresce", "som": "\"vender\" separado, grave"},
+ {"id": 3, "quem": "narrador", "texto": "Então você rasga a sua cópia. Mas a dele continua valendo. Então você liga pra ele.", "pausa": 0.1, "imagem": "Você rasga, aliviado; do outro lado, a cópia dele inteira", "som": "rápido"},
+ {"id": 4, "quem": "homem", "texto": "Assinou, tá assinado, vovô!", "pausa": 0.25, "imagem": "Ele ri e desliga; tela: vende amanhã", "som": "debochado, telefone"},
+ {"id": 5, "quem": "narrador", "texto": "Agora só tem um jeito: você corre pro Dr. Pelicioni.", "pausa": 0.15, "imagem": "O escritório; o Dr. Pelicioni lê o papel até o fim", "som": "\"Agora\" sobe"},
+ {"id": 6, "quem": "editor", "texto": "Dá pra cancelar hoje, no cartório. Mas só isso não salva: se o comprador não for avisado, ele pode ficar com a fazenda.", "pausa": 0.2, "imagem": "Ele carimba CANCELADA; do outro lado do mapa, um comprador sem rosto segura a caneta", "som": "firme"},
+ {"id": 7, "quem": "produtor", "texto": "E quem é o comprador, doutor?", "pausa": 0.3, "imagem": "Você, sem chão", "som": "baixo"},
+ {"id": 8, "quem": "editor", "texto": "É isso que a gente vai descobrir. A partir de agora, o senhor é surdo.", "pausa": 0.5, "imagem": "Ele põe um aparelho no seu ouvido", "som": "baixo, de plano"},
+ {"id": 9, "quem": "narrador", "texto": "Então o homem volta, pra ver a terra, e cochicha pro sócio bem na sua frente:", "pausa": 0.1, "imagem": "Você sorri, de mão na orelha", "som": "rápido"},
+ {"id": 10, "quem": "homem", "texto": "O comprador é o Osmar, da cerealista. Amanhã, às nove, no cartório.", "pausa": 0.2, "imagem": "Legenda pequenininha, só do cochicho", "som": "cochicho"},
+ {"id": 11, "quem": "produtor", "texto": "Pomar? Tem, sim! É de laranja!", "pausa": 0.3, "imagem": "Você aponta as laranjeiras, simpático", "som": "alto, inocente"},
+ {"id": 12, "quem": "editor", "texto": "Osmar, da cerealista. Nove horas. Peguei.", "pausa": 0.3, "imagem": "A câmera sai do aparelho e chega à mesa do Dr. Pelicioni, que anota e pega o chapéu", "som": "som de telefone, calmo"},
+ {"id": 13, "quem": "narrador", "texto": "No outro dia, às nove, o homem chega de terno, com a caneta na mão.", "pausa": 0.15, "imagem": "O quadro da abertura", "som": "mais lento"},
+ {"id": 14, "quem": "escrevente", "texto": "Senhor, essa procuração foi cancelada.", "pausa": 2.0, "imagem": "SEM FALA: a caneta para no ar; ele olha para o lado: a cadeira do comprador está vazia", "som": "clara; depois, o maior silêncio"},
+ {"id": 15, "quem": "homem", "texto": "Cadê o Osmar?", "pausa": 0.25, "imagem": "Ele procura", "som": "assustado"},
+ {"id": 16, "quem": "editor", "texto": "Avisei ontem.", "pausa": 0.7, "imagem": "A porta abre: Dr. Pelicioni, com o aviso assinado pelo Osmar", "som": "2 palavras"},
+ {"id": 17, "quem": "homem", "texto": "Mas... quem contou? O velho é surdo!", "pausa": 0.35, "imagem": "Ele se vira para você, devagar", "som": "nervoso"},
+ {"id": 18, "quem": "produtor", "texto": "Hein?", "pausa": 0.5, "imagem": "A mão na orelha, a piscada do 1º quadro", "som": "1 palavra, e corta"},
+ {"id": 19, "quem": "editor", "texto": "Eu sou o Dr. Pelicioni, advogado. Assinou procuração errada? Procura um advogado no mesmo dia. Me segue pra proteger a sua terra.", "pausa": 0.3, "imagem": "Dr. Pelicioni e você na porteira", "som": "firme"}
+]
