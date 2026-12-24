@@ -70,7 +70,7 @@ def legenda(q,i):
         if b["a"]<=i<b["b"]:
             L=linhas(b["p"]); cor=COR[T[b["l"]]["quem"]]; f=fonte(J,TAM,PESO); esp=ESP; k=0
             for n,ps in enumerate(L):
-                x=540-larg(ps)/2; y=(1600 if 223<=b['a']<240 else 1545)+(n-(len(L)-1)/2)*ALT
+                x=540-larg(ps)/2; y=(290 if 223<=b['a']<250 else 1545)+(n-(len(L)-1)/2)*ALT
                 for p in ps:
                     w=f.getlength(p); d=i-b["t"][k]; k+=1
                     if d>=0: cola(q,texto(p,J,TAM,PESO,cor,BORDA),x+w/2,y,(1.10,1.05,1.0)[min(d,2)])

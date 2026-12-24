@@ -37,8 +37,8 @@ def bate(t,L,sobe=.10,desce=.30):
 BRACO=(-1,.285,.10,.34,.10); PALMA=(.72,1.,.13,.35,.10); TUDO=(-1,2,-1,2,1)
 class DrMesa:
     """doutor com o papel em camada própria: descem só a mão, o punho e o papel; colarinho, lapela, ombro e rosto ficam firmes"""
-    def __init__(s,fala,t0): s.b=Viva("cb_dmesa",1.25,(0,0,.55),fala,t0,(BRACO,PALMA)); s.p=Viva("cb_papel",1.25,(0,-.012,.55),None,0,(TUDO,))
-    def vive(s,q,desce,palma,lean,peso): s.b.vive(q,((0,-desce),palma),lean,peso); s.p.o.scale=s.b.o.scale; s.p.o["rol"]=s.b.o["rol"]; s.p.vive(q,((0,-desce),),lean,peso)
+    def __init__(s,fala,t0): s.b=Viva("dr_mesa",1.25,(0,0,.55),fala,t0,(BRACO,PALMA))      # desenho original inteiro: o papel não se separa do paletó
+    def vive(s,q,desce,palma,lean,peso): s.b.vive(q,((0,0),palma),lean,peso+.22*max(0,desce))   # o "desce" vira peso do corpo todo
 # ---------- 5a "Cancelar, a gente cancela hoje."
 @pl(5,0,1.6)
 def f():

@@ -73,7 +73,7 @@ def pe(): sombra((CX,CY+.06),1.25,.55,.9); sombra((CX+.35,CY+.20),1.9,.6,.45)
 def poltrona(tex,**k):
     G=json.load(open("tmp/d/giro.json")); o=carta(tex,ALT_C,(CX,CY,.004),"z",**k); pe(); return o
 def fundo12():   # a ponta do balcão e o velho continuam lá atrás, à esquerda, fora de foco
-    v=carta("d_do_novela",1.12*1.02,(-1.02,2.45,.70),tom=(.93,.90,.93)); carta("d_n_balcao",1.02,(-1.42,2.3,-.02),None,False,1,(.93,.90,.93)); sombra((-1.42,2.25),2.4,.5,.4); return v
+    v=carta("d_do_novela",1.12*1.02,(-1.02,2.45,.56),tom=(.93,.90,.93)); carta("d_n_balcao",1.02,(-1.42,2.3,-.02),None,False,1,(.93,.90,.93)); sombra((-1.42,2.25),2.4,.5,.4); return v
 def cam12(k):   # câmera única de 12b e 12c: o corte some, só a cadeira gira
     return vl((-.16,-3.05,1.30),(0,-2.20,1.16),k),vl((-.06,.6,.98),(0,.6,1.02),k)
 @pl(12,2.55,4.76)
@@ -92,12 +92,12 @@ def f():
 def dr13(n,t0,alt,z,**k): return Fala(n,alt,(CX,CY,z),13,t0,**k)
 @pl(13,0,1.0)
 def f():
-    sala(3.4); pe(); fb=Fala(T_("cad_5","dr_fr"),ALT_C,(CX,CY,.004),13,0); G=Gesto(fb.o,SEN_)
+    sala(3.4); fundo12(); pe(); fb=Fala(T_("cad_5","dr_fr"),ALT_C,(CX,CY,.004),13,0); G=Gesto(fb.o,SEN_)
     def g(k,q): fb.poe(q); fb.o["rol"]=0; fb.o.scale=(1,1,1); G.poe([.020*golpe(q/24,(.10,.40),1,.2)]); e=out(k); return cam(V(0,-1.45,1.19),V(0,.6,1.11),lerp(41,46,e),0)
     return g
 @pl(13,1.0,9)
 def f():
-    sala(3.4); pe(); fb=Fala(T_("dr_sentac","dr_senta_papel"),ALT_C,(CX,CY,.004),13,1.0); G=Gesto(fb.o,SEN_)
+    sala(3.4); fundo12(); pe(); fb=Fala(T_("dr_sentac","dr_senta_papel"),ALT_C,(CX,CY,.004),13,1.0); G=Gesto(fb.o,SEN_)
     def g(k,q): fb.poe(q); fb.o["rol"]=0; fb.o.scale=(1,1,1); t=1+q/24; G.poe([.018*golpe(t,(1.42,2.8))-.016*golpe(t,(2.2,),1,.3)]); H=lerp(1.90,1.76,ez(k)*.7+k*.3); return cam(V(0,CY-2.25,1.55+.19*1.83-.5*1.83),V(0,CY,1.55+.19*1.83-.5*1.83),36*2.25/H,0)
     return g
 # ---------- 14 o golpista cai em si
