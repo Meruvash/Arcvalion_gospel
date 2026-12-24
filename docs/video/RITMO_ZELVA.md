@@ -17,3 +17,10 @@ Base: os primeiros 60 s de "Why Millions Cheer A Real Killer", lidos em 150 quad
 4. Blender só quando a volta em 3D mostra algo (na prévia: de que lado da cerca está a obra).
 5. Uma passagem especial a cada 4 ou 5 s, no máximo; o resto é corte ou chicote.
 6. Mãos sempre ligadas a um corpo; pose e escala conferidas de perto.
+
+## Correções do editor na produção de 24/12/2026
+1. **Blender em todos os planos,** com a câmera andando por camadas em profundidade. Zoom em desenho parado não é Blender, e não se diz que é.
+2. **Nenhum personagem cortado flutuando.** Busto só com o corte do desenho fora do quadro (`bust()` em `pisa.py`); se a câmera abre, ele aparece de corpo inteiro e com sombra no chão. Pé, mão ou busto solto no ar é erro.
+3. **Cenário rico.** Paiol, curral com gado, casa com varanda, silo e trator, pomar, poço, varal, milharal, vila ao fundo e canteiro na frente. "Não pode ser uma casinha só."
+4. **Personagem em todos os ângulos** (`tools/video/biblioteca/personagens/`): frente, três quartos, perfil, costas, de baixo, de cima, topo e poses de fala. O Dr. Pelicioni tem o conjunto maior.
+5. **Boca pelo Rhubarb** (`bocas.py`): a linha do lábio do próprio desenho se abre em 9 formas, com dentes e língua, mais a piscada.
