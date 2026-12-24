@@ -77,3 +77,25 @@ Julgamento: M1 a M6 e M8, sim. M7: uma variável nova (personagens e traço). A3
 - **Cenário no estilo do Zelva** (o editor recusou a 1ª versão, modelada em 3D): fundo pintado, macio, fora de foco e sem traço; céu quase vazio; poucos elementos; só o personagem tem contorno nítido. A profundidade vem das camadas, da névoa e do desfoque.
 - **Dr. Pelicioni como personagem,** desenhado a partir da foto que o editor mandou, com a voz clonada dele. Ele entra na virada (falas 7 e 8) e volta no fecho (fala 10). Narrador nas falas 1 a 6 e na 9.
 - Isso derruba o item I1 da auditoria (editor só no fecho), por decisão do editor.
+
+## Roteiro v2, proposta (24/12/2026): aguarda aprovação
+Entraram três falas curtas dos personagens, tiradas da estrutura de uma esquete que o editor mandou. 196 palavras.
+
+| # | Quem | Fala |
+|---|---|---|
+| 1 | NARRADOR | O vizinho plantou e construiu dentro da sua terra? Pode ficar tudo pra você. Ou a sua terra pode ficar pra ele. |
+| 2 | NARRADOR | A explicação está numa palavra: boa-fé. |
+| 3 | NARRADOR | Se o vizinho sabia que a terra era sua, a regra é dura: quem planta ou constrói no que é dos outros, perde. |
+| 4 | NARRADOR | O Código Civil diz: as plantas e as construções ficam com o dono da terra. |
+| 5 | VIZINHO | Ué, eu achei que era meu! |
+| 6 | NARRADOR | Se ele achava mesmo, tem direito a indenização. E, se a obra vale muito mais que o chão, pode ficar com o seu pedaço, pagando o que o juiz fixar. |
+| 7 | DONO | Deixa pra lá. Depois eu falo com ele. |
+| 8 | DR. PELICIONI | Agora, o que quase ninguém conta: mesmo que ele soubesse, se você viu a obra e não reclamou, a lei presume má-fé sua também. |
+| 9 | DONO | Mas o barracão ficou pra mim! |
+| 10 | DR. PELICIONI | Ficou. E a conta também. E, depois de um ano e um dia, você perde o caminho mais rápido na Justiça. |
+| 11 | NARRADOR | Na sua divisa, alguém já plantou ou construiu do lado errado? |
+| 12 | DR. PELICIONI | Eu sou o Dr. Pelicioni, advogado. Em terra invadida, quem demora a reclamar paga a conta. Me segue pra proteger o que é seu. |
+
+**Mecânicas aproveitadas:** o personagem fala e provoca a regra seguinte; o objeto muda de sentido (barracão: invasão, presente, conta); plantar e colher (o silêncio da fala 7 volta como conta na 10); quem assiste sabe antes do personagem.
+**Descartadas:** virada só aos 28 s, humor com vergonha e pobreza, paquera, fala que descreve a imagem, final sem lição.
+**Auditoria:** a v2 não foi medida, porque a ferramenta só lê o molde de 10 falas.
