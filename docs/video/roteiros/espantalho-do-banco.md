@@ -1,5 +1,5 @@
 # "E se o gerente do banco jurasse que choveu?" (alongamento da dívida rural, modelo Chuck)
-Roteiro com humor (24/12/2026), **versão 3**: corrigida pelo teste de compreensão e, depois, pelo editor (a fala do STJ não fazia sentido). **Não produzir sem o OK do editor.** Estimativa pela contagem de palavras: 60 a 65 s com as pausas; medir na narração.
+Roteiro com humor (24/12/2026), **versão 4**: corrigida pelo teste de compreensão e, depois, pelo editor (a fala do STJ não fazia sentido; agrônoma não é chamada de "doutora"). **Não produzir sem o OK do editor.** Estimativa pela contagem de palavras: 60 a 65 s com as pausas; medir na narração.
 
 | # | Quem | Fala | O que aparece |
 |---|---|---|---|
@@ -19,7 +19,7 @@ Roteiro com humor (24/12/2026), **versão 3**: corrigida pelo teste de compreens
 | 14 | - | **Sem fala, 3 s.** | O Dr. olha o chão rachado. O gerente, devagar, puxa um regador e se molha |
 | 15 | Dr. Pelicioni | E a safra, cadê? | |
 | 16 | Gerente | A chuva levou! | |
-| 17 | Dr. Pelicioni | Então a safra se perdeu. E a doutora já mediu a lavoura. | O gerente percebe o que falou. A agrônoma mostra o LAUDO |
+| 17 | Dr. Pelicioni | Então a safra se perdeu. E a agrônoma já mediu a lavoura. | O gerente percebe o que falou. A agrônoma mostra o LAUDO |
 | 18 | Gerente | Mas quem decide sou eu! | |
 | 19 | Dr. Pelicioni | Não é, não. O STJ já decidiu: alongar a dívida rural é direito do produtor, não favor do banco. | Nota: Súmula 298 do STJ |
 | 20 | Gerente | Qualquer produtor? | |

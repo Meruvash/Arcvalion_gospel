@@ -123,3 +123,5 @@ Personagem, lugar, dom, objeto plantado, evento do palco, gesto e tom. A batida 
 - **O que a conta garante:** que o roteiro tem o formato. **O que não garante:** o sucesso. O vídeo fraco do canal tem 6 das 10 posições dentro da faixa, e cada um dos cinco bons, comparado só com os outros quatro, fica na mesma média. Quem decide é a ideia (seção 5).
 
 Ferramenta: `python3 tools/video/formula_roteiro.py plano 90` e `python3 tools/video/formula_roteiro.py medir roteiro.txt 90`.
+
+**Tratamento (editor, 24/12/2026):** agrônomo e agrônoma são chamados pela profissão ("a agrônoma"), nunca de "doutor" ou "doutora".
