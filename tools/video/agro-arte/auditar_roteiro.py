@@ -18,7 +18,7 @@ from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
 OURO = {"caseiro": AQUI / "falas_exemplo_usucapiao.json", "irmão": AQUI / "falas_exemplo_heranca.json"}
-PROXIMOS = r"\b(?:caseir[oa]|irm[aã]o|irm[aã]|pai|m[aã]e|filh[oa]|ti[oa]|prim[oa]|cunhad[oa]|sogr[oa]|genro|nora|esposa|marido|vizinh[oa]|s[oó]ci[oa]|herdeir[oa]|arrendat[aá]ri[oa]|meeir[oa]|pe[aã]o|empregad[oa]|parceir[oa])s?\b"
+PROXIMOS = r"\b(?:caseir[oa]|compadre|comadre|irm[aã]o|irm[aã]|pai|m[aã]e|filh[oa]|ti[oa]|prim[oa]|cunhad[oa]|sogr[oa]|genro|nora|esposa|marido|vizinh[oa]|s[oó]ci[oa]|herdeir[oa]|arrendat[aá]ri[oa]|meeir[oa]|pe[aã]o|empregad[oa]|parceir[oa])s?\b"
 FORA = r"\b(?:estranh[oa]|desconhecid[oa]|de fora|terceir[oa])\b"
 BEM = r"(sua|seu|da sua|do seu)\s+(fazenda|terra|s[ií]tio|ch[aá]cara|propriedade|heran[çc]a|gado|lavoura|ro[çc]a)|da heran[çc]a|da fazenda"
 TEMPO = r"\b(anos?|dias?|meses|m[eê]s)\b"

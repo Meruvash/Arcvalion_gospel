@@ -1,0 +1,22 @@
+[
+ {"id": 1, "quem": "narrador", "batida": "GANCHO", "texto": "O compadre que mora de favor na sua terra pode dizer que o dono é ele. E tudo por causa de um papel que quase ninguém faz."},
+ {"id": 2, "quem": "narrador", "batida": "CHAVE", "texto": "A explicação está numa palavra: favor."},
+ {"id": 3, "quem": "narrador", "batida": "ESCADA", "texto": "No começo é só alegria. O compadre pega a chave da porteira, limpa o mato e planta uma rocinha."},
+ {"id": 4, "quem": "narrador", "batida": "ESCADA", "so_instagram": true, "texto": "Conserta a sua cerca. E te traz a primeira melancia."},
+ {"id": 5, "quem": "narrador", "batida": "FICA MAIOR", "texto": "Aí cresce. Vem a casa, vem o curral, vem o gado."},
+ {"id": 6, "quem": "compadre", "batida": "FICA MAIOR", "so_instagram": true, "texto": "Fica sossegado, compadre! É só até eu me ajeitar."},
+ {"id": 7, "quem": "narrador", "batida": "FICA MAIOR", "so_instagram": true, "texto": "Passam cinco anos. Dez. Quinze. E ninguém escreveu nada."},
+ {"id": 8, "quem": "narrador", "batida": "VIRADA", "texto": "Até que o seu filho casa, e precisa daquela terra."},
+ {"id": 9, "quem": "compadre", "batida": "VIRADA", "texto": "Quinze anos aqui? Isso agora é meu!"},
+ {"id": 10, "quem": "filho", "batida": "FERIDA", "so_instagram": true, "texto": "Pai… então eu planto onde?"},
+ {"id": 11, "quem": "narrador", "batida": "ERRO", "so_instagram": true, "texto": "Você se cala, pra não perder a amizade. E ele estica a cerca."},
+ {"id": 12, "quem": "editor", "batida": "VERDADE", "texto": "Calma. O Código Civil diz que favor não vira posse. Quem entrou de favor não vira dono só porque o tempo passou."},
+ {"id": 13, "quem": "editor", "batida": "FUNDO", "texto": "Agora, o que quase ninguém conta: sem papel e sem testemunha, o juiz pode acreditar na versão dele."},
+ {"id": 14, "quem": "editor", "batida": "ESCOLHA", "texto": "Então não espera. Avisa por escrito: quero a terra de volta, até tal dia."},
+ {"id": 15, "quem": "editor", "batida": "ESCOLHA", "texto": "Passou o dia e ele não saiu? Começa a pagar aluguel. E quem diz o valor é você. O juiz só corta o exagero."},
+ {"id": 16, "quem": "narrador", "batida": "PALCO", "so_instagram": true, "texto": "Chega o dia. A vizinhança inteira olhando pra porteira."},
+ {"id": 17, "quem": "narrador", "batida": "GESTO", "so_instagram": true, "texto": "Ele tira o chapéu. E devolve a chave."},
+ {"id": 18, "quem": "narrador", "batida": "COLHEITA", "so_instagram": true, "texto": "No outro domingo, aparece com uma melancia. Amizade boa não tem medo de papel."},
+ {"id": 19, "quem": "narrador", "batida": "PERGUNTA", "texto": "Na sua terra, tem alguém de favor, sem nada escrito?"},
+ {"id": 20, "quem": "editor", "batida": "FECHO", "texto": "Eu sou o Dr. Pelicioni, advogado. Em terra emprestada, favor sem papel vira briga com o tempo. Me segue pra proteger o que é seu."}
+]
