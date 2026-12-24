@@ -1,0 +1,170 @@
+{
+"1": {
+"quem": "narrador",
+"texto": "E se a seca levasse a sua safra, e o gerente do banco jurasse que choveu?",
+"ini": 0,
+"n": 90,
+"fala_s": 3.55
+},
+"2": {
+"quem": "produtor",
+"texto": "Perdi tudo na seca! Preciso de mais prazo: alongar a dívida.",
+"ini": 90,
+"n": 111,
+"fala_s": 4.46
+},
+"3": {
+"quem": "gerente",
+"texto": "Que seca? Choveu.",
+"ini": 201,
+"n": 44,
+"fala_s": 1.65
+},
+"4": {
+"quem": "produtor",
+"texto": "Choveu onde?",
+"ini": 245,
+"n": 29,
+"fala_s": 1.085
+},
+"5": {
+"quem": "gerente",
+"texto": "Foi uma chuva discreta.",
+"ini": 274,
+"n": 57,
+"fala_s": 1.875
+},
+"6": {
+"quem": "narrador",
+"texto": "Dar prazo cortava o bônus do gerente. O produtor levou foto: negado. E a dívida vencia sexta.",
+"ini": 331,
+"n": 148,
+"fala_s": 6.03
+},
+"7": {
+"quem": "narrador",
+"texto": "De noite, o gerente foi procurar safra escondida.",
+"ini": 479,
+"n": 74,
+"fala_s": 2.485
+},
+"8": {
+"quem": "produtor",
+"texto": "Ué. Eu não tenho espantalho.",
+"ini": 553,
+"n": 54,
+"fala_s": 1.945
+},
+"9": {
+"quem": "gerente",
+"texto": "Tem, sim.",
+"ini": 607,
+"n": 32,
+"fala_s": 0.945
+},
+"10": {
+"quem": "editor",
+"texto": "Choveu aqui?",
+"ini": 639,
+"n": 25,
+"fala_s": 0.905
+},
+"11": {
+"quem": "gerente",
+"texto": "Muito!",
+"ini": 664,
+"n": 26,
+"fala_s": 0.935
+},
+"12": {
+"quem": "editor",
+"texto": "Quando?",
+"ini": 690,
+"n": 16,
+"fala_s": 0.52
+},
+"13": {
+"quem": "gerente",
+"texto": "Agora há pouco!",
+"ini": 706,
+"n": 87,
+"fala_s": 1.13
+},
+"15": {
+"quem": "editor",
+"texto": "E a safra, cadê?",
+"ini": 793,
+"n": 28,
+"fala_s": 0.98
+},
+"16": {
+"quem": "gerente",
+"texto": "A chuva levou!",
+"ini": 821,
+"n": 48,
+"fala_s": 1.495
+},
+"17": {
+"quem": "editor",
+"texto": "Então a safra se perdeu. E a agrônoma já mediu a lavoura.",
+"ini": 869,
+"n": 69,
+"fala_s": 2.705
+},
+"18": {
+"quem": "gerente",
+"texto": "Mas quem decide sou eu!",
+"ini": 938,
+"n": 56,
+"fala_s": 2.158
+},
+"19": {
+"quem": "editor",
+"texto": "Não é, não. O STJ já decidiu: alongar a dívida rural é direito do produtor, não favor do banco.",
+"ini": 994,
+"n": 125,
+"fala_s": 5.03
+},
+"20": {
+"quem": "gerente",
+"texto": "Qualquer produtor?",
+"ini": 1119,
+"n": 36,
+"fala_s": 1.375
+},
+"21": {
+"quem": "editor",
+"texto": "O que prova a perda e mostra que consegue pagar no prazo novo.",
+"ini": 1155,
+"n": 75,
+"fala_s": 2.89
+},
+"22": {
+"quem": "narrador",
+"texto": "E o prazo novo saiu antes de sexta.",
+"ini": 1230,
+"n": 55,
+"fala_s": 2.035
+},
+"23": {
+"quem": "editor",
+"texto": "Perdeu a safra? Faz o laudo, pede o alongamento por escrito antes de vencer e procura um advogado.",
+"ini": 1285,
+"n": 121,
+"fala_s": 4.745
+},
+"24": {
+"quem": "gerente",
+"texto": "Socorro! Tá chovendo!",
+"ini": 1406,
+"n": 58,
+"fala_s": 2.17
+},
+"25": {
+"quem": "produtor",
+"texto": "É uma chuva discreta.",
+"ini": 1464,
+"n": 78,
+"fala_s": 2.342
+}
+}

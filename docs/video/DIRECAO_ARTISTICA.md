@@ -77,3 +77,8 @@ Cada cena é avaliada num quadro parado, em tamanho cheio. **Qualquer reprovaç�
 - **Cada pintura aparece limpa,** sem letreiro, por pelo menos 1,5 s ao entrar.
 - **Menos cenas, mais bem feitas:** de 4 a 5 pinturas por vídeo, cada uma com 8 a 12 s de vida, em vez de muitas cenas
   pobres. Quando uma pintura volta no vídeo, volta noutro enquadramento (outro ponto de partida da câmera).
+
+## Cenário com a cara da região (pedido do editor, 24/12/2026)
+A fazenda é, por padrão, a da região do editor: **Rondônia**. Seca em Rondônia não é sertão: terra vermelha batida com palha, capim e milho amarelados com algum verde, mata ainda verde no horizonte, babaçu, castanheira alta e isolada, gado Nelore e cerca de tábua. Não usar chão em placas rachadas, árvore pelada nem cacto. Antes de pintar, olhar imagem real do lugar (serve quadro de reportagem local) e mostrar o cenário ao editor. Prontos: `biblioteca/cenario/w_seca*.webp`.
+
+**Personagem com defeito engraçado, sem caricatura de grupo:** banqueiro ou gerente nunca com nariz grande e curvo (lembra caricatura antissemita).

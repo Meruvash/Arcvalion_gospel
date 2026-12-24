@@ -1,0 +1,3 @@
+#!/bin/bash
+# espera.sh logAnterior logNovo cena falas...
+A=$1; shift; while ! grep -q FIM log/$A.log 2>/dev/null; do sleep 3; done; exec ./fila.sh "$@"

@@ -5,6 +5,7 @@ pauta recusada.
 
 | Data | Vídeo | Eixo | Norma ou fato | Ângulo e gancho | Situação |
 |---|---|---|---|---|---|
+| 24/12/2026 | "E se o gerente do banco jurasse que choveu?" | A | Súmula 298 do STJ; MCR 2-6-4 (Res. CMN 5.314/2026) | história de humor (modelo Chuck) sobre alongamento da dívida rural; buscas "alongamento rural requisitos", "quebra de safra 2026"; teste do modelo com personagens num tema que foi mal | roteiro v4 aprovado pelo editor; em produção (24/12/2026) |
 | 24/12/2026 | "O compadre pode ficar com a sua terra?" | B | CC, arts. 579, 581, 582, 1.203 e 1.208 (empréstimo gratuito de terra) | suspense ("por causa de um papel"); chave "favor"; Crivo 15/16; auditoria 19/23; fórmula de história; versões de 80 s (Instagram) e 57 s (Shorts) | **suspenso pelo editor**: a pesquisa tomou o lugar do "E se...?" |
 | 24/12/2026 | "E se você fingisse que é surdo pra quem quer tomar a sua fazenda?" | B | CC, arts. 661, 682 e 686 | premissa "E se...?"; o produtor engana o golpista; buscas "assinar escritura antes de receber" e "golpe da procuração" | produzido (24/12/2026) |
 | 24/12/2026 | "E se você tentasse vender a fazenda do seu pai sem ele saber?" | F | CC, arts. 108, 215, 661, 668, 682, 686, 1.245 e 1.647; CP, art. 307 | premissa "E se...?"; cada regra é um obstáculo (padrões lidos na Jenny); buscas sobre procuração | descartado (v4) |
