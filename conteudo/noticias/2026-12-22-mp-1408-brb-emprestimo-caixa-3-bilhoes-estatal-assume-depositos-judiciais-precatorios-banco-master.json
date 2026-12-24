@@ -30,7 +30,7 @@
   "A nova estatal recebe do BRB os ativos de operações com instituições do conglomerado Banco Master, pelo valor contábil, sem descontar as provisões para perdas. A Caixa fará os pagamentos, e os tribunais terão de firmar com ela contratos de no mínimo 15 anos. Um comitê com CNJ, Caixa e governo distrital, coordenado pelo CNJ, vai gerir a empresa.",
   "O DF deve adotar medidas de ajuste fiscal e pode dar como garantia parcelas do FPE e do FPM num segundo empréstimo. Segundo a Agência Câmara, a MP diz que a União não assume as obrigações do governo distrital, do BRB ou da nova estatal."
  ],
- "no_brasil": "A MP já vale, mas perde a validade se o Congresso não a aprovar em até 120 dias. Quem tem depósito judicial no BRB não precisa fazer nada agora: o valor e a destinação não mudam, e os saques dependem dos novos contratos com a Caixa.",
+ "no_brasil": "Atualização (23/12): a Câmara Legislativa do DF aprovou em primeiro turno, por 17 a 7, o projeto que cria a estatal; falta o segundo turno. A MP vale desde já, mas perde a validade se o Congresso não a aprovar em até 120 dias. Quem tem depósito judicial no BRB não precisa fazer nada agora.",
  "critica": [
   {
    "fonte": "Celina Leão, governadora do DF, segundo a Agência Brasil",
@@ -77,6 +77,12 @@
    "nome": "Agência Brasil: Governo federal edita Medida Provisória para proteger depósitos no BRB",
    "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-brb",
    "data": "20/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Agência Brasil: Câmara do DF aprova em 1º turno estatal para socorrer BRB",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-do-df-aprova-em-1o-turno-estatal-para-socorrer-brb",
+   "data": "23/12/2026",
    "tipo": "reportagem"
   }
  ],
@@ -190,8 +196,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-22T02:25:13-03:00",
+  "data": "2026-12-24T02:28:45-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-22T02:25:13-03:00"
+ "publicado_em": "2026-12-22T02:25:13-03:00",
+ "atualizado_em": "2026-12-24T02:28:45-03:00"
 }

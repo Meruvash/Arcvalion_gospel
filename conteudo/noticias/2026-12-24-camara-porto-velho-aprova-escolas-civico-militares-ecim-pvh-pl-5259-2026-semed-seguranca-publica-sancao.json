@@ -1,0 +1,175 @@
+{
+ "slug": "camara-porto-velho-aprova-escolas-civico-militares-ecim-pvh-pl-5259-2026-semed-seguranca-publica-sancao",
+ "data": "2026-12-24",
+ "categoria": "familia-e-valores",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Câmara de Porto Velho aprova escolas cívico-militares na rede municipal; lei vai à sanção",
+ "lide": "A Câmara Municipal de Porto Velho aprovou em segunda votação, na sessão extraordinária de 18 de dezembro, o projeto de lei 5259/2026, do prefeito Léo Moraes, que cria o Programa Municipal de Escolas Cívico-Militares (ECIM-PVH). O texto segue agora para a sanção, segundo o registro de tramitação da Câmara.",
+ "por_que_importa": "O programa leva profissionais das forças de segurança para dentro de escolas municipais, em parceria com a Semed. A lei diz o que eles podem e o que não podem fazer, e os pais das escolas escolhidas precisam conhecer essas regras.",
+ "numeros": [
+  [
+   "2",
+   "gestões dividem a escola: a pedagógica, com professores da rede, e a cívico-militar, com profissionais da segurança pública",
+   "PL 5259/2026"
+  ],
+  [
+   "3",
+   "critérios para escolher as escolas: vulnerabilidade social, notas abaixo da média municipal e estrutura física adequada",
+   "PL 5259/2026"
+  ]
+ ],
+ "corpo": [
+  "Pelo texto, o diretor continua sendo do magistério municipal, e currículo, avaliação e projeto pedagógico ficam com os profissionais da educação. A coordenação cívico-militar, com policiais ou militares da ativa ou da reserva cedidos por convênio, cuida das rotinas de civismo, disciplina e segurança. A lei proíbe a esses profissionais dar aulas, fazer policiamento ostensivo e usar ou exibir armas como instrumento de disciplina.",
+  "O projeto veda práticas físicas, vexatórias ou humilhantes e exige respeito à inclusão e ao atendimento de alunos com deficiência. A implantação será gradual, com metas e avaliação periódica pela Semed, e a escola pode deixar o programa se descumprir as regras. Quais escolas entram e quando ainda depende de decreto e de convênio com as corporações."
+ ],
+ "no_brasil": "No STF, o julgamento da lei paulista de escolas cívico-militares (ADI 7662) foi suspenso no dia 5 por pedido de vista de Alexandre de Moraes, com o relator a favor da validade. Em Porto Velho, a lei prevê que pais e comunidade acompanhem o programa pelos conselhos escolares.",
+ "critica": [
+  {
+   "fonte": "Mensagem 223/2026 do prefeito Léo Moraes à Câmara",
+   "texto": "preservando integralmente a autonomia pedagógica dos profissionais da educação, o currículo escolar e a gestão democrática",
+   "citacao": true,
+   "url": "https://sapl.portovelho.ro.leg.br/materia/49137"
+  }
+ ],
+ "para_quem": [
+  "Pais e alunos da rede municipal de Porto Velho",
+  "Professores e conselhos escolares"
+ ],
+ "nao_e_para": [
+  "A lista de escolas ainda não foi definida"
+ ],
+ "veredito": "Ordem, civismo e respeito na escola são bons para a família, e o texto teve o cuidado de deixar a sala de aula com o professor e as armas fora do método. O que vai decidir o resultado é a execução: escolas bem escolhidas, metas públicas e pais ouvidos.",
+ "fontes": [
+  {
+   "nome": "Câmara Municipal de Porto Velho (SAPL): Projeto de Lei 5259/2026, texto e tramitação",
+   "url": "https://sapl.portovelho.ro.leg.br/materia/49137",
+   "data": "21/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Rondoniaovivo: Câmara aprova Programa Municipal de Escolas Cívico-Militares na rede pública",
+   "url": "https://www.rondoniaovivo.com/noticia/geral/2026/12/23/parceria-camara-aprova-programa-municipal-de-escolas-civico-militares-na-rede-publica.html",
+   "data": "23/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "O Observador: Câmara aprova programa municipal de escolas cívico-militares",
+   "url": "https://www.oobservador.com/2026/12/camara-aprova-programa-municipal-de.html",
+   "data": "23/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 62,
+  "trilha": "quente",
+  "abrangencia": "porto-velho",
+  "tema": {
+   "eixo": "educacao",
+   "porque": "Modelo cívico-militar chega às escolas municipais de Porto Velho"
+  },
+  "origem": {
+   "nome": "Rondoniaovivo",
+   "url": "https://www.rondoniaovivo.com/noticia/geral/2026/12/23/parceria-camara-aprova-programa-municipal-de-escolas-civico-militares-na-rede-publica.html"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "Cria programa para toda a rede municipal de ensino da capital de Rondônia"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Disciplina, civismo e participação da família na escola"
+   },
+   "atualidade": {
+    "pontos": 15,
+    "porque": "Aprovado em 18/12/2026 e divulgado em 23/12; aguarda sanção"
+   },
+   "comprovacao": {
+    "pontos": 14,
+    "porque": "Texto integral do projeto e registro de tramitação no SAPL da Câmara"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Explica o que a lei permite e proíbe aos militares, lido no texto do projeto"
+   }
+  },
+  "publico": {
+   "pontos": 13,
+   "eixos": {
+    "valor": 7,
+    "viral": 4,
+    "cristao": 2
+   },
+   "criterios": [
+    "Ato de quem tem poder: Câmara aprova (3)",
+    "Perto de casa: escolas de Porto Velho (3)",
+    "Documento primário: texto do projeto (2)",
+    "Utilidade: o que muda para os pais (3)",
+    "Família e escola (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Parceria: Câmara aprova Programa Municipal de Escolas Cívico-Militares na rede pública",
+  "nucleo": "C - Porto Velho",
+  "categoria": "Educação",
+  "coleta": "2026-12-24",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "aprovação em segunda votação confirmada no registro de tramitação do SAPL; texto lido no PDF do projeto",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data da sanção, escolas escolhidas e custo do convênio"
+  },
+  "duplicidade": {
+   "grupo": "Escolas cívico-militares",
+   "itens": [
+    "ECIM-PVH"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "moraes-pede-vista-stf-escolas-civico-militares-sao-paulo-adi-7662-zanin-diverge"
+  },
+  "seo": {
+   "intencao": "saber como vão funcionar as escolas cívico-militares de Porto Velho",
+   "entidades": [
+    "Câmara Municipal de Porto Velho",
+    "Semed",
+    "ECIM-PVH",
+    "Léo Moraes"
+   ],
+   "termos": [
+    "escola cívico-militar Porto Velho",
+    "ECIM-PVH",
+    "projeto de lei 5259/2026 Porto Velho"
+   ],
+   "atualizacao": "atualizar com a sanção, o decreto e a lista de escolas"
+  }
+ },
+ "descricao_seo": "Câmara de Porto Velho aprova o ECIM-PVH, programa de escolas cívico-militares na rede municipal. Veja o que a lei permite e proíbe e o que falta.",
+ "instituicao": "Câmara Municipal de Porto Velho",
+ "editora": "Câmara Municipal de Porto Velho",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do texto do projeto e da tramitação, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: fatos atribuídos ao texto do projeto e ao registro de tramitação; nenhum vereador nomeado como autor de voto sem fonte; status 'à sanção' conforme o SAPL; citação literal lida na mensagem do prefeito. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/camara-porto-velho-aprova-escolas-civico-militares-ecim-pvh-pl-5259-2026-semed-seguranca-publica-sancao.jpg",
+  "credito": "Foto: Marcelo Camargo/Agência Brasil (arquivo)",
+  "alt": "Pés de alunos e de um policial militar fardado caminhando no pátio de uma escola (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/Bdb__dxU4vMaK13VzIAK19MBVIg=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/mcmgo_abr_110220193064df.jpg?itok=scWc2Q-R",
+  "pagina": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-pede-vista-em-julgamento-sobre-escola-civico-militar"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-24T02:31:47-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-24T02:31:47-03:00"
+}
