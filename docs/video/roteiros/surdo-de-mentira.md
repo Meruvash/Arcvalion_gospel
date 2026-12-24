@@ -1,4 +1,4 @@
-# "E se você fingisse que é surdo pra quem quer tomar a sua fazenda?" (24/12/2026; vale a v3, no fim, aguardando aprovação do editor)
+# "E se você fingisse que é surdo pra quem quer tomar a sua fazenda?" (24/12/2026; vale a v4, no fim, aguardando aprovação do editor)
 
 60 s no áudio-guia. Substitui o roteiro da procuração do filho. **Pedido do editor:** "Esperteza dá certo e engaja bem mais, o foco sempre tem que ser proteger o produtor rural". Aqui quem é esperto é o produtor, e quem cai é o golpista.
 
@@ -85,7 +85,7 @@
 
 **Encurtar para o Shorts:** hoje passa de 60 s. Cortes possíveis: falas 7 e 15.
 
-## Versão 3 (pedido do editor: clareza e auditoria da Jenny), aguardando aprovação
+## Versão 3 (pedido do editor: clareza e auditoria da Jenny): o editor gostou e pediu a v4 com três correções
 67 s no áudio-guia, 233 palavras.
 
 | Tempo | Voz | Fala | Imagem | Som |
@@ -141,3 +141,48 @@ Três leitores de IA leram uma vez só e recontaram a história (teste de compre
 - Código Civil, arts. 661, § 1º, 682, I, e 686 (ver v2).
 - Lei 8.935/1994, art. 8º: a escolha do tabelião de notas é livre, onde quer que as partes morem ou o bem esteja. Câmara: https://www2.camara.leg.br/legin/fed/lei/1994/lei-8935-18-novembro-1994-349616-normaatualizada-pl.html
 - Código Penal, art. 171 (estelionato), para a legenda.
+
+## Versão 4 (três correções da auditoria), aguardando aprovação
+59 s no áudio-guia: cabe inteira no Shorts e no Instagram.
+1. **Por quem ele luta:** "a fazenda que você guardou pra sua neta". A neta aparece no começo, no café e na piscada final.
+2. **O golpista chegando:** a caminhonete corta a conversa com o advogado e chega à porteira, com um relógio na tela (24, 20, 16, 15, 0 horas).
+3. **Tempo:** de 67 para 59 s, com voz mais rápida e pausas menores.
+
+| Tempo | Voz | Fala | Imagem | Som |
+|---|---|---|---|---|
+| 0.1 | NARRADOR | E se você fingisse que é surdo pra salvar a sua fazenda? | Balcão do cartório: você com a mão na orelha, piscando para a câmera; ao fundo, uma cadeira de costas e o golpista rindo | normal |
+| 2.4 | NARRADOR | Um golpista fez você assinar um papel. Você achou que era do banco, mas era uma procuração: com ela, ele pode vender a fazenda que você guardou pra sua neta. | A neta corre no pasto; o papel cai na frente dela e a palavra VENDER cresce. Relógio na tela: FALTAM 24 HORAS | "Mas" sobe |
+| 9.3 | NARRADOR | Então você rasga a sua cópia, achando que resolveu. Mas ele tem a dele, e vai vender amanhã. | Os pedaços no chão; a outra, inteira, no painel da caminhonete dele, que pega a estrada. Relógio: 20 HORAS | rápido |
+| 13.4 | NARRADOR | Então você corre pro Dr. Pelicioni. | O escritório; ele lê o papel até o fim | curto |
+| 15.0 | DR. PELICIONI | Cancelar, a gente cancela hoje. Mas ele pode vender em outro cartório, que ainda não sabe. Então tem que avisar o comprador. | Ele lê o papel; no mapa, vários cartórios acendem e uma cadeira de comprador tem um ponto de interrogação. Corta: a caminhonete na estrada | firme |
+| 20.4 | VOCÊ | Mas quem é o comprador? | Você, sem chão | baixo |
+| 22.0 | DR. PELICIONI | Só o golpista sabe. Ele já te acha velho e bobo? Então deixa ele achar que você é surdo. | Dr. Pelicioni sorri de canto | baixo, de plano |
+| 26.0 | NARRADOR | Só que a caminhonete dele já tá na porteira! Então você põe a mão na orelha, e ele nem cochicha com o sócio: | Poeira na estrada, a porteira abre, as botas no terreiro. Relógio: 16 HORAS | urgente, depois calmo |
+| 30.5 | GOLPISTA | O velho tá surdo! Amanhã eu vendo tudo pro Osmar, lá em Vila Nova! | Tela: OSMAR · VILA NOVA | debochado |
+| 34.5 | VOCÊ | Novela? Eu gosto! | A neta liga a televisão e segura o riso | alto, inocente |
+| 37.0 | NARRADOR | Na mesma hora, o Dr. Pelicioni cancela a procuração, e liga pro Osmar. | Dr. Pelicioni com o carimbo numa mão e o telefone na outra. Relógio: 15 HORAS | rápido |
+| 40.6 | NARRADOR | De manhã, o golpista entra no cartório de Vila Nova. Mas quem tá na cadeira do comprador não é o Osmar. | O balcão do 1º quadro. Relógio: 0. SEM FALA: a cadeira de costas gira devagar: é o Dr. Pelicioni | lento; depois, o maior silêncio |
+| 46.9 | DR. PELICIONI | O Osmar não vem. A procuração foi cancelada, e a polícia já foi avisada. | Ele põe o papel carimbado na mesa | calmo |
+| 50.4 | GOLPISTA | Mas quem te contou? O velho é surdo! | Ele vira para você, devagar | nervoso |
+| 53.0 | VOCÊ | Hein? | O 1º quadro de novo: a mão na orelha, a piscada; a neta pisca junto | 1 palavra, e corta |
+| 53.5 | DR. PELICIONI | Eu sou o Dr. Pelicioni, advogado. Assinou sem ler? Procura um advogado no mesmo dia. Me segue pra proteger a sua terra. | Dr. Pelicioni, você e a neta na porteira | firme |
+
+### Auditoria pelos padrões da Jenny
+| # | Padrão | v3 | v4 | Onde, ou o que falta |
+|---|---|---|---|---|
+| 1 | A informação resolve o problema | sim | sim | cancelar não basta, tem que avisar o comprador |
+| 2 | 1º quadro é a cena final | em parte | sim | o mesmo balcão, com a cadeira de costas |
+| 3 | Mas, então, na mesma respiração | sim | sim | 7 "mas" ou "só que", 5 "então" |
+| 4 | Nós sabemos o que o outro não sabe | sim | sim | a surdez fingida |
+| 5 | O perigo se vê chegando | em parte | sim | a caminhonete na estrada, a porteira, as botas |
+| 6 | Placar na tela | em parte | sim | relógio que anda em cinco cenas |
+| 7 | Última frase curta e inesperada | em parte | em parte | "Hein?" cumpre, mas a assinatura vem depois. Fica assim de propósito: é o nome do editor |
+| 8 | Piada dentro do passo | sim | sim | "Novela? Eu gosto!" |
+| 9 | O motivo é uma pessoa | não | sim | a neta |
+| 10 | Silêncio na resposta | sim | sim | 1.6 s, a cadeira gira |
+| 11 | No aperto, os personagens falam | sim | sim | as três falas do cartório |
+| 12 | A voz sobe no "mas" e cai na piada | não conferido | não conferido | depende do ouvido do editor |
+
+**10 batem, 1 em parte, 1 não conferido.** Os itens 2, 5 e 6 dependem da imagem, que ainda não foi feita. A duração continua maior que a dela (fala de 37 s, 127 palavras).
+
+**Teste de compreensão:** um leitor novo recontou a história certa e disse que nenhuma fala impede de entender. Depois dele, clareei as falas 3 e 5.

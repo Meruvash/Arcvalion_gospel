@@ -1,0 +1,18 @@
+[
+ {"id": 1, "quem": "narrador", "texto": "E se você fingisse que é surdo pra salvar a sua fazenda?", "pausa": 0.1, "imagem": "Balcão do cartório: você com a mão na orelha, piscando para a câmera; ao fundo, uma cadeira de costas e o golpista rindo", "som": "normal"},
+ {"id": 2, "quem": "narrador", "texto": "Um golpista fez você assinar um papel. Você achou que era do banco, mas era uma procuração: com ela, ele pode vender a fazenda que você guardou pra sua neta.", "pausa": 0.12, "imagem": "A neta corre no pasto; o papel cai na frente dela e a palavra VENDER cresce. Relógio na tela: FALTAM 24 HORAS", "som": "\"Mas\" sobe"},
+ {"id": 3, "quem": "narrador", "texto": "Então você rasga a sua cópia, achando que resolveu. Mas ele tem a dele, e vai vender amanhã.", "pausa": 0.12, "imagem": "Os pedaços no chão; a outra, inteira, no painel da caminhonete dele, que pega a estrada. Relógio: 20 HORAS", "som": "rápido"},
+ {"id": 4, "quem": "narrador", "texto": "Então você corre pro Dr. Pelicioni.", "pausa": 0.1, "imagem": "O escritório; ele lê o papel até o fim", "som": "curto"},
+ {"id": 5, "quem": "editor", "texto": "Cancelar, a gente cancela hoje. Mas ele pode vender em outro cartório, que ainda não sabe. Então tem que avisar o comprador.", "pausa": 0.12, "imagem": "Ele lê o papel; no mapa, vários cartórios acendem e uma cadeira de comprador tem um ponto de interrogação. Corta: a caminhonete na estrada", "som": "firme"},
+ {"id": 6, "quem": "produtor", "texto": "Mas quem é o comprador?", "pausa": 0.1, "imagem": "Você, sem chão", "som": "baixo"},
+ {"id": 7, "quem": "editor", "texto": "Só o golpista sabe. Ele já te acha velho e bobo? Então deixa ele achar que você é surdo.", "pausa": 0.12, "imagem": "Dr. Pelicioni sorri de canto", "som": "baixo, de plano"},
+ {"id": 8, "quem": "narrador", "texto": "Só que a caminhonete dele já tá na porteira! Então você põe a mão na orelha, e ele nem cochicha com o sócio:", "pausa": 0.1, "imagem": "Poeira na estrada, a porteira abre, as botas no terreiro. Relógio: 16 HORAS", "som": "urgente, depois calmo"},
+ {"id": 9, "quem": "golpista", "texto": "O velho tá surdo! Amanhã eu vendo tudo pro Osmar, lá em Vila Nova!", "pausa": 0.12, "imagem": "Tela: OSMAR · VILA NOVA", "som": "debochado"},
+ {"id": 10, "quem": "produtor", "texto": "Novela? Eu gosto!", "pausa": 0.2, "imagem": "A neta liga a televisão e segura o riso", "som": "alto, inocente"},
+ {"id": 11, "quem": "narrador", "texto": "Na mesma hora, o Dr. Pelicioni cancela a procuração, e liga pro Osmar.", "pausa": 0.12, "imagem": "Dr. Pelicioni com o carimbo numa mão e o telefone na outra. Relógio: 15 HORAS", "som": "rápido"},
+ {"id": 12, "quem": "narrador", "texto": "De manhã, o golpista entra no cartório de Vila Nova. Mas quem tá na cadeira do comprador não é o Osmar.", "pausa": 1.6, "imagem": "O balcão do 1º quadro. Relógio: 0. SEM FALA: a cadeira de costas gira devagar: é o Dr. Pelicioni", "som": "lento; depois, o maior silêncio"},
+ {"id": 13, "quem": "editor", "texto": "O Osmar não vem. A procuração foi cancelada, e a polícia já foi avisada.", "pausa": 0.2, "imagem": "Ele põe o papel carimbado na mesa", "som": "calmo"},
+ {"id": 14, "quem": "golpista", "texto": "Mas quem te contou? O velho é surdo!", "pausa": 0.25, "imagem": "Ele vira para você, devagar", "som": "nervoso"},
+ {"id": 15, "quem": "produtor", "texto": "Hein?", "pausa": 0.08, "imagem": "O 1º quadro de novo: a mão na orelha, a piscada; a neta pisca junto", "som": "1 palavra, e corta"},
+ {"id": 16, "quem": "editor", "texto": "Eu sou o Dr. Pelicioni, advogado. Assinou sem ler? Procura um advogado no mesmo dia. Me segue pra proteger a sua terra.", "pausa": 0.05, "imagem": "Dr. Pelicioni, você e a neta na porteira", "som": "firme"}
+]
