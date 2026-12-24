@@ -313,8 +313,8 @@ def f():
     return g
 @pl(24,0,9)
 def f():
-    quintal(.4); metade(1.3,24); d=carta("do_fr",1.8,(.30,2.6,0)); sombra((.3,2.6),1.1,.6); carta("n_porta",1.9,(.35,1.2,-.02),None); cerca(1.25,1.65,8); cerca(1.25,-7.0,-.58); p=carta("n_panela",.92,(-.42,-1.55,.12),"z"); pd=carta("n_panela_d",.92,(-.42,-1.55,.12),"z")
-    def g(k,q): e=ez(k); w=k>.42; p.hide_render=w; pd.hide_render=not w; pd.scale=p.scale=(1,1,1+.01*s_(q*.7)); return cam(vl((-.75,-3.1,1.05),(.02,-2.9,1.35),e),vl((-.35,-1,.86),(.16,2,1.10),e),lerp(37,44,e),lerp(-.05,.02,e))
+    quintal(.4); metade(1.3,24); d=carta("do_fr",1.8,(.17,2.6,0)); sombra((.17,2.6),1.1,.6); carta("n_porta",1.9,(.35,1.2,-.02),None); cerca(1.25,1.65,8); cerca(1.25,-7.0,-.58); p=carta("n_panela",.92,(-.42,-1.55,.12),"z"); pd=carta("n_panela_d",.92,(-.42,-1.55,.12),"z")
+    def g(k,q): e=ez(k); w=k>.42; p.hide_render=w; pd.hide_render=not w or k>.80; pd.location.x=-.42-1.1*max(0,k-.42)**1.4*2; pd.scale=p.scale=(1,1,1+.01*s_(q*.7)); return cam(vl((-.75,-3.1,1.05),(.02,-2.9,1.35),e),vl((-.35,-1,.86),(.16,2,1.10),e),lerp(37,44,e),lerp(-.05,.02,e))
     return g
 @pl(25,0,9)
 def f():
