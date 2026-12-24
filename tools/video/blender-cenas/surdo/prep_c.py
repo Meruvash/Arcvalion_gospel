@@ -15,7 +15,7 @@ def corte(x0,x1,s):
 corte(0,int(w*.25),"zc_porta_e"); corte(int(w*.25),w,"zc_porta_d")
 N=512; y,x=np.mgrid[-1:1:N*1j,-1:1:N*1j]; a=np.clip(1-np.hypot(x,y),0,1)**1.6; cv2.imwrite("tx/zc_luz.png",np.dstack([np.full((N,N,3),255,np.uint8),(a*255).astype(np.uint8)]))
 cv2.imwrite("tx/zc_cor.png",np.full((8,8,4),255,np.uint8))
-desf("w_coz",3.5); desf("w_escr",4); desf("zc_mercado",5)
+desf("w_coz",3.5); desf("w_escr",4); desf("zc_mercado",5); desf("w_osmar",5)
 desf("do_novela",9,40); desf("do_orelha",5,40)
 cv2.imwrite("tx/zc_tv.png",le("n_tv")[352:1240])  # sem antena (tapava a neta) e sem pés
 m=le("n_mesacafe").copy(); X0=706; m[:248,X0:,3]=0; r=m[248:274,X0:].copy()[::-1]; k=r[...,3]>0; t=m[222:248,X0:]; t[k]=r[k]; q=m[219:224,X0:975]; q[...]=(12,8,20,255); cv2.imwrite("tx/zc_mesatv.png",m)  # sem a tigela e o pote: ali fica a TV

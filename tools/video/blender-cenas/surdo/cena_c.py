@@ -120,11 +120,11 @@ def f():
 def f():
     # plano da frente (y=0) com H=2: x de -.5625 a .5625, z de -1 a 1
     w=3.2*2/3; parede("zc_w_escr_d" if tem("zc_w_escr_d") else "w_escr",-w/2-.1,w/2-.1,-1.5,1.7,.6); d=carta("dr_tel",1.25,(-.16,.3,-.60),None); mv=movel("n_mesaesc",1.75,-.1,.2,.62); mv.location.z-=.50
-    za,zb=-.24,.24; X=1.6; L=lambda x:lerp(za,zb,(x+.5625)/1.125); T="zc_zc_mercado_d" if tem("zc_zc_mercado_d") else ("zc_mercado" if tem("zc_mercado") else "w_salao")
+    za,zb=-.24,.24; X=1.6; L=lambda x:lerp(za,zb,(x+.5625)/1.125); T="zc_w_osmar_d"
     uv=lambda x,z:((x+.8)/1.6,(z+1.55)/2.4); pt=[(-X,-1.4),(X,-1.4),(X,L(X)),(-X,L(-X))]; pn=malha([(x,.1,z) for x,z in pt],[(0,1,2,3)],[uv(*p) for p in pt],mat(T,1,(1,1,1),True)); h=.016; fx=malha([(-X,.09,L(-X)-h),(X,.09,L(X)-h),(X,.09,L(X)+h),(-X,.09,L(-X)+h)],[(0,1,2,3)],[(0,0),(1,0),(1,1),(0,1)],mat("zc_cor",1,(1,.80,.12)))
-    o=carta("n_osmar",1.10,(.17,0,-1.08),None)
+    o=carta("mv_osmar",1.2131,(0.1716,0,-1.08),None)
     def g(k,q):
-        t=q/24+2.7; j=t-3.14; s=mola((q+.6)/24,1.7,12); D_=(1-s)*.86; dx,dz=.393*D_,-.920*D_; pn.location=(dx,0,dz); fx.location=pn.location; o.location.x=.17+dx; p=mola(j,3.2,7) if j>=0 else 0; o.scale=(lerp(1,1.06,p),1,lerp(1,1.07,p)) if j>=0 else (1,1,1); o["rol"]=0; o.location.z=-1.08+dz; d.location.z=-.60+.006*s_(q*.4); tr=.018*math.exp(-j*8)*s_(j*60) if j>=0 else 0
+        t=q/24+2.7; j=t-3.14; s=mola((q+.6)/24,1.7,12); D_=(1-s)*.86; dx,dz=.393*D_,-.920*D_; pn.location=(dx,0,dz); fx.location=pn.location; o.location.x=0.1716+dx; p=mola(j,3.2,7) if j>=0 else 0; o.scale=(lerp(1,1.06,p),1,lerp(1,1.07,p)) if j>=0 else (1,1,1); o["rol"]=0; o.location.z=-1.08+dz; d.location.z=-.60+.006*s_(q*.4); tr=.018*math.exp(-j*8)*s_(j*60) if j>=0 else 0
         return qd(lerp(2.03,1.95,k),0,tr,60,0,0,0)
     return g
 principal()
