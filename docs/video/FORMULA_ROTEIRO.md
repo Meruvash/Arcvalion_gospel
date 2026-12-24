@@ -34,6 +34,8 @@ A versão 1 saiu de um vídeo só. Esta foi conferida em mais quatro, os de melh
 **Limites:** sem retenção (só o dono do canal vê) e sem análise de imagem e som. Por dia favorece vídeo novo.
 
 ## 2. Relógio das viradas (F1)
+> **Não usar este relógio em vídeo de até 90 s** (24/12/2026). Ele saiu de vídeos de cerca de 19 min e, forçado no curto, deixou a história parada no começo. No curto valem o ritmo de obstáculos e a especificação de `pesquisa-jenny/SISTEMA.md`; a conferência das 10 posições não reprova roteiro curto.
+
 `T` = duração em segundos; o tempo da batida é `t = p × T`.
 
 | Batida | p médio | Faixa nos 5 | No fraco | O que acontece |

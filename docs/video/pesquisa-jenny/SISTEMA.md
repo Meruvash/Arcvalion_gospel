@@ -97,6 +97,10 @@ Cada obstáculo muda lugar, tamanho ou objeto. Nada passa na frente do personage
 - **História B atravessa tudo** e se resolve depois da A.
 - **Validação:** posições e degraus vêm de 5 vídeos de um canal, todos perto de 19 min. Para 8, 12 e 30 min é extrapolação. Capítulos e troca de imagem não têm dado. Antes de usar como regra, medir 20 vídeos longos do nosso tipo.
 
+## Antes de mostrar o roteiro: leitura às cegas
+Dois leitores sem contexto (um como o público, outro como editor duro) leem só as falas, sem saber qual é a versão nova, e dizem: o que entenderam, onde passariam, o que se contradiz, se adivinharam o fim. Corrija o que os dois apontarem.
+Perguntas que derrubam roteiro: o que o protagonista quer está dito até a 3ª fala? Cada problema causa o próximo? O final estava plantado? A mágica segue a mesma regra até o fim?
+
 ## Protocolo de teste nos nossos vídeos
 1. **Antes de postar**, anote: obstáculos por minuto, maior trecho vazio, história B (sim ou não), nota da ideia e a aposta (acima ou abaixo da mediana).
 2. **Mude uma coisa por vez.** Primeiro teste: 6 ou mais obstáculos por minuto contra 4.
