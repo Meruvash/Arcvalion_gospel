@@ -51,7 +51,7 @@ Personagem, lugar, tipo de poder ou problema, adversário, objeto plantado, gest
 - **Os 20 minutos:** o formato longo é dele. A fórmula usa posições, então serve a qualquer duração.
 - **Protagonista que é Deus e multidão ajoelhada para ele:** conflita com a linha do editor. Fica só o mecanismo do segredo.
 - **Apagar a memória dos outros sem reparo:** na nossa versão, o erro é assumido e consertado em cena.
-- **Premissa só aos 44 s:** no curto, vem até os 3 s.
+- **Premissa só aos 44 s:** no curto, vem nos primeiros 5 s (`p` = 0,05).
 - **Personagens, falas e cenas dele:** nada se copia.
 
 ## 5. Uso por formato
