@@ -3,6 +3,8 @@
 Pedido do editor: tirar do canal IFNation o padrão de roteiro, em fórmulas que dão base e deixam espaço para criar.
 A versão 1 saiu de um vídeo só. Esta foi conferida em mais quatro, os de melhor resultado em menos tempo, e em um que foi mal.
 
+**Antes desta fórmula vem a escolha da ideia:** `docs/video/SISTEMA_IDEIAS.md` (dor provada, 10 ideias, crivo de 16 pontos e embalagem antes do roteiro).
+
 ## 0. Regra zero: a ideia é "E se...?" (editor, 24/12/2026)
 > "A pesquisa pode direcionar, mas a gente não pode perder o formato."
 
