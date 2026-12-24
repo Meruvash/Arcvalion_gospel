@@ -1,8 +1,8 @@
 import bpy,math,sys,numpy as np,os,json
 from mathutils import Vector
-A=sys.argv; M=A[A.index("--")+1:]; CENA=M[0]; esc=float(M[1]); TH=int(M[2]); F=[int(x) for x in M[3:]]; D=os.getcwd()+"/"; SAI="b" if CENA=="A" else "c"; os.makedirs(SAI,exist_ok=True); FPS=24
+A=sys.argv; M=A[A.index("--")+1:]; CENA=M[0]; esc=float(M[1]); TH=int(M[2]); F=[int(x) for x in M[3:]]; D=os.getcwd()+"/"; SAI={"A":"b","P":"pl"}.get(CENA,"c"); os.makedirs(SAI,exist_ok=True); FPS=24
 bpy.ops.wm.read_factory_settings(use_empty=True); sc=bpy.context.scene; col=sc.collection
-sc.render.engine="CYCLES"; sc.cycles.samples=8; sc.cycles.use_denoising=False; sc.cycles.max_bounces=0; sc.cycles.transparent_max_bounces=32; sc.cycles.pixel_filter_type="BLACKMAN_HARRIS"
+sc.render.engine="CYCLES"; sc.cycles.samples=16 if CENA=='P' else 8; sc.cycles.use_denoising=False; sc.cycles.max_bounces=0; sc.cycles.transparent_max_bounces=32; sc.cycles.pixel_filter_type="BLACKMAN_HARRIS"
 sc.render.resolution_x=1080; sc.render.resolution_y=1920; sc.render.resolution_percentage=int(esc*100); sc.render.fps=FPS; sc.render.threads_mode="FIXED"; sc.render.threads=TH; sc.render.use_persistent_data=True; sc.view_settings.view_transform="Standard"; sc.render.use_motion_blur=(CENA=='A'); sc.render.motion_blur_shutter=.45
 def mat(nome,tex,op=1.0,vert=False):
     m=bpy.data.materials.new(nome); m.use_nodes=True; n=m.node_tree.nodes; l=m.node_tree.links; n.clear(); o=n.new("ShaderNodeOutputMaterial"); t=n.new("ShaderNodeTexImage"); t.image=bpy.data.images.load(D+tex,check_existing=True); t.extension="EXTEND" if tex in("tx/bg.png","tx/chao.png") else "CLIP"; e=n.new("ShaderNodeEmission"); tr=n.new("ShaderNodeBsdfTransparent"); mx=n.new("ShaderNodeMixShader"); k=n.new("ShaderNodeMath"); k.operation="MULTIPLY"; k.inputs[1].default_value=op; l.new(t.outputs[0],e.inputs[0]); l.new(t.outputs[1],k.inputs[0])
@@ -44,6 +44,8 @@ else:
     for fr,b in enumerate(BOCA):
         q=b+(4 if 56<=fr<128 else 0)
         for k,o in enumerate(D4): o.hide_render=(k!=q); o.keyframe_insert("hide_render",frame=fr)
+    if CENA=="P":
+        for o in D4: o.location=(0,0,-90); o.animation_data_clear(); o.hide_render=True
     KF=[(0,(0,.50,1.60),(0,2.4,1.50),47),(N,(0,.64,1.60),(0,2.4,1.51),47)]   # de frente e reto; o corte aproxima, não a câmera girando
     PLANO=lambda fr:(1.50,47+fr*.05) if fr<34 else (1.60,68+(fr-34)*.12) if fr<100 else (1.585,58+(fr-128)*.16)
 FIM=KF[-1][0]; cam=bpy.data.objects.new("cam",bpy.data.cameras.new("cam")); col.objects.link(cam); sc.camera=cam; cam.data.sensor_fit="VERTICAL"; cam.data.sensor_height=36

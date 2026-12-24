@@ -1,0 +1,11 @@
+import subprocess,json
+A="/home/user/elite-boardgamers/prototipos/arcvalion/som/audio/"; E=A+"efeitos/"; S="../filho/sfx/"; T=json.load(open("v2/tempos.json"))["T"]
+P=[(S+"cinza.mp3",0,.35,.9),(E+"golpe_1.mp3",1.02,.6,.4),(E+"golpe_forte.mp3",1.32,.6,.7),(S+"impacto.mp3",1.42,.45,1),(E+"brilho_palavra_1.mp3",2.4,.3,1),(S+"impacto.mp3",3.56,.5,1.2),(E+"passo_1.mp3",4.5,.5,.4),(E+"passo_2.mp3",4.9,.5,.4),
+(S+"impacto.mp3",7.0,.55,1.4),(E+"passo_1.mp3",8.6,.7,.5),(E+"golpe_1.mp3",11.95,.5,.4),(S+"impacto.mp3",13.38,.6,1.2),(E+"pagina.mp3",14.2,.6,1),(E+"moedas_mesa.mp3",22.6,.55,.9),(S+"nevoa.mp3",25.5,.5,1.2),(E+"golpe_critico.mp3",28.5,.6,1),(E+"brilho_palavra_2.mp3",38.45,.4,1),(E+"golpe_1.mp3",34.95,.35,.4),(E+"golpe_1.mp3",35.4,.35,.4),(A+"ato1/ef_vento_noite.mp3",35.5,.35,1),
+(E+"pagina.mp3",41.8,.7,1),(E+"moeda_1.mp3",42.3,.5,.8),(A+"ato1/ef_vento_noite.mp3",42.9,.35,1.4),(E+"passo_1.mp3",44.2,.45,.3),(E+"passo_2.mp3",44.6,.45,.3),(E+"passo_1.mp3",45.0,.45,.3),(E+"passo_2.mp3",45.4,.45,.3),(E+"porta_salao.mp3",46.2,.6,1.2),(E+"golpe_1.mp3",52.5,.4,.4),(E+"golpe_1.mp3",53.4,.4,.4),(E+"sino_torre.mp3",54.4,.22,2)]
+from monta3 import CH
+P+=[(S+"nevoa.mp3",c-.12,.42,.7) for c,_ in CH]
+inp=["-i","v2/voz.wav","-i","v2/trilha.mp3"]; f=["[0]loudnorm=I=-16.5:TP=-3,aresample=48000,aformat=channel_layouts=stereo,asplit[v][k]",f"[1]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{T},afade=t=out:st={T-1.2}:d=1.2,loudnorm=I=-27:TP=-6,aresample=48000[m0]","[m0][k]sidechaincompress=threshold=0.05:ratio=2:attack=30:release=350[m]"]
+for n,(a,t,v,d) in enumerate(P,2): inp+=["-i",a]; f.append(f"[{n}]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{d},areverse,afade=t=in:d=0.08,areverse,volume={v*.75:.3f},adelay={int(t*1000)}:all=1[x{n}]")
+f.append("[v][m]"+"".join(f"[x{n}]" for n in range(2,len(P)+2))+f"amix={len(P)+2}:normalize=0,atrim=0:{T},apad=whole_dur={T},loudnorm=I=-14.5:TP=-1.5,aresample=48000[z]"); subprocess.run(["ffmpeg","-v","error","-y",*inp,"-filter_complex",";".join(f),"-map","[z]","v2/mix.wav"],check=True); subprocess.run(["ffmpeg","-v","error","-y","-i","v2/mix.wav","v2/mix.mp3"],check=True)
+print(json.loads(subprocess.check_output(["curl","-s","-H","xi-api-key: dummy","-F","model_id=scribe_v1","-F","language_code=por","-F","file=@v2/mix.mp3","https://api.elevenlabs.io/v1/speech-to-text"]))["text"])

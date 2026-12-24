@@ -5,7 +5,7 @@ pauta recusada.
 
 | Data | Vídeo | Eixo | Norma ou fato | Ângulo e gancho | Situação |
 |---|---|---|---|---|---|
-| 24/12/2026 | "O vizinho construiu na sua terra?" | B | CC, arts. 1.255 e 1.256, parágrafo único; CPC, arts. 558 e 562 | pergunta + resposta seca; chave "boa-fé"; Crivo 16/16; **1º com personagens no traço dos reels do Arcvalion, vertical** | roteiro v1, **aguardando aprovação** |
+| 24/12/2026 | "O vizinho construiu na sua terra?" | B | CC, arts. 1.255 e 1.256, parágrafo único; CPC, arts. 558 e 562 | pergunta + resposta seca; chave "boa-fé"; Crivo 16/16; **1º com personagens no traço dos reels do Arcvalion, vertical** | roteiro v2 aprovado e **entregue** (24/12/2026) |
 | 10/11/2026 | "O prazo é quinta" | A | MP 1.376/2026 (renegociação; prazo de contratação) | prazo que acaba × MP que vence | publicado |
 | 11/11/2026 | "Cinco por dia" | A | Serasa Experian, recuperação judicial no agro (1º e 2º tri 2026) | número surpreendente (5 por dia) + mapa | publicado |
 | 12/11/2026 | "O relógio zerou" | A | PLV 16/2026 (MP 1.376 aprovada no Senado) | prazo que recomeça + queda de preço conta | entregue |

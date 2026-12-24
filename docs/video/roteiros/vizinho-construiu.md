@@ -33,7 +33,7 @@ Em 30/11 esta pauta levou 13 por parecer urbana. Aqui ela entra pela lavoura e p
 Quadros de estilo: `img/construiu-q1.webp` (fala 1) e `img/construiu-q2.webp` (fala 7).
 
 ## Fontes
-- Código Civil, arts. 1.255 e 1.256, parágrafo único, lidos em 24/12/2026 na publicação original da Câmara: https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-publicacaooriginal-1-pl.html. **Falta** conferir no texto compilado do Planalto, que estava fora do ar.
+- Código Civil, arts. 1.255 e 1.256, parágrafo único, lidos em 24/12/2026 na publicação original da Câmara: https://www2.camara.leg.br/legin/fed/lei/2002/lei-10406-10-janeiro-2002-432893-publicacaooriginal-1-pl.html. Conferidos também no texto atualizado da Câmara (…-normaatualizada-pl.html): sem mudança.
 - CPC, arts. 558 e 562 (ano e dia): lidos para "O vizinho mudou a cerca?" (30/11/2026).
 - Fora do vídeo: obra que invade só em parte segue os arts. 1.258 e 1.259. O roteiro trata da obra feita dentro da terra do dono.
 
@@ -78,7 +78,7 @@ Julgamento: M1 a M6 e M8, sim. M7: uma variável nova (personagens e traço). A3
 - **Dr. Pelicioni como personagem,** desenhado a partir da foto que o editor mandou, com a voz clonada dele. Ele entra na virada (falas 7 e 8) e volta no fecho (fala 10). Narrador nas falas 1 a 6 e na 9.
 - Isso derruba o item I1 da auditoria (editor só no fecho), por decisão do editor.
 
-## Roteiro v2, proposta (24/12/2026): aguarda aprovação
+## Roteiro v2 (aprovado pelo editor e entregue em 24/12/2026)
 Entraram três falas curtas dos personagens, tiradas da estrutura de uma esquete que o editor mandou. 196 palavras.
 
 | # | Quem | Fala |
@@ -99,3 +99,24 @@ Entraram três falas curtas dos personagens, tiradas da estrutura de uma esquete
 **Mecânicas aproveitadas:** o personagem fala e provoca a regra seguinte; o objeto muda de sentido (barracão: invasão, presente, conta); plantar e colher (o silêncio da fala 7 volta como conta na 10); quem assiste sabe antes do personagem.
 **Descartadas:** virada só aos 28 s, humor com vergonha e pobreza, paquera, fala que descreve a imagem, final sem lição.
 **Auditoria:** a v2 não foi medida, porque a ferramenta só lê o molde de 10 falas.
+
+## Publicação
+**Título do YouTube:** O vizinho construiu na sua terra? Pode ficar pra você. Ou a terra fica pra ele
+**Alternativas:** "Vizinho construiu no seu terreno? Se você ficou calado, a conta pode ser sua" · "Obra do vizinho na sua terra: quem fica com ela?"
+
+**Legenda:**
+
+O vizinho plantou e levantou barracão dentro da sua terra. E agora, de quem é?
+
+Pela lei, o que ele plantou e construiu fica com o dono da terra. Mas, se ele agiu de boa-fé, tem direito a indenização. E, se a obra vale muito mais que o chão, ele pode até ficar com o seu pedaço, pagando por ele.
+
+O detalhe que quase ninguém conta: se você viu a obra e não reclamou, a lei presume má-fé sua também.
+
+Na sua divisa, alguém já plantou ou construiu do lado errado? Conta aqui nos comentários.
+
+Fontes: Código Civil, arts. 1.255 e 1.256; Código de Processo Civil, arts. 558 e 562. Conteúdo informativo: cada caso tem seus detalhes.
+
+#agro #produtorrural #direitoagrario #terra #divisa
+
+## Produção
+57,6 s, 1080×1920, 37 enquadramentos. Narrador Marcio (eleven_multilingual_v2, atempo 1,08), Dr. Pelicioni no clone, vizinho Roberto Barbieri e dono Manoel Lopes (eleven_v3). Trilha catira nova. `auditar_video.py`: 5/5. Crivo: folhas revisadas; os avisos de nitidez são os chicotes e o fundo pintado.
