@@ -49,9 +49,9 @@ FALA = {"palavras por frase": (8.13, 8.87), "frases com até 10 palavras": (.682
 
 def conferir(F, curta=False):
     """F = lista de falas com 'texto', 'batida' e, se for o caso, 'so_instagram'. No curto uma frase vale 4% do texto: a folga é meia frase."""
-    F = [f for f in F if not (curta and f.get("so_instagram"))]; w = [len(f["texto"].split()) for f in F]; N = sum(w); fo = 4.25 / N; ini = {}; a = 0
+    F = [f for f in F if f["batida"] != "ASSINATURA" and not (curta and f.get("so_instagram"))]; w = [len(f["texto"].split()) for f in F]; N = sum(w); fo = 4.25 / N; ini = {}; a = 0
     for f, k in zip(F, w): ini.setdefault(f["batida"], a / N); a += k
-    print(f"{N} palavras, cerca de {N/3.4:.0f} s; folga de meia frase = {fo:.3f}"); ok = q = 0
+    print(f"{N} palavras, cerca de {N/3.9+.33*len(F):.0f} s sem a assinatura; folga de meia frase = {fo:.3f}"); ok = q = 0
     for b, (lo, hi) in FAIXA.items():
         v = ini.get(b); d = 9 if v is None else max(lo - v, v - hi, 0); r = "ok   " if d == 0 else "quase" if d <= fo else "FORA "; ok += d == 0; q += 0 < d <= fo
         print(f"{r} {b:11s} {'falta' if v is None else f'{v:.3f}'}  faixa {lo:.3f} a {hi:.3f}")

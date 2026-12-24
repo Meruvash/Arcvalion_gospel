@@ -11,6 +11,12 @@ A versão 1 saiu de um vídeo só. Esta foi conferida em mais quatro, os de melh
 - Dúvida jurídica com historinha ("o compadre que mora de favor...") não é este formato. Foi suspensa por isso.
 - O fato real entra **dentro** da história, e o roteiro separa o que é invenção do que é lei.
 
+### Nosso diferencial: a dúvida buscada dentro da história (editor, 24/12/2026)
+- Depois da premissa e da fórmula prontas, pesquise no autocomplete as dúvidas que combinam com o **preço do dom** e responda de 3 a 5 delas (2 no Shorts), uma frase cada, nas batidas **virada** e **erro**.
+- Quem responde é o Dr. Pelicioni, como personagem da cena. **Ele não se apresenta no meio da história.** A assinatura do agro ("Eu sou o Dr. Pelicioni, advogado... Me segue pra proteger o que é seu") vem no fim, depois da pergunta, com `batida` ASSINATURA, fora da conta das posições.
+- Cada resposta tem fonte lida e, se a regra tiver condição, a condição aparece escrita na tela.
+- As posições continuam dentro da faixa: a informação entra no lugar de frase de enfeite, sem esticar o fim.
+
 ## 1. O que foi medido
 | Vídeo | Publicado | Visualizações em 24/12 | Por dia |
 |---|---|---|---|
