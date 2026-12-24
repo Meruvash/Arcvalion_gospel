@@ -1,5 +1,5 @@
 {
- "versao": "1.0",
+ "versao": "1.1",
  "data": "2026-12-24",
  "aviso": "Prioridade de revisão, não previsão. O modelo não validou fora da amostra (rho 0,11 no teste cronológico).",
  "amostra": {
@@ -106,19 +106,6 @@
   "retencao",
   "impressoes"
  ],
- "pesos_ideia": {
-  "obstaculos": 0.4,
-  "personagem": 0.33,
-  "novidade": 0.26,
-  "facilidade": 0.25,
-  "primeiro_quadro": 0.23,
-  "dor_provada": 0.23,
-  "briga_justa": 0.23
- },
- "eliminar_se": {
-  "obstaculos": "==0",
-  "primeiro_quadro": "<2"
- },
  "esquema_fala": {
   "id": "int",
   "quem": "str",
@@ -130,5 +117,30 @@
   "inicio_s": "float",
   "imagem": "str",
   "funcao_imagem": "antecipar|confirmar|contrastar|provocar|resolver"
+ },
+ "ideia": {
+  "segredo": {
+   "n": 13,
+   "mediana_com": 3.52,
+   "mediana_sem": 0.77,
+   "razao": 4.82,
+   "ic95": [
+    2.42,
+    9.08
+   ],
+   "p": 0.001
+  },
+  "juiz": {
+   "n": 19,
+   "mediana_com": 2.29,
+   "mediana_sem": 0.77,
+   "razao": 2.93,
+   "p": 0.009
+  },
+  "limite": {
+   "n": 23,
+   "p": 0.731
+  },
+  "aviso": "hipotese gerada nos mesmos dados"
  }
 }

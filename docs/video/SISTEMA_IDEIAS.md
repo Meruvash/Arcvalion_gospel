@@ -1,37 +1,71 @@
-# Sistema de ideias (versão 1, 24/12/2026)
+# Motor de ideias (versão 2, 24/12/2026)
 
-Pedido do editor: "a gente precisa pesquisar e desenvolver um sistema de como bolar uma boa ideia". Vem **antes** do `FORMULA_ROTEIRO.md`:
-a fórmula cuida do formato; este arquivo escolhe a ideia. No canal de referência, o mesmo formato fez de 85 mil a 3,3 milhões. O que mudou foi a ideia.
+**Ideia não é formato.** O formato ("E se...?", desenho animado, Dr. Pelicioni na virada) já está escolhido. Este arquivo só escolhe **o que acontece** no vídeo.
 
-## 1. O caminho, em 7 passos
-1. **Ache a dor provada.** Duas provas, nenhuma por palpite:
-   - **busca:** a dúvida aparece no autocomplete (`python3 tools/video/buscas_reais.py "começo da frase"`);
-   - **estouro repetido:** o mesmo assunto passou de 5 vezes o número de seguidores em 3 perfis diferentes ou mais. Um estouro só pode ser sorte.
-2. **Leia os comentários do estouro.** Procure a **briga justa**: dois lados, os dois com razão. É ela que gera resposta.
-3. **Transforme a dor em desejo impossível.** Pergunte: "que mágica acabaria com essa briga?". Isso vira o "E se...?".
-4. **Faça 10 ideias ou mais** antes de escolher. As primeiras costumam ser as óbvias.
-5. **Vire a mágica contra quem assiste.** O dom que resolvia a vida dos outros um dia fala dele.
-6. **Passe no crivo (seção 2).** Só segue com 13 de 16 e sem zero nos itens 3 e 5.
-7. **Monte a embalagem antes do roteiro:** título, capa e primeiro quadro. Se os três não contam a ideia sem explicação, a ideia volta.
+**Por que a versão 1 foi descartada:** ela partia de uma ideia pronta, o crivo foi montado em torno dela e quem dava nota era quem tinha a ideia. As 100 premissas eram a mesma frase com outra mágica. O editor cobrou, com razão.
 
-**Pesquisa que mede o ritmo (24/12/2026):** `pesquisa-jenny/RELATORIO.md`. Antes de aprovar uma ideia, escreva 6 obstáculos que ela gera sozinha; no roteiro, meça com `python3 tools/video/ritmo_obstaculos.py falas.json` (alvo de 6 por minuto, mínimo de 4). Geração de 100 ideias, roteiro, storyboard e vídeo longo: `pesquisa-jenny/SISTEMA.md`.
+## 1. O padrão medido
+Dois leitores sem acesso às visualizações classificaram 84 ideias da Jenny Hoyos. Só vale "sim" quando os dois concordam. Conta: `pesquisa-jenny/codigo/ideia.py`.
 
-## 2. Crivo da ideia (0 a 2 em cada item)
-| # | Pergunta | 2 pontos |
-|---|---|---|
-| 1 | A dor está provada? | busca **e** estouro repetido |
-| 2 | Quem assiste já quis isso? | já disse essa frase na vida |
-| 3 | Dá para desenhar sem legenda? | um quadro parado conta a mágica |
-| 4 | Tem briga justa? | metade comenta "sim", metade "não" |
-| 5 | A mágica se vira contra ele? | o preço sai do próprio dom |
-| 6 | A pergunta final se responde com um nome? | a pessoa pensa em alguém e marca |
-| 7 | A emoção faz agir? | espanto, indignação ou admiração; tristeza sozinha não |
-| 8 | Temos a resposta certa que os outros erram? | lei lida na fonte, contra o que viralizou |
+| A ideia tem... | Vídeos | Mediana com | Mediana sem | Força |
+|---|---|---|---|---|
+| **segredo**: faz algo escondido de uma pessoa, que pode descobrir | 13 | **3,5** | 0,8 | forte (p = 0,001; sem anúncios, 0,006) |
+| **juiz**: a resposta é a reação de uma pessoa | 19 | 2,3 | 0,8 | boa (p = 0,009) |
+| **proibido**: é uma travessura | 15 | 2,2 | 0,8 | média (some em parte sem os anúncios) |
+| **próximo**: a pessoa é da família ou amiga | 26 | 2,1 | 0,8 | fraca sozinha (p = 0,08) |
+| limite de dinheiro ou tempo | 23 | 1,1 | 0,8 | **não separa** |
+| só informação ou teste | 29 | 0,8 | 0,8 | **não separa** |
 
-**De onde vem:** itens 2, 3 e 5 do teste da ideia; 4, 6 e 8 desta pesquisa e do "irmão"; o 7 do estudo de Berger e Milkman (2012, quase 7 mil reportagens do New York Times): espanto, raiva e ansiedade espalham mais, tristeza espalha menos.
-**Limite:** a nota é julgamento nosso e ainda não foi testada contra resultado. Ver seção 4.
+Mediana = quantas vezes a média dos vídeos vizinhos do canal. **Limites:** o traço "segredo" nasceu de olhar estes mesmos dados, a amostra é de um canal só e tem de propósito mais vídeos fortes e fracos do que o normal, o que aumenta a distância. É aposta com base, não previsão.
 
-## 3. O que a pesquisa de 24/12/2026 achou
+## 2. A frase que gera ideia
+> **E se você [fizesse uma coisa que não pode], escondido de [alguém próximo], [um pouco de cada vez], até [ele descobrir]?**
+
+1. **Coisa proibida:** tomar, trocar, vender, esconder, fingir.
+2. **Alguém próximo:** pai, irmão, vizinho, compadre, patrão, caseiro.
+3. **Objeto que se desenha:** cerca, vaca, porteira, chave, cadeira, poço, trator.
+4. **Conta que anda:** um palmo por noite, um boi por dia. O espectador acompanha sem ajuda.
+5. **Motivo que se perdoa:** quem apronta precisa de alguma coisa, não é bandido.
+6. **A descoberta muda tudo:** a pessoa já sabia, e a resposta dela não é a que se espera.
+7. **A lei verdadeira** entra em uma frase, depois do clímax.
+
+## 3. O processo
+1. Escreva 20 ideias ou mais, com no máximo 3 da mesma família (mesma ação ou mesmo objeto).
+2. Corte as que não têm segredo e juiz. Exceção só com motivo escrito.
+3. Escreva 6 problemas em escada, cada um causado pelo conserto do anterior. Não saiu? Corte.
+4. **Quem julga não é quem criou:** 3 leitores cegos (público do campo, público da cidade, produtor de Shorts) escolhem as 6 que veriam e as 6 que passariam. Ponha as ideias antigas no meio, sem avisar.
+5. Confira a dor: autocomplete (`tools/video/buscas_reais.py`) e resultado dos nossos vídeos.
+6. Roteiro, `ritmo_obstaculos.py` e nova leitura cega contra o melhor roteiro anterior. Só vai ao editor o que ganhar.
+
+## 4. Primeira rodada (26 ideias, 9 motores)
+| Ideia | Campo | Cidade | Produtor |
+|---|---|---|---|
+| **Mudar a cerca um palmo por noite, até o vizinho perceber** | 3º | 2º | 3º |
+| O boi vendido três vezes no mesmo dia | 5º | 5º | 6º |
+| Trocar o gado do pai, um por dia, até ele notar | repetida | 1º | ressalva |
+| Herdei só a porteira | quase | não citou | 1º |
+| *Controle:* a terra escreve o nome do dono | **passaria** | **passaria** | ressalva |
+| *Controle:* a casa que só abre com todos os irmãos | **passaria** | **passaria** | ressalva |
+
+A cerca e o boi foram as únicas escolhidas pelos três. As duas ideias antigas foram rejeitadas pelos dois públicos. A classificação da rodada e o padrão da seção 1 são independentes, e apontaram a mesma ideia. Leitores são IA: servem para derrubar ideia fraca, não para prever público.
+
+**Prova nossa:** "O vizinho mudou a cerca?" fez 5.000 visualizações (editor, 01/12) e "O irmão vendeu sem avisar" passou de 5.000: nos dois, alguém próximo age escondido.
+
+## 5. Banco no padrão (ainda sem leitura cega, fora as marcadas)
+| Ideia | Escondido de | Conta que anda | Fim possível |
+|---|---|---|---|
+| **E se você roubasse a terra do vizinho, um palmo por noite?** (lida) | vizinho | 30 palmos | ele contou todos |
+| E se você vendesse o mesmo boi três vezes no mesmo dia? (lida) | três compradores | 3 vendas | o boi volta sozinho para o dono verdadeiro |
+| E se você trocasse o gado do seu pai, um por dia? (lida) | pai | 1 boi por dia | o pai trocava de volta |
+| E se você vendesse a fazenda do seu pai com ele morando dentro? | pai | visitas do comprador | o comprador foi mandado pelo pai |
+| E se você fingisse ser o caseiro da sua própria fazenda? | caseiro | dias de serviço | ele treinava você |
+| E se você achasse o testamento e não contasse pro seu irmão? | irmão | um esconderijo por dia | o irmão tem outra cópia |
+| E se você plantasse na terra do compadre enquanto ele viaja? | compadre | da semente à colheita | ele volta com a colheitadeira |
+
+## 6. Aprender com cada vídeo
+Com 7 dias: visualizações, compartilhamentos e retenção (só o editor vê). Compare os vídeos com e sem segredo. Se em 10 vídeos o segredo não separar, ele sai do motor.
+
+## 7. O que a pesquisa de 24/12/2026 achou
 **Estouro repetido: "quem mora e cuida da casa da herança fica com ela"** (Virlo)
 | Perfil | Seguidores | Visualizações | Vezes |
 |---|---|---|---|
@@ -47,30 +81,6 @@ a fórmula cuida do formato; este arquivo escolhe a ideia. No canal de referênc
 - **Os virais prometem demais.** Em 30/09/2026 o STJ noticiou que morar muitos anos no imóvel da família não basta: negou a usucapião a um casal (filha e genro) que estava lá havia 29 anos (4ª Turma, AREsp 2.983.084). É possível só em caso excepcional: posse exclusiva, como dono, pelo prazo da lei e sem oposição.
 - **Histórias de fazenda** rodam forte com o "dono verdadeiro" revelado: "O vaqueiro que era o verdadeiro patrão", 1,4 milhão e 6.037 comentários.
 - **Limites:** amostra do que o Virlo já tinha; não mostra retenção, e a maior parte é TikTok.
-
-## 4. Aprender com cada vídeo
-Antes de postar, anote a nota do crivo. Com 7 dias, anote visualizações, compartilhamentos e retenção (só o editor vê). Depois de 5 vídeos, compare: item que não separa acerto de erro sai do crivo.
-
-| Vídeo | Nota | 7 dias |
-|---|---|---|
-| E se toda terra que você pisasse virasse sua? | não medida antes de postar | a preencher |
-| E se a terra escrevesse o nome do dono? | 16 | a preencher |
-
-## 5. Banco de ideias (24/12/2026)
-| Ideia | Dor de onde sai | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | Nota |
-|---|---|---|---|---|---|---|---|---|---|---|
-| **E se a terra escrevesse o nome do dono de verdade?** | irmão que ficou × que foi embora | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | **16** |
-| E se a herança só abrisse a porteira pra quem ajudou? | mesma | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 1 | 14 |
-| E se todo negócio de boca aparecesse escrito no céu? | contrato verbal | 1 | 2 | 2 | 1 | 2 | 2 | 2 | 1 | 13 |
-| E se a cerca voltasse sozinha pro lugar certo? | vizinho que avança | 1 | 2 | 2 | 1 | 2 | 1 | 2 | 1 | 12 |
-| E se a sua terra só obedecesse quem trabalhou nela? | mesma | 2 | 1 | 1 | 2 | 2 | 2 | 1 | 1 | 12 |
-| E se você achasse petróleo no quintal? | "achei petróleo no meu terreno, e agora?" | 1 | 2 | 2 | 1 | 1 | 0 | 2 | 2 | 11 |
-| E se o seu pai voltasse por um dia pra dividir a herança? | inventário | 2 | 2 | 1 | 1 | 1 | 2 | 1 | 1 | 11 |
-| E se você achasse ouro na sua terra? | "se eu achar ouro na minha terra é meu" | 1 | 2 | 2 | 0 | 1 | 0 | 2 | 2 | 10 |
-| E se ninguém nunca pudesse mentir no cartório? | escritura e venda dupla | 1 | 1 | 0 | 1 | 2 | 1 | 1 | 1 | 8 |
-| E se o boi contasse quem roubou? | ladrão de gado | 1 | 1 | 2 | 0 | 1 | 1 | 1 | 1 | 8 |
-
-Reservas: "negócio de boca no céu" e "petróleo no quintal" (este rende também no molde "Você sabia").
 
 ## Fontes
 - Virlo, buscas e comentários de 24/12/2026; autocomplete do Google e do YouTube, 24/12/2026.

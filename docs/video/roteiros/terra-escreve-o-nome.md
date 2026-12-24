@@ -1,4 +1,4 @@
-# "E se a terra escrevesse o nome do dono de verdade?" (roteiro v3, 24/12/2026, aguardando aprovação do editor)
+# "E se a terra escrevesse o nome do dono de verdade?" (roteiro v3, 24/12/2026, substituído por `um-palmo-por-noite.md`)
 
 **Um trabalho, dois vídeos:** Instagram, cerca de 75 s; Shorts, só as falas "as duas", até 59 s.
 

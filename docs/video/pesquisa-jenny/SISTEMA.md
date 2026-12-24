@@ -26,17 +26,15 @@ Medir: `python3 tools/video/ritmo_obstaculos.py falas.json` (alvo de 6 por minut
 | Obstáculo | cada um muda a imagem: lugar, tamanho ou objeto | hipótese nossa |
 | Ritmo de corte | **sem dado**; siga o nosso padrão de plano | indisponível |
 
-## Prompt 1: gerador de ideias
+## Prompt 1: gerador de ideias (versão 2)
 ```
-Tema: {tema}. Público: {público}.
-1. Liste 5 dores com prova: busca real no autocomplete e 3 perfis em que o assunto estourou. Sem prova, escreva "sem prova".
-2. Para cada dor, leia comentários e escreva a briga: lado A e lado B, os dois com razão.
-3. Gere 100 premissas em uma frase. Proibido copiar criador, personagem ou cena existente.
-4. Dê 0, 1 ou 2 em: obstáculos que a ideia gera sozinha (escreva 4; se não conseguir, 0), personagem próximo com papel, 1º quadro claro sem som, fácil para uma criança, novidade, dor provada, briga justa.
-5. Elimine as que têm 0 em obstáculos ou menos de 2 em 1º quadro.
-6. Nota = soma ponderada (0,40; 0,33; 0,23; 0,25; 0,26; 0,23; 0,23) sobre o máximo, em 100. É prioridade, não previsão.
-7. Das 10 melhores: 5 ganchos cada, 2 formas de antecipar o fim e 2 desfechos. Escolha uma combinação e diga por quê.
+Tema: {tema}. Público: {público}. Fatos com fonte: {fatos}.
+1. Gere 20 premissas: "E se você [coisa proibida], escondido de [alguém próximo], [um pouco de cada vez]?". No máximo 3 da mesma família.
+2. Para cada uma: motivo que se perdoa, objeto que se desenha, como a pessoa descobre, resposta inesperada dela.
+3. Escreva 6 problemas em escada, cada um causado pelo conserto do anterior. Não saiu? Elimine.
+4. NÃO dê nota. Embaralhe com 2 ideias antigas e entregue a 3 leitores que não sabem a origem.
 ```
+Motivo e números: `docs/video/SISTEMA_IDEIAS.md`.
 
 ## Prompt 2: gerador de roteiro
 ```
@@ -56,7 +54,7 @@ Cada obstáculo muda lugar, tamanho ou objeto. Nada passa na frente do personage
 ```
 
 ## Demonstração no agro
-`IDEIAS-100.md` tem 100 premissas; 18 foram eliminadas por não se entenderem no 1º quadro. Ganchos para três reservas:
+`docs/video/SISTEMA_IDEIAS.md` tem 100 premissas; 18 foram eliminadas por não se entenderem no 1º quadro. Ganchos para três reservas:
 
 **E se a casa do pai só abrisse com todos os irmãos juntos?** Obstáculos: um irmão mora longe, outro não fala com ninguém, o terceiro vendeu a chave, chega o comprador.
 1. E se a casa do seu pai só abrisse com todos os irmãos na porta?

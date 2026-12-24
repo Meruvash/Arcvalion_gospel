@@ -1,0 +1,23 @@
+[
+ {"id": 1, "quem": "narrador", "batida": "GANCHO", "b": true, "texto": "E se você roubasse a terra do vizinho, um palmo por noite?", "imagem": "Noite de lua. Você, na ponta dos pés, abraçado a um mourão; ao fundo, a janela do vizinho acesa"},
+ {"id": 2, "quem": "narrador", "batida": "DESEJO", "obstaculo": 1, "b": true, "texto": "O seu poço secou. E a mina d'água do seu Tonico fica a trinta palmos da cerca. Trinta noites.", "imagem": "O balde sobe com poeira; do outro lado da cerca, a água brilha"},
+ {"id": 3, "quem": "narrador", "batida": "ESCONDER", "obstaculo": 1, "texto": "Primeira noite: você muda a cerca. Mas fica o buraco do mourão.", "imagem": "De manhã, uma fila de buracos no chão, à vista de todo mundo"},
+ {"id": 4, "quem": "narrador", "batida": "ESCONDER", "obstaculo": 1, "b": true, "texto": "Você tampa com um pé de couve. Mas a vaca dele adora couve.", "imagem": "A fila de buracos vira fila de couves; uma cabeça de vaca entra no quadro"},
+ {"id": 5, "quem": "narrador", "batida": "PIORA", "obstaculo": 1, "b": true, "texto": "Enquanto você muda a cerca, ela passa pra comer. Pronto: agora você roubou uma vaca.", "imagem": "Você finca o mourão, orgulhoso; a vaca mastiga do seu lado"},
+ {"id": 6, "quem": "tonico", "batida": "QUASE", "obstaculo": 1, "b": true, "texto": "Vizinho, viu a minha Mimosa?", "imagem": "Seu Tonico na cerca, de chapéu na mão"},
+ {"id": 7, "quem": "narrador", "batida": "QUASE", "b": true, "texto": "E ela muge, bem atrás de você.", "imagem": "O seu sorriso trava; o focinho aparece por cima do seu ombro"},
+ {"id": 8, "quem": "narrador", "batida": "MENTIRA", "b": true, "so_instagram": true, "texto": "Você diz que essa é outra. E passa a noite pintando mancha na vaca.", "imagem": "Você, de pincel e lampião; a vaca marrom ficando malhada"},
+ {"id": 9, "quem": "narrador", "batida": "MENTIRA", "obstaculo": 1, "b": true, "so_instagram": true, "texto": "De manhã, ele faz carinho nela. E a mão sai branca de tinta.", "imagem": "De perto: a palma da mão branca. Ele olha a mão, olha você e não diz nada"},
+ {"id": 10, "quem": "tonico", "batida": "CERCO", "obstaculo": 1, "b": true, "texto": "Tem ladrão por aqui. Hoje você vigia a cerca comigo?", "imagem": "Ele entrega um lampião na sua mão"},
+ {"id": 11, "quem": "narrador", "batida": "CERCO", "b": true, "texto": "Última noite: o ladrão está de guarda. E o ladrão é você.", "imagem": "Duas cadeiras lado a lado, de frente para a cerca"},
+ {"id": 12, "quem": "narrador", "batida": "ÚLTIMO PALMO", "obstaculo": 1, "b": true, "texto": "O seu Tonico ronca. Só que bem em cima do último palmo.", "imagem": "O chapéu no rosto dele; os pés da cadeira na linha da cerca"},
+ {"id": 13, "quem": "narrador", "batida": "ÚLTIMO PALMO", "b": true, "texto": "Você carrega o homem, com cadeira e tudo. Finca o mourão. A água é sua.", "imagem": "Você, tremendo, com o velho no colo; depois, de joelhos na água"},
+ {"id": 14, "quem": "tonico", "batida": "FLAGRA", "obstaculo": 1, "b": true, "texto": "Trinta palmos. Eu contei, toda noite.", "imagem": "No reflexo da água, seu Tonico em pé atrás de você"},
+ {"id": 15, "quem": "narrador", "batida": "VIRADA", "b": true, "texto": "Ele enche um copo d'água. E te dá.", "imagem": "A mesma mão, ainda manchada de branco, segurando o copo"},
+ {"id": 16, "quem": "tonico", "batida": "VIRADA", "b": true, "texto": "A água eu te dava. Era só pedir.", "imagem": "O rosto dele, sem raiva"},
+ {"id": 17, "quem": "narrador", "batida": "FINAL", "b": true, "texto": "Depois, ele te entrega a cavadeira.", "imagem": "A cavadeira troca de mão"},
+ {"id": 18, "quem": "tonico", "batida": "FINAL", "b": true, "texto": "Agora volta. Um palmo por noite. E a vaca, hoje.", "imagem": "A fila de couves até lá longe; a Mimosa olha para você"},
+ {"id": 19, "quem": "editor", "batida": "LEI", "texto": "Mudar a cerca pra tomar terra do vizinho é crime: até seis meses de detenção, e multa.", "imagem": "Dr. Pelicioni na cerca; você, ao fundo, cavando de volta"},
+ {"id": 20, "quem": "narrador", "batida": "PERGUNTA", "b": true, "texto": "E a sua cerca, está no lugar certo?", "imagem": "Do alto: a cerca torta entre as duas terras"},
+ {"id": 21, "quem": "editor", "batida": "ASSINATURA", "texto": "Eu sou o Dr. Pelicioni, advogado. Me segue pra proteger a sua terra.", "imagem": "Dr. Pelicioni de frente"}
+]

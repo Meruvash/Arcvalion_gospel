@@ -78,6 +78,9 @@ A amostra não aponta uma fórmula única. Mediana de desempenho entre parêntes
 3. **Teste de curiosidade** (0,65; n=11): "será que funciona?". Bom de entender, com pouca complicação.
 4. **Desafio contra a meta** (0,29; n=15): foi o grupo mais fraco.
 
+## O padrão da ideia (acrescentado em 24/12/2026)
+Dois leitores cegos classificaram as 84 ideias. Fazer algo **escondido de uma pessoa que pode descobrir** (n=13): mediana 3,5 contra 0,8 (razão das médias 4,8, de 2,4 a 9,1; p=0,001; sem anúncios, 3,5 e p=0,006). Limite de dinheiro ou tempo não separa. A hipótese nasceu destes mesmos dados: precisa de confirmação fora deles. Tabela em `dados/ideia_tracos.csv`; classificação em `dados/ideia_classificacao.csv` (1 = os dois leitores, 0,5 = um só).
+
 ## Mudança que a amostra não representa
 Desde o fim de 2025 o canal virou volume: quase todos os 4.147 vídeos são clipes curtos, muitos com o mesmo título. Ela mesma fala em 20 publicações ou mais por dia em 2026. Esta pesquisa estuda as histórias, que são o que serve para nós.
 
@@ -91,4 +94,4 @@ Desde o fim de 2025 o canal virou volume: quase todos os 4.147 vídeos são clip
 - **63 variáveis testadas.** Fora obstáculos e anúncio, trate tudo como hipótese.
 
 ## Arquivos
-`pesquisa-jenny-hoyos.xlsx` (tudo em abas) ou `dados/*.csv`: censo, histórias, narrativa, visual, repostagens, estatística, confiabilidade e correlação. `modelo.json` para agentes. `SISTEMA.md` com geração de ideias, roteiro, storyboard, vídeo longo e teste. `IDEIAS-100.md` com a demonstração no agro.
+`pesquisa-jenny-hoyos.xlsx` (tudo em abas) ou `dados/*.csv`: censo, histórias, narrativa, visual, repostagens, estatística, confiabilidade e correlação. `modelo.json` para agentes. `SISTEMA.md` com geração de ideias, roteiro, storyboard, vídeo longo e teste. `docs/video/SISTEMA_IDEIAS.md` com o motor de ideias.
