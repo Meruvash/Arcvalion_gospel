@@ -120,29 +120,45 @@ A premissa é imaginação, como no canal de referência. A pesquisa escolhe **q
 
 ## Publicação
 **Título do YouTube:** E se toda terra que você pisasse virasse sua?
+**Alternativas:** "E se todo chão que você pisasse fosse seu? O preço ninguém conta" · "Você pisou, a terra é sua: e a conta também"
 
-**Legenda:**
+**Legenda do Instagram:**
+```
+E se toda terra que você pisasse virasse sua? 👢🌱
 
+Parece sonho. Mas terra nunca vem sozinha: vem com o passado dela junto.
+
+O que o povo mais pergunta, e o vídeo responde 👇
+🌳 Mata derrubada de forma ilegal por outro? Quem recupera é o dono de hoje.
+🔗 Terra hipotecada pode ser vendida? Pode. Mas a hipoteca vai junto.
+📄 Imposto atrasado? Passa pra quem compra, se a quitação não estiver na escritura.
+🏠 Quem mora de favor vira dono? Não. Mas quem mora e planta como dono, por 5 anos, sem ninguém reclamar, em até 50 hectares e sem ter outro imóvel, pode pedir a usucapião.
+
+✅ Antes de comprar, confere a matrícula no cartório e o embargo no site do Ibama.
+
+💬 E você, ia querer esse dom? Conta aqui.
+📲 Manda pra quem está pensando em comprar terra.
+
+Quem compra terra compra o passado dela. Me segue pra proteger o que é seu. Dúvida? Direct aberto.
+
+Fontes: Lei 12.651/2012, art. 2º, § 2º; Código Civil, arts. 1.208, 1.239, 1.419 e 1.475; Código Tributário Nacional, art. 130 (textos consultados em 24/12/2026). História de ficção, conteúdo informativo: cada caso tem seus detalhes.
+
+#agro #agronegocio #produtorrural #fazenda #sitio #terra #direitoagrario #usucapiao #campo #matricula
+```
+
+**Descrição do YouTube Shorts** (só o que está na versão curta):
+```
 E se toda terra que você pisasse virasse sua? Parece sonho. Mas terra nunca vem sozinha.
 
-O que o povo mais pergunta, e o vídeo responde:
+Mata derrubada de forma ilegal por outro: quem recupera é o dono de hoje.
+Quem mora de favor não vira dono. Mas quem mora e planta como dono, por 5 anos, sem ninguém reclamar, em até 50 hectares e sem ter outro imóvel, pode pedir a usucapião.
 
-• Quem mora de favor vira dono? Não. Mas quem mora e planta como dono, por cinco anos, sem ninguém reclamar, em até 50 hectares e sem ter outro imóvel, pode pedir a usucapião.
-• Terra hipotecada pode ser vendida? Pode. A hipoteca vai junto.
-• Imposto atrasado? Passa para quem compra, se a quitação não estiver na escritura.
-• Mata derrubada de forma ilegal por outro? Quem recupera é o dono de hoje.
+E você, ia querer esse dom? Conta nos comentários.
 
-Antes de comprar, confere a matrícula no cartório e o embargo no site do Ibama.
+Fontes: Lei 12.651/2012, art. 2º, § 2º; Código Civil, arts. 1.208 e 1.239 (textos consultados em 24/12/2026). História de ficção, conteúdo informativo: cada caso tem seus detalhes.
 
-E você, ia querer esse dom? Conta aqui nos comentários.
-
-Me segue pra proteger o que é seu.
-
-Fontes: Código Civil, arts. 1.208, 1.239, 1.419 e 1.475; Código Tributário Nacional, art. 130; Lei 12.651/2012, art. 2º, § 2º. Conteúdo informativo: cada caso tem seus detalhes.
-
-#agro #produtorrural #direitoagrario #terra #usucapiao
-
-(No Shorts, tire da legenda a hipoteca e o imposto: essas falas só estão no Instagram.)
+#agro #produtorrural #direitoagrario #usucapiao #Shorts
+```
 
 ## Produção
 Blender em todos os planos (`tools/video/blender-cenas/`), bocas pelo Rhubarb Lip Sync, personagens e cenário da `tools/video/biblioteca/`. Narrador Marcio (eleven_multilingual_v2, atempo 1,08), Dr. Pelicioni no clone (S neutro, atempo 1,04), vizinho Roberto Barbieri, morador Jairo Moraes e filho João Pedro (eleven_v3). Trilha agronejo nova para cada versão.

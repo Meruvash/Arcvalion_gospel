@@ -405,6 +405,7 @@ Mandar sempre junto com o vídeo:
 - estilos ainda em estudo;
 - licença das imagens que não foram feitas em código;
 - **legenda do Instagram**, pronta para colar (pedido do editor, 12/11/2026):
+  - vai na mensagem de TODA entrega, inclusive versão corrigida e aprovação (cobrado pelo editor em 24/12/2026), em bloco de copiar e no formato de `roteiros/heranca-irmao-vendeu.md`;
   - gancho na 1ª linha e fatos só da fonte, com os números do vídeo;
   - pergunta para comentários e chamada para compartilhar;
   - "Me segue" e "Direct aberto" para dúvidas, sem prometer resultado, sem preço e sem "contrate"
