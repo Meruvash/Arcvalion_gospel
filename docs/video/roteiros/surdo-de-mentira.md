@@ -1,4 +1,4 @@
-# "E se você fingisse que é surdo pra quem quer tomar a sua fazenda?" (24/12/2026; vale a v4, no fim, aguardando aprovação do editor)
+# "E se você fingisse que é surdo pra quem quer tomar a sua fazenda?" (24/12/2026; vale a v4, no fim, aprovada)
 
 60 s no áudio-guia. Substitui o roteiro da procuração do filho. **Pedido do editor:** "Esperteza dá certo e engaja bem mais, o foco sempre tem que ser proteger o produtor rural". Aqui quem é esperto é o produtor, e quem cai é o golpista.
 
@@ -142,7 +142,7 @@ Três leitores de IA leram uma vez só e recontaram a história (teste de compre
 - Lei 8.935/1994, art. 8º: a escolha do tabelião de notas é livre, onde quer que as partes morem ou o bem esteja. Câmara: https://www2.camara.leg.br/legin/fed/lei/1994/lei-8935-18-novembro-1994-349616-normaatualizada-pl.html
 - Código Penal, art. 171 (estelionato), para a legenda.
 
-## Versão 4 (três correções da auditoria), aguardando aprovação
+## Versão 4 (três correções da auditoria), **aprovada pelo editor em 24/12/2026**
 59 s no áudio-guia: cabe inteira no Shorts e no Instagram.
 1. **Por quem ele luta:** "a fazenda que você guardou pra sua neta". A neta aparece no começo, no café e na piscada final.
 2. **O golpista chegando:** a caminhonete corta a conversa com o advogado e chega à porteira, com um relógio na tela (24, 20, 16, 15, 0 horas).
@@ -186,3 +186,42 @@ Três leitores de IA leram uma vez só e recontaram a história (teste de compre
 **10 batem, 1 em parte, 1 não conferido.** Os itens 2, 5 e 6 dependem da imagem, que ainda não foi feita. A duração continua maior que a dela (fala de 37 s, 127 palavras).
 
 **Teste de compreensão:** um leitor novo recontou a história certa e disse que nenhuma fala impede de entender. Depois dele, clareei as falas 3 e 5.
+
+## Publicação
+**Título do YouTube:** E se você fingisse que é surdo pra salvar a sua fazenda?
+**Alternativas:** "O golpista achou que o velho era surdo" · "Assinou procuração sem ler? Rasgar o papel não resolve"
+
+**Legenda do Instagram:**
+```
+E se você fingisse que é surdo pra salvar a sua fazenda? 👂🌾
+
+Ele assinou um papel achando que era do banco. Era uma procuração pra vender a fazenda dele.
+
+O que pouca gente sabe 👇
+📄 Procuração que diz que pode VENDER dá esse poder a quem está com ela.
+✂️ Rasgar a sua cópia não cancela nada.
+🏛️ Dá pra cancelar (a lei chama de revogar), mas ele pode procurar outro cartório: a escolha do tabelião de notas é livre.
+📞 Se só o golpista for avisado, o comprador que não sabia de nada, de boa-fé, pode ficar protegido. Por isso é preciso avisar também quem vai comprar.
+
+⚠️ Nem toda procuração se cancela do mesmo jeito. Cada caso tem seus detalhes: procura um advogado no mesmo dia.
+
+💬 Você já assinou algum papel sem ler? Conta aqui.
+📲 Manda pro seu pai, pro seu avô, pra quem confia demais.
+
+Me segue pra proteger a sua terra. Dúvida? Direct aberto.
+
+Fontes: Código Civil, arts. 661, § 1º, 682, I, e 686; Lei 8.935/1994, art. 8º (textos consultados em 24/12/2026). História de ficção, conteúdo informativo.
+
+#agro #produtorrural #fazenda #sitio #procuracao #golpe #direitoagrario #idoso #terra #campo
+```
+
+**Descrição do YouTube Shorts:**
+```
+Ele assinou um papel sem ler. Era uma procuração pra vender a fazenda. Rasgar a cópia não resolve: é preciso cancelar e avisar também o comprador.
+
+Você já assinou algum papel sem ler? Conta nos comentários.
+
+Fontes: Código Civil, arts. 661, § 1º, 682, I, e 686; Lei 8.935/1994, art. 8º (textos consultados em 24/12/2026). História de ficção, conteúdo informativo: cada caso tem seus detalhes.
+
+#agro #produtorrural #procuracao #golpe #Shorts
+```
