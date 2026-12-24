@@ -1,0 +1,134 @@
+{
+ "versao": "1.0",
+ "data": "2026-12-24",
+ "aviso": "Prioridade de revisão, não previsão. O modelo não validou fora da amostra (rho 0,11 no teste cronológico).",
+ "amostra": {
+  "censo": 4147,
+  "historias": 205,
+  "codificadas": 84,
+  "com_transcricao": 76
+ },
+ "evidencia": [
+  {
+   "id": "obstaculos_por_minuto",
+   "rho": 0.4,
+   "ic95": [
+    0.17,
+    0.6
+   ],
+   "fracos": 3.25,
+   "medios": 4.03,
+   "fortes": 6.06,
+   "alvo": 6,
+   "minimo": 4,
+   "confianca": "media"
+  },
+  {
+   "id": "personagem_com_papel",
+   "rho": 0.33,
+   "ic95": [
+    0.11,
+    0.51
+   ],
+   "confianca": "media"
+  },
+  {
+   "id": "historia_b_aparicoes",
+   "rho": 0.27,
+   "ic95": [
+    0.04,
+    0.48
+   ],
+   "alvo": 3,
+   "confianca": "media"
+  },
+  {
+   "id": "primeiro_quadro_claro",
+   "rho": 0.23,
+   "ic95": [
+    0.02,
+    0.42
+   ],
+   "confianca": "baixa"
+  },
+  {
+   "id": "anuncio",
+   "rho": -0.32,
+   "ic95": [
+    -0.53,
+    -0.08
+   ],
+   "confianca": "alta"
+  }
+ ],
+ "habitos_sem_associacao": {
+  "fim_gancho_s": [
+   2.0,
+   3.0,
+   5.2
+  ],
+  "duracao_fala_s": [
+   32.3,
+   37.2,
+   42.1
+  ],
+  "palavras_por_minuto": [
+   189,
+   207,
+   230
+  ],
+  "payoff_pct": [
+   87,
+   92.7,
+   95.2
+  ],
+  "sobra_apos_payoff_s": [
+   1.8,
+   3.3,
+   4.5
+  ],
+  "flesch_kincaid": [
+   1.6,
+   2.7,
+   4.1
+  ],
+  "focos_primeiro_quadro": [
+   2,
+   3,
+   3
+  ]
+ },
+ "indisponivel": [
+  "cortes_por_minuto",
+  "primeiro_corte",
+  "zoom",
+  "movimento_de_camera",
+  "retencao",
+  "impressoes"
+ ],
+ "pesos_ideia": {
+  "obstaculos": 0.4,
+  "personagem": 0.33,
+  "novidade": 0.26,
+  "facilidade": 0.25,
+  "primeiro_quadro": 0.23,
+  "dor_provada": 0.23,
+  "briga_justa": 0.23
+ },
+ "eliminar_se": {
+  "obstaculos": "==0",
+  "primeiro_quadro": "<2"
+ },
+ "esquema_fala": {
+  "id": "int",
+  "quem": "str",
+  "batida": "str",
+  "texto": "str",
+  "obstaculo": "0|1|2",
+  "b": "bool",
+  "so_instagram": "bool",
+  "inicio_s": "float",
+  "imagem": "str",
+  "funcao_imagem": "antecipar|confirmar|contrastar|provocar|resolver"
+ }
+}

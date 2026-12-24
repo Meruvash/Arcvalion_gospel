@@ -1,0 +1,85 @@
+cod,id,titulo,ordem,views,outlier,grupo,ad,q1_pessoas,q1_objetos,q1_focos,q1_rosto_pct,q1_objeto_pct,q1_plano,q1_texto_palavras,q1_acao_incomum,q1_clareza,q1_objeto_do_titulo,q1_expressao,cenarios,brilho,saturacao,contraste,cor,bordas
+J01,7OkZ0lQ-XCQ,Can Costco Samples Make You Full?,4073,24000000,1.6,medio,0,1,2,2,28.0,2.0,close,3,0,6,1,neutra,2,58.684,27.647,64.865,46.877,9.838
+J02,0quUTYi-cRY,$5 Mother's Day Gift,4086,16000000,0.97,medio,0,1,2,3,3.0,25.0,medio,2,0,8,1,alegria,2,62.383,50.902,61.293,65.667,6.841
+J03,rwkBEPCGmvA,Rock Paper Scissors Food Challenge 🏃‍♀️,4017,4900000,0.467,medio,0,2,9,3,2.0,10.0,aberto,0,1,8,1,neutra,2,66.406,54.989,74.948,110.648,10.998
+J04,nXk8hIBpHDg,I Tried the Facial Cold Plunge Trend 🥶,3925,478000,0.18,baixo,0,1,2,2,2.0,7.0,medio,8,0,6,1,neutra,1,52.661,43.59,56.358,79.241,16.03
+J05,4j5qa3FEMGY,$5 Valentine's Gift,4095,3300000,0.174,baixo,0,1,1,2,4.0,25.0,medio,2,0,6,1,neutra,4,56.744,42.724,52.774,74.327,17.846
+J06,H2iEuRqcWhM,I Ate Chocolate for the FIRST Time 🍫,3927,25000000,10.87,alto,0,2,2,3,3.0,2.0,medio,7,0,7,1,alegria,1,52.233,44.317,58.597,56.099,10.249
+J07,5jrQzJANTbI,#ad I Speedran Olympic Sports #Paris2024,4009,359000,0.05,baixo,1,1,1,3,1.0,1.0,aberto,5,1,6,0,alegria,1,67.566,40.27,49.913,59.649,23.185
+J08,nFQ5YWvVn_w,How I Got BANNED from Costco!,3951,2700000,0.844,medio,0,1,8,4,2.0,20.0,medio,6,1,4,0,alegria,1,53.137,43.451,58.805,61.489,15.621
+J09,crYw22NbdbY,I Tested the Weirdest Saving Hacks,4049,5300000,0.716,medio,0,1,1,2,1.0,8.0,aberto,2,0,4,0,alegria,3,60.116,13.681,57.001,20.206,22.308
+J10,mQ9csmiROvg,Can You Cook Steak in a Toaster?,3985,4700000,0.79,medio,0,1,2,3,2.0,7.0,aberto,8,1,10,1,alegria,1,61.328,42.771,53.838,57.677,13.97
+J11,Nap8tWKgyR4,Mr.Beast on a Budget | Ep.3,4035,44000000,4.0,alto,0,2,4,4,5.0,18.0,medio,5,1,8,1,surpresa,1,53.576,27.061,60.929,54.321,13.942
+J12,omuKPyOHG7w,I Stole and Returned Christmas From My Friends (@JustJulesOG @JeremiahColeyOG @JillianColeyOG ),3979,9400000,2.806,alto,0,3,1,2,4.0,15.0,medio,11,0,6,1,alegria,2,71.688,36.385,70.932,77.634,6.723
+J13,AI4IQDfoUVo,I Stole and Returned Christmas,4053,86000000,13.543,alto,0,2,2,3,3.0,14.0,medio,2,0,7,1,alegria,4,52.831,39.219,71.448,59.211,10.95
+J14,uXmvPTiYtvI,Why Day Traders Don't Work 8 Hours Straight,4139,602000,0.082,baixo,0,1,0,1,14.0,0.0,close,2,0,1,0,alegria,1,51.856,40.037,80.498,48.229,7.322
+J15,dFbCa67kQcY,Private Chef of a Famous YouTuber 👩‍🍳,3955,440000,0.16,baixo,0,1,3,3,1.0,4.0,aberto,8,0,6,1,surpresa,1,64.078,59.521,68.457,91.253,9.573
+J16,j10js-oWQ0o,What Does $1 Get You Around the World? 💸🌎,3926,372000,0.14,baixo,0,1,2,3,9.0,14.0,medio,3,0,8,1,alegria,3,54.76,47.476,51.785,82.661,20.921
+J17,LkbBCLcrOaI,How to Get Free Chicken Sandwiches,4111,24000000,1.92,alto,0,0,2,3,0.0,14.0,aberto,1,0,5,1,sem_rosto,3,44.66,19.644,56.404,48.584,6.963
+J18,X38i9WwL_wU,Drink a Mystery Milkshake,4023,24000000,2.286,alto,0,2,3,4,3.0,7.0,medio,3,1,9,1,surpresa,1,62.919,24.758,64.595,67.558,5.546
+J19,qvQEe_Fxa0E,How to Eat Oreos! 🍪,3994,438000,0.071,baixo,0,1,2,2,14.0,4.0,close,0,1,7,1,neutra,1,53.232,50.815,59.909,73.168,12.423
+J20,H-Y3Rcu6U7M,I Tested the Instant Ice Hack 🧊,3929,1500000,0.566,medio,0,0,1,1,0.0,32.0,close,0,0,4,1,sem_rosto,3,55.688,36.152,44.691,60.694,9.838
+J21,d0pQ9zuFEGw,Watermelon Jello Hack,3990,55000000,9.91,alto,0,2,3,3,3.0,14.0,medio,0,1,7,1,alegria,2,61.674,54.973,56.358,94.541,13.231
+J22,Jsl8e8kfXm4,Could I Make It in the NFL? #NFLPartner,3970,254000,0.066,baixo,1,1,1,3,2.0,5.0,aberto,7,0,8,1,neutra,1,54.137,47.738,39.35,85.873,14.262
+J23,JjaWf29DmvQ,Luxury vs Regular Thrift Shop,4039,2000000,0.19,baixo,0,1,4,4,0.3,18.0,aberto,7,0,5,1,alegria,3,55.6,17.925,47.805,25.502,8.855
+J24,R7KrqOHIZCg,"#ad Paris Olympic Venues, But They Keep Getting Crazier 🤯 #paris2024",4007,452000,0.054,baixo,1,1,0,4,24.0,0.0,close,9,0,3,0,surpresa,4,70.968,26.199,67.922,50.767,6.789
+J25,8LDAF6C_aMo,I Disguised Fast Food as Homemade 🤫,4044,37000000,3.524,alto,0,1,3,3,5.0,16.0,medio,7,1,9,1,neutra,2,60.202,34.624,61.341,46.398,15.071
+J26,eiZrVwSFtuA,$5 Movie Theater,4088,15000000,0.811,medio,0,1,1,3,7.0,6.0,medio,1,0,4,1,neutra,4,54.489,32.121,55.719,55.494,12.967
+J27,cAhRFpsSBvk,What Does $10 Get You In Miami?,4058,24000000,3.529,alto,0,1,1,3,3.0,2.0,aberto,3,0,8,1,alegria,4,63.375,25.454,68.811,42.069,15.957
+J28,hqdvrS_7yHM,Which NFL Mascot has the Best Dance Moves? #NFLpartner,3967,453000,0.193,baixo,1,1,1,3,1.0,27.0,aberto,8,1,8,1,alegria,1,61.348,49.652,59.657,84.283,15.13
+J29,-IE-aru8Oc0,What Happens When You Eat Healthy? #DreamScreenAI #Sponsored,3946,307000,0.096,baixo,1,1,"['pilha de rosquinhas', 'monte de batata frita', 'cenoura', 'brócolis']",3,4.0,16.0,medio,0,1,5,0,alegria,2,64.769,53.403,56.237,92.427,17.368
+J30,ARA3WZC188A,Can I Get on the NFL Jumbotron? #NFLpartner,3966,14000000,8.0,alto,1,1,"['telão', 'estádio lotado', 'campo']",3,2.0,8.0,medio,8,0,9,1,alegria,1,61.004,40.264,76.164,75.725,18.224
+J31,i46uz9ceF1Q,I Survived the Cheapest Hotel,4079,18000000,1.161,medio,0,1,"['cama', 'travesseiro']",2,5.0,30.0,medio,1,0,3,1,neutra,3,60.872,19.868,54.476,40.736,2.668
+J32,E_sy0f13Jfo,I Tried Garage Sale Flipping and Made $____,4091,41000000,2.412,alto,0,1,"['mesas de objetos usados', 'caixas', 'luminária']",3,1.0,18.0,aberto,2,0,7,1,neutra,4,51.008,26.387,57.237,49.288,19.576
+J33,-P87KeWKpyo,I Cooked Dinner with a Blindfold 👩‍🍳,3931,278000,0.121,baixo,0,2,"['venda', 'faca', 'pimentão', 'brócolis', 'chapéu de chef']",3,5.0,12.0,medio,6,1,10,1,neutra,1,60.312,32.89,64.642,67.413,13.127
+J34,qsI19KEV7tY,I Gave Frozen Food to a Critic @DanCookedIt,4015,25000000,2.577,alto,0,1,"['recipiente de comida', 'prato branco']",2,4.0,12.0,medio,8,1,7,1,neutra,1,65.662,53.279,60.825,68.479,11.4
+J35,f_Y06rjn_4Q,How Much Ice Cream Can You Get for $1?,4033,18000000,1.636,medio,0,1,"['copo de sorvete', 'máquina de sorvete']",2,4.0,7.0,medio,9,0,10,1,surpresa,1,63.582,20.35,71.655,38.323,9.843
+J36,cKSQQKaF5yM,Thrift Stores are UNDERRATED,4090,13000000,0.765,medio,0,1,['fachada do brechó'],2,1.0,25.0,aberto,2,0,5,1,alegria,2,57.608,25.008,65.008,35.927,9.392
+J37,AHHoRzP93G4,My Mom Embarrassed Me In Front of a Celebrity,3961,4700000,3.76,alto,0,1,"['tortilha', 'potes de ingredientes', 'prato', 'chapéu de chef']",3,3.0,18.0,medio,9,1,4,0,neutra,1,56.857,48.637,69.028,59.789,15.473
+J38,inToNxn68XI,What Does $1 Get You at Starbucks?,4041,76000000,8.539,alto,0,1,"['nota de 1 dólar', 'cardápio do drive-thru', 'logo Starbucks']",3,6.0,8.0,close,7,0,9,1,neutra,1,52.931,25.999,65.051,48.519,6.258
+J39,KDJtRk9pYow,I Cooked My Moms Last Meal 👩‍🍳,3939,1500000,0.577,medio,0,1,"['balcão de carnes', 'bandejas de carne']",2,2.0,45.0,medio,6,0,5,1,neutra,3,47.23,27.27,78.323,37.966,15.032
+J40,1J_aOgGxQjU,I NEED 1 MORE 𝗦𝗨𝗕𝗦𝗖𝗥𝗜𝗕𝗘𝗥!,4031,5100000,0.392,baixo,0,2,"['balão vermelho gigante', 'placar de inscritos na TV', 'escada', 'confete']",4,1.0,4.0,aberto,3,1,8,1,surpresa,1,56.48,26.828,76.289,37.886,11.16
+J41,jNiVMmQ0eKk,Homemade Crumbl Cookie Prank,3954,6000000,2.182,medio,0,2,"['cookie', 'caixa rosa da Crumbl']",3,5.0,7.0,medio,9,1,8,1,neutra,1,52.845,59.093,56.477,87.19,12.34
+J42,5GYi9kzsxVg,I Disguised Homemade Food as a Restaurant! 👩‍🍳🤫,4037,3200000,0.291,baixo,0,1,"['fachada Cheesecake Factory', 'frigideira com comida', 'chapéu de chef']",3,1.0,15.0,aberto,4,1,8,1,neutra,3,64.617,36.808,62.117,77.913,12.508
+J43,RiBg314c3Mk,How To ACTUALLY Sell a Pen,4101,5300000,0.286,baixo,0,1,['caneta azul'],2,3.0,1.0,medio,8,0,7,1,surpresa,1,65.981,19.003,72.68,31.378,11.137
+J44,Uo8JhoefXSw,$5 Birthday Gift,4078,3000000,0.194,baixo,0,2,"['abraço', 'vestido estampado']",2,4.0,,medio,1,0,4,0,alegria,2,60.662,34.226,59.644,59.882,11.144
+J45,2i_aBrVpZ24,#ad I Built a Secret Room (GONE WRONG),4004,47000000,7.899,alto,1,1,"['martelo', 'parede vazia']",2,1.0,1.0,aberto,5,1,7,0,sem_rosto,1,74.162,28.639,62.04,44.18,3.578
+J46,NvCer5i5cSw,I Threw a Party with $10,4051,1200000,0.159,baixo,0,6,"['placar de inscritos na TV', 'balões', 'lança-confetes']",4,1.0,8.0,aberto,2,1,8,1,alegria,2,56.628,36.748,72.071,55.671,12.042
+J47,qv1HW71As_U,How Much Does the Silver Play Button Cost?,4099,18000000,0.973,medio,0,1,"['placa de prata', 'placas de ouro']",4,3.0,12.0,medio,3,0,8,1,surpresa,3,51.278,24.802,64.85,42.917,5.187
+J48,T6lhYvYVGps,Which Scream is Real? 😱,3982,22000000,4.731,alto,0,2,"['bolo escrito 100K', 'contador na TV']",4,7.0,11.0,medio,4,0,6,0,surpresa,1,62.181,36.227,71.39,59.175,11.991
+J49,sYPN-f2oxyU,You Can Get Unlimited Bagels for Free,4116,10000000,1.036,medio,0,0,['bagels'],1,0.0,75.0,close,1,0,3,1,sem_rosto,4,59.364,78.33,42.267,74.523,0.962
+J50,9fgvd6UyQ0s,I Tried Dropshipping for ONE Week #shorts,4137,6700000,0.912,medio,0,1,['maço de notas de 100 dólares'],1,0.0,45.0,close,1,0,4,0,sem_rosto,1,47.385,25.538,41.085,38.492,0.803
+J51,o7a9hx-Pqyo,Who Can Sneak More Food Into the Movies? @yoangelolo,4019,15000000,1.429,medio,0,1,"['fachada do cinema AMC', 'jaqueta', 'fantasia de Homem-Aranha']",3,1.0,6.0,aberto,8,1,7,0,surpresa,3,66.523,32.862,53.472,64.277,13.002
+J52,dsQ5Ns1NWrw,Do You Get More Food Using a Celebrity’s Name?,4034,7800000,0.65,medio,0,1,"['hambúrguer', ""fachada do McDonald's""]",3,3.0,5.0,medio,9,0,8,1,neutra,2,69.006,23.122,71.665,41.231,10.738
+J53,Q3w5XHcqjXU,$5 Father’s Day Gift,4082,34000000,2.0,alto,0,2,"['sacola de presente rosa', 'pai de cara fechada']",2,2.0,28.0,medio,2,0,8,1,raiva,2,57.334,49.955,59.822,91.463,9.279
+J54,LbmBeKpOPxo,$1 Boba vs Cafe,4068,59000000,6.178,alto,0,1,['copo gigante de boba'],2,14.0,32.0,close,2,1,8,1,surpresa,2,59.126,35.595,49.034,44.021,6.539
+J55,aQTwywuA_Ug,Watermelon Cake Hack,3988,5800000,1.018,medio,0,2,"['melancia', 'faca']",2,3.0,11.0,medio,0,1,7,1,neutra,1,62.711,55.952,53.144,97.295,17.193
+J56,aj8Tb-80xY8,Bed in Pool Prank Gone Wrong!,3996,590000,0.086,baixo,0,2,"['colchão inflável na piscina', 'faca', 'travesseiro e lençol']",3,2.0,24.0,aberto,0,1,9,1,neutra,1,70.675,45.214,69.158,105.039,10.184
+J57,ZTi7lMk9pDc,I Ate Dinner in the Bathroom?!,3978,8300000,4.256,alto,0,1,3,2,3.0,3.0,medio,7,1,7,1,alegria,1,63.901,30.818,57.663,64.749,8.201
+J58,CwfMTdFO2Y8,"#ad Anything You Draw, I’ll Buy #notionpartner",4026,6900000,0.575,medio,1,2,2,2,1.0,4.0,aberto,5,0,6,1,alegria,3,55.808,24.904,69.639,46.415,24.125
+J59,xSMnfsD1niA,How Much Money Do Magicians Make?,4094,28000000,1.556,alto,0,2,1,2,14.0,7.0,medio,0,0,6,1,neutra,3,60.754,30.525,61.028,56.089,10.391
+J60,J07LsBHEpyA,$700/Day Charging Scooters #Shorts,4132,1900000,0.259,baixo,0,1,1,2,13.0,8.0,close,1,0,2,0,alegria,1,43.003,21.708,54.977,31.8,3.488
+J61,9zC8g5f57vU,Do Movie Theaters Care If You Bring Food?,4069,16000000,1.524,medio,0,1,3,3,1.0,3.0,aberto,3,1,7,1,neutra,3,52.14,39.679,58.342,53.258,11.032
+J62,yvcIi9Bm2Mw,Nobody Did the Dishes 🧼🍽 | Ep.1,3919,14000000,6.087,alto,0,3,4,3,4.0,18.0,medio,6,0,9,1,raiva,1,53.435,40.623,62.021,63.832,15.493
+J63,xkAYLnIsfX4,#ad Are Starbucks Zodiac Drinks Real?,4020,1100000,0.105,baixo,1,1,5,3,1.0,4.0,aberto,8,0,7,1,neutra,1,55.886,30.179,67.972,48.48,20.458
+J64,sDEMbryWGMU,Allergy-Free Pasta #ad,3950,440000,0.138,baixo,1,2,2,3,6.0,4.0,medio,0,0,8,1,alegria,1,57.693,41.743,59.67,75.88,10.84
+J65,mlDnZER5wyM,Doctor Reviews What I Eat! @Paulsaladinomd,3933,2500000,1.667,medio,0,2,1,3,2.0,2.0,medio,4,0,4,0,alegria,1,53.258,26.638,71.789,33.446,10.418
+J66,8NBbdq1MwIg,How to Get Free Thanksgiving Meal,4105,10000000,0.571,medio,0,1,3,4,5.0,20.0,medio,1,0,4,1,neutra,4,68.37,15.462,41.754,25.958,9.005
+J67,sg4hxSrxnuU,"I Surprised My Mom with $1,000 #ad",4042,770000,0.073,baixo,1,2,3,3,5.0,8.0,medio,2,1,9,1,surpresa,2,63.413,15.716,69.119,21.414,9.684
+J68,cJgaYUxIx7I,"Turning $0.01 Into $1,000 Trading Stocks - Day 2",4127,580000,0.079,baixo,0,1,1,3,8.0,1.0,close,3,0,2,0,neutra,1,69.671,17.743,64.377,39.753,9.327
+J69,eSG_Ce1vy3M,Is the Cheapest First Class Seat Worth It?,4060,23000000,3.046,alto,0,1,1,2,12.0,15.0,medio,3,0,4,1,neutra,3,41.378,34.222,64.702,29.917,6.096
+J70,gsXgM6WLJsg,"Turning $100 Into $1,000 Trading Stocks | Ep.1",4119,1000000,0.104,baixo,0,1,1,2,30.0,5.0,close,1,0,4,1,alegria,1,60.551,35.793,49.909,65.061,1.343
+J71,TQ9v_hJgPhw,Can You Break an Unbreakable Cup?,4024,9400000,0.783,medio,0,1,3,2,3.0,2.0,medio,6,1,8,1,alegria,3,61.314,15.297,73.879,29.749,8.481
+J72,xA3e8o2Bxvc,#ad I Started a Clothing Brand with $0,4077,1800000,0.12,baixo,1,2,4,3,8.0,25.0,medio,2,1,5,0,alegria,3,59.748,40.511,64.088,71.468,9.127
+J73,qSVzkFsmud8,$5 Big Mac,3953,16000000,5.818,alto,0,1,2,3,3.0,8.0,medio,3,1,9,1,alegria,3,62.662,41.909,64.384,78.751,16.299
+J74,IJqKl6C5Gsg,I Tricked My Mom Into Eating a VEGAN Burger 🍔,3937,839000,0.466,medio,0,1,2,2,2.0,7.0,medio,4,0,5,1,tristeza,1,46.494,51.46,54.039,69.778,14.01
+J75,HO_MYuMRnyw,How Long Does It Take Popcorn to Pop?,3975,454000,0.114,baixo,0,1,2,2,3.0,5.0,medio,9,1,7,1,alegria,1,59.457,61.525,53.844,101.595,14.593
+J76,IrUHUa4QY7s,$0.99 Coffee from McDonalds | Save Money with McDonalds App,4123,22000000,3.165,alto,0,1,1,2,40.0,38.0,close,1,0,4,1,neutra,3,70.432,40.817,44.484,48.61,2.1
+J77,M9xayUXYDqM,$1 Frappuccino vs Starbucks,4097,43000000,2.324,alto,0,0,2,2,0.0,14.0,medio,2,0,8,1,sem_rosto,3,64.959,28.187,65.2,51.089,12.429
+J78,q-MbpGTDLsI,Dubai Chocolate at Home 🍫,3947,18000000,6.102,alto,0,2,1,2,9.0,18.0,medio,0,1,8,1,alegria,1,54.053,47.036,51.149,61.253,9.687
+J79,HvWQyTo5Tdk,Healthy Donuts 🍩,3922,2100000,0.792,medio,0,1,2,2,6.0,3.0,medio,0,0,6,1,alegria,1,46.735,44.136,61.284,48.297,11.339
+J80,3iOlYJ8iTb8,I Threw a Party with ONLY $20,4098,34000000,1.889,alto,0,1,2,2,4.0,7.0,medio,7,0,8,1,neutra,1,67.272,35.358,58.06,65.144,7.186
+J81,2bUGfvgK_84,Strawberry Milkshake 🍓🥛@SpendingMan,3945,33000000,12.0,alto,0,2,2,2,3.0,3.0,medio,2,0,8,1,alegria,1,45.917,58.375,56.56,71.044,11.748
+J82,atC_3KYodbc,Studying Until the Ice Melts 🧊,4021,11000000,1.048,medio,0,1,3,3,2.0,5.0,medio,5,1,7,1,alegria,1,68.417,51.762,53.643,136.833,3.613
+J83,aG6smTtYWiM,"What’s Cheaper, Walmart or Target?",4032,10000000,0.714,medio,0,1,2,3,2.0,12.0,medio,5,0,9,1,neutra,3,68.332,27.359,62.874,53.669,9.322
+J84,mtw1GBODpUM,"Turning $100 Into $1,000 Trading Stocks | Ep.4",4115,298000,0.022,baixo,0,1,1,2,4.0,17.0,medio,1,0,6,1,neutra,1,54.406,15.398,61.534,25.802,6.338

@@ -117,6 +117,7 @@ Personagem, lugar, dom, objeto plantado, evento do palco, gesto e tom. A batida 
 ## 10. Conferência obrigatória antes de mostrar o roteiro (editor, 24/12/2026)
 `python3 tools/video/formula_roteiro.py conferir falas.json` (e `curta` para o Shorts) compara o roteiro com a faixa dos cinco vídeos: 10 posições, 4 medidas de linguagem e a pergunta no fim. As falas levam o campo `batida`.
 - **Aprova:** Instagram com 10 de 10 posições; Shorts sem nenhuma "FORA" (até meia frase de folga, porque uma frase pesa 4% do texto); linguagem 4 de 4.
+- **Ritmo:** marque os obstáculos nas falas e rode `python3 tools/video/ritmo_obstaculos.py falas.json` (pesquisa de 24/12/2026: obstáculo por minuto é o que mais acompanhou o sucesso).
 - **O que a conta garante:** que o roteiro tem o formato. **O que não garante:** o sucesso. O vídeo fraco do canal tem 6 das 10 posições dentro da faixa, e cada um dos cinco bons, comparado só com os outros quatro, fica na mesma média. Quem decide é a ideia (seção 5).
 
 Ferramenta: `python3 tools/video/formula_roteiro.py plano 90` e `python3 tools/video/formula_roteiro.py medir roteiro.txt 90`.

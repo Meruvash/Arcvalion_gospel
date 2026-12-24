@@ -14,6 +14,8 @@ a fórmula cuida do formato; este arquivo escolhe a ideia. No canal de referênc
 6. **Passe no crivo (seção 2).** Só segue com 13 de 16 e sem zero nos itens 3 e 5.
 7. **Monte a embalagem antes do roteiro:** título, capa e primeiro quadro. Se os três não contam a ideia sem explicação, a ideia volta.
 
+**Pesquisa que mede o ritmo (24/12/2026):** `pesquisa-jenny/RELATORIO.md`. Antes de aprovar uma ideia, escreva 6 obstáculos que ela gera sozinha; no roteiro, meça com `python3 tools/video/ritmo_obstaculos.py falas.json` (alvo de 6 por minuto, mínimo de 4). Geração de 100 ideias, roteiro, storyboard e vídeo longo: `pesquisa-jenny/SISTEMA.md`.
+
 ## 2. Crivo da ideia (0 a 2 em cada item)
 | # | Pergunta | 2 pontos |
 |---|---|---|
