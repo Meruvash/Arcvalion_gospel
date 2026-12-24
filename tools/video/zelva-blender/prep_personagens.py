@@ -26,13 +26,15 @@ for _ in range(1500): risco(t,rng.integers(0,N),rng.integers(0,N),rng.integers(6
 for _ in range(500):
     x,y,r=rng.integers(0,N),rng.integers(0,N),rng.integers(3,8); cv2.ellipse(t,(int(x),int(y)),(int(r),int(r*.7)),0,0,360,(96,130,206),-1,cv2.LINE_AA); cv2.ellipse(t,(int(x),int(y)),(int(r),int(r*.7)),0,0,360,(26,26,58),1,cv2.LINE_AA)
 cv2.imwrite("tx/terra.png",t)
-# Dr. Pelicioni falando: as quatro bocas com o mesmo recorte
-caixa=None
-for n in("dr_a","dr_b","dr_c","dr_d"):
-    im=cv2.imread(f"img/{n}.png").astype(np.float32); b,g,r=cv2.split(im); k=g-np.maximum(b,r); al=np.clip(1-(k-18)/90,0,1); al=cv2.GaussianBlur(cv2.erode(al,np.ones((3,3))),(0,0),.7); g=np.minimum(g,np.maximum(b,r)*1.02); o=np.dstack([b,g,r,al*255])
-    if caixa is None: ys,xs=np.where(al>.5); caixa=(ys.min()-6,1530,max(0,xs.min()-6),xs.max()+7)
-    o=o[caixa[0]:caixa[1],caixa[2]:caixa[3]]; cv2.imwrite(f"tx/{n}.png",o.astype(np.uint8))
-    if n=="dr_a":
-        a=(np.pad(o[...,3],((0,300),(0,0)),mode="edge")>128).astype(np.uint8); d=cv2.distanceTransform(a,cv2.DIST_L2,5)[:o.shape[0]]; h=o.shape[0]; z=np.sqrt(np.clip(d/(h*.10),0,1)); z=cv2.GaussianBlur(z,(0,0),h*.010)
-    np.save(f"tx/{n}_z.npy",z); print(n,o.shape)
+# Dr. Pelicioni: duas poses, quatro bocas cada. Tudo alinhado pelos óculos e na mesma escala de cabeça.
+def verde(n):
+    im=cv2.imread(f"img/{n}.png").astype(np.float32); b,g,r=cv2.split(im); k=g-np.maximum(b,r); al=np.clip(1-(k-18)/90,0,1); al=cv2.GaussianBlur(cv2.erode(al,np.ones((3,3))),(0,0),.7); g=np.minimum(g,np.maximum(b,r)*1.02); return np.dstack([b,g,r,al*255])
+def cabeca(o):   # topo e eixo da cabeça, largura na altura das orelhas
+    a=o[...,3]>128; y0=int(np.where(a.any(1))[0][0]); L=[(np.where(a[y])[0]) for y in range(y0+60,y0+260)]; w=[l[-1]-l[0] for l in L]; k=int(np.argmax(w[:170])); return y0,(L[k][0]+L[k][-1])/2,w[k]
+ref=cabeca(verde("dr_a2"))
+for suf in("","2"):
+    y0,x0,w0=cabeca(verde("dr_a"+suf)); e=ref[2]/w0; M=np.float32([[e,0,700-x0*e],[0,e,30-y0*e]]); print(suf,y0,x0,w0,round(e,3))
+    for n in "abcd":
+        o=verde(f"dr_{n}{suf}"); o[...,:3]*=o[...,3:]/255; o=cv2.warpAffine(o,M,(1400,1500),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_CONSTANT); a=o[...,3:]/255; o[...,:3]=np.where(a>.004,o[...,:3]/np.maximum(a,.004),0); cv2.imwrite(f"tx/dr_{n}{suf}.png",np.clip(o,0,255).astype(np.uint8))
+    al=(np.pad(o[...,3],((0,300),(0,0)),mode="edge")>128).astype(np.uint8); d=cv2.distanceTransform(al,cv2.DIST_L2,5)[:1500]; z=cv2.GaussianBlur(np.sqrt(np.clip(d/150,0,1)),(0,0),15); z=(z+z[:,::-1])/2; np.save(f"tx/dr{suf}_z.npy",z)
 corta("k_do2")

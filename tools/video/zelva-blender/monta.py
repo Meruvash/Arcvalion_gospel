@@ -16,7 +16,7 @@ def leg():
     F=json.load(open("falas.json")); TX=(F[0]["texto"]+" "+F[6]["texto"]).split(); w=json.load(open("w.json")); k=next((k for k in range(len(w)-1) if w[k][0].lower()=="má" and w[k+1][0].lower().startswith("fé")),None); w=w if k is None else w[:k]+[["má-fé",w[k][1],w[k+1][2]]]+w[k+2:]; assert len(w)==len(TX),(len(w),len(TX)); L=[];c=[]
     for t,(x,a,b) in zip(TX,w):
         c.append((t,a,b))
-        if len(c)==3 or t[-1] in ".?!,:": L.append([" ".join(q[0] for q in c),c[0][1],c[-1][2]]); c=[]
+        if len(c)==3 or t[-1] in ".?!,:" or t=="construiu": L.append([" ".join(q[0] for q in c),c[0][1],c[-1][2]]); c=[]
     for a,b in zip(L,L[1:]+[[0,N/24,0]]): a[2]=min(b[1]-.03,a[2]+.35)
     return L
 def ler(i):
