@@ -1,0 +1,18 @@
+[
+ {"id": 1, "quem": "narrador", "texto": "E se você fingisse que é surdo pra salvar a sua fazenda?", "pausa": 0.15, "imagem": "Mesa do café: você com a mão na orelha, piscando para a câmera; ao lado, o golpista ri", "som": "normal"},
+ {"id": 2, "quem": "narrador", "texto": "Um golpista fez você assinar um papel. Você achou que era do banco, mas era uma procuração. Com ela, ele pode vender a sua fazenda no seu lugar.", "pausa": 0.15, "imagem": "O papel cresce; a palavra VENDER aparece; a fazenda ganha uma placa de vendida", "som": "\"Mas\" sobe"},
+ {"id": 3, "quem": "narrador", "texto": "Então você rasga a sua, achando que resolveu. Mas ele tem a outra, e vai vender amanhã.", "pausa": 0.2, "imagem": "Os pedaços no chão; a outra, inteira, no bolso dele. Tela: FALTA 1 DIA", "som": "rápido"},
+ {"id": 4, "quem": "narrador", "texto": "Então você corre pro Dr. Pelicioni.", "pausa": 0.15, "imagem": "O escritório; ele lê o papel até o fim", "som": "curto"},
+ {"id": 5, "quem": "editor", "texto": "Cancelar, a gente cancela hoje. Mas ele pode vender em outro cartório, pra alguém que não sabe de nada. Tem que avisar o comprador.", "pausa": 0.2, "imagem": "Ele carimba CANCELADA; no mapa, vários cartórios acendem e uma cadeira de comprador com um ponto de interrogação", "som": "firme"},
+ {"id": 6, "quem": "produtor", "texto": "Mas quem é o comprador?", "pausa": 0.2, "imagem": "Você, sem chão", "som": "baixo"},
+ {"id": 7, "quem": "editor", "texto": "Só o golpista sabe. Ele já te acha velho e bobo? Então deixa ele achar que você é surdo.", "pausa": 0.4, "imagem": "Dr. Pelicioni sorri de canto", "som": "baixo, de plano"},
+ {"id": 8, "quem": "narrador", "texto": "Então você chama o golpista e o sócio dele pra um café, com a mão na orelha. E ele nem cochicha, fala alto na sua frente:", "pausa": 0.12, "imagem": "Você serve o café; os dois se olham e riem", "som": "rápido"},
+ {"id": 9, "quem": "golpista", "texto": "O velho tá surdo! Amanhã eu vendo tudo pro Osmar, lá em Vila Nova!", "pausa": 0.2, "imagem": "Tela: OSMAR · VILA NOVA", "som": "debochado"},
+ {"id": 10, "quem": "produtor", "texto": "Novela? Eu gosto!", "pausa": 0.4, "imagem": "Você, simpático, mostra a televisão", "som": "alto, inocente"},
+ {"id": 11, "quem": "narrador", "texto": "Na mesma hora, o Dr. Pelicioni cancela a procuração, e liga pro Osmar.", "pausa": 0.2, "imagem": "Dr. Pelicioni com o carimbo numa mão e o telefone na outra", "som": "rápido"},
+ {"id": 12, "quem": "narrador", "texto": "De manhã, o golpista entra no cartório de Vila Nova. Mas quem tá na cadeira do comprador não é o Osmar.", "pausa": 2.2, "imagem": "SEM FALA: a cadeira de costas gira devagar: é o Dr. Pelicioni", "som": "lento; depois, o maior silêncio"},
+ {"id": 13, "quem": "editor", "texto": "O Osmar não vem. A procuração foi cancelada, e a polícia já foi avisada.", "pausa": 0.3, "imagem": "Ele põe o papel carimbado na mesa", "som": "calmo"},
+ {"id": 14, "quem": "golpista", "texto": "Mas quem te contou? O velho é surdo!", "pausa": 0.35, "imagem": "Ele vira para você, devagar", "som": "nervoso"},
+ {"id": 15, "quem": "produtor", "texto": "Hein?", "pausa": 0.5, "imagem": "A mão na orelha e a piscada do 1º quadro", "som": "1 palavra, e corta"},
+ {"id": 16, "quem": "editor", "texto": "Eu sou o Dr. Pelicioni, advogado. Assinou sem ler? Procura um advogado no mesmo dia. Me segue pra proteger a sua terra.", "pausa": 0.3, "imagem": "Dr. Pelicioni e você na porteira", "som": "firme"}
+]

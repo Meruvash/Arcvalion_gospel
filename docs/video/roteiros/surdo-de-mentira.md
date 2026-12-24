@@ -1,4 +1,4 @@
-# "E se você fingisse que é surdo pra quem quer tomar a sua fazenda?" (24/12/2026; vale a v2, no fim, aguardando aprovação do editor)
+# "E se você fingisse que é surdo pra quem quer tomar a sua fazenda?" (24/12/2026; vale a v3, no fim, aguardando aprovação do editor)
 
 60 s no áudio-guia. Substitui o roteiro da procuração do filho. **Pedido do editor:** "Esperteza dá certo e engaja bem mais, o foco sempre tem que ser proteger o produtor rural". Aqui quem é esperto é o produtor, e quem cai é o golpista.
 
@@ -51,7 +51,7 @@
 - História inventada. O homem não representa empresa nem profissão. Surdez não é motivo de riso: quem passa vergonha é quem subestima o produtor.
 - Procuração para assinar escritura também precisa ser pública (art. 657): na imagem, o homem leva o papel pronto e quer levar o produtor ao cartório.
 
-## Versão 2 (pedido do editor: o advogado no centro), aguardando aprovação
+## Versão 2 (pedido do editor: o advogado no centro), substituída: faltou clareza
 67 s no áudio-guia. **O que mudou:** o produtor já assinou a procuração e tenta resolver sozinho (rasga a cópia, liga para o homem): não adianta. Só o Dr. Pelicioni sabe que cancelar não basta e que falta avisar o comprador. Por isso o disfarce de surdo é plano dele.
 **Teste:** tire o Dr. Pelicioni e a fazenda é vendida.
 
@@ -84,3 +84,60 @@
 - **Exceções, para a legenda:** a revogação não resolve todo caso (procuração em causa própria ou ligada a negócio já em andamento; art. 686, parágrafo único). Por isso o fecho manda procurar um advogado.
 
 **Encurtar para o Shorts:** hoje passa de 60 s. Cortes possíveis: falas 7 e 15.
+
+## Versão 3 (pedido do editor: clareza e auditoria da Jenny), aguardando aprovação
+67 s no áudio-guia, 233 palavras.
+
+| Tempo | Voz | Fala | Imagem | Som |
+|---|---|---|---|---|
+| 0.1 | NARRADOR | E se você fingisse que é surdo pra salvar a sua fazenda? | Mesa do café: você com a mão na orelha, piscando para a câmera; ao lado, o golpista ri | normal |
+| 2.6 | NARRADOR | Um golpista fez você assinar um papel. Você achou que era do banco, mas era uma procuração. Com ela, ele pode vender a sua fazenda no seu lugar. | O papel cresce; a palavra VENDER aparece; a fazenda ganha uma placa de vendida | "Mas" sobe |
+| 9.3 | NARRADOR | Então você rasga a sua, achando que resolveu. Mas ele tem a outra, e vai vender amanhã. | Os pedaços no chão; a outra, inteira, no bolso dele. Tela: FALTA 1 DIA | rápido |
+| 13.1 | NARRADOR | Então você corre pro Dr. Pelicioni. | O escritório; ele lê o papel até o fim | curto |
+| 14.9 | DR. PELICIONI | Cancelar, a gente cancela hoje. Mas ele pode vender em outro cartório, pra alguém que não sabe de nada. Tem que avisar o comprador. | Ele carimba CANCELADA; no mapa, vários cartórios acendem e uma cadeira de comprador com um ponto de interrogação | firme |
+| 21.2 | VOCÊ | Mas quem é o comprador? | Você, sem chão | baixo |
+| 23.0 | DR. PELICIONI | Só o golpista sabe. Ele já te acha velho e bobo? Então deixa ele achar que você é surdo. | Dr. Pelicioni sorri de canto | baixo, de plano |
+| 27.4 | NARRADOR | Então você chama o golpista e o sócio dele pra um café, com a mão na orelha. E ele nem cochicha, fala alto na sua frente: | Você serve o café; os dois se olham e riem | rápido |
+| 33.2 | GOLPISTA | O velho tá surdo! Amanhã eu vendo tudo pro Osmar, lá em Vila Nova! | Tela: OSMAR · VILA NOVA | debochado |
+| 39.5 | VOCÊ | Novela? Eu gosto! | Você, simpático, mostra a televisão | alto, inocente |
+| 42.3 | NARRADOR | Na mesma hora, o Dr. Pelicioni cancela a procuração, e liga pro Osmar. | Dr. Pelicioni com o carimbo numa mão e o telefone na outra | rápido |
+| 46.1 | NARRADOR | De manhã, o golpista entra no cartório de Vila Nova. Mas quem tá na cadeira do comprador não é o Osmar. | SEM FALA: a cadeira de costas gira devagar: é o Dr. Pelicioni | lento; depois, o maior silêncio |
+| 53.4 | DR. PELICIONI | O Osmar não vem. A procuração foi cancelada, e a polícia já foi avisada. | Ele põe o papel carimbado na mesa | calmo |
+| 57.2 | GOLPISTA | Mas quem te contou? O velho é surdo! | Ele vira para você, devagar | nervoso |
+| 59.9 | VOCÊ | Hein? | A mão na orelha e a piscada do 1º quadro | 1 palavra, e corta |
+| 60.9 | DR. PELICIONI | Eu sou o Dr. Pelicioni, advogado. Assinou sem ler? Procura um advogado no mesmo dia. Me segue pra proteger a sua terra. | Dr. Pelicioni e você na porteira | firme |
+
+### Clareza: o que foi corrigido
+Três leitores de IA leram uma vez só e recontaram a história (teste de compreensão, não de gosto; a versão final, com os últimos ajustes, não foi relida).
+| Dúvida | Correção |
+|---|---|
+| O que é procuração? | explicada na mesma fala: "pode vender a sua fazenda no seu lugar" |
+| Se o cartório barra, por que achar o comprador? | ele pode vender em outro cartório |
+| Por que acreditaria na surdez? | "Ele já te acha velho e bobo?" |
+| Como cabe um telefone no ouvido? | o telefone saiu |
+| Por que cochicha, se acha que ele é surdo? | "ele nem cochicha, fala alto na sua frente" |
+| Quem é "o homem"? | agora é "golpista" |
+| Quando avisaram o Osmar? | falado: "cancela a procuração, e liga pro Osmar" |
+
+### Auditoria pelos padrões da Jenny
+| # | Padrão | Bate? | Onde, ou o que falta |
+|---|---|---|---|
+| 1 | A informação resolve o problema | sim | cancelar não basta, tem que avisar o comprador: é o que move a história |
+| 2 | 1º quadro é a cena final | em parte | a piscada abre e fecha, mas em lugares diferentes |
+| 3 | Mas, então, na mesma respiração | sim | 6 "mas" e 4 "então"; o conserto (rasgar) não resolve |
+| 4 | Nós sabemos o que o outro não sabe | sim | o golpista acha que ele é surdo |
+| 5 | O perigo se vê chegando | em parte | só "amanhã"; não se vê o golpista a caminho |
+| 6 | Placar na tela | em parte | FALTA 1 DIA aparece uma vez e não anda |
+| 7 | Última frase curta e inesperada | em parte | "Hein?" cumpre, mas a assinatura vem depois, 6 s; ela corta na hora |
+| 8 | Piada dentro do passo | sim | "Vila Nova" vira "Novela? Eu gosto!" |
+| 9 | O motivo é uma pessoa | **não** | falta dizer por quem ele luta pela terra |
+| 10 | Silêncio na resposta | sim | 2,2 s enquanto a cadeira gira, aos 77% (nela, de 59% a 88%) |
+| 11 | No aperto, os personagens falam | sim | as três falas do cartório |
+| 12 | A voz sobe no "mas" e cai na piada | não conferido | depende do ouvido do editor |
+
+**Resultado: 6 batem, 4 em parte, 1 não bate, 1 não conferido.** Fora dos padrões: a duração. Ela conta em 37 s e 127 palavras (mediana); aqui são 67 s e 233.
+
+### Lei
+- Código Civil, arts. 661, § 1º, 682, I, e 686 (ver v2).
+- Lei 8.935/1994, art. 8º: a escolha do tabelião de notas é livre, onde quer que as partes morem ou o bem esteja. Câmara: https://www2.camara.leg.br/legin/fed/lei/1994/lei-8935-18-novembro-1994-349616-normaatualizada-pl.html
+- Código Penal, art. 171 (estelionato), para a legenda.
