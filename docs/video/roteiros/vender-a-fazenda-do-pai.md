@@ -52,3 +52,28 @@ Fontes: Câmara dos Deputados (textos do Código Civil e do Código Penal).
 - A venda só é possível porque o pai deu a procuração. O vídeo não ensina fraude: o disfarce falha e aparece como crime.
 - Procuração para assinar escritura também precisa ser pública (art. 657): vai na legenda do post.
 - História inventada. Voz do escrevente: a definir.
+
+## Versão 2 (etapa 3: comparação fala a fala com a Jenny), aguardando aprovação
+Cerca de 69 s, 247 palavras (a v1 tinha 80 s e 289). **O que mudou:** na v1 o Dr. Pelicioni parava a história cinco vezes para explicar; a Jenny nunca para. Agora ele está dentro dela, ao telefone, como o ajudante do J45, e cada resposta dele empurra a próxima cena. Ele nunca ajuda a esconder: diz não, avisa do crime e manda conversar com o pai.
+
+| # | Voz | Fala | Imagem |
+|---|---|---|---|
+| 1 | NARRADOR | E se você tentasse vender a fazenda do seu pai sem ele saber? | Você e o comprador apertam as mãos; atrás, o pai cochila na varanda |
+| 2 | NARRADOR | Ele tem oitenta anos, mas vive dizendo que dali só sai no caixão. Então você fecha um contrato na mesa do bar, e liga pro advogado. | O contrato embaixo do copo; você ao telefone, falando baixo |
+| 3 | DR. PELICIONI | Não vale. Terra só passa com escritura no cartório, e registro. | Dr. Pelicioni ao telefone. Tela: acima de 30 salários mínimos |
+| 4 | NARRADOR | Então você corre pro cartório. Mas eles querem ver o dono, então você leva o seu tio, de chapéu e bigode do seu pai. E o bigode cai no balcão. | O tio igualzinho; o bigode no balcão; a escrevente olha |
+| 5 | DR. PELICIONI | Isso é crime! Sem o seu pai, só com procuração dele. | Dr. Pelicioni se levanta da cadeira |
+| 6 | NARRADOR | Então você revira a gaveta, e acha uma, de quando ele operou o joelho. | A gaveta; pela janela, a caminhonete do pai entra na estrada |
+| 7 | DR. PELICIONI | Não serve. Tem que estar escrito nela que pode vender. | A lupa passa pelo papel: a palavra não está lá |
+| 8 | NARRADOR | Mas embaixo dela tem outra. E nessa está escrito. Feita há dez anos, no seu nome. | O dedo tira a poeira; você estranha; a caminhonete para |
+| 9 | DR. PELICIONI | E ele nunca cancelou? Então essa vale. Mas conversa com o seu pai! | Dr. Pelicioni, sério |
+| 10 | NARRADOR | Só que a maçaneta gira. Você pula a janela, e dá de cara com a sua mãe. | As botas do pai na porta; a mãe de braços cruzados |
+| 11 | DR. PELICIONI | Casado, quase sempre, só vende imóvel se o outro assinar. | A caneta na mão dela |
+| 12 | NARRADOR | Então você conta tudo. E ela assina, segurando o riso. Vendeu! Mas cadê o dinheiro? | O riso preso; sua conta: R$ 0,00 |
+| 13 | DR. PELICIONI | É do seu pai. Quem vende com procuração presta contas. | O dinheiro voa até o chapéu do pai |
+| 14 | NARRADOR | E ele já vem vindo, com o extrato na mão. | As botas no assoalho; o rosto só no fim |
+| 15 | PAI | Filho, essa procuração tá aí faz dez anos. Eu achei que você queria ficar! | O pai ri e chora; a mãe solta o riso |
+| 16 | NARRADOR | Na sua família, alguém já perguntou quem quer ficar com a terra? | Os três na varanda do 1º quadro |
+| 17 | DR. PELICIONI | Eu sou o Dr. Pelicioni, advogado. Me segue pra proteger a terra da sua família. | Dr. Pelicioni na porteira |
+
+Tela, para não perder a precisão: "acima de 30 salários mínimos" (fala 3); "CP, art. 307" (fala 5); "salvo separação absoluta" (fala 11).

@@ -1,0 +1,19 @@
+[
+ {"id": 1, "quem": "narrador", "texto": "E se você tentasse vender a fazenda do seu pai sem ele saber?", "imagem": "Você e o comprador apertam as mãos; atrás, o pai cochila na varanda"},
+ {"id": 2, "quem": "narrador", "texto": "Ele tem oitenta anos, mas vive dizendo que dali só sai no caixão. Então você fecha um contrato na mesa do bar, e liga pro advogado.", "imagem": "O contrato embaixo do copo; você ao telefone, falando baixo"},
+ {"id": 3, "quem": "editor", "texto": "Não vale. Terra só passa com escritura no cartório, e registro.", "imagem": "Dr. Pelicioni ao telefone. Tela: acima de 30 salários mínimos"},
+ {"id": 4, "quem": "narrador", "texto": "Então você corre pro cartório. Mas eles querem ver o dono, então você leva o seu tio, de chapéu e bigode do seu pai. E o bigode cai no balcão.", "imagem": "O tio igualzinho; o bigode no balcão; a escrevente olha"},
+ {"id": 5, "quem": "editor", "texto": "Isso é crime! Sem o seu pai, só com procuração dele.", "imagem": "Dr. Pelicioni se levanta da cadeira"},
+ {"id": 6, "quem": "narrador", "texto": "Então você revira a gaveta, e acha uma, de quando ele operou o joelho.", "imagem": "A gaveta; pela janela, a caminhonete do pai entra na estrada"},
+ {"id": 7, "quem": "editor", "texto": "Não serve. Tem que estar escrito nela que pode vender.", "imagem": "A lupa passa pelo papel: a palavra não está lá"},
+ {"id": 8, "quem": "narrador", "texto": "Mas embaixo dela tem outra. E nessa está escrito. Feita há dez anos, no seu nome.", "imagem": "O dedo tira a poeira; você estranha; a caminhonete para"},
+ {"id": 9, "quem": "editor", "texto": "E ele nunca cancelou? Então essa vale. Mas conversa com o seu pai!", "imagem": "Dr. Pelicioni, sério"},
+ {"id": 10, "quem": "narrador", "texto": "Só que a maçaneta gira. Você pula a janela, e dá de cara com a sua mãe.", "imagem": "As botas do pai na porta; a mãe de braços cruzados"},
+ {"id": 11, "quem": "editor", "texto": "Casado, quase sempre, só vende imóvel se o outro assinar.", "imagem": "A caneta na mão dela"},
+ {"id": 12, "quem": "narrador", "texto": "Então você conta tudo. E ela assina, segurando o riso. Vendeu! Mas cadê o dinheiro?", "imagem": "O riso preso; sua conta: R$ 0,00"},
+ {"id": 13, "quem": "editor", "texto": "É do seu pai. Quem vende com procuração presta contas.", "imagem": "O dinheiro voa até o chapéu do pai"},
+ {"id": 14, "quem": "narrador", "texto": "E ele já vem vindo, com o extrato na mão.", "imagem": "As botas no assoalho; o rosto só no fim"},
+ {"id": 15, "quem": "pai", "texto": "Filho, essa procuração tá aí faz dez anos. Eu achei que você queria ficar!", "imagem": "O pai ri e chora; a mãe solta o riso"},
+ {"id": 16, "quem": "narrador", "texto": "Na sua família, alguém já perguntou quem quer ficar com a terra?", "imagem": "Os três na varanda do 1º quadro"},
+ {"id": 17, "quem": "editor", "texto": "Eu sou o Dr. Pelicioni, advogado. Me segue pra proteger a terra da sua família.", "imagem": "Dr. Pelicioni na porteira"}
+]
