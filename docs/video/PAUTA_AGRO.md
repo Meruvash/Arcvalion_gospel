@@ -4,6 +4,9 @@ Pedido do editor (12/11/2026), depois de quatro roteiros seguidos sobre dívida 
 tratando do mesmo assunto em todos os vídeos". Esta política vale **antes** de qualquer roteiro da skill `video-agro` e
 está acima do hábito de procurar "o assunto da semana no crédito rural".
 
+
+> **Persona primeiro (editor, 24/12/2026):** dar preferência a temas de **empréstimo no banco e alongamento da dívida rural**. Testamento, herança e briga de família afastam o público que ele quer atrair. Vale também para o rodízio: contar o tema de banco com história e ângulo novo, nunca repetir o que foi mal.
+
 ## 0. Foco do editor (decisão de 17/11/2026, acima do resto deste arquivo)
 
 O editor trabalha com **direito do agronegócio de alto valor (high ticket)**. Os vídeos tratam só de:

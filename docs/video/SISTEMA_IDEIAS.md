@@ -89,3 +89,9 @@ Com 7 dias: visualizações, compartilhamentos e retenção (só o editor vê). 
 - STJ, notícia de 30/09/2026: https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/30092026-Ocupacao-prolongada-de-imovel-por-herdeiro-nao-basta-para-usucapiao.aspx
 - Berger e Milkman, "What Makes Online Content Viral?" (2012): https://faculty.wharton.upenn.edu/wp-content/uploads/2011/11/Virality.pdf
 - Método do estouro (texto de empresa que vende a ferramenta): https://1of10.com/blog/viral-youtube-video-ideas-outlier-method/
+
+## Rodada de 24/12/2026: banco e alongamento rural
+Primeiro a busca, depois a ideia. Foram 12 premissas (menos que as 20 da regra) e 2 leitores simulados.
+- **Venceu:** a seca levou a safra e o gerente jura que choveu, somada ao gerente fantasiado de espantalho (`roteiros/espantalho-do-banco.md`).
+- **Reservas:** para pegar o custeio, comprar seguro, consórcio, título e até a caneta (venda casada); empréstimo novo para pagar o velho (mata-mata).
+- **Aprendizado:** o produtor ri quando o ridículo é o banco e passa o dedo quando o ridículo é ele (morar no trator foi rejeitado). Trocadilho e "palavra mágica" soam a isca. Duas premissas fracas podem dar uma boa: uma traz a mentira, a outra a imagem.
