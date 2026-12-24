@@ -104,7 +104,7 @@ Tela, para não perder a precisão: "acima de 30 salários mínimos" (fala 3); "
 | 63.1 | NARRADOR | E na sua família, alguém já perguntou quem quer ficar com a terra? | Os três na varanda do 1º quadro | calmo |
 | 66.1 | DR. PELICIONI | Eu sou o Dr. Pelicioni, advogado. Me segue pra proteger a terra da sua família. | Dr. Pelicioni na porteira | firme |
 
-## Versão 4 (pedido do editor: ética e imagem de quem protege), aguardando aprovação
+## Versão 4 (pedido do editor: ética e imagem de quem protege), **descartada**: conclusão fraca e sem as regras da Jenny. Ver `surdo-de-mentira.md`
 77 s no áudio-guia. **O que mudou:** a venda escondida não acontece. O Dr. Pelicioni manda parar desde o disfarce, avisa que quem age escondido responde por isso, e no fim resolve com a família na mesa. O filho age por preocupação (o pai caiu do trator), rasga o contrato por vontade própria e conta a verdade.
 
 | Tempo | Voz | Fala | Imagem | Som |
