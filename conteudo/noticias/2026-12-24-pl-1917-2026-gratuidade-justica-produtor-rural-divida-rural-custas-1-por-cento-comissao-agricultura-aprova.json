@@ -1,0 +1,187 @@
+{
+ "slug": "pl-1917-2026-gratuidade-justica-produtor-rural-divida-rural-custas-1-por-cento-comissao-agricultura-aprova",
+ "data": "2026-12-24",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Projeto facilita justiça gratuita ao produtor que discute dívida rural e limita custas a 1%",
+ "lide": "A Comissão de Agricultura da Câmara aprovou o projeto de lei 1917/2026, do deputado Rodolfo Nogueira (PL-MS), que cria critérios para o produtor rural ter justiça gratuita em ações de prorrogação, renegociação e revisão de dívida rural. O texto ainda passa pelas comissões de Finanças e de Constituição e Justiça, informou a Agência Câmara.",
+ "por_que_importa": "Quem pede na Justiça o alongamento da dívida costuma pagar custas calculadas sobre o valor total do débito, o que pode travar o processo antes de começar. O projeto manda o juiz olhar o caixa do produtor, não só o valor da terra.",
+ "numeros": [
+  [
+   "1%",
+   "do valor da causa é o teto das custas se o juiz negar a gratuidade integral, com pagamento ao final ou parcelado",
+   "PL 1917/2026"
+  ],
+  [
+   "10%",
+   "da renda líquida anual: custas nesse patamar ou acima fazem presumir que o produtor não pode pagar",
+   "PL 1917/2026"
+  ]
+ ],
+ "corpo": [
+  "Pelo texto, presume-se que o produtor não tem como pagar as custas se comprovar frustração de safra ou dificuldade de vender a produção, emergência ou calamidade no município do imóvel, custas de 10% ou mais da renda líquida anual ou custas desproporcionais à sua liquidez. Ter terra e máquinas, por si só, não afasta o benefício: o juiz deve considerar a liquidez imediata e o fluxo de caixa.",
+  "A regra vale também para dívidas com fornecedores, cooperativas, revendas e tradings, inclusive as de Cédula de Produto Rural (CPR). O relator, Alceu Moreira (MDB-RS), recomendou a aprovação. Como tramita em caráter conclusivo, o projeto pode ir ao Senado sem passar pelo Plenário, se não houver recurso."
+ ],
+ "no_brasil": "Por enquanto nada muda: vale o Código de Processo Civil, que já permite pedir gratuidade, pagar custas parceladas ou só parte delas. O produtor que pretende discutir a dívida deve juntar desde o início prova do fluxo de caixa, da quebra de safra ou do decreto de calamidade.",
+ "critica": [
+  {
+   "fonte": "Alceu Moreira (MDB-RS), relator, à Agência Câmara",
+   "texto": "nas ações que envolvem renegociação de dívidas rurais, o valor da causa tende a refletir o montante total, e não a real capacidade econômica",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1328570-comissao-aprova-criterios-de-gratuidade-da-justica-para-produtores-rurais"
+  },
+  {
+   "fonte": "Rodolfo Nogueira (PL-MS), autor, à Agência Câmara",
+   "texto": "O produtor rural pode ser dono de uma área valiosa, mas não possuir recursos para arcar com as despesas de um processo sem comprometer a continuidade da atividade e o sustento da família",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1328570-comissao-aprova-criterios-de-gratuidade-da-justica-para-produtores-rurais"
+  }
+ ],
+ "para_quem": [
+  "Produtores com dívida rural em renegociação ou execução",
+  "Produtores de municípios em emergência ou calamidade"
+ ],
+ "nao_e_para": [
+  "Ainda não é lei; faltam duas comissões e o Senado"
+ ],
+ "veredito": "O projeto acerta num ponto concreto: patrimônio parado não paga custas. Produtor com terra e sem caixa, depois de uma safra quebrada, não pode ficar de fora da Justiça por causa da taxa. Vale a pressão para que avance em 2027.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: PL 1917/2026, texto e tramitação",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2617564",
+   "data": "11/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados: inteiro teor do PL 1917/2026",
+   "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3116222",
+   "data": "22/04/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Câmara: Comissão aprova critérios de gratuidade da justiça para produtores rurais",
+   "url": "https://www.camara.leg.br/noticias/1328570-comissao-aprova-criterios-de-gratuidade-da-justica-para-produtores-rurais",
+   "data": "11/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 56,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Acesso do produtor endividado à Justiça para alongar ou revisar a dívida rural"
+  },
+  "origem": {
+   "nome": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1328570-comissao-aprova-criterios-de-gratuidade-da-justica-para-produtores-rurais"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Alcança todo produtor que discute crédito rural, CPR ou dívida com fornecedor na Justiça"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Dívida rural e alongamento, eixo central da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Aprovado na Comissão de Agricultura em 11/12/2026; parecer publicado em 12/12"
+   },
+   "comprovacao": {
+    "pontos": 14,
+    "porque": "Inteiro teor do projeto e ficha de tramitação da Câmara"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Explicamos o que o produtor já pode pedir hoje pelo Código de Processo Civil"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 2
+   },
+   "criterios": [
+    "Utilidade: o que juntar ao pedir gratuidade (3)",
+    "Bolso: custas limitadas a 1% (3)",
+    "Documento primário: texto do projeto (2)",
+    "Ato de quem tem poder: comissão aprova (2)",
+    "Família e sustento no campo (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Comissão aprova critérios de gratuidade da justiça para produtores rurais",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Justiça",
+  "coleta": "2026-12-24",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "texto lido no inteiro teor; situação conferida na API de dados abertos da Câmara (aguarda relator na Comissão de Finanças)",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "se houve alteração do texto na comissão; a Agência Câmara indica aprovação do texto original"
+  },
+  "duplicidade": {
+   "grupo": "Dívida rural",
+   "itens": [
+    "PL 1917/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se o produtor rural tem direito a justiça gratuita para renegociar dívida",
+   "entidades": [
+    "Câmara dos Deputados",
+    "Comissão de Agricultura",
+    "Rodolfo Nogueira",
+    "Alceu Moreira",
+    "Código de Processo Civil"
+   ],
+   "termos": [
+    "justiça gratuita produtor rural",
+    "gratuidade da justiça dívida rural",
+    "custas processuais alongamento dívida rural"
+   ],
+   "atualizacao": "atualizar quando passar pela Comissão de Finanças"
+  },
+  "agro": {
+   "demanda": "Produtor que precisa ajuizar alongamento, revisão ou embargos e não tem caixa para as custas pode pedir gratuidade já pelo CPC",
+   "prazo": "Sem prazo fixo; depende do vencimento da dívida ou da execução em curso",
+   "quem": "Produtores rurais pessoa física e jurídica com dívida de crédito rural, CPR ou com fornecedores"
+  }
+ },
+ "descricao_seo": "PL 1917/2026 facilita justiça gratuita ao produtor rural que discute dívida e limita as custas a 1% do valor da causa. Veja o que muda.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do texto do projeto e da reportagem, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: situação do projeto conforme a Câmara; o texto deixa claro que ainda não é lei; a orientação cita só o que o CPC já prevê, sem prometer resultado; frases literais lidas na Agência Câmara. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-1917-2026-gratuidade-justica-produtor-rural-divida-rural-custas-1-por-cento-comissao-agricultura-aprova.jpg",
+  "credito": "Pieter Verhaert, No juiz de paz (1878), The Art Institute of Chicago",
+  "alt": "Pintura de Pieter Verhaert: um homem escreve à mesa enquanto outro espera sentado, de chapéu na mão, numa sala com janela",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/d36bfff3-6670-e3c8-c087-df4b51683b71/full/843,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/95613"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-24T02:37:52-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-24T02:37:52-03:00"
+}
