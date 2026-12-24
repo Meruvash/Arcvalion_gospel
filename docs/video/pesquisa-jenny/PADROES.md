@@ -32,8 +32,17 @@ Contador que vira $???.?? perto do fim (J11), preço por camada (J73), saldo que
 ## Padrão 9: o motivo é uma pessoa, em uma frase
 A avó gasta demais (J54), a mãe acha pequeno (J73), o pai é difícil de agradar (J53), a família vai ganhar de volta o que perdeu (J13).
 
+## Padrão 10: ela corre, e se cala na hora da resposta
+Entre as frases, a pausa típica é de 0,2 s. Na resposta, o silêncio: 6,5 s enquanto o crítico mastiga (J34), 4,8 s enquanto a mãe olha o quadro (J45), 3,7 s na mordida impossível (J73), 2,3 s na entrega do presente da mãe (J13), 2 s na primeira garfada (J25). Ficam entre 59% e 88% do vídeo. **Contra:** J57, J53, J61 e J47 não têm silêncio grande.
+
+## Padrão 11: no aperto, o narrador some e os personagens falam
+Falas de 1 a 4 palavras: "What?", "Hurry!" (J45); "No.", "How much?", "Deal." (J32); "You didn't?" (J25); "No, no, no" (J34). Contar vira acontecer.
+
+## Padrão 12: a voz sobe no "mas" e cai na piada
+"But it was fully occupied" é a frase mais aguda e mais forte do J57. Os comentários de lado caem para um tom grave e baixo: "They named her Shakira" (J32), "That wasn't a person" (J27), "someone saw me" (J53), "someone's watching me" (J17).
+
 ## Imagem
 De 0,6 a 1 troca de imagem por segundo em 13 dos 15 (J45 tem 14 em 40 s); J57 segura 48 segundos quase sem corte, só com texto forte. Detecção automática: movimento rápido pode contar como troca.
 
 ## Limites
-Assisti por quadros, um por segundo, com a transcrição; não ouvi a entonação nem a trilha. Escolhi vídeos com história, mais fortes que fracos. O J05 não baixou e ficou sem ficha.
+Assisti por quadros, um por segundo, com a transcrição; a voz foi medida por programa (tempo de cada palavra, altura e volume), não ouvida como uma pessoa ouve; a trilha não foi separada. Escolhi vídeos com história, mais fortes que fracos. O J05 não baixou e ficou sem ficha.
