@@ -1,0 +1,20 @@
+[
+ {"id": 1, "quem": "narrador", "texto": "E se você tentasse vender a fazenda do seu pai sem ele saber?", "pausa": 0.2, "imagem": "Você e o comprador apertam as mãos; atrás, o pai cochila na varanda", "som": "normal"},
+ {"id": 2, "quem": "narrador", "texto": "Ele tem oitenta anos, já caiu duas vezes do trator, e vive dizendo que dali só sai no caixão. Então você assina um contrato na mesa do bar, e liga pro advogado.", "pausa": 0.2, "imagem": "O trator tombado, o pai limpando a calça; o contrato debaixo do copo", "som": "rápido; \"caixão\" mais baixo"},
+ {"id": 3, "quem": "filho", "texto": "Doutor, vendi!", "pausa": 0.15, "imagem": "Você, sorrindo, falando baixo", "som": "sussurro alegre"},
+ {"id": 4, "quem": "editor", "texto": "Vendeu nada. Terra só passa com escritura no cartório, e depois registro.", "pausa": 0.2, "imagem": "Dr. Pelicioni nem levanta os olhos. Tela: acima de 30 salários mínimos", "som": "seco"},
+ {"id": 5, "quem": "narrador", "texto": "Então você corre pro cartório. Mas eles querem ver o dono. Então você leva o seu tio, de chapéu e bigode do seu pai.", "pausa": 1.8, "imagem": "O tio, igualzinho. SEM FALA: o bigode descola devagar e cai no balcão", "som": "\"Mas\" sobe; depois, silêncio"},
+ {"id": 6, "quem": "editor", "texto": "Rapaz, isso é crime! Para com isso, e conversa com o seu pai.", "pausa": 0.2, "imagem": "Dr. Pelicioni de pé. Tela: CP, art. 307", "som": "sobe o tom"},
+ {"id": 7, "quem": "narrador", "texto": "Mas você revira a gaveta dele, e acha uma procuração. Feita há dez anos, no seu nome.", "pausa": 0.15, "imagem": "Papéis voando; o dedo tira a poeira; você estranha", "som": "desacelera no fim"},
+ {"id": 8, "quem": "filho", "texto": "Doutor, aqui diz que eu posso vender!", "pausa": 0.15, "imagem": "O papel na frente da câmera", "som": "eufórico"},
+ {"id": 9, "quem": "editor", "texto": "Se está escrito, ela vale. Mas o dinheiro é dele. E o que você fizer escondido, você responde.", "pausa": 0.2, "imagem": "Dr. Pelicioni aponta para a câmera", "som": "sério, devagar"},
+ {"id": 10, "quem": "narrador", "texto": "Então a porta abre.", "pausa": 1.5, "imagem": "SEM FALA: a maçaneta gira, uma bota entra, você prende o ar", "som": "curto; depois, silêncio"},
+ {"id": 11, "quem": "mae", "texto": "Tá procurando o quê, meu filho?", "pausa": 0.2, "imagem": "Não é o pai: é a mãe, com o canto da boca subindo", "som": "doce e desconfiada"},
+ {"id": 12, "quem": "editor", "texto": "E casado, quase sempre, só vende se ela assinar.", "pausa": 0.2, "imagem": "A voz sai do telefone na sua mão. Tela: salvo separação absoluta", "som": "baixo"},
+ {"id": 13, "quem": "narrador", "texto": "O comprador já está na porteira. Mas você olha pra ela, e rasga o contrato.", "pausa": 2.6, "imagem": "SEM FALA: o papel rasga; o pai está na porta, viu tudo; tira o chapéu", "som": "lento; depois, o maior silêncio"},
+ {"id": 14, "quem": "filho", "texto": "Pai, eu ia vender a fazenda escondido.", "pausa": 0.6, "imagem": "Você, de cabeça baixa, entrega a procuração", "som": "envergonhado"},
+ {"id": 15, "quem": "pai", "texto": "Mas foi pra isso que eu fiz essa procuração! Eu achei que você queria ficar!", "pausa": 0.5, "imagem": "O pai ri; a mãe solta o riso atrás dele", "som": "surpreso, quase rindo"},
+ {"id": 16, "quem": "editor", "texto": "Então agora vende direito: os dois assinam, e o dinheiro cai na conta deles. E procuração que não usa mais, cancela no cartório.", "pausa": 0.25, "imagem": "Dr. Pelicioni na mesa da cozinha, com os três; carimbo CANCELADA", "som": "calmo, resolve"},
+ {"id": 17, "quem": "narrador", "texto": "E na sua família, alguém já perguntou quem quer ficar com a terra?", "pausa": 0.25, "imagem": "Os três na varanda do 1º quadro", "som": "calmo"},
+ {"id": 18, "quem": "editor", "texto": "Eu sou o Dr. Pelicioni, advogado. Me segue pra proteger a terra da sua família.", "pausa": 0.3, "imagem": "Dr. Pelicioni na porteira", "som": "firme"}
+]

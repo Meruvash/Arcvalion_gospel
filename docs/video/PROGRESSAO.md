@@ -7,5 +7,6 @@ Cada etapa de estudo termina com um roteiro na mão do editor. Mesma história s
 | 0 | Só números, sem ler | `roteiros/um-palmo-por-noite.md` | - | reprovado: sem lição de valor |
 | 1 e 2 | 43 roteiros lidos e 15 vídeos vistos (entregues juntos, por erro meu) | `roteiros/vender-a-fazenda-do-pai.md`, v1, 80 s | cada regra da lei vira um obstáculo; frases ligadas; perigo que chega | a preencher |
 | 3 | Comparação fala a fala com a Jenny | mesmo arquivo, v2, 69 s | a explicação entra na conversa; 42 palavras a menos | "já melhorou um pouco" (24/12) |
-| 4 | Som dos 15 vídeos medido fala por fala: pausas, tom, volume | mesmo arquivo, v3, 69 s, com áudio-guia | três silêncios; personagens falam; entrada da mãe refeita | a preencher |
+| 4 | Som dos 15 vídeos medido fala por fala: pausas, tom, volume | mesmo arquivo, v3, 69 s, com áudio-guia | três silêncios; personagens falam; entrada da mãe refeita | "faltou" ética: o filho passa a perna no pai |
+| 4b | Correção ética pedida pelo editor | mesmo arquivo, v4, 77 s, com áudio-guia | venda cancelada; Dr. Pelicioni protege e resolve | a preencher |
 | 5 | Quadros desenhados | storyboard | - | - |

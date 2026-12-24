@@ -78,7 +78,7 @@ Cerca de 69 s, 247 palavras (a v1 tinha 80 s e 289). **O que mudou:** na v1 o Dr
 
 Tela, para não perder a precisão: "acima de 30 salários mínimos" (fala 3); "CP, art. 307" (fala 5); "salvo separação absoluta" (fala 11).
 
-## Versão 3 (etapa 4: som), aguardando avaliação
+## Versão 3 (etapa 4: som), **descartada pelo editor**: o filho passa a perna no pai e a venda dá certo
 69 s no áudio-guia. **O que mudou:** três silêncios em que a imagem responde (o bigode, a porta, o pai); "você" e a mãe agora falam; a mãe entra numa cena de susto; cada voz tem um tom.
 
 | Tempo | Voz | Fala | Imagem | Som |
@@ -103,3 +103,30 @@ Tela, para não perder a precisão: "acima de 30 salários mínimos" (fala 3); "
 | 57.7 | PAI | Faz dez anos que eu fiz essa procuração. Eu achei que você queria ficar! | O pai ri; a mãe solta o riso atrás dele | lento, quase rindo |
 | 63.1 | NARRADOR | E na sua família, alguém já perguntou quem quer ficar com a terra? | Os três na varanda do 1º quadro | calmo |
 | 66.1 | DR. PELICIONI | Eu sou o Dr. Pelicioni, advogado. Me segue pra proteger a terra da sua família. | Dr. Pelicioni na porteira | firme |
+
+## Versão 4 (pedido do editor: ética e imagem de quem protege), aguardando aprovação
+77 s no áudio-guia. **O que mudou:** a venda escondida não acontece. O Dr. Pelicioni manda parar desde o disfarce, avisa que quem age escondido responde por isso, e no fim resolve com a família na mesa. O filho age por preocupação (o pai caiu do trator), rasga o contrato por vontade própria e conta a verdade.
+
+| Tempo | Voz | Fala | Imagem | Som |
+|---|---|---|---|---|
+| 0.1 | NARRADOR | E se você tentasse vender a fazenda do seu pai sem ele saber? | Você e o comprador apertam as mãos; atrás, o pai cochila na varanda | normal |
+| 3.1 | NARRADOR | Ele tem oitenta anos, já caiu duas vezes do trator, e vive dizendo que dali só sai no caixão. Então você assina um contrato na mesa do bar, e liga pro advogado. | O trator tombado, o pai limpando a calça; o contrato debaixo do copo | rápido; "caixão" mais baixo |
+| 11.2 | VOCÊ | Doutor, vendi! | Você, sorrindo, falando baixo | sussurro alegre |
+| 13.9 | DR. PELICIONI | Vendeu nada. Terra só passa com escritura no cartório, e depois registro. | Dr. Pelicioni nem levanta os olhos. Tela: acima de 30 salários mínimos | seco |
+| 17.7 | NARRADOR | Então você corre pro cartório. Mas eles querem ver o dono. Então você leva o seu tio, de chapéu e bigode do seu pai. | O tio, igualzinho. SEM FALA: o bigode descola devagar e cai no balcão | "Mas" sobe; depois, silêncio + 1,8 s sem fala |
+| 25.0 | DR. PELICIONI | Rapaz, isso é crime! Para com isso, e conversa com o seu pai. | Dr. Pelicioni de pé. Tela: CP, art. 307 | sobe o tom |
+| 28.0 | NARRADOR | Mas você revira a gaveta dele, e acha uma procuração. Feita há dez anos, no seu nome. | Papéis voando; o dedo tira a poeira; você estranha | desacelera no fim |
+| 32.4 | VOCÊ | Doutor, aqui diz que eu posso vender! | O papel na frente da câmera | eufórico |
+| 34.7 | DR. PELICIONI | Se está escrito, ela vale. Mas o dinheiro é dele. E o que você fizer escondido, você responde. | Dr. Pelicioni aponta para a câmera | sério, devagar |
+| 39.8 | NARRADOR | Então a porta abre. | SEM FALA: a maçaneta gira, uma bota entra, você prende o ar | curto; depois, silêncio + 1,5 s sem fala |
+| 42.1 | MÃE | Tá procurando o quê, meu filho? | Não é o pai: é a mãe, com o canto da boca subindo | doce e desconfiada |
+| 43.8 | DR. PELICIONI | E casado, quase sempre, só vende se ela assinar. | A voz sai do telefone na sua mão. Tela: salvo separação absoluta | baixo |
+| 46.5 | NARRADOR | O comprador já está na porteira. Mas você olha pra ela, e rasga o contrato. | SEM FALA: o papel rasga; o pai está na porta, viu tudo; tira o chapéu | lento; depois, o maior silêncio + 2,6 s sem fala |
+| 52.7 | VOCÊ | Pai, eu ia vender a fazenda escondido. | Você, de cabeça baixa, entrega a procuração | envergonhado |
+| 56.6 | PAI | Mas foi pra isso que eu fiz essa procuração! Eu achei que você queria ficar! | O pai ri; a mãe solta o riso atrás dele | surpreso, quase rindo |
+| 63.1 | DR. PELICIONI | Então agora vende direito: os dois assinam, e o dinheiro cai na conta deles. E procuração que não usa mais, cancela no cartório. | Dr. Pelicioni na mesa da cozinha, com os três; carimbo CANCELADA | calmo, resolve |
+| 69.9 | NARRADOR | E na sua família, alguém já perguntou quem quer ficar com a terra? | Os três na varanda do 1º quadro | calmo |
+| 72.9 | DR. PELICIONI | Eu sou o Dr. Pelicioni, advogado. Me segue pra proteger a terra da sua família. | Dr. Pelicioni na porteira | firme |
+
+**Lei nova nesta versão:** quem usa a procuração responde pelo prejuízo que causar por culpa sua (CC, art. 667) e entrega ao dono o que recebeu (art. 668). A procuração acaba quando é revogada (art. 682, I); quem negocia com o procurador também precisa ser avisado (art. 686): vai na legenda do post.
+**A conferir na produção:** o contrato rasgado era só um papel assinado sem poder para vender; a imagem não deve sugerir que rasgar desfaz contrato válido.
