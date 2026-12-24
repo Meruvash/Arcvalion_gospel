@@ -1,5 +1,5 @@
 # "E se o gerente do banco jurasse que choveu?" (alongamento da dívida rural, modelo Chuck)
-Roteiro com humor (24/12/2026), **versão 4**: corrigida pelo teste de compreensão e, depois, pelo editor (a fala do STJ não fazia sentido; agrônoma não é chamada de "doutora"). **Não produzir sem o OK do editor.** Estimativa pela contagem de palavras: 60 a 65 s com as pausas; medir na narração.
+Roteiro com humor (24/12/2026), **versão 4**: corrigida pelo teste de compreensão e, depois, pelo editor (a fala do STJ não fazia sentido; agrônoma não é chamada de "doutora"). Aprovado e produzido em 24/12/2026: 64,2 s.
 
 | # | Quem | Fala | O que aparece |
 |---|---|---|---|

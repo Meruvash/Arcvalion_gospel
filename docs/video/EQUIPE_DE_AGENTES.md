@@ -55,6 +55,16 @@ Contrato e montagem: `tools/video/blender-cenas/surdo/mov/`. Prontos para reutil
 
 Conclusão: a equipe não encurtou a produção. O gargalo é o render, que usa os mesmos 4 processadores, e escrever o contrato e conferir o trabalho de todos também gasta tempo. O ganho a confirmar é de qualidade: menos volta depois da entrega. Próxima vez: equipe menor (desenho, cenas, revisores) e movimentos prontos antes do render final.
 
+### Espantalho do banco (24/12/2026), com 6 agentes
+| Etapa | Tempo |
+|---|---|
+| Liberação até a prévia completa com som (inclui refazer o cenário) | 35 min |
+| Auditoria, consertos e segunda volta, com o render já andando | 12 min |
+| Render final, 1.542 quadros, 4 falas em paralelo (1,9 s por quadro) | 49 min |
+| **Liberação até o vídeo final** | **88 min** (surdo: 107 min, mais 78 de correção) |
+
+**O que funcionou e fica:** 2 desenhistas, 2 animadores e 2 auditores; cenário e tempos prontos antes de soltar os animadores; auditoria na prévia pequena; render das cenas aprovadas enquanto as outras são consertadas.
+
 ## Auditoria de coerência entre quadros (pedido do editor, 24/12/2026)
 Obrigatória antes de entregar qualquer animação. No vídeo do surdo, a revisão por folhas soltas aprovou o que quatro auditores de fora reprovaram: 30 achados, mais de dez visíveis para o público.
 1. **Auditor não produziu nada do vídeo**, não recebe a opinião de quem fez e cuida de no máximo 15 segundos. Pedido pronto: `tools/video/blender-cenas/surdo/aud/PEDIDO.md`; ferramentas `folha.py` (quadros seguidos, com recorte) e `mede.py` (saltos de imagem, câmera e luz).
