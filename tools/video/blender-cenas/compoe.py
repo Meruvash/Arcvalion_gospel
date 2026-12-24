@@ -35,7 +35,7 @@ for i in range(len(LG)): LG[i].append(min(N,LG[i+1][0]) if i+1<len(LG) else N)
 COR={"narrador":(255,214,40,255),"editor":(255,255,255,255)}
 NOTA={11:("Lei 12.651/2012, art. 2º, § 2º",.4),12:("Código Civil, arts. 1.419 e 1.475",.5),13:("Código Tributário, art. 130",.5),18:("5 anos, sem ninguém reclamar,\naté 50 hectares e sem ter outro imóvel\n(Código Civil, arts. 1.208 e 1.239)",1.1),19:("Consulta de embargos: gov.br/ibama",1.6)}
 yy,xx=np.mgrid[0:H,0:W].astype(np.float32); VIN=(1-.20*np.clip(np.hypot((xx-540)/760,(yy-960)/1250)-.45,0,1)**1.3)[...,None]
-def arq(l,k): return f"fr/{l:02d}_{k:03d}.png"
+def arq(l,k): return f"fr2/{l:02d}_{k:03d}.png"
 def quadro(i):
     l,k=SEQ[i]; q=cv2.imread(arq(l,k))[...,:3].astype(np.float32)
     for l2,q2 in T:
@@ -45,7 +45,7 @@ def quadro(i):
     q=(q-128)*1.05+128+1; q*=VIN
     s=i/24
     for a,t,l2,b in LG:
-        if a-1<=i<(b-1 if b<N else b): e=min(1,(i-a+1.5)/3); q=cola(q,texto(t,J,86,800,COR.get(QM[l2],(255,190,120,255)),10),540,(1325 if l2==19 and 'embargo' in t else 1545),.92+.08*e,e)
+        if a-1<=i<(b-1 if b<N else b): e=min(1,(i-a+1.5)/3); q=cola(q,texto(t,J,86,800,COR.get(QM[l2],(255,190,120,255)),10),540,1545,.92+.08*e,e)
     if l in NOTA:
         t,t0=NOTA[l]; e=min(1,max(0,(k/24-t0)/.18)); 
         if e>0: q=cola(q,texto(t,J,44 if l==18 else 42,700,(255,244,224,255),3,(24,14,20,215)),540,(205 if l==18 else 195)-(1-e)*20,1,e)

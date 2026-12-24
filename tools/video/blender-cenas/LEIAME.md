@@ -9,3 +9,10 @@ Feito para "E se toda terra que você pisasse virasse sua?" (24/12/2026). Sem pl
 6. `compoe.py longa|curta` põe chicotes, legenda e notas de lei; `mixa.py longa|curta` faz o som. A versão curta usa os mesmos quadros.
 
 Conferir sempre na montagem final: legenda sem dobrar na troca, nota de lei acima da cabeça (não no rosto) e legenda fora do texto dos papéis.
+
+## Caminho livre (correções do editor, 24/12/2026)
+- **Nada no caminho da animação.** Antes do render final, olhar cada plano de 4 em 4 quadros: casa, toco, mato, cerca borrada, ombro borrado ou porteira que o personagem atravessa ou que passa na frente dele sai ou vai para o lado. O caminhão tem estrada livre, com as casas dos dois lados.
+- **Animação que funciona fica.** Primeiro tira-se o obstáculo; não se troca o plano por imagem parada.
+- **Câmera não gira em volta de desenho plano de corpo inteiro.** O recorte aparece. Para um plano de impacto, `abre.py`: ilustrações feitas na perspectiva certa, cenário limpo (a mesma imagem sem o personagem), recorte pela diferença e movimento de verdade (a bota desce, pisa, o vizinho voa, a terra muda de cor).
+- **Terra que muda de cor vista do alto:** usar a mesma paisagem em versão verde (`w_topo_v`), nunca uma mancha de grama por cima da casa e da estrada.
+- **Papel sempre na mão de alguém** (matrícula e embargo), nunca solto na frente do personagem.

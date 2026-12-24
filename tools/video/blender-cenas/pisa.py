@@ -66,17 +66,17 @@ def f():
 # ---------- 2 cena zero
 @pl(2,0,1.42)
 def f():
-    PANO[0]='w_pano2'; mundo(gira=1.0); fundao(3,-1); b=carta("n_bez",.95,(0,0,0)); sb=sombra((0,0),1.1,.5); cerca(1.5,-9,9); cerca(-1.75,-9,9,"_dd",.62); tufos([(x,2.6+.6*(i%3),.7,i%2) for i,x in enumerate(range(-7,8,2))])
+    PANO[0]='w_pano2'; mundo(gira=1.0); fundao(3,-1); b=carta("n_bez",.95,(0,0,0)); sb=sombra((0,0),1.1,.5); cerca(1.5,-9,9); tufos([(x,2.6+.6*(i%3),.7,i%2) for i,x in enumerate(range(-7,8,2))])
     def g(k,q): x=lerp(-2.4,2.6,k); h=abs(s_(q*.62))*.20; b.location=(x,0,h); b["rol"]=0; sb.location.x=x; return cam(V(x*.86+.2,-3.4,.75),V(x*.92+.1,0,.62),lerp(40,46,k),.05*s_(q*.62))
     return g
 @pl(2,1.42,3.62)
 def f():
-    PANO[0]='w_pano1'; mundo(gira=1.0); fundao(0,1); cerca(0,-7,7,"",1.12); p=carta("n_pula",1.35,(0,-.1,0)); sb=sombra((0,-.1),1.2,.6); tufos(MATO); tufos([(-1.15,-1.5,.62,0),(1.5,-1.7,.55,1)],"_d"); bz=carta("n_bez",.7,(3.2,3.6,0))
-    def g(k,q): e=k; x=lerp(-2.0,1.7,e); z=max(0,1.02*(1-((e-.52)/.42)**2)); p.location=(x,-.12+.3*e,z*.95+.02); p["rol"]=lerp(-.25,.2,e); sb.location.x=x; bz.location=(lerp(2.0,5.2,e),3.6,abs(s_(q*.6))*.15); return cam(V(lerp(-1.6,1.1,ez(e)),-3.5,lerp(.42,.85,e)),V(lerp(-.9,1.0,ez(e)),0,lerp(.85,1.1,s_(e*3.14))),lerp(33,38,e),lerp(-.10,.09,e))
+    PANO[0]='w_pano1'; mundo(gira=1.0); fundao(0,1); cerca(0,-7,7,"",1.12); p=carta("n_pula",1.35,(0,-.1,0)); sb=sombra((0,-.1),1.2,.6); tufos(MATO); bz=carta("n_bez",.7,(3.2,3.6,0))
+    def g(k,q): e=k; x=lerp(-2.0,1.7,e); z=max(0,1.02*(1-((e-.52)/.42)**2)); p.location=(x,-.12+.3*e,z*.95+.02); p["rol"]=lerp(-.25,.2,e); sb.location.x=x; bz.location=(lerp(2.0,5.2,e),3.6,abs(s_(q*.6))*.15); return cam(V(lerp(-1.6,1.1,ez(e)),-3.5,lerp(.42,.85,e)),V(lerp(-.9,1.12,ez(e))+.75*max(0,e-.68)/.32,0,lerp(.85,1.1,s_(e*3.14))),lerp(33,38,e),lerp(-.10,.09,e))
     return g
 @pl(2,3.62,4.84)
 def f():
-    PANO[0]='w_pano2'; mundo(gira=1.0); fundao(1,1); o=Onda(.10,0); p=carta("n_perna",1.75,(0,0,.3)); sb=sombra((0,0),.7,.35); tufos([(-1.3,1.1,.45,0),(1.25,1.4,.5,1),(.3,2.6,.7,0),(-2.3,3,.8,1)]); tufos([(-.75,-.85,.34,0),(.85,-.8,.32,1)],"_dd"); cerca(4.5,-7,7,"_d")
+    PANO[0]='w_pano2'; mundo(gira=1.0); fundao(1,1); o=Onda(.10,0); p=carta("n_perna",1.75,(0,0,.3)); sb=sombra((0,0),.7,.35); tufos([(-1.3,1.1,.45,0),(1.25,1.4,.5,1),(.3,2.6,.7,0),(-2.3,3,.8,1)]); cerca(4.5,-7,7,"_d")
     def g(k,q): e=min(1,k/.62); e=e*e; p.location=(lerp(-.35,.05,e),0,lerp(.55,-.03,e)); p["rol"]=lerp(-.35,0,e); w=max(0,(k-.62)/.38); o.poe(9*w*w+.001); tr=.035*math.exp(-w*7)*s_(q*2.6) if w>0 else 0; return cam(vl((.55,-1.85,.16),(.05,-1.55,.24),ez(k))+V(tr,0,tr),vl((-.1,0,.55),(.05,0,.26),ez(k)),lerp(30,34,k),lerp(.08,0,k)+tr)
     return g
 @pl(2,4.84,9)
@@ -90,7 +90,7 @@ def f():
 # ---------- 3 várzea e morro
 @pl(3,0,1.12)
 def f():
-    PANO[0]='w_pano1'; mundo(gira=2.0); fundao(2,-1); o=Onda(0,0); d=carta("do_anda",1.80,(0,0,0)); d2=carta("do_pe",1.80,(0,0,0)); sb=sombra((0,0),1.0,.5); tufos([(x*1.6,1.6+1.2*(abs(x)%3),.75,x%2) for x in range(-6,8)]); tufos([(x*1.9+.5,-1.45,.55,x%2) for x in range(-3,5)],"_dd")
+    PANO[0]='w_pano1'; mundo(gira=2.0); fundao(2,-1); o=Onda(0,0); d=carta("do_anda",1.80,(0,0,0)); d2=carta("do_pe",1.80,(0,0,0)); sb=sombra((0,0),1.0,.5); tufos([(x*1.6,1.6+1.2*(abs(x)%3),.75,x%2) for x in range(-6,8)])
     def g(k,q): x=lerp(-1.6,1.5,k); d.location=(x,0,abs(s_(q*.42))*.05); d["rol"]=.02*s_(q*.42); d2.location=d.location; w=(q//5)%2; d.hide_render=bool(w); d2.hide_render=not w; sb.location.x=x; o.x=x; o.poe(lerp(.8,7,k*k)); return cam(V(x*.55-.5,-3.7,1.0),V(x*.8,0,.95),lerp(36,40,k),0)
     return g
 @pl(3,1.12,9)
@@ -106,24 +106,29 @@ def f():
 @pl(4,0,9)
 def f():
     chata("b_estr",24,(0,0,-.05),1.57,1,(.42,.28,.26)); chata("w_mesa",8.2,(.57,0,-.02)); b=chata("n_caixa",1.9,(0,0,.02)); fo=[chata("c_papel",.9,(-1.35,1.1,.0),.4,1,(.85,.8,.86)),chata("c_papel",.9,(1.45,-1.2,0),-.5,1,(.85,.8,.86))]; so=sombra((.18,-.16),2.6,3.1,.6)
-    def g(k,q): e=out(k*1.25); j=back_(min(1,q/9)); b.scale=(j,j,1); return cam(vl((1.5,-1.9,4.3),(0,-.25,2.95),e),vl((.2,0,0),(0,.02,0),e),lerp(32,38,k),lerp(.75,-.04,e))
+    def g(k,q): e=out(k*1.25); j=back_(min(1,(q+3)/11)); b.scale=(j,j,1); return cam(vl((1.5,-1.9,4.3),(0,-.25,2.95),e),vl((.2,0,0),(0,.02,0),e),lerp(32,38,k),lerp(.75,-.04,e))
     return g
 # ---------- 5 vizinho
 @pl(5,0,1.2)
 def f():
-    PANO[0]='w_pano2'; mundo(gira=1.4); fundao(3,1); v=carta("n_vcorre",1.9,(0,0,0)); fb=Fala("n_vcorre",1.9,(0,0,0),5,0); v.hide_render=True; sb=sombra((0,0),1.0,.5); cerca(4.6,-8,8,"_d"); tufos([(-2.2,1.2,.8,0),(2.3,.4,.8,1),(-1.9,-1.6,.8,1),(1.9,-2.2,.75,0)]); om=carta("do_co_d",1.8,(-.62,-5.0,-.35),"z")
-    def g(k,q): y=lerp(3.4,.2,k); h=abs(s_(q*.55))*.12; fb.poe(q); fb.o.location=(.12*s_(q*.55)+.15,y,h); sb.location=(.15,y,.012); om.location.z=-.30+.03*s_(q*.3); return cam(V(lerp(-.1,.1,k),-6.7,1.42),V(.05,0,lerp(1.05,1.12,k)),lerp(46,54,k),.035*s_(q*.55))
+    PANO[0]='w_pano2'; mundo(gira=1.4); fundao(3,1); v=carta("n_vcorre",1.9,(0,0,0)); fb=Fala("n_vcorre",1.9,(0,0,0),5,0); v.hide_render=True; sb=sombra((0,0),1.0,.5); cerca(4.6,-8,8,"_d"); tufos([(-2.2,1.2,.8,0),(2.3,.4,.8,1),(-1.9,-1.6,.8,1),(1.9,-2.2,.75,0)])
+    def g(k,q): y=lerp(3.4,.2,k); h=abs(s_(q*.55))*.12; fb.poe(q); fb.o.location=(.12*s_(q*.55)+.15,y,h); sb.location=(.15,y,.012); return cam(V(lerp(-.1,.1,k),-6.7,1.42),V(.05,0,lerp(1.05,1.12,k)),lerp(46,54,k),.035*s_(q*.55))
     return g
 @pl(5,1.2,9)
 def f():
-    PANO[0]='w_pano1'; mundo(gira=1.4); fundao(0,1); fb=Fala("n_vcorre",1.9,(0,0,0),5,1.2); cerca(3.2,-8,8,"_dd"); om=carta("do_tc_d",1.8,(-.52,-1.45,-.02),"z",True)
-    def g(k,q): fb.poe(q); e=ez(k); fb.o.location=(.10,0,.03*abs(s_(q*.4))); return cam(vl((.62,-2.75,1.18),(.30,-2.25,1.50),e),vl((.05,0,1.38),(.06,0,1.50),e),lerp(43,50,e),lerp(.05,-.03,e))
+    PANO[0]='w_pano1'; mundo(gira=1.4); fundao(0,1); fb=Fala("n_vcorre",1.9,(0,0,0),5,1.2); cerca(3.2,-8,8,"_dd")
+    def g(k,q): fb.poe(q); e=ez(k); fb.o.location=(.10,0,.03*abs(s_(q*.4))); return cam(vl((.62,-2.75,1.18),(.30,-2.25,1.50),e),vl((.05,0,1.38),(.06,0,1.50),e),lerp(46,53,e),lerp(.05,-.03,e))
     return g
 # ---------- 6 município e estado
 @pl(6,0,1.75)
 def f():
-    chata("w_topo",42,(0,0,0)); x,y=5.4,-2.2; o=Onda(x,y,.01,5.,.72); d=chata("do_tp",1.5,(x,y,.4),0); so=sombra((x+.4,y-.3),1.9,1.2,.5,.5)
-    def g(k,q): e=ez(k)*.7+k*.3; o.poe(lerp(.9,8.2,e**1.7)); d.location.y=y+lerp(-.8,.8,k); o.y=d.location.y; so.location.y=d.location.y-.3; return cam(vl((x+.9,y-3.2,5.2),(4.4,-2.8,18.5),e),vl((x,y+.2,0),(4.4,-1.4,0),e),lerp(34,31,e),lerp(.5,-.10,e))
+    W_=42.; chata("w_topo",W_,(0,0,0)); H_=W_*1024/1536; x,y=5.4,-2.2; N=120; me=malha([(0,0,.02)]*(1+2*N),[(0,1+i,1+(i+1)%N) for i in range(N)]+[(1+i,1+N+i,1+N+(i+1)%N,1+(i+1)%N) for i in range(N)],[(0,0)]*(1+2*N),mat("w_topo_v",1,(1,1,1),False,True),[1.]*(1+N)+[0.]*N); f_=[(0,1+i,1+(i+1)%N) for i in range(N)]+[(1+i,1+N+i,1+N+(i+1)%N,1+(i+1)%N) for i in range(N)]; d=chata("do_tp",1.5,(x,y,.06),0); so=sombra((x+.25,y-.2),1.9,1.2,.5,.5)
+    def g(k,q):
+        e=ez(k)*.7+k*.3; r=lerp(1.0,22,e**1.7); yd=y+lerp(-.8,.8,k); d.location.y=yd; so.location.y=yd-.2; vs=[(x,yd,.02)]
+        for u in (.9,1.0):
+            for i in range(N): a=2*math.pi*i/N; z=r*u*(1+.05*s_(a*7)+.03*s_(a*13+2)); vs.append((min(W_/2,max(-W_/2,x+z*c_(a))),min(H_/2,max(-H_/2,yd+z*s_(a))),.02))
+        m=me.data; m.vertices.foreach_set("co",np.array(vs,np.float32).ravel()); m.uv_layers[0].data.foreach_set("uv",np.array([(vs[i][0]/W_+.5,vs[i][1]/H_+.5) for p in f_ for i in p],np.float32).ravel()); m.update()
+        return cam(vl((x+.9,y-3.2,5.2),(4.4,-2.8,18.5),e),vl((x,y+.2,0),(4.4,-1.4,0),e),lerp(34,31,e),lerp(.5,-.10,e))
     return g
 @pl(6,1.75,9)
 def f():
@@ -133,24 +138,24 @@ def f():
         e=ez(k)*.6+k*.4; r=lerp(1.0,15,e**1.6); vs=[(r0[0],r0[1],.02)]
         for i in range(N): a=2*math.pi*i/N; z=r*(1+.10*s_(a*7)+.06*s_(a*13+2)); x=min(W_/2,max(-W_/2,r0[0]+z*c_(a))); y=min(H_/2,max(-H_/2,r0[1]+z*s_(a))); vs.append((x,y,.02))
         m=me.data; m.vertices.foreach_set("co",np.array(vs,np.float32).ravel()); m.uv_layers[0].data.foreach_set("uv",np.array([(vs[i][0]/W_+.5,vs[i][1]/H_+.5) for p in f_ for i in p],np.float32).ravel()); m.update()
-        return cam(vl((-2.6,-1.4,4.7),(-.2,-.6,10.6),e),vl((-2.4,.7,0),(-.2,.1,0),e),lerp(35,34,e),lerp(-.30,.05,e))
+        return cam(vl((-2.6,-1.4,4.7),(-.2,-.5,9.4),e),vl((-2.4,.7,0),(-.2,.1,0),e),lerp(35,34,e),lerp(-.30,.05,e))
     return g
 # ---------- 7 gerente e prefeito
 @pl(7,0,1.76)
 def f():
-    malha([(-3.3,1.5,-2.1),(3.3,1.5,-2.1),(3.3,1.5,7.8),(-3.3,1.5,7.8)],[(0,1,2,3)],[(0,0),(1,0),(1,1),(0,1)],mat("w_banco_d")); g_=carta("n_gerente",1.75,(0,0,0)); sombra((.1,0),2.2,.7,.7); ca=carta("n_castical_d",.8,(-1.0,-2.0,.35),"z")
-    def g(k,q): e=ez(k); g_["rol"]=.02*s_(q*.3); g_.scale=(1,1,1-.035*max(0,s_(k*6.0))); return cam(vl((1.7,-2.9,.72),(-.55,-3.0,1.12),e),vl((.45,0,.70),(.0,0,1.0),e),lerp(34,38,e),lerp(-.09,.03,e))
+    malha([(-3.3,1.5,-2.1),(3.3,1.5,-2.1),(3.3,1.5,7.8),(-3.3,1.5,7.8)],[(0,1,2,3)],[(0,0),(1,0),(1,1),(0,1)],mat("w_banco_d")); g_=carta("n_gerente",1.75,(0,0,0)); sombra((.1,0),2.2,.7,.7)
+    def g(k,q): e=ez(k); g_["rol"]=.02*s_(q*.3); g_.scale=(1,1,1-.035*max(0,s_(k*6.0))); return cam(vl((1.2,-3.3,.80),(-.45,-3.3,1.10),e),vl((.02,0,.84),(.0,0,.96),e),lerp(34,38,e),lerp(-.09,.03,e))
     return g
 @pl(7,1.76,3.36)
 def f():
-    PANO[0]='w_pano2'; mundo(gira=.3); fundao(1,-1); pf=carta("n_prefeito",1.42,(.15,0,0)); sombra((.15,0),1.0,.5); tufos(MATO); carta('w_poco',1.7,(-1.9,2.6,-.05)); carta('w_varal',1.6,(2.2,3.0,-.05)); carta('w_flor',.6,(1.15,.9,-.05),'z',True); carta('w_flor',.6,(-.95,.8,-.05)); bo=carta("do_bx",4.6,(-1.15,-1.7,-.2),"z",True)
+    PANO[0]='w_pano2'; mundo(gira=.3); fundao(1,-1); pf=carta("n_prefeito",1.42,(.15,0,0)); sombra((.15,0),1.0,.5); tufos(MATO); carta('w_poco',1.7,(-2.7,4.2,-.05)); bo=carta("do_bx",4.6,(-1.15,-1.7,-.2),"z",True)
     bo.hide_render=True
-    def g(k,q): e=ez(k); pf["rol"]=.022*s_(q*.9); pf.location.x=.15+.008*s_(q*1.7); return cam(vl((-1.1,-2.9,2.9),(-.15,-2.75,1.75),e),vl((.1,.5,.72),(.13,.1,.92),e),lerp(33,37,e),lerp(.12,-.03,e))
+    def g(k,q): e=ez(k); pf["rol"]=.022*s_(q*.9); pf.location.x=.15+.008*s_(q*1.7); return cam(vl((-.8,-3.3,1.9),(-.05,-2.9,1.25),e),vl((.1,.3,.80),(.14,.1,.86),e),lerp(33,37,e),lerp(.12,-.03,e))
     return g
 @pl(7,3.36,9)
 def f():
-    PANO[0]='w_pano1'; mundo(True,False,gira=.3); fundao(2,1); malha([(-45,29,-9),(45,29,-9),(45,29,51),(-45,29,51)],[(0,1,2,3)],[(0,0),(1,0),(1,1),(0,1)],mat("b_ceu")); d=carta("do_bx",3.1,(.25,1.0,-.1),"tudo"); pf=carta("n_prefeito_d",.98,(-.42,-1.25,-.02),"z",True); tufos([(1.5,0,.6,0),(-2,1.4,.7,1)])
-    def g(k,q): e=out(k)*.6+k*.4; pf["rol"]=.02*s_(q*.8); return cam(vl((-1.0,-2.9,.30),(-.10,-3.3,.20),e),vl((-.15,.3,.9),(.0,.4,1.45),e),lerp(30,27,e),lerp(-.13,.05,e))
+    PANO[0]='w_pano1'; mundo(True,False,gira=.3); fundao(2,1); malha([(-45,29,-9),(45,29,-9),(45,29,51),(-45,29,51)],[(0,1,2,3)],[(0,0),(1,0),(1,1),(0,1)],mat("b_ceu")); d=carta("do_bx",3.1,(.25,1.0,-.1),"tudo"); pf=carta("n_prefeito",.80,(-.80,-.55,-.02),"z",True); sombra((-.80,-.55),.6,.3); sombra((.25,1.0),2.6,1.0,.6)
+    def g(k,q): e=out(k)*.6+k*.4; pf["rol"]=.02*s_(q*.8); return cam(vl((-.22,-3.5,.26),(-.12,-3.75,.22),e),vl((-.05,.4,1.12),(.0,.4,1.36),e),lerp(29,28,e),lerp(-.03,.0,e))
     return g
 # ---------- 8 mapa do filho
 @pl(8,0,9)
@@ -158,7 +163,7 @@ def f():
     chata("b_estr",22,(0,0,-.05),1.57,1,(.42,.30,.36)); W_=9.; chata("b_mapa",W_,(0,0,0)); l=chata("n_lapis",3.0,(1.5,-1.4,.5)); px=((765/1536-.5)*W_,(.5-510/1024)*W_*1024/1536); so=sombra((1.2,-1.8),2.6,3,.45)
     def g(k,q):
         e=ez(k); a=.42*s_(q*.95)*(1-ez((k-.72)/.2)); x=lerp(1.7,px[0]+2.05,e)+a; y=lerp(.3,px[1]-.35,e)+a*.45; l.location=(x,y-1.05,.35+.25*ez((k-.78)/.2)); so.location=(x+.25,y-1.35,.03)
-        return cam(vl((1.4,-3.6,5.2),(px[0]+.35,-1.0,3.3),e),vl((.8,-.1,0),(px[0]+.35,px[1]-.15,0),e),lerp(36,40,e),lerp(.32,-.06,e))
+        return cam(vl((1.0,-2.3,4.5),(px[0]+.35,-1.0,3.3),e),vl((.8,-.45,0),(px[0]+.35,px[1]-.15,0),e),lerp(38,40,e),lerp(.18,-.04,e))
     return g
 # ---------- 9 e 10 cartas
 @pl(9,0,9)
@@ -171,17 +176,17 @@ def f():
     return g
 @pl(10,0,9)
 def f():
-    PANO[0]='w_pano1'; mundo(chao="w_chao2",gira=.2); fundao(0,-1); c=carta("n_caminhao",3.4,(0,8,0)); sb=sombra((0,8),3,1); en=carta("n_envelope_d",.42,(0,-2.4,1.1),"tudo"); E=[carta("n_envelope",.30,(0,0,0),"tudo") for _ in range(9)]; rg=np.random.default_rng(3).random((9,5)); tufos([(-2.6,1,.8,0),(2.7,.5,.8,1),(-3,3.4,.8,1),(3.2,3,.8,0)])
+    PANO[0]='w_pano1'; mundo(chao="w_chao2",gira=.2); [carta(t+"_d",a,p,"z",m) for t,a,p,m in (("w_casa",4.0,(6.6,9.5,-.06),True),("w_curral",2.7,(-5.6,8.0,-.06),True),("w_manga",5.4,(-9.5,13,-.06),False),("w_silo",5.0,(-8.0,17,-.06),False),("w_paiol",4.8,(11.5,15,-.06),False),("w_vila",4.6,(6.5,26,-.1),False),("w_vila",4.6,(-9,27,-.1),True))]; malha([(-1.75,-7,.006),(1.75,-7,.006),(1.75,34,.006),(-1.75,34,.006)],[(0,1,2,3)],[(0,0),(.7,0),(.7,8.2),(0,8.2)],mat("w_chao",1,(1,1,1),True)); c=carta("n_caminhao",3.4,(0,8,0)); sb=sombra((0,8),3,1); en=carta("n_envelope_d",.42,(0,-2.4,1.1),"tudo"); E=[carta("n_envelope",.30,(0,0,0),"tudo") for _ in range(9)]; rg=np.random.default_rng(3).random((9,5)); tufos([(-2.9,1,.7,0),(3.0,.5,.7,1),(-3.1,4.4,.8,1),(3.2,4,.8,0),(-3.1,8,.8,0),(3.3,7.6,.8,1)])
     def g(k,q):
-        a=max(0,(k-.28)/.72); y=lerp(11,-.6,a**.8); c.location=(.03*s_(q*1.6),y,.05*abs(s_(q*.9))); c["rol"]=.012*s_(q*1.1); sb.location=(0,y,.012); en.location=(lerp(0,-1.6,out(k/.3)),-2.3,lerp(1.1,1.9,out(k/.3)))
-        for i,x in enumerate(E): t=(k*1.1+rg[i,0])%1; x.location=(lerp(-1.6,1.6,rg[i,1])+.3*s_(q*.2+i),lerp(y-.4,y-2.6,t),lerp(3.0,.2,t)); x["rol"]=0; x.hide_render=k<.3
+        a=max(0,(k-.12)/.88); y=lerp(20,-.6,a**.72); c.location=(.03*s_(q*1.6),y,.05*abs(s_(q*.9))); c["rol"]=.012*s_(q*1.1); sb.location=(0,y,.012); en.location=(lerp(0,-1.6,out(k/.3)),-2.3,lerp(1.1,1.9,out(k/.3)))
+        for i,x in enumerate(E): t=(k*1.1+rg[i,0])%1; x.location=(lerp(-1.6,1.6,rg[i,1])+.3*s_(q*.2+i),lerp(y-.4,y-2.6,t),lerp(3.0,.2,t)); x["rol"]=0; x.hide_render=k<.45
         return cam(vl((.5,-4.4,.62),(-.25,-4.2,.95),k),vl((0,0,1.1),(0,0,1.45),k),lerp(33,29,k),lerp(-.05,.05,k)+.012*s_(q*2.2)*a)
     return g
 # ---------- 11 mata
 @pl(11,0,1.84)
 def f():
     PANO[0]='w_pano2'; mundo(gira=1.1,cor=(.92,.88,.98),chao="w_chao2"); anel(); C={n:carta("dr_"+n,1.84,(0,0,0)) for n in("co","tc","pe","tq","fr")}; sombra((0,0),1.1,.8); 
-    for x,y,a,e in((-1.9,1.3,1.2,0),(1.9,1.0,1.1,1),(-1.6,-1.6,1.0,1),(1.7,-1.7,1.05,0),(0,2.8,1.3,0),(-3.2,-.2,1.2,0),(3.3,-.2,1.2,1),(.3,-3.4,1.2,1),(-3.1,3.1,1.3,1),(3.0,3.2,1.3,0),(-2.9,-3.2,1.2,1),(3.0,-3.3,1.2,0)): carta("n_tocos",a,(x*1.12,y*1.12,-.04),"z",bool(e))
+    for x,y,a,e in[(R_*s_(math.radians(g_)),R_*c_(math.radians(g_)),a_,i%2) for i,(g_,R_,a_) in enumerate([(j*24+(j%3)*5,4.3+(j%3)*.9,1.15+(j%2)*.25) for j in range(15)])]: carta("n_tocos",a,(x,y,-.04),"z",bool(e))
     def g(k,q):
         e=ez((k-.1)/.9); az=lerp(196,2,e); n=("fr","tq","pe","tc","co")[min(4,int((abs(az if az<=180 else 360-az)+22.5)//45))]
         for a,o in C.items(): o.hide_render=(a!=n)
@@ -196,18 +201,17 @@ def dr_cena(linha,t0,base,alt,x,z,cama,fundo=None):
 def f():
     PANO[0]='w_pano1'; mundo(gira=1.1,cor=(.92,.88,.98),chao="w_chao2"); fundao(2,1); 
     for x,y,a,e in((-1.7,1.6,1.3,0),(1.7,1.9,1.4,1),(-3.4,3.2,1.4,1),(3.4,3.4,1.4,0),(.2,3.8,1.5,0)): carta("n_tocos_d",a,(x,y,-.05),"z",bool(e))
-    carta("n_tocos_dd",.95,(-.98,-1.25,.18),"z")
     return dr_cena(11,1.84,"dr_p_bracos",1.24,.04,.52,lambda k,q:bust(k,1.76,1.34,1.02,-26,4,.02,.04,-.05,45,-.25))
 # ---------- 12 hipoteca
 @pl(12,0,1.38)
 def f():
-    PANO[0]='w_pano2'; mundo(True,True,gira=2.4); fundao(3,-1); l=carta("n_lote",3.1,(0,0,.28),"z"); sombra((0,.3),2.4,1.2,.6); tufos(MATO); tufos([(-1.3,-1.9,.7,0),(1.35,-1.7,.6,1)],"_dd")
+    PANO[0]='w_pano2'; mundo(True,True,gira=2.4); fundao(3,-1); l=carta("n_lote",3.1,(0,0,.28),"z"); sombra((0,.3),2.4,1.2,.6); tufos(MATO)
     def g(k,q): e=ez(k)*.6+k*.4; l.location.z=.28+.04*s_(q*.22); l["rol"]=.10*s_(q*.13); return cam(vl((1.9,-3.3,.8),(-.7,-3.7,1.75),e),vl((.05,0,1.45),(0,0,1.55),e),lerp(43,49,e),lerp(.10,-.05,e))
     return g
 @pl(12,1.38,9)
 def f():
-    PANO[0]='w_pano1'; mundo(gira=2.4); fundao(0,1); l=carta("n_lote_d",1.7,(.95,1.6,.9),"z"); tufos(MATO)
-    def cm(k,q): e=ez(k); w=ez((k-.55)/.35); l.location=(lerp(.95,.55,w),1.6,lerp(.75,2.1,w)); return bust(k,1.74,1.22,1.02,-20,5,.13,.10,-.04)
+    PANO[0]='w_pano1'; mundo(gira=2.4); fundao(0,1); l=carta("n_lote_d",2.7,(1.15,1.9,.6),"z"); tufos(MATO)
+    def cm(k,q): e=ez(k); w=ez((k-.55)/.35); l.location=(lerp(1.15,.95,w),1.9,lerp(.42,.95,w)); return bust(k,1.74,1.22,1.02,-20,5,.13,.10,-.04)
     return dr_cena(12,1.38,"dr_p_tq_fecha",1.12,.0,.62,cm)
 # ---------- 13 imposto
 @pl(13,0,1.72)
@@ -223,32 +227,32 @@ def f():
 @pl(14,0,1.32)
 def f():
     PANO[0]='w_pano1'; mundo(gira=.8); fundao(2,-1); ca=carta("n_cadeado",1.55,(0,0,.15),"z"); 
-    def g(k,q): b=math.exp(-k*9)*s_(q*1.9); ca["rol"]=.03*b; e=ez(k); return cam(vl((-.75,-1.45,.80),(.05,-1.25,.98),e)+V(.015*b,0,0),vl((-.05,0,.85),(0,0,.95),e),lerp(33,37,e),lerp(-.12,.0,e)+.02*b)
+    def g(k,q): b=math.exp(-k*9)*s_(q*1.9); ca["rol"]=.03*b; e=ez(k); return cam(vl((-.22,-1.24,.88),(.03,-1.08,.96),e)+V(.015*b,0,0),vl((-.05,0,.85),(0,0,.95),e),lerp(34,37,e),lerp(-.05,.0,e)+.02*b)
     return g
 @pl(14,1.32,9)
 def f():
-    PANO[0]='w_pano2'; mundo(gira=.8); fundao(3,1); metade(1.2,6.4); d=carta("do_fr",1.8,(.02,2.4,0)); sombra((0,2.4),1.1,.6); cd=carta("n_cadeado_d",1.75,(-.62,-1.75,.42),"z"); tufos([(-1.7,3.6,.8,0),(1.6,3.2,.8,1),(-3,5,.9,1),(3.1,5.4,.9,0)]); cerca(6.5,-9,9,"_d")
-    def g(k,q): e=ez(k); cd.location.x=lerp(-.40,-1.15,e); return cam(vl((-.15,-3.0,1.25),(.18,-2.55,1.32),e),vl((-.1,1.5,1.05),(.05,2.4,1.02),e),lerp(40,46,e),lerp(.03,-.02,e))
+    PANO[0]='w_pano2'; mundo(gira=.8); fundao(3,1); o=Onda(0,1.2); d=carta("do_anda",1.80,(0,1.2,0)); d2=carta("do_pe",1.80,(0,1.2,0)); sb=sombra((0,1.2),1.0,.5); cerca(3.3,-9,9)
+    def g(k,q): x=lerp(-1.25,.75,k); d.location=(x,1.2,abs(s_(q*.42))*.05); d["rol"]=.02*s_(q*.42); d2.location=d.location; w=(q//6)%2; d.hide_render=bool(w); d2.hide_render=not w; sb.location.x=x; o.x=x; o.poe(1.15); return cam(V(x*.5,-3.1,1.12),V(x*.8,1.2,.98),lerp(37,40,k),0)
     return g
 @pl(15,0,9)
 def f():
-    malha([(-6,.35,-3),(6,.35,-3),(6,.35,6),(-6,.35,6)],[(0,1,2,3)],[(0,0),(1.2,0),(1.2,.9),(0,.9)],mat("b_estr",1,(1.0,1.05,1.15),True)); j=carta("n_irmao2",1.75,(0,0,.2),None); tufos([(-.95,-.8,.75,0),(1.0,-.7,.7,1)],"_dd")
-    def g(k,q): e=out(k); j.scale=(1+.012*math.exp(-k*8)*s_(q*2),1,1); return cam(vl((.95,-2.5,.75),(.05,-1.75,1.25),e),vl((.1,0,1.0),(0,0,1.33),e),lerp(33,38,e),lerp(.12,-.01,e))
+    malha([(-6,.35,-3),(6,.35,-3),(6,.35,6),(-6,.35,6)],[(0,1,2,3)],[(0,0),(1.2,0),(1.2,.9),(0,.9)],mat("b_estr",1,(1.0,1.05,1.15),True)); j=carta("n_irmao2",1.75,(0,0,.2),None)
+    def g(k,q): e=out(k); j.scale=(1+.012*math.exp(-k*8)*s_(q*2),1,1); return cam(vl((.25,-2.35,1.12),(.03,-1.85,1.25),e),vl((.02,0,1.12),(0,0,1.30),e),lerp(36,38,e),lerp(.03,-.01,e))
     return g
 # ---------- 16 cavalo
 @pl(16,0,1.58)
 def f():
-    PANO[0]='w_pano1'; mundo(gira=2.2); fundao(0,1); c=carta("n_cavalo",1.75,(0,0,0)); sb=sombra((0,0),2.4,.6); cerca(2.4,-14,14,"_d"); tufos([(x*1.5,1.3+(abs(x)%3)*.35,.7,x%2) for x in range(-9,10)],"_d"); tufos([(x*2.3+.4,-1.6,.6,x%2) for x in range(-6,7)],"_dd")
-    def g(k,q): x=lerp(-7.5,6.5,k); h=.16*abs(s_(q*.52)); c.location=(x,0,h); c["rol"]=0; sb.location.x=x; return cam(V(x+lerp(1.2,-.5,k),-4.3,lerp(.55,1.0,k)),V(x+lerp(.5,0,k),0,.98),lerp(37,43,k),.05*s_(q*.52))
+    PANO[0]='w_pano1'; mundo(gira=2.2); fundao(0,1); c=carta("n_cavalo",1.75,(0,0,0)); sb=sombra((0,0),2.4,.6); cerca(2.4,-14,14,"_d"); tufos([(x*1.5,1.3+(abs(x)%3)*.35,.7,x%2) for x in range(-9,10)],"_d");
+    def g(k,q): x=lerp(-7.5,6.5,k); h=.16*abs(s_(q*.52)); c.location=(x,0,h); c["rol"]=0; sb.location.x=x; return cam(V(x+lerp(.8,-.1,k),-5.2,lerp(.7,1.0,k)),V(x+lerp(.12,.16,k),0,1.0),lerp(35,37,k),.05*s_(q*.52))
     return g
 @pl(16,1.58,9)
 def f():
     malha([(-14,-9.3,0),(14,-9.3,0),(14,9.3,0),(-14,9.3,0)],[(0,1,2,3)],[(0,0),(1,0),(1,1),(0,1)],mat("w_chao",1,(1,1,1),True)); o=Onda(-1.5,0,.01,6.); d=chata("n_queda",1.75,(-1.5,0,.3)); so=sombra((-1.3,-.1),2.1,2.6,.55); 
-    def g(k,q): e=min(1,k/.22); d.location.z=lerp(5.0,.3,e*e); d.rotation_euler=(0,0,lerp(4.2,0,e)); so.scale=(e,e,1); w=max(0,(k-.22)/.78); o.poe(5*out(w)+.001); tr=.12*math.exp(-w*9)*s_(q*2.4) if w>0 else 0; return cam(vl((-1.2,-2.6,7.2),(-1.45,-1.7,4.3),ez(k))+V(tr,tr,0),V(-1.45,.05,0),lerp(33,37,k),lerp(-.45,.03,ez(k)))
+    def g(k,q): e=min(1,k/.22); d.location.z=lerp(3.1,.3,e*e); d.location.y=lerp(-.55,0,e); d.rotation_euler=(0,0,lerp(1.3,0,e)); so.scale=(e,e,1); w=max(0,(k-.22)/.78); o.poe(5*out(w)+.001); tr=.12*math.exp(-w*9)*s_(q*2.4) if w>0 else 0; return cam(vl((-1.2,-2.6,7.2),(-1.45,-1.7,4.3),ez(k))+V(tr,tr,0),V(-1.45,.05,0),lerp(33,37,k),lerp(-.45,.03,ez(k)))
     return g
 @pl(17,0,9)
 def f():
-    PANO[0]='w_pano2'; mundo(gira=.5); fundao(1,-1); carta('w_casa',3.9,(.3,3.3,-.12),'z'); tufos([(-2.3,1.6,.8,0),(2.4,1.7,.8,1)]); fb=Fala("n_cafe",1.18,(.05,0,.35),17,0); hat=carta("do_co_d",1.8,(-.52,-.95,-.75),"z"); 
+    PANO[0]='w_pano2'; mundo(gira=.5); fundao(1,-1); carta('w_casa',3.9,(.3,3.3,-.12),'z'); tufos([(-2.3,1.6,.8,0),(2.4,1.7,.8,1)]); fb=Fala("n_cafe",1.18,(.05,0,.35),17,0)
     def g(k,q): fb.poe(q); e=ez(k); return bust(k,1.53,1.28,.95,-20,6,0,.03,-.06,42,-.42)
     return g
 # ---------- 18 favor
@@ -259,7 +263,7 @@ def f():
 @pl(18,1.62,3.12)
 def f():
     PANO[0]='w_pano1'; mundo(gira=3.4); fundao(0,1,None,False); co=carta("co_tq",1.6,(-.25,.3,0)); sombra((-.2,.3),1.1,.6); F_=[]; M=[]
-    for y in(-1.15,-.4,1.2):
+    for y in(-1.25,1.2):
         for x in range(-2,3): F_.append(carta("w_horta",.50,(x*2.3+(y%1),y,-.03),None))
     for y in(2.1,3.0):
         for x in range(-3,4): M.append(carta("w_milho",1.9,(x*2.8+y*.4,y,-.03),None))
@@ -276,9 +280,8 @@ def f():
     return dr_cena(19,0,"dr_p_papel",1.24,0,.52,lambda k,q:bust(k,1.76,1.34,1.14,-16,5,.10,.12,-.05,45,-.15))
 @pl(19,1.80,9)
 def f():
-    PANO[0]='w_pano1'; mundo(gira=1.7); fundao(2,1); tufos(MATO); p=carta("p_emb",.40,(.13,-.35,.70),"z")
-    def cm(k,q): b=back_(min(1,(q+1)/7)); p.scale=(b,1,b); p["rol"]=-.07; return bust(k,1.74,1.22,1.08,14,-4,.07,.07,.04)
-    return dr_cena(19,1.80,"dr_p_tq_fecha",1.12,-.04,.62,cm)
+    PANO[0]='w_pano1'; mundo(gira=1.7); fundao(2,1); tufos(MATO)
+    return dr_cena(19,1.80,"dr_p_embargo",1.24,0,.52,lambda k,q:bust(k,1.76,1.18,1.06,10,-3,.12,.14,.03,45))
 # ---------- 20 jantar
 @pl(20,0,9)
 def f():
@@ -289,29 +292,29 @@ def f():
 @pl(21,0,1.42)
 def f():
     W_=14.; chata('b_estr',50,(0,0,-.05),0,1,(.4,.3,.36)); chata("b_mapa",W_,(0,0,0)); px=((765/1536-.5)*W_,(.5-510/1024)*W_*1024/1536); br=chata("sombra",3.0,(px[0],px[1],.02),0,0)
-    def g(k,q): e=k*k*(1.6-.6*k); return cam(vl((.6,-1.2,8.2),(px[0],px[1]-.05,.95),e),vl((0,0,0),(px[0],px[1],0),min(1,e*1.15)),lerp(34,36,k),lerp(-.6,0,ez(k)))
+    def g(k,q): e=k*k*(1.6-.6*k); return cam(vl((.6,-1.0,7.0),(px[0],px[1]-.05,.95),e),vl((0,0,0),(px[0],px[1],0),min(1,e*1.15)),lerp(34,36,k),lerp(-.6,0,ez(k)))
     return g
 @pl(21,1.42,9)
 def f():
-    PANO[0]='w_pano2'; mundo(gira=3.6); fundao(3,-1); fi=carta("n_fplaca",2.35,(.0,0,-.06)); carta('w_flor',.72,(-.72,-.28,-.08)); carta('w_flor',.6,(.75,-.2,-.06),'z',True); sombra((-.1,0),1.3,.6); None; tufos(MATO); tufos([(1.0,-1.7,.7,1)],"_dd")
-    def g(k,q): e=ez(k); fi["rol"]=.01*s_(q*1.2); return cam(vl((1.7,-2.6,.55),(-.35,-3.5,1.45),e),vl((.05,0,1.75),(0,0,1.35),e),lerp(34,38,e),lerp(.12,-.02,e))
+    PANO[0]='w_pano2'; mundo(gira=3.6); fundao(3,-1); fi=carta("n_fplaca",2.35,(.0,0,-.06)); sombra((-.1,0),1.3,.6); None; tufos(MATO);
+    def g(k,q): e=ez(k); fi["rol"]=.01*s_(q*1.2); return cam(vl((1.2,-3.0,1.15),(-.25,-3.1,1.60),e),vl((.05,0,1.75),(0,0,1.64),e),lerp(38,41,e),lerp(.06,-.01,e))
     return g
 # ---------- 22 porteira
 def quintal(g=3.6): PANO[0]='w_pano1'; mundo(gira=g); [carta(t,a,q,'z') for t,a,q in (('w_casa_d',4.6,(-2.4,7.0,-.12)),('w_manga_d',5.2,(5.6,8.5,-.1)),('w_varal_d',2.0,(2.2,8.2,-.05)),('w_poco',1.9,(-5.6,4.6,-.05)),('w_curral_d',2.6,(9.5,6.4,-.05)),('w_paiol_d',5,(-10.5,10,-.1)),('w_vila_d',4.4,(6,24,-.1)))]; [carta('w_milho_d',2.5,(k*3.7,14,-.1),'z',bool(k%2)) for k in range(-5,6)]; [carta('w_flor',.8,q,'z',q[0]>0) for q in ((-3.4,3.0,-.05),(3.6,3.3,-.05))]
 @pl(22,0,9)
 def f():
-    quintal(); metade(-20,.12); carta("n_familia",2.0,(.35,3.4,0)); sombra((.35,3.4),2.0,.8); carta("n_porta",1.9,(.25,.2,-.02),None); cerca(.25,1.55,7); cerca(.25,-7.1,-.68); do=carta("do_co_d",1.8,(-.42,-1.5,-.02),"z")
-    def g(k,q): e=ez(k); do["rol"]=.008*s_(q*.3); return cam(vl((-1.2,-4.3,1.55),(-.10,-3.6,1.58),e),vl((.1,2.0,1.05),(.15,2.5,1.12),e),lerp(38,45,e),lerp(-.05,.01,e))
+    quintal(); metade(-20,.12); carta("n_familia",2.0,(.35,3.4,0)); sombra((.35,3.4),2.0,.8); carta("n_porta",1.9,(.25,.2,-.02),None); cerca(.25,1.55,7); cerca(.25,-7.1,-.68); do=carta("do_co",1.8,(-.62,-1.0,-.02),"z"); sombra((-.62,-1.0),1.1,.5)
+    def g(k,q): e=ez(k); do["rol"]=.008*s_(q*.3); return cam(vl((-.10,-4.6,1.60),(-.22,-4.3,1.62),e),vl((.05,2.0,1.02),(.05,2.5,1.08),e),lerp(38,42,e),lerp(-.05,.01,e))
     return g
 @pl(23,0,9)
 def f():
     quintal(); carta("n_familia_d",2.0,(1.5,3.6,0)); sombra((0,0),1.3,.6); fb=Fala("n_fabraco",1.82,(0,0,0),23,0)
-    def g(k,q): fb.poe(q); e=out(k); return cam(vl((-.5,-4.3,1.3),(0,-2.0,1.52),e),vl((0,0,1.0),(0,0,1.42),e),lerp(38,43,e),lerp(-.05,.0,e))
+    def g(k,q): fb.poe(q); e=out(k); return cam(vl((-.3,-3.0,1.45),(0,-2.25,1.52),e),vl((0,0,1.22),(0,0,1.40),e),lerp(38,43,e),lerp(-.05,.0,e))
     return g
 @pl(24,0,9)
 def f():
     quintal(.4); metade(1.3,24); d=carta("do_fr",1.8,(.30,2.6,0)); sombra((.3,2.6),1.1,.6); carta("n_porta",1.9,(.35,1.2,-.02),None); cerca(1.25,1.65,8); cerca(1.25,-7.0,-.58); p=carta("n_panela",.92,(-.42,-1.55,.12),"z"); pd=carta("n_panela_d",.92,(-.42,-1.55,.12),"z")
-    def g(k,q): e=ez(k); w=k>.42; p.hide_render=w; pd.hide_render=not w; pd.scale=p.scale=(1,1,1+.01*s_(q*.7)); return cam(vl((-.75,-3.1,1.05),(.25,-2.9,1.35),e),vl((-.35,-1,.86),(.2,2,1.10),e),lerp(37,44,e),lerp(-.05,.02,e))
+    def g(k,q): e=ez(k); w=k>.42; p.hide_render=w; pd.hide_render=not w; pd.scale=p.scale=(1,1,1+.01*s_(q*.7)); return cam(vl((-.75,-3.1,1.05),(.02,-2.9,1.35),e),vl((-.35,-1,.86),(.16,2,1.10),e),lerp(37,44,e),lerp(-.05,.02,e))
     return g
 @pl(25,0,9)
 def f():
@@ -325,18 +328,18 @@ def f():
     return g
 @pl(27,0,9)
 def f():
-    quintal(); metade(-20,1.25); carta("n_porta",2.1,(.35,1.3,-.02),None); cerca(1.35,1.8,8); cerca(1.35,-7.2,-.68); m=carta("n_fmesa",1.9,(0,0,0)); sb=sombra((0,0),1.6,.7)
+    quintal(); metade(-20,1.25); carta("n_porta",2.9,(.62,1.3,-.02),None); cerca(1.35,2.75,8); cerca(1.35,-7.2,-.95); m=carta("n_fmesa",1.9,(0,0,0)); sb=sombra((0,0),1.6,.7)
     def g(k,q): y=lerp(2.6,-.9,ez(k)*.5+k*.5); m.location=(lerp(-.05,-.12,k),y,.05*abs(s_(q*.4))); m["rol"]=.02*s_(q*.4); sb.location=(0,y,.012); return cam(vl((.9,-3.6,.65),(.35,-4.1,1.35),ez(k)),vl((.1,.5,1.0),(.1,-.3,1.02),ez(k)),lerp(38,36,k),lerp(.08,-.02,k))
     return g
-def almoco(suf=""): quintal(); metade(-20,2.55); carta("n_porta",2.1,(.5,2.6,-.02),None); cerca(2.65,1.9,8); cerca(2.65,-7.2,-.52); t=carta("n_estrada"+suf,2.15,(0,0,0)); sombra((0,0),2.3,.9); return t
+def almoco(suf=""): quintal(); metade(-20,2.55); cerca(2.65,2.1,9); cerca(2.65,-9.2,-2.1); t=carta("n_estrada"+suf,2.15,(0,0,0)); sombra((0,0),2.3,.9); return t
 @pl(28,0,9)
 def f():
-    t=almoco(); tufos([(-1.5,-2.0,.7,0),(1.7,-2.4,.6,1)],"_dd")
+    t=almoco()
     def g(k,q): e=ez(k)*.7+k*.3; t.scale=(1,1,1+.004*s_(q*.5)); return cam(vl((.15,-2.3,1.75),(-.7,-5.6,2.7),e),vl((.05,0,1.65),(0,.4,1.05),e),lerp(40,37,e),lerp(.04,-.03,e))
     return g
 @pl(29,0,9)
 def f():
-    t=almoco(); b=carta("n_bez",.95,(0,-1.7,0)); sb=sombra((0,-1.7),1.1,.4); cerca(-3.0,-9,9,"_dd",.5)
+    t=almoco(); b=carta("n_bez",.95,(0,-1.7,0)); sb=sombra((0,-1.7),1.1,.4)
     def g(k,q): x=lerp(-3.4,3.6,k); b.location=(x,-1.7,.2*abs(s_(q*.6))); b["rol"]=0; sb.location.x=x; e=ez(k); return cam(vl((-.7,-5.0,.95),(.5,-4.7,1.20),e),vl((-.35,0,.92),(.15,0,1.12),e),lerp(38,41,e),lerp(-.03,.03,e))
     return g
 @pl(30,0,9)
@@ -372,7 +375,7 @@ def render(l,quais=None):
         print("ok",l,a,b,round((time.time()-t),1),flush=True)
 def amostras(l):
     r=[]
-    for t0,t1,_ in P[l]: a=int(round(t0*24)); b=min(nq(l),int(round(t1*24))) if t1<9 else nq(l); r+=[a+1,(a+b)//2,b-2]
+    for t0,t1,_ in P[l]: a=int(round(t0*24)); b=min(nq(l),int(round(t1*24))) if t1<9 else nq(l); r+=sorted({a+int((b-1-a)*f) for f in (0,.25,.5,.75,1)})
     return r
 if __name__=="__main__":
     for a in ALVO:
