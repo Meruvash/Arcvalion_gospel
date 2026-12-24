@@ -1,4 +1,4 @@
-# "O compadre pode ficar com a sua terra?" (roteiro v1, 24/12/2026: aguarda aprovação do editor)
+# "O compadre pode ficar com a sua terra?" (roteiro v1, 24/12/2026: SUSPENSO pelo editor, perdeu o formato "E se...?")
 
 **Um trabalho, dois vídeos.** Instagram: 20 falas, 270 palavras, cerca de 80 s. YouTube Shorts: as 12 falas marcadas "as duas", 193 palavras, cerca de 57 s (teto de 59). O Shorts é só corte: mesma voz, mesmas imagens; muda a trilha, refeita para o tamanho.
 **Variável nova:** a fórmula de história (`FORMULA_ROTEIRO.md`) no agro, com Blender como câmera do vídeo inteiro.

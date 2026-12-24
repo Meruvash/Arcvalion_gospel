@@ -2,8 +2,9 @@
 
   python3 formula_roteiro.py plano 60            esqueleto em segundos e palavras para um vídeo de 60 s
   python3 formula_roteiro.py medir roteiro.txt 60   mede a linguagem de um roteiro (um texto corrido) contra a referência
+  python3 formula_roteiro.py conferir falas.json [curta]   compara posição e linguagem com a faixa (mínimo a máximo) dos 5 vídeos
 """
-import math, re, statistics as st, sys
+import json, math, re, statistics as st, sys
 
 # (posição média nos 5 vídeos, posição no curto ou None se a batida não entra, batida, o que tem de acontecer)
 # As posições do curto são escolha nossa: as batidas do fim precisam de tempo para uma frase.
@@ -41,7 +42,27 @@ def medir(t, T=None):
     for a, v, lo, hi in I: r = lo <= v <= hi; ok += r; print(f"{'ok  ' if r else 'FORA'} {a}: {v:.2f} (faixa {lo:g} a {hi:g})")
     print(f"linguagem: {ok}/{len(I)}"); return ok
 
+# mínimo e máximo medidos nos 5 vídeos (24/12/2026), sem folga
+FAIXA = {"FICA MAIOR": (.180, .242), "VIRADA": (.311, .415), "FERIDA": (.427, .527), "ERRO": (.532, .735), "FUNDO": (.669, .747),
+         "CONVOCAÇÃO": (.711, .765), "PALCO": (.743, .794), "ESCOLHA": (.814, .891), "GESTO": (.885, .923), "COLHEITA": (.926, .957)}
+FALA = {"palavras por frase": (8.13, 8.87), "frases com até 10 palavras": (.682, .732), "frases com mais de 20": (.023, .044), "frases com você": (.338, .468)}
+
+def conferir(F, curta=False):
+    """F = lista de falas com 'texto', 'batida' e, se for o caso, 'so_instagram'. No curto uma frase vale 4% do texto: a folga é meia frase."""
+    F = [f for f in F if not (curta and f.get("so_instagram"))]; w = [len(f["texto"].split()) for f in F]; N = sum(w); fo = 4.25 / N; ini = {}; a = 0
+    for f, k in zip(F, w): ini.setdefault(f["batida"], a / N); a += k
+    print(f"{N} palavras, cerca de {N/3.4:.0f} s; folga de meia frase = {fo:.3f}"); ok = q = 0
+    for b, (lo, hi) in FAIXA.items():
+        v = ini.get(b); d = 9 if v is None else max(lo - v, v - hi, 0); r = "ok   " if d == 0 else "quase" if d <= fo else "FORA "; ok += d == 0; q += 0 < d <= fo
+        print(f"{r} {b:11s} {'falta' if v is None else f'{v:.3f}'}  faixa {lo:.3f} a {hi:.3f}")
+    t = " ".join(f["texto"] for f in F).replace("Dr.", "Dr"); S = [x for x in re.split(r"(?<=[.?!])\s+", t) if x.strip()]; n = [len(x.split()) for x in S]
+    V = [st.mean(n), sum(k <= 10 for k in n) / len(n), sum(k > 20 for k in n) / len(n), sum(bool(re.search(r"\b(você|seu|sua|seus|suas|te)\b", x, re.I)) for x in S) / len(S)]; l = 0
+    for (b, (lo, hi)), v, m in zip(FALA.items(), V, (.5, .5 / len(S) + .01, .5 / len(S) + .01, .5 / len(S) + .01)):
+        r = lo - m <= v <= hi + m; l += r; print(f"{'ok   ' if r else 'FORA '} {b}: {v:.2f}  faixa {lo:g} a {hi:g}")
+    fim = S[-1].endswith("?"); print(f"{'ok   ' if fim else 'FORA '} a última frase é a pergunta"); print(f"posições: {ok}/10 dentro, {q} a menos de meia frase | linguagem: {l}/4"); return ok, q, l
+
 if __name__ == "__main__":
     if len(sys.argv) < 3: raise SystemExit(__doc__)
     if sys.argv[1] == "plano": plano(float(sys.argv[2]))
+    elif sys.argv[1] == "conferir": conferir(json.load(open(sys.argv[2], encoding="utf-8")), "curta" in sys.argv)
     else: medir(open(sys.argv[2], encoding="utf-8").read(), float(sys.argv[3]) if len(sys.argv) > 3 else None)

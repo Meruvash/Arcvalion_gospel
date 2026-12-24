@@ -3,6 +3,14 @@
 Pedido do editor: tirar do canal IFNation o padrão de roteiro, em fórmulas que dão base e deixam espaço para criar.
 A versão 1 saiu de um vídeo só. Esta foi conferida em mais quatro, os de melhor resultado em menos tempo, e em um que foi mal.
 
+## 0. Regra zero: a ideia é "E se...?" (editor, 24/12/2026)
+> "A pesquisa pode direcionar, mas a gente não pode perder o formato."
+
+- O roteiro nasce de uma **premissa impossível** que quem assiste já desejou: "E se toda terra que você pisasse virasse sua?". Ela é a 1ª fala e o título.
+- Ordem: 5 ideias "E se...?" → teste da ideia (seção 5) → fórmula → lei ou fato real que combine. A pesquisa ajuda a escolher o assunto e nunca troca a premissa por uma dúvida de busca.
+- Dúvida jurídica com historinha ("o compadre que mora de favor...") não é este formato. Foi suspensa por isso.
+- O fato real entra **dentro** da história, e o roteiro separa o que é invenção do que é lei.
+
 ## 1. O que foi medido
 | Vídeo | Publicado | Visualizações em 24/12 | Por dia |
 |---|---|---|---|
@@ -95,6 +103,12 @@ Personagem, lugar, dom, objeto plantado, evento do palco, gesto e tom. A batida 
 
 ## 9. Uso por formato
 - **História (Arcvalion, bíblica, novela):** fórmula inteira. No curto, fundo e convocação se juntam às vizinhas; 90 s é melhor que 60. Na bíblica, a ordem e os fatos do texto mandam na fórmula.
-- **Agro:** continua valendo a `AUDITORIA_PADRAO_OURO.md`. Desta fórmula entram F2, F3, F4 e F5.
+- **Agro no formato "E se...?":** fórmula inteira e regra zero. A auditoria de ouro não se aplica.
+- **Agro no molde "Você sabia":** continua valendo a `AUDITORIA_PADRAO_OURO.md`. Desta fórmula entram F2, F3, F4 e F5.
+
+## 10. Conferência obrigatória antes de mostrar o roteiro (editor, 24/12/2026)
+`python3 tools/video/formula_roteiro.py conferir falas.json` (e `curta` para o Shorts) compara o roteiro com a faixa dos cinco vídeos: 10 posições, 4 medidas de linguagem e a pergunta no fim. As falas levam o campo `batida`.
+- **Aprova:** Instagram com 10 de 10 posições; Shorts sem nenhuma "FORA" (até meia frase de folga, porque uma frase pesa 4% do texto); linguagem 4 de 4.
+- **O que a conta garante:** que o roteiro tem o formato. **O que não garante:** o sucesso. O vídeo fraco do canal tem 6 das 10 posições dentro da faixa, e cada um dos cinco bons, comparado só com os outros quatro, fica na mesma média. Quem decide é a ideia (seção 5).
 
 Ferramenta: `python3 tools/video/formula_roteiro.py plano 90` e `python3 tools/video/formula_roteiro.py medir roteiro.txt 90`.
