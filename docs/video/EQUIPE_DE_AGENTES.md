@@ -1,0 +1,37 @@
+# Equipe de agentes: funções úteis e desenho coerente
+
+Pedido do editor (24/12/2026): dar aos agentes funções realmente úteis e manter o mesmo padrão em todos os desenhos do vídeo.
+
+**De onde vem:** leitura dos manuais internos de animação do editor (uma função por sessão; um personagem mestre, feito uma vez e usado sempre) e dos papéis de produtor de imagens e de revisor final da skill `impeccable` (`.claude/skills/impeccable/reference/`). Não havia um guia único de agentes; este arquivo reúne o que serve.
+
+## 7 regras
+1. **Um mestre por personagem.** Uma ficha aprovada antes de qualquer pose. Toda pose usa a ficha como referência. Ninguém cria outra versão.
+2. **Contrato único.** Um arquivo com história, tempos, nomes dos desenhos, dono de cada um, estilo e erros que não voltam. Tempo e áudio congelados antes de começar.
+3. **Uma função, uma entrega, um dono.** Dois agentes não mexem no mesmo arquivo. Quem depende de desenho começa com substituto.
+4. **Quem produz não redesenha.** Pose nova, sim; rosto, roupa, traço e luz novos, não. Errou duas vezes: entrega a melhor e avisa.
+5. **Quem faz não aprova.** O guardião do padrão não desenha: compara com a ficha, lado a lado e por medida, e dá um veredito.
+6. **Vocabulário fechado.** Desenho: BATE, ADAPTAÇÃO ACEITÁVEL ou FOGE. Vídeo: APROVA, CORRIGIR ou REFAZER. No máximo 8 correções, da mais grave para a menos grave.
+7. **Segunda volta só confere.** Cada correção é "resolvida", "em parte" ou "não resolvida", pelo que se vê, não pelo que o agente disse. Sem lista nova.
+
+## As funções, em três ondas
+| Onda | Função | Entrega | Não faz |
+|---|---|---|---|
+| 0 | **Diretor** (sessão principal) | contrato, tempos, fichas mestras | não solta a equipe sem isso pronto |
+| 1 | Desenhista, um por personagem | poses e pontos da boca | não muda a ficha |
+| 1 | Cenarista | cenários, objetos e papéis | não põe gente |
+| 1 | Som | voz, trilha, efeitos e mixagem | não muda os tempos |
+| 1 | Composição | legenda, notas, capa e crivo | não mexe na cena |
+| 2 | **Guardião do padrão** | matriz com veredito por desenho | não desenha nem corrige |
+| 2 | Animador, um por bloco da história | cenas e prévia | não gera personagem |
+| 3 | **Continuísta** | falhas entre um plano e o outro: lado, escala, luz, objeto na mão, roupa | não julga gosto |
+| 3 | **Espectador** | reconta a história só pelas imagens, sem o roteiro | não vê o roteiro antes |
+| 3 | **Revisor final** | veredito e até 8 correções | não aprova o que não olhou |
+
+**Ordem:** a onda 2 só monta com desenho que o guardião não reprovou. Muito agente ao mesmo tempo não acelera se todos esperam pelo mesmo desenho.
+
+## O que o guardião mede
+- espessura do contorno dividida pela altura da cabeça;
+- cor de pele, roupa e chapéu contra a ficha;
+- lado da luz;
+- área chapada contra área com degradê;
+- e olha de perto: "parece de outro desenhista" reprova.
