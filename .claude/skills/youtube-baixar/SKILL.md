@@ -18,9 +18,13 @@ Ferramenta em `tools/video/youtube_baixar/`. Leia o `LEIAME.md` de lá.
 4. Para recortar um trecho, use `ffmpeg -ss INI -to FIM -i arquivo.mp4 -c:v libx264 -crf 16 -c:a aac trecho.mp4` no
    arquivo verificado.
 
+5. **Falhou um caminho, ela tenta outro** (editor, 25/12/2026): Cobalt local (religa sozinho), YouTube.js, o mesmo vídeo em
+   outro site (`--tambem "https://www.tiktok.com/...,https://www.instagram.com/reel/..."`) e outros servidores
+   (`servidores.json`). A rodada se repete até 3 vezes, com pausa. A URL principal também pode ser do TikTok ou de outro site.
+
 ## Não fazer
 - Pedir conta Google, senha ou exportação de cookies.
-- Usar yt-dlp ou serviço pago ou de terceiros (instâncias públicas do Cobalt incluídas): só a instância local.
+- Usar yt-dlp ou serviço pago. Servidor de terceiros só se estiver em `servidores.json`, aceitar acesso anônimo e não pedir CAPTCHA.
 - Contornar bloqueios (gerar token BotGuard, trocar de IP, fingir ser navegador) sem decisão expressa do usuário. Se o
   controle de permissões barrar, informe e pare.
 - Dizer que baixou sem a linha `VERIFICADO` ou sem `ok: true`.

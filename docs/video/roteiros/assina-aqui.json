@@ -1,0 +1,154 @@
+{
+ "pergunta": "Assina aqui?",
+ "fim": 34.6,
+ "resposta": 32.0,
+ "falas": [
+  {
+   "t": 0,
+   "quem": "golpista",
+   "fala": "Assina aqui?",
+   "problema": true,
+   "lei": false
+  },
+  {
+   "t": 1.2,
+   "quem": "produtor",
+   "fala": "Assino.",
+   "problema": false,
+   "lei": false
+  },
+  {
+   "t": 2.6,
+   "quem": "produtor",
+   "fala": "Que barulho é esse?",
+   "problema": false,
+   "lei": false
+  },
+  {
+   "t": 3.9,
+   "quem": "golpista",
+   "fala": "É o vento.",
+   "problema": false,
+   "lei": false
+  },
+  {
+   "t": 5.0,
+   "quem": "narrador",
+   "fala": "Ele acha que é recibo de adubo.",
+   "problema": true,
+   "lei": false
+  },
+  {
+   "t": 8.6,
+   "quem": "golpista",
+   "fala": "Assina aqui?",
+   "problema": true,
+   "lei": false
+  },
+  {
+   "t": 9.8,
+   "quem": "produtor",
+   "fala": "Assino.",
+   "problema": false,
+   "lei": false
+  },
+  {
+   "t": 11.0,
+   "quem": "produtor",
+   "fala": "O vento mugiu?",
+   "problema": false,
+   "lei": false
+  },
+  {
+   "t": 12.3,
+   "quem": "golpista",
+   "fala": "É o eco.",
+   "problema": false,
+   "lei": false
+  },
+  {
+   "t": 13.9,
+   "quem": "golpista",
+   "fala": "Assina aqui? É o último.",
+   "problema": true,
+   "lei": false
+  },
+  {
+   "t": 15.1,
+   "quem": "produtor",
+   "fala": "Assino.",
+   "problema": false,
+   "lei": false
+  },
+  {
+   "t": 16.6,
+   "quem": "golpista",
+   "fala": "A fazenda é minha!",
+   "problema": true,
+   "lei": false
+  },
+  {
+   "t": 18.2,
+   "quem": "editor",
+   "fala": "Não é. Terra só passa com escritura e registro no cartório.",
+   "problema": true,
+   "lei": true
+  },
+  {
+   "t": 22.0,
+   "quem": "produtor",
+   "fala": "E o meu trator?!",
+   "problema": true,
+   "lei": false
+  },
+  {
+   "t": 23.6,
+   "quem": "editor",
+   "fala": "O senhor foi enganado. Tem quatro anos pra anular na Justiça.",
+   "problema": true,
+   "lei": true
+  },
+  {
+   "t": 27.2,
+   "quem": "golpista",
+   "fala": "Justiça?! Eu devolvo!",
+   "problema": true,
+   "lei": false
+  },
+  {
+   "t": 28.4,
+   "quem": "produtor",
+   "fala": "Assina aqui?",
+   "problema": true,
+   "lei": false
+  },
+  {
+   "t": 29.6,
+   "quem": "editor",
+   "fala": "Leia antes, rapaz.",
+   "problema": false,
+   "lei": false
+  },
+  {
+   "t": 30.5,
+   "quem": "golpista",
+   "fala": "Ler pra quê?",
+   "problema": false,
+   "lei": false
+  },
+  {
+   "t": 32.0,
+   "quem": "golpista",
+   "fala": "Que peso é esse?",
+   "problema": false,
+   "lei": false
+  },
+  {
+   "t": 33.4,
+   "quem": "produtor",
+   "fala": "É o vento.",
+   "problema": false,
+   "lei": false
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+---
+name: roteiro
+description: Escreve e confere roteiro de vídeo curto com história para o agro (Shorts e Reels, 25 a 40 s) pelo que segura o público nos vídeos da Jenny Hoyos — quadro zero, pergunta que se repete e piora, alguém duvidando em cena, placar na tela e corte seco na resposta. Use quando pedirem "roteiro", "gancho", "ideia de vídeo", "melhorar a retenção", "roteiro da Jenny" ou antes de produzir qualquer vídeo com história.
+---
+
+# Roteiro que segura
+
+Base: 46 vídeos da Jenny assistidos e com ficha (`docs/video/pesquisa-jenny/`), 84 primeiros quadros (`docs/video/GANCHO.md`) e o nosso placar (`docs/video/PLACAR.md`). Vale acima de `FORMULA_ROTEIRO.md` e do tempo de 50 a 62 s para vídeo **com história**.
+
+## Ordem (não pule)
+1. **Tema:** terra ou bem em risco por causa de alguém conhecido (vizinho, irmão, comprador, gerente). No nosso placar, esse grupo rendeu cerca de 8 vezes mais que banco e papel. Cruze com `TESES_RENTAVEIS.md`.
+2. **Quadro zero:** desenhe antes do texto. O crime ou o resultado já acontecendo, duas pessoas grandes, contradição que se entende sem som.
+3. **A pergunta que se repete:** uma frase de até 4 palavras que cabe em 3 ou 4 rodadas ("Assina aqui?"). Sem ela, troque a ideia.
+4. **O que piora a cada rodada:** algo que se vê sumindo, quebrando ou crescendo, com placar de ícones no alto.
+5. **O segredo:** o que nós vemos e a vítima não vê, claro até os 6 s.
+6. **A virada:** o Dr. Pelicioni quebra a rodada com uma frase da lei. Sem ele, não se resolve.
+7. **O fim:** a mesma pergunta cai em quem tentou enganar. Corta na resposta, em até 3 s. Sem despedida, sem "me segue" falado: o aviso de procurar advogado vai escrito na tela, durante a última graça.
+8. **Só então** escreva as falas e rode a conferência.
+
+## Medidas
+| Item | Alvo |
+|---|---|
+| Duração | 25 a 40 s |
+| 1ª frase | até 8 palavras |
+| 2ª pessoa fala | até 3 s |
+| Narrador | até um terço das palavras |
+| Pergunta repetida | 3 vezes ou mais, a última com outra pessoa |
+| Problema novo | nenhum trecho de mais de 6 s sem ele |
+| Fala da lei | até 12 palavras; condição e artigo na tela ou na legenda |
+| Depois da resposta | até 3 s |
+
+`python3 tools/video/conferir_roteiro.py roteiro.json` mede tudo isso.
+
+## O que não fazer (erros nossos já vistos)
+- Abrir com personagem pequeno, parado ou ainda entrando em cena (espantalho, pausa v1).
+- Narrador explicando a situação antes de algo acontecer.
+- Lista de requisitos no meio. Um requisito vira obstáculo ou vai para a legenda.
+- Fechar com 8 a 10 s de recado do advogado: é onde a história já acabou.
+- Reaproveitar a embalagem de um vídeo que deu certo trocando só o tema.
+- Gancho forte com meio parado: o J74 e o J67 têm ótimos ganchos e caíram.
+
+## Limites que continuam
+Proteger o produtor; graça só em quem engana; lei lida na fonte; Dr. Pelicioni nunca engana ninguém nem promete resultado; teste de compreensão por leitor de fora. Copie o mecanismo da Jenny, nunca a cena.
+
+## Entrega ao editor
+Quadro zero desenhado, roteiro em tabela com tempo, resultado da conferência e o que ficou fora do alvo. Depois de postado: "Visualizaram x deslizaram" e retenção em 3 s, que só ele vê, decidem se a regra fica.

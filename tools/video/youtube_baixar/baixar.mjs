@@ -2,6 +2,10 @@
 // Baixa um vídeo público do YouTube em MP4, sem login, sem cookies e sem yt-dlp.
 //   Motor 1: instância LOCAL do Cobalt (imputnet/cobalt, AGPL-3.0), via POST JSON.
 //   Motor 2: YouTube.js (LuanRT/YouTube.js, MIT) + FFmpeg para juntar vídeo e áudio.
+//   Motor 3: outros sites (editor, 27/12/2026): o mesmo vídeo no TikTok, Instagram, Facebook etc., pelos endereços de --tambem.
+//   Motor 4: outros servidores com a API do Cobalt, listados em servidores.json ou --servidores.
+//   Falhou um, tenta o seguinte; falhou a rodada inteira, espera e tenta de novo (--rodadas, padrão 3). Cobalt parado: religa sozinho.
+//   A URL principal também pode ser de outro site: aí só o Cobalt e os outros servidores são usados.
 // Só declara sucesso depois de verificar o arquivo com ffprobe (vídeo + áudio + duração).
 // Uso: node baixar.mjs <url> [--pasta DIR] [--qualidade 1080|1440|2160|max] [--motor auto|cobalt|youtubejs]
 //                              [--cobalt http://localhost:9000/] [--json]
@@ -13,7 +17,7 @@ import path from 'node:path';
 
 // ------------------------------------------------------------------ argumentos
 const argv = process.argv.slice(2);
-const opt = { pasta: process.cwd(), qualidade: '1080', motor: 'auto', cobalt: process.env.COBALT_API_URL || 'http://localhost:9000/', json: false };
+const opt = { pasta: process.cwd(), qualidade: '1080', motor: 'auto', cobalt: process.env.COBALT_API_URL || 'http://localhost:9000/', json: false, tambem: '', servidores: '', rodadas: '3' };
 const pos = [];
 for (let i = 0; i < argv.length; i++) {
   const a = argv[i];
@@ -49,7 +53,7 @@ const idDoVideo = (u) => {
   } catch {}
   return /^[\w-]{11}$/.test(u) ? u : null;
 };
-const ID = idDoVideo(URL_IN);
+const DO_YT = Boolean(idDoVideo(URL_IN)); const ID = idDoVideo(URL_IN) || (/^https:\/\//.test(URL_IN) ? new URL(URL_IN).pathname.replace(/\W+/g, '_').slice(-40) : null);
 if (!ID) { log('erro', { tipo: 'url_invalida', url: URL_IN }); process.exit(1); }
 const limpa = (s) => (s || ID).replace(/[\\/:*?"<>|\n\r]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 150);
 const alvoQ = opt.qualidade === 'max' ? 4320 : parseInt(opt.qualidade, 10) || 1080;
@@ -102,12 +106,23 @@ const ERROS_COBALT = {
   'youtube.no_matching_format': ['formato', 'nenhum formato compatível com a qualidade pedida', 1],
   'fetch.fail': ['rede', 'a instância não conseguiu buscar o vídeo no YouTube', 1],
 };
-async function viaCobalt() {
+const espera = (ms) => new Promise(ok => setTimeout(ok, ms));
+async function religaCobalt() {
+  const api = path.join(process.env.COBALT_DIR || path.join(process.env.HOME || '', 'cobalt'), 'api');
+  if (opt.cobalt !== 'http://localhost:9000/' || !fs.existsSync(path.join(api, 'node_modules'))) return false;
+  const { spawn } = await import('node:child_process');
+  spawn('node', ['src/cobalt'], { cwd: api, detached: true, stdio: 'ignore', env: { ...process.env, API_URL: opt.cobalt, API_PORT: '9000' } }).unref();
+  for (let i = 0; i < 10; i++) { await espera(1000); try { if ((await fetch(opt.cobalt)).ok) { log('cobalt_religado', {}); return true; } } catch {} }
+  return false;
+}
+async function viaCobalt(servidor = opt.cobalt, alvo = DO_YT ? `https://www.youtube.com/watch?v=${ID}` : URL_IN, religar = true) {
   let r;
   try {
-    r = await fetch(opt.cobalt, { method: 'POST', headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
-      body: JSON.stringify({ url: `https://www.youtube.com/watch?v=${ID}`, videoQuality: opt.qualidade === 'max' ? 'max' : String(alvoQ), youtubeVideoCodec: 'h264', downloadMode: 'auto', filenameStyle: 'basic' }) });
-  } catch (e) { throw new Falha('cobalt_fora', `instância do Cobalt fora do ar em ${opt.cobalt} (${e.cause?.code || e.message})`, 6); }
+    r = await fetch(servidor, { method: 'POST', headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
+      body: JSON.stringify({ url: alvo, videoQuality: opt.qualidade === 'max' ? 'max' : String(alvoQ), youtubeVideoCodec: 'h264', downloadMode: 'auto', filenameStyle: 'basic' }) });
+  } catch (e) {
+    if (religar && servidor === opt.cobalt && await religaCobalt()) return viaCobalt(servidor, alvo, false);
+    throw new Falha('cobalt_fora', `instância do Cobalt fora do ar em ${servidor} (${e.cause?.code || e.message})`, 6); }
   const j = await r.json().catch(() => ({}));
   log('cobalt_resposta', { status: j.status, codigo: j.error?.code });
   if (j.status === 'error') {
@@ -181,10 +196,19 @@ async function viaYoutubeJs() {
 }
 
 // ------------------------------------------------------------------ execução
-const motores = opt.motor === 'cobalt' ? [['cobalt', viaCobalt]] : opt.motor === 'youtubejs' ? [['youtubejs', viaYoutubeJs]] : [['cobalt', viaCobalt], ['youtubejs', viaYoutubeJs]];
+const arqServ = new URL('./servidores.json', import.meta.url);
+const servidores = [...opt.servidores.split(','), ...(fs.existsSync(arqServ) ? JSON.parse(fs.readFileSync(arqServ, 'utf8')) : [])].map(x => x.trim()).filter(Boolean);
+const outros = opt.tambem.split(',').map(x => x.trim()).filter(Boolean);
+const TODOS = [['cobalt', () => viaCobalt()], ...(DO_YT ? [['youtubejs', viaYoutubeJs]] : []),
+  ...outros.map(u => [`outro_site:${new URL(u).hostname.replace(/^www\./, '')}`, () => viaCobalt(opt.cobalt, u)]),
+  ...servidores.map(u => [`servidor:${new URL(u).hostname}`, () => viaCobalt(u)])];
+const base = opt.motor === 'auto' ? TODOS : TODOS.filter(m => m[0] === opt.motor);
+const rodadas = Math.max(1, parseInt(opt.rodadas, 10) || 1);
+const motores = Array.from({ length: rodadas }, (_, k) => [...(k ? [['pausa', () => espera(8000 * k)]] : []), ...base]).flat();
 const falhas = [];
 log('inicio', { id: ID, pasta: opt.pasta, qualidade: opt.qualidade, motores: motores.map(m => m[0]) });
 for (const [nome, fn] of motores) {
+  if (nome === 'pausa') { if (falhas.some(f => [2, 4].includes(f.codigo) || f.definitivo)) break; await fn(); continue; }   // login ou limite: insistir só piora
   try {
     const arq = await fn();
     const p = ffprobe(arq);

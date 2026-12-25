@@ -10,6 +10,13 @@
 O arquivo só é dado como pronto depois do **ffprobe**: precisa ter vídeo, áudio e duração. Só então o programa imprime
 `VERIFICADO: …`. Nada de login Google, exportação de cookies ou yt-dlp.
 
+## Quando um caminho falha (editor, 25/12/2026)
+Ordem de cada rodada: Cobalt local → YouTube.js → endereços de `--tambem` → servidores de `servidores.json`. São até 3 rodadas (`--rodadas`), com pausa de 8 e 16 s; login ou limite de pedidos encerra na hora. Cobalt parado religa sozinho se estiver em `~/cobalt` ou em `COBALT_DIR`.
+```sh
+node baixar.mjs "https://youtu.be/ID" --tambem "https://www.tiktok.com/@autor/video/123" --json
+```
+**Testado em 25/12/2026:** 27 de 31 Shorts da lista principal na 1ª rodada; TikTok direto, sim; religar sozinho, sim. J37, J69 e N03 falharam nas três rodadas. `--tambem` como resgate de um vídeo que falhou ainda não foi testado. Os servidores públicos do Invidious recusam o acesso por programa (403), por isso `servidores.json` está vazio.
+
 ## Instalação
 ```sh
 cd tools/video/youtube_baixar

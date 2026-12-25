@@ -17,6 +17,8 @@ Primeiro quadro exato e título dos 7 Shorts mais vistos e dos 7 menos vistos de
 | Espantalho | 28 (1 h) | homem pequeno e parado num campo; o gerente só entra em 0,75 s |
 | Pausa, versão 1 | não postado | metade de baixo do quadro é chão vazio |
 
+**Complemento:** o meio pesa tanto quanto o começo. Ver a skill `roteiro` e os padrões 13 a 20 da Jenny.
+
 ## Regras (hipótese até haver 3 vídeos medidos)
 1. **O quadro zero já mostra a contradição**, sem depender da voz: duas coisas que não combinam na mesma imagem.
 2. Rosto ou objeto principal ocupa mais da metade da largura. Nada de personagem pequeno, chão vazio ou alguém ainda entrando.
