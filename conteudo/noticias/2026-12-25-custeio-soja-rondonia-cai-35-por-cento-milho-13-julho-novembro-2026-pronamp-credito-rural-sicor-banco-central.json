@@ -1,0 +1,173 @@
+{
+ "slug": "custeio-soja-rondonia-cai-35-por-cento-milho-13-julho-novembro-2026-pronamp-credito-rural-sicor-banco-central",
+ "data": "2026-12-25",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Crédito de custeio para plantar soja em Rondônia cai 35% no plantio; milho perde 13%",
+ "lide": "Os produtores de Rondônia contrataram R$ 75,8 milhões em crédito rural de custeio para soja de julho a novembro de 2026, contra R$ 116,1 milhões no mesmo período de 2025, queda de 34,7%, mostram dados do Banco Central levantados pelo portal. No milho, o custeio caiu 13,2%, para R$ 100,3 milhões.",
+ "por_que_importa": "Julho a novembro é a janela em que se compra semente, adubo e defensivo para a safra de verão. Com menos crédito, o produtor planta com recurso próprio, com dinheiro de revenda e trading, mais caro, ou planta menos.",
+ "numeros": [
+  [
+   "R$ 75,8 milhões",
+   "em custeio para soja em Rondônia de julho a novembro de 2026, ante R$ 116,1 milhões em 2025",
+   "Banco Central, Sicor"
+  ],
+  [
+   "53 para 24",
+   "foi a queda no número de contratos de custeio de soja pelo Pronamp, a linha dos médios produtores",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma as operações de custeio nos produtos soja e milho registradas no Sicor, o sistema do crédito rural do Banco Central, para Rondônia, de julho a novembro de cada ano, em valores nominais. Na soja, o Pronamp caiu pela metade, de R$ 27 milhões para R$ 13,3 milhões, e o crédito sem programa específico, de R$ 87,6 milhões para R$ 60,9 milhões. Os contratos totais passaram de 132 para 77.",
+  "No milho, o crédito sem programa recuou de R$ 104,6 milhões para R$ 85,9 milhões, enquanto o Pronamp subiu de R$ 10,7 milhões para R$ 13,3 milhões. O café foi a exceção entre as lavouras, com alta de 28,4% no custeio. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "Quem financiou a lavoura com revenda ou trading, por CPR ou barter, deve conferir prazos, preço de entrega e garantias antes de assinar. Dívida com fornecedor também entra em renegociação e pode ser discutida na Justiça.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O custeio para soja em Rondônia caiu de R$ 116,1 milhões em julho a novembro de 2025 para R$ 75,8 milhões no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Produtores de soja e milho de Rondônia",
+  "Revendas e cooperativas de grãos"
+ ],
+ "nao_e_para": [
+  "Os dados não mostram quanto foi financiado fora do crédito rural oficial"
+ ],
+ "veredito": "Crédito oficial que some na hora do plantio empurra o produtor para o dinheiro mais caro da revenda e da trading. A fronteira de grãos de Rondônia precisa de um Plano Safra que chegue ao banco na época certa, não só no anúncio.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "24/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "24/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 55,
+  "trilha": "quente",
+  "abrangencia": "rondonia",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito de custeio da safra de grãos de Rondônia no plantio 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "R$ 40 milhões a menos no custeio da soja do estado na janela de plantio"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Crédito rural e Plano Safra para grãos em Rondônia"
+   },
+   "atualidade": {
+    "pontos": 11,
+    "porque": "Dados de julho a novembro de 2026, consultados em 24/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Levantamento próprio, não publicado por outro veículo"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 1
+   },
+   "criterios": [
+    "Perto de casa: soja de Rondônia (3)",
+    "Números concretos: queda de 35% (2)",
+    "Documento primário: dados do BC (2)",
+    "Utilidade: cuidados com CPR e barter (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, custeio por produto em Rondônia",
+  "nucleo": "B - Rondônia",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-25",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, filtrados por RO e produtos soja e milho",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "área plantada e causa da queda; não atribuímos a banco ou governo"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural em Rondônia safra 2026/27",
+   "itens": [
+    "Custeio soja e milho RO"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-22-credito-rural-rondonia-cai-28-por-cento-julho-novembro-safra-2026-27-custeio-38-pecuaria-pronamp-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber como está o crédito rural para soja em Rondônia",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronamp",
+    "Rondônia"
+   ],
+   "termos": [
+    "crédito custeio soja Rondônia",
+    "financiamento safra soja 2026/27 Rondônia",
+    "custeio milho Rondônia queda"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor que financiou o plantio com CPR ou barter e não consegue pagar pode renegociar ou discutir a dívida com fornecedor",
+   "prazo": "Vencimento da CPR, em geral na colheita de 2027",
+   "quem": "Produtores de soja e milho de Rondônia"
+  }
+ },
+ "descricao_seo": "Custeio do crédito rural para soja em Rondônia cai 35% e o de milho 13% de julho a novembro de 2026, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; nenhuma causa atribuída a governo ou banco sem fonte; orientação genérica sobre CPR, sem oferecer serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/custeio-soja-rondonia-cai-35-por-cento-milho-13-julho-novembro-2026-pronamp-credito-rural-sicor-banco-central.jpg",
+  "credito": "Claude Monet, Meda de trigo (1890-91), The Art Institute of Chicago",
+  "alt": "Pintura de Claude Monet: uma meda de trigo num campo coberto de geada, com árvores e morros azulados ao fundo",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/27c1d720-8ca5-79a4-5e51-530bf75c1591/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/111318"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-25T15:01:07-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-25T15:01:07-03:00"
+}
