@@ -31,7 +31,7 @@ def fundo(n):
 HFAZ=.59
 # ---- lugares fixos do terreiro
 PX,DX,AX,IX,GX=-1.55,-.45,.62,1.32,2.05     # produtor, Dr., adubo, diesel, gerente
-ALT=dict(do_fr=1.75,do_ue=1.8,do_onde=1.18,do_aflito=1.12,do_entrega=1.16,do_controle=1.16,do_cafe=1.16,do_paga=1.14,do_bracos=1.12,ge_fr=1.62,ge_aponta=1.62,ge_para=1.62,ge_mec=1.64,ge_mec2=1.12,ge_sofa=1.0,ge_bico=1.62,ge_controle=1.02,dr_olha=1.8,dr_dedo=1.16,dr_abre=1.06,dr_final=1.2,dr_papel=1.2,dr_p_anda=1.78,ad_cobra=1.72,di_cobra=1.82,ad_voto=1.05,di_voto=1.08,ad_pensa=.95,ch_fr=1.95,tr_lado=1.95,tr_lencol=1.95,gu_lado=2.5,tr_colhe=2.0,tr_dirige=2.02,tr_colhe2=2.0,va_anda=1.5,gal_0=.42,gal_1=.42)
+ALT=dict(do_fr=1.75,do_ue=1.8,do_onde=1.18,do_aflito=1.12,do_entrega=1.16,do_controle=1.16,do_cafe=1.16,do_paga=1.14,do_bracos=1.12,ge_fr=1.62,ge_aponta=1.62,ge_para=1.62,ge_mec=1.64,ge_mec2=1.12,ge_sofa=1.0,ge_bico=1.62,ge_controle=1.02,dr_olha=1.8,dr_dedo=1.16,dr_abre=1.06,dr_final=1.2,dr_papel=1.2,dr_p_anda=1.78,ad_cobra=1.72,di_cobra=1.82,ad_voto=1.05,di_voto=1.08,ad_pensa=.95,ch_fr=1.95,tr_lado=1.95,tr_lencol=1.95,gu_lado=2.5,tr_colhe=2.0,tr_dirige=2.02,tr_colhe_b=2.02,tr_colhe3=2.02,tr_colhe2=2.0,va_anda=1.5,gal_0=.42,gal_1=.42)
 MEIO={"do_onde","do_aflito","do_entrega","do_controle","do_cafe","do_paga","do_bracos","ge_mec2","ge_sofa","ge_controle","dr_dedo","dr_abre","dr_final","dr_papel","ad_voto","di_voto","ad_pensa"}   # desenhos da cintura para cima: a base sai do quadro
 TOPO=dict(do=1.75,dr=1.80,ge=1.62,ad=1.72,di=1.82)
 TOPN=dict(ad_voto=1.88,di_voto=1.92); topn=lambda n:TOPN.get(n,TOPO[n[:2]])

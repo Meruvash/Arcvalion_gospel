@@ -12,7 +12,7 @@ def a():
     pausa(c, .455, .22, .135); c.texto([("PAUSADO", AMARELO)], .765, .115, .115, 0); c.salva(O+"capa-A.jpg")
 def b():
     e = Capa(T+"w_faz.png", ay=.25, claro=.7, cor=(255, 90, 40), forca=.35, desfoque=6); e.figura(T+"ge_para.png", .36, .24, 1.2, luz=QUENTE); e.figura(T+"ad_cobra.png", .15, .22, 1.3, luz=QUENTE)
-    f = Capa(T+"w_col.png", ay=.25, claro=1.0, desfoque=5); f.figura(T+"tr_colhe.png", .71, .30, .72, luz=(255, 236, 150))
+    f = Capa(T+"w_col.png", ay=.25, claro=1.0, desfoque=5); f.figura(T+"tr_colhe_b.png", .71, .30, .72, luz=(255, 236, 150))
     m = Image.new("L", (W, H)); ImageDraw.Draw(m).polygon([(W*.53, 0), (W, 0), (W, H), (W*.47, H)], fill=255); e.im.paste(f.im, (0, 0), m); ImageDraw.Draw(e.im).line([(W*.53, -20), (W*.47, H+20)], fill=BRANCO, width=26)
     e.texto([("DIA 1", BRANCO)], .24, .115, .115); e.texto([("DIA 180", AMARELO)], .765, .115, .115); e.salva(O+"capa-B.jpg")
 def d():

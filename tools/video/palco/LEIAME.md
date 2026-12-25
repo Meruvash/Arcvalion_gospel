@@ -8,3 +8,4 @@ Fez "E se você apertasse pausa?": 3 minutos deitado e 60 s em pé, com as mesma
 - **Legenda:** quebra por frase, depois na vírgula ou no meio. Nenhuma palavra sozinha na tela, a não ser que a frase tenha uma só.
 - **No curto a fala pode ter menos quadros:** use `dur(fala, W, H)` para o que anda, senão o movimento é cortado no meio.
 - Ninguém dirige trator vazio: máquina andando tem gente no banco.
+- **Objeto da história é personagem:** o trator que entra na cena 1 é o mesmo da última. Todo desenho novo dele leva o primeiro como referência.

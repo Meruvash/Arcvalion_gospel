@@ -179,7 +179,7 @@ pl(29,0,9,(1.6,1.6,1.70,1.70,1.75,1.65),(1.75,1.75,1.70,1.70,2.2,2.1),"tarde")(s
 def f(q,C,t,W,H): prod(q,C,"do_bracos",t,fala=30); cont(q,W,H,40)
 pl(31,0,9,(1.6,1.62,1.70,1.70,1.6,1.3),(1.75,1.75,1.70,1.70,2.1,1.9),"tarde")(sofa(31))
 # ================= 32-33. o plano =================
-@pl(32,0,9,(-.75,-.7,1.80,1.80,1.9,1.75))
+@pl(32,0,9,(-.75,-.7,1.66,1.66,2.1,1.95))
 def f(q,C,t,W,H):
     A(q,C,"do_entrega",-1.45,0,t=t,vida=1.); a=w(32,"plano"); L_=[(w(32,"colhe"),"✓ colhe"),(w(32,"paga"),"✓ paga"),(w(32,"quando",k=-1),"✓ quando")]
     if t>a: doc(q,W*.70,H*.46,520,"PLANO",[n.replace("✓ ","• ").upper() for b,n in L_ if t>b],None,mola((t-a)/.25))
@@ -198,7 +198,7 @@ def f(q,C,t,W,H): cobradores(q,C,2.,False,ordem=()); A(q,C,"di_voto",IX+.10,.2,t
 def f(q,C,t,W,H):
     A(q,C,"ad_pensa",AX+.15,0,t=t,vida=4.,cab=0)
     for a,n,s,cor,y in((w(34,"quebrada"),"QUEBRADA","PAGA 1 VEZ",(120,26,30,240),.30),(w(34,"colhendo"),"COLHENDO","COMPRA TODO ANO",(24,96,62,240),.60)):
-        if t>a: poe(q,letra(n,50,OURO,.08,None),W*.24,H*(y-.075),mola((t-a)/.2)); poe(q,letra(s,62,(255,255,255),.05,cor,800,0,(255,255,255)),W*.24,H*(y+.03),mola((t-a-.15)/.2))
+        if t>a: poe(q,letra("FAZENDA "+n,50,OURO,.05,(14,20,44,235)),W*.24,H*(y-.082),mola((t-a)/.2)); poe(q,letra(s,62,(255,255,255),.05,cor,800,0,(255,255,255)),W*.24,H*(y+.03),mola((t-a-.15)/.2))
     cont(q,W,H,90)
 def _s7(): return w(35,"trator")-.30
 @pl(35,0,_s7,(1.25,1.25,1.95,1.95,2.5,2.35))
@@ -207,19 +207,19 @@ def f(q,C,t,W,H):
     if t>b: poe(q,letra("PLANO APROVADO",120,(255,255,255),.05,(24,96,62,245),800,-4,(255,255,255)),W*.40,H*.80,1+.9*(1-min(1,k)),min(1,k*1.5))
     cont(q,W,H,90)
 @pl(35,_s7,9,(.0,.35,1.95,1.95,3.2,2.9),None,"col")
-def f(q,C,t,W,H): t0=t-_s7(); A(q,C,"tr_colhe",-1.6+t0*1.0,.9,larg=4.2,dy=.012*abs(s_(t*13))); cont(q,W,H,175)
+def f(q,C,t,W,H): t0=t-_s7(); A(q,C,"tr_colhe_b",-1.6+t0*1.0,.9,larg=4.2,dy=.012*abs(s_(t*13))); cont(q,W,H,175)
 # ================= 36-38. a parcela =================
 @pl(36,0,9,(.75,.8,1.80,1.80,1.95,1.85),None,"col")
 def f(q,C,t,W,H): A(q,C,"ge_fr",1.75,.1,t=t,vida=3.); A(q,C,"do_paga",.15,0,fala=36,t=t); cont(q,W,H,180)
 @pl(37,0,9,(1.6,1.62,1.66,1.66,1.5,1.35),None,"col")
 def f(q,C,t,W,H): A(q,C,"ge_bico",1.75,.1,fala=37,t=t,rol=.02*s_(t*12)*golpe(t,(w(37,"trator"),),1,.4)); cont(q,W,H,180)
 @pl(38,0,9,(.25,.3,1.82,1.82,1.9,1.85),None,"col")
-def f(q,C,t,W,H): A(q,C,"tr_colhe2",-1.2+t*1.1,2.8,larg=4.2,dy=.012*abs(s_(t*13))); A(q,C,"do_bracos",-.35,-.1,fala=38,t=t); cont(q,W,H,180)
+def f(q,C,t,W,H): A(q,C,"tr_colhe3",-1.2+t*1.1,2.8,larg=4.2,dy=.012*abs(s_(t*13))); A(q,C,"do_bracos",-.35,-.1,fala=38,t=t); cont(q,W,H,180)
 # ================= 39. para a câmera =================
 @pl(39,0,9,(-.42,-.42,1.82,1.82,1.75,1.45),(-.42,-.42,1.82,1.82,2.3,2.05),"col")
 def f(q,C,t,W,H):
     A(q,C,"dr_final",-.42,0,fala=39,t=t,cab=.035*golpe(t,(w(39,"apertou"),w(39,"advogado"),w(39,"toda")),1,.3)); k=min(1,t/.25,(2.4-t)/.2); X,Y=(W*.23,H*.70) if W>H else (W/2,230)
-    if W<H and t>w(39,"nem")-.2: j=mola((t-w(39,"nem")+.2)/.2); poe(q,letra("PAUSA ≠ PERDÃO",84,(255,255,255),.05,(14,20,44,235),800,0,AZ),W/2,215,j); poe(q,letra("PLANO EM 60 DIAS",70,(255,255,255),.05,VM+(255,),800,0,(255,255,255)),W/2,345,j)
+    if W<H and t>w(39,"nem")-.2: j=mola((t-w(39,"nem")+.2)/.2); poe(q,letra("PAUSA ≠ PERDÃO",84,(255,255,255),.05,(14,20,44,235),800,0,AZ),W/2,215,j); poe(q,letra("SEM PLANO EM 60 DIAS:\nRISCO DE FALÊNCIA",66,(255,255,255),.05,VM+(255,),800,0,(255,255,255)),W/2,385,j)
     if 0<k: poe(q,letra("Dr. Pelicioni",84 if W>H else 104,OURO,.1,None,800,0,None,"Cinzel.ttf"),X,Y,1,k); poe(q,letra("advogado",46 if W>H else 54,(255,250,238),.12,None,700),X,Y+82,1,k)
 # ================= 40-42. o chefe =================
 def _s8(): return w(40,"só")-.10
@@ -238,5 +238,5 @@ def f(q,C,t,W,H): A(q,C,"do_bracos",-.35 if W>H else -.3,0,fala=42,t=t,cab=0)
 # ================= 43. tela final do YouTube: 9 s com espaço para o próximo vídeo e o botão de inscrição =================
 @pl(43,0,9.5,(.2,.9,2.1,2.1,3.3,3.0),None,"col")
 def f(q,C,t,W,H):
-    A(q,C,"tr_colhe",-3.4+t*.62,1.6,larg=4.2,dy=.012*abs(s_(t*13))); k=ez((t-.3)/.5)
+    A(q,C,"tr_colhe_b",-3.4+t*.62,1.6,larg=4.2,dy=.012*abs(s_(t*13))); k=ez((t-.3)/.5)
     poe(q,letra("Dr. Pelicioni",96,OURO,.1,None,800,0,None,"Cinzel.ttf"),W/2,120-30*(1-k),1,k); poe(q,letra("Me segue pra proteger a sua terra",58,(255,255,255),.12),W/2,225-30*(1-k),1,k)

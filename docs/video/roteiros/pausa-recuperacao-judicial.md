@@ -67,7 +67,7 @@ Lei 11.101/2005, texto atualizado da Câmara: https://www2.camara.leg.br/legin/f
 Protegido: o produtor. Esperto: o Dr. Pelicioni, que dá razão ao gerente e usa a outra metade do artigo. **Teste do advogado:** sozinho, o produtor vendeu três vacas e pagou só os juros.
 
 ## Teste de compreensão
-Leitor simulado, 7,5 na primeira versão; recontou certo. **Corrigido:** o pedido aparecia sem ninguém ter pedido; a parcela paga ao gerente não dizia de quê; o voto vinha sem aviso; a chefe aparecia sem lugar; o aviso final tinha quatro frases. A versão corrigida não passou por outro leitor.
+Leitor simulado, 7,5 na primeira versão; recontou certo. **Corrigido:** o pedido aparecia sem ninguém ter pedido; a parcela paga ao gerente não dizia de quê; o voto vinha sem aviso; a chefe aparecia sem lugar; o aviso final tinha quatro frases. **Segundo leitor simulado, na versão final:** longo 8, curto 6,5; recontou certo os dois. Depois dele: o trator da colheita passou a ser o mesmo do resto da história, os letreiros da conta do adubo ganharam fundo e o curto avisa na tela "sem plano em 60 dias: risco de falência". **Continua em aberto:** o curto não diz quem pode pedir (vai na legenda); o vídeo não explica o que acontece depois dos 180 dias nem quais dívidas ficam de fora.
 
 ## Crivo do Chuck: 11 de 12 (nota minha)
 1 o gerente só quer o trator · 2 vemos os sapatos por baixo do lençol · 3 mecânico, carimbo, sofá, "ler de noite" · 4 "Quem disse?" / "A lei." · 5 a palavra que vira no fim · 6 três tentativas, e a terceira muda · 7 "pausa" e "sem pilha" voltam na boca de outros · 8 trator vira sofá · 9 o lençol, sem fala · 10 a virada é do Dr. · 11 perder a máquina e a safra · 12 "Tá sem pilha". **Falha:** da fala 12 à 15 são cerca de 20 s sem graça nova.
