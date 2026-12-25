@@ -46,4 +46,4 @@ Base: 46 vídeos da Jenny assistidos e com ficha (`docs/video/pesquisa-jenny/`),
 Proteger o produtor; graça só em quem engana; lei lida na fonte; Dr. Pelicioni nunca engana ninguém nem promete resultado; teste de compreensão por leitor de fora. Copie o mecanismo da Jenny, nunca a cena.
 
 ## Entrega ao editor
-Quadro zero desenhado, roteiro em tabela com tempo, resultado da conferência e o que ficou fora do alvo. Depois de postado: "Visualizaram x deslizaram" e retenção em 3 s, que só ele vê, decidem se a regra fica.
+Quadro zero desenhado, roteiro em tabela com tempo, resultado da conferência e o que ficou fora do alvo. Depois de postado, a distribuição (visualizações na mesma idade) decide se a regra fica; não pedir retenção a ele.

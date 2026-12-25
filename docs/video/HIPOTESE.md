@@ -22,9 +22,13 @@
 **Erro que se repete:** a loucura fica com o vilão. No Zelva, quem faz a coisa estranha é quem a gente torce para vencer.
 
 ## Como provar ou derrubar
-1. Três histórias que passem nas 5 perguntas, temas diferentes, mesma voz e desenho.
-2. **Previsão escrita antes de postar.** Sucesso: pelo menos 2 das 3 acima de 5.000 no Instagram em 7 dias (a mediana antiga é 1.114) e, no YouTube, retenção maior que a dos quatro testes de dezembro.
-3. Se falhar, a hipótese cai e isso fica escrito aqui.
-4. Precisa do editor: retenção e "Visualizaram x deslizaram" dos quatro já postados, como ponto de partida.
+> Editor, 25/12/2026: "o nosso objetivo é que a distribuição seja melhor... se o vídeo não for promovido pelo algoritmo, tem alguma coisa errada para ser consertado."
+
+1. **A medida é a distribuição:** visualizações no Instagram e no YouTube, na mesma idade (24 h, 48 h, 7 dias). Não pedir retenção ao editor. Distribuição baixa é defeito nosso a consertar.
+2. Três histórias que passem nas 5 perguntas, temas diferentes, mesma voz e desenho.
+3. **Previsão escrita antes de postar.** Sucesso: pelo menos 2 das 3 acima de 5.000 no Instagram em 7 dias (a mediana antiga é 1.114).
+4. Se falhar, a hipótese cai e isso fica escrito aqui.
+
+Primeiras ideias: `IDEIAS_HIPOTESE.md`.
 
 Base: `pesquisa-zelva/PADROES.md`, `pesquisa-jenny/PADROES.md`, `GANCHO.md`.
