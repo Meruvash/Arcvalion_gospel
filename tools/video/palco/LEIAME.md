@@ -9,3 +9,4 @@ Fez "E se você apertasse pausa?": 3 minutos deitado e 60 s em pé, com as mesma
 - **No curto a fala pode ter menos quadros:** use `dur(fala, W, H)` para o que anda, senão o movimento é cortado no meio.
 - Ninguém dirige trator vazio: máquina andando tem gente no banco.
 - **Objeto da história é personagem:** o trator que entra na cena 1 é o mesmo da última. Todo desenho novo dele leva o primeiro como referência.
+- **Som dentro do vídeo (`FUNDO` no `mixa.py`):** 7 das 42 falas, limpas na gravação, reprovaram com trilha e efeito por cima. Fala reprovada entra em `FUNDO` com a trilha mais baixa, e o efeito sai de cima da palavra.

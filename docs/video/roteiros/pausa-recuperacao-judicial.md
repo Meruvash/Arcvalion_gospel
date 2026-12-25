@@ -87,3 +87,6 @@ Leitor simulado, 7,5 na primeira versão; recontou certo. **Corrigido:** o pedid
 | 10 corre e se cala | sim | café e lençol |
 | 11 personagens falam no aperto | sim | falas 17 a 31 |
 | 12 voz sobe no "mas" | em parte | o crivo não julga entonação |
+
+## Pronúncia dentro do vídeo pronto
+Curto: as 18 falas passaram nos três juízes. Longo: 41 de 42. A fala 37 ("Mas eu queria o trator!") divide os juízes: o ouvido de fonemas e um transcritor ouvem "trator"; o outro ouve "trato" ou "trator" conforme o ponto do recorte. Depois do ajuste da trilha, só as falas ajustadas foram ouvidas de novo.
