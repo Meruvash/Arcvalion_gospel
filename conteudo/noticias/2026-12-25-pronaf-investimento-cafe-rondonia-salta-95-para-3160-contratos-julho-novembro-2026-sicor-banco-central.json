@@ -1,0 +1,174 @@
+{
+ "slug": "pronaf-investimento-cafe-rondonia-salta-95-para-3160-contratos-julho-novembro-2026-sicor-banco-central",
+ "data": "2026-12-25",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Crédito do Pronaf para investir no café de Rondônia salta de 95 para 3.160 contratos",
+ "lide": "Os agricultores familiares de Rondônia fecharam 3.160 contratos de investimento em café pelo Pronaf de julho a novembro de 2026, somando R$ 57,7 milhões, contra 95 contratos e R$ 8,2 milhões no mesmo período de 2025, mostram dados do Banco Central levantados pelo portal.",
+ "por_que_importa": "Enquanto o crédito rural do estado encolheu na safra, o café da agricultura familiar foi na direção contrária. Investimento é lavoura nova, renovação e estrutura, e isso pesa na renda das próximas colheitas.",
+ "numeros": [
+  [
+   "R$ 57,7 milhões",
+   "em investimento do Pronaf no café de Rondônia de julho a novembro de 2026, ante R$ 8,2 milhões em 2025",
+   "Banco Central, Sicor"
+  ],
+  [
+   "R$ 18,3 mil",
+   "é o valor médio por contrato em 2026, bem menor que os cerca de R$ 86 mil de 2025",
+   "cálculo do portal com dados do Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma as operações de investimento no produto café registradas no Sicor, o sistema do crédito rural do Banco Central, para Rondônia, de julho a novembro de cada ano, em valores nominais. Somadas as linhas fora de programa, o investimento no café do estado passou de R$ 12,3 milhões para R$ 63,8 milhões.",
+  "O custeio da lavoura de café também subiu, 28,4%, para R$ 41 milhões, com número de contratos estável, perto de 340. No mesmo período, o custeio da pecuária bovina no estado caiu 43,2%, de R$ 1,58 bilhão para R$ 900 milhões, segundo os mesmos dados. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "O contrato médio menor indica muitas operações pequenas, típicas da agricultura familiar. Quem planeja renovar ou ampliar o cafezal pelo Pronaf precisa do CAF em dia e do projeto técnico da assistência técnica antes de procurar o banco.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "Em Rondônia, o investimento no café pelo Pronaf passou de 95 contratos em julho a novembro de 2025 para 3.160 no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Cafeicultores familiares de Rondônia",
+  "Técnicos de assistência rural e cooperativas de café"
+ ],
+ "nao_e_para": [
+  "Os dados não dizem qual banco ou município concentrou as operações"
+ ],
+ "veredito": "É o melhor número do crédito rural de Rondônia nesta safra. Num ano de aperto, o dinheiro chegou à lavoura do pequeno cafeicultor. Que continue em 2027 e que venha com assistência técnica, para virar produtividade e não só dívida.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "24/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "24/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 60,
+  "trilha": "quente",
+  "abrangencia": "rondonia",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito de investimento do Pronaf para o café da agricultura familiar de Rondônia"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Mais de 3 mil contratos de crédito para cafeicultores familiares do estado"
+   },
+   "afinidade": {
+    "pontos": 14,
+    "porque": "Crédito rural e Pronaf no café de Rondônia"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Dados de julho a novembro de 2026, consultados em 24/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Levantamento próprio, não publicado por outro veículo"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 7,
+    "viral": 3,
+    "cristao": 2
+   },
+   "criterios": [
+    "Perto de casa: café de Rondônia (3)",
+    "Números concretos: 95 para 3.160 contratos (3)",
+    "Documento primário: dados do BC (2)",
+    "Utilidade: o que levar ao banco (2)",
+    "Família no campo (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, investimento e custeio por produto em Rondônia",
+  "nucleo": "B - Rondônia",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-25",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, filtrados por RO e produto café",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa do salto; não atribuímos a nenhum programa estadual sem fonte"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural em Rondônia safra 2026/27",
+   "itens": [
+    "Pronaf café investimento"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-22-credito-rural-rondonia-cai-28-por-cento-julho-novembro-safra-2026-27-custeio-38-pecuaria-pronamp-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber quanto crédito do Pronaf foi para o café em Rondônia",
+   "entidades": [
+    "Pronaf",
+    "Banco Central",
+    "Sicor",
+    "Rondônia"
+   ],
+   "termos": [
+    "Pronaf café Rondônia",
+    "crédito rural café Rondônia 2026",
+    "investimento cafezal agricultura familiar"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Cafeicultor familiar que quer renovar ou ampliar a lavoura pelo Pronaf precisa de CAF e projeto técnico",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Agricultores familiares de Rondônia que plantam café"
+  }
+ },
+ "descricao_seo": "Investimento do Pronaf no café de Rondônia salta de 95 para 3.160 contratos e de R$ 8,2 mi para R$ 57,7 mi, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; nenhuma causa atribuída a governo ou banco sem fonte; nenhuma pessoa citada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pronaf-investimento-cafe-rondonia-salta-95-para-3160-contratos-julho-novembro-2026-sicor-banco-central.jpg",
+  "credito": "Jean-François Millet, O semeador (litografia, 1851), The Art Institute of Chicago",
+  "alt": "Litografia de Jean-François Millet: um camponês caminha pelo campo lançando sementes",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/70c3886b-a03b-b130-a823-f6168b27db1e/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/49846"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-25T05:34:04-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-25T05:34:04-03:00"
+}
