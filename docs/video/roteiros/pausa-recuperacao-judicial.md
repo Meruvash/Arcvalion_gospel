@@ -90,3 +90,6 @@ Leitor simulado, 7,5 na primeira versão; recontou certo. **Corrigido:** o pedid
 
 ## Pronúncia dentro do vídeo pronto
 Curto: as 18 falas passaram nos três juízes. Longo: 41 de 42. A fala 37 ("Mas eu queria o trator!") divide os juízes: o ouvido de fonemas e um transcritor ouvem "trator"; o outro ouve "trato" ou "trator" conforme o ponto do recorte. Depois do ajuste da trilha, só as falas ajustadas foram ouvidas de novo.
+
+## Curto, versão 2 (25/12/2026): abertura refeita
+O editor apontou gancho fraco. Fala 1 do curto passa a ser "Três cobradores gritando, e ele tomando café. Porque ele apertou pausa." Quadro zero: os três cobradores enormes gritando em volta do produtor calmo com o café. Em 1,3 s a câmera corta para o rosto dele; em 3,5 s tudo congela. O resto não mudou. O longo continua com a abertura antiga.

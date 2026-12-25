@@ -27,11 +27,24 @@ def guincho(q,C,x=4.6,z=2.7,trator=None,sobe=0.,rol=0):
     A(q,C,"gu_lado",x,z,larg=4.6)
     if trator is not None: k=trator; A(q,C,"tr_lado",x-1.0-2.9*k,z-.05,dy=.86*(1-ez((k-.25)/.75)),rol=-.22*s_(math.pi*min(1,max(0,(k-.1)/.9))),sombra_=1 if k>.9 else 0)
 # ================= 1. a pausa =================
+def abre_pe(q,C,t,W,H,tp):
+    g=t>=tp; r=min(t,tp)
+    for i,(n,x,y,l) in enumerate((("ad_cobra",.68,.15,.60),("di_cobra",.08,.215,.66),("ge_para",.90,.285,.58))):
+        z=1+.10*out(r/.5)+.05*r; s=0 if g else 1; k=premul(n,"gelo" if g else ""); k=k[:,::-1].copy() if n=="di_cobra" else k; h,w=k.shape[:2]; e=l*H*z/h*1.0; a=s*.045*s_(r*30+i*2); cx=W*x+s*9*s_(r*41+i); cy=H*y+s*8*s_(r*37+i*3)
+        M=np.array([[e*np.cos(a),-e*np.sin(a),cx-e*(w/2)],[e*np.sin(a),e*np.cos(a),cy-.05*H*(z-1)],[0,0,1.]]); cola(q,k,M,1.)
+    if g: pausado(q,C,t); flash(q,t-tp)
+    n=("do_cafe"); k=premul(n); h,w=k.shape[:2]; e=.56*H/h; g0=.010*s_(t*2.2); M=np.array([[e,0,W*.47-e*w/2],[0,e*(1+g0*.4),H*.515-e*h*g0*.4],[0,0,1.]]); cola(q,k,M,1.)
+    pw=globals()["w"]; a1,a2=pw(1,"e")-.04,pw(1,"porque")-.03
+    if a1<=t<a2:                                     # corta para o rosto calmo dele; volta aberto na explicação
+        z=1.75+.12*(t-a1)/(a2-a1); M=np.array([[z,0,W*.5-z*W*.47],[0,z,H*.40-z*H*.615]]); q[:]=cv2.warpAffine(q,M,(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE); return
+    if g: poe(q,icone(330),W/2,H*.115,mola((t-tp)/.22)*1.05)
+    else: poe(q,letra("3 COBRADORES",104,(255,255,255),.05,VM+(255,),900,-3,(255,255,255)),W/2,H*.105,1+.03*s_(t*9))
 import json as _j
 _SV={l:n for l,_,n in _j.load(open("seq_V.json"))}
 def dur(l,W,H): return (T[l]["n"] if W>H else _SV.get(l,T[l]["n"]))/24
 @pl(1,0,9,(1.25,.95,1.72,1.72,3.1,2.35),(1.35,1.3,1.75,1.75,4.3,3.9))
 def f(q,C,t,W,H):
+    if H>W: q*=.72; return abre_pe(q,C,t,W,H,w(1,"pausa")+.05)
     tp=w(1,"pausa")+.12; g=t>=tp; x=(1.5 if W>H else .8)*(1-out(min(t,tp)/tp)); chao_trator(q,C,3.6); cobradores(q,C,min(t,tp),g,x)
     if g: pausado(q,C,t); poe(q,icone(300),W/2 if W>H else W/2,H*.24 if W>H else 420,mola((t-tp)/.22)*(1 if W>H else 1.1)); flash(q,t-tp)
 # ================= 2. duas safras ruins / os três chegam =================

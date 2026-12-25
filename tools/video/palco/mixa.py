@@ -20,13 +20,13 @@ for j,l in enumerate(L):
     if curta and j+1<len(L) and T[L[j+1]]["fala_s"]<1.7 and INI[L[j+1]]-b<1.: b=INI[L[j+1]]            # diálogo seco: a trilha não fica subindo e descendo
     gd=np.minimum(gd,(-90. if curta else FUNDO.get(l,-9.))*np.clip(np.minimum((t_-a)/.10+1,(b-t_)/.18+1),0,1))
 MU*=(10**(gd/20)).astype(np.float32); MU*=np.clip((N/S-t_)/.4,0,1).astype(np.float32)
-E=[(1,0,"turba",0,None,-20),(1,w(1,"pausa")+.12,"congela",0,1.4,-13),(2,w(2,"adubo") if 2 in INI else 0,"pop",0,.4,-20),(2,w(2,"posto") if 2 in INI else 0,"pop",0,.4,-20),(2,w(2,"banco") if 2 in INI else 0,"pop",0,.4,-19),(3,0,"caminhao",0,1.6,-28),(4,w(4,"apertou")+.02,"clique",0,.4,-12),(4,w(4,"apertou")+.22,"congela",0,1.4,-13),
+E=[(1,0,"turba",0,None,-19),(1,w(1,"pausa")+.05,"congela",0,1.4,-13),(2,w(2,"adubo") if 2 in INI else 0,"pop",0,.4,-20),(2,w(2,"posto") if 2 in INI else 0,"pop",0,.4,-20),(2,w(2,"banco") if 2 in INI else 0,"pop",0,.4,-19),(3,0,"caminhao",0,1.6,-28),(4,w(4,"apertou")+.02,"clique",0,.4,-12),(4,w(4,"apertou")+.22,"congela",0,1.4,-13),
 (5,T[5]["fala_s"]+.35,"galinha",0,1.3,-19),(5,T[5]["fala_s"]+1.75,"gole",0,1.3,-18),(6,w(6,"acabou"),"bateria",0,1.1,-15),(7,-.12,"descongela",0,.9,-15),(7,w(7,"juros"),"pop",0,.4,-20),(8,w(8,"três"),"mugido",0,1.5,-20),(8,w(8,"só"),"moedas",0,.9,-20),(8,w(8,"sem")-.1,"guincho",0,1.6,-24),(9,.1,"passos",0,1.5,-22),(12,w(12,"aceitou"),"carimbao",0,.6,-10),(13,w(13,"pararam"),"congela",0,1.4,-14),(13,w(13,"cento"),"trator",0,4.4,-28),(15,w(15,"dois"),"pop",0,.4,-21),(15,w(15,"papéis"),"pop",0,.4,-21),(15,w(15,"junta"),"pop",0,.4,-21),
 (20,w(20,"não")-.3,"guincho",0,1.8,-17),(22,.1,"folha",0,.5,-26),(23,w(23,"voltou"),"passos",0,1.2,-22),(26,T[26]["fala_s"]+.05,"pop",0,.4,-17),(27,.5,"range",0,4.5,-19),(31,T[31]["fala_s"]+.15,"farol",0,.5,-15),(32,w(32,"plano"),"papel",0,.6,-20),(33,w(33,"sessenta"),"pop",0,.4,-20),(35,w(35,"aprovado"),"carimbao",0,.6,-10),(35,w(35,"trator")-.2,"trator",0,4.,-22),(38,0,"trator",.5,3.,-27),(40,w(40,"só"),"salto",0,1.6,-16),(41,.05,"cliques",0,1.2,-15),(42,T[42]["fala_s"]+.1,"clique",0,.4,-14),(43,0,"trator",0,4.8,-26),(43,4.4,"trator",.3,4.8,-26),(43,2.2,"galinha",0,1.3,-24)]
 for l,t,n,a,b,p in E:
     if l not in INI: continue
     y=ler(f"fx/{n}.mp3"); b=b or len(y)/S; b=min(b,DU[l]-t+.35) if n in("trator","turba","range","caminhao") else b
-    if n=="turba": b=w(1,"pausa")+.12
+    if n=="turba": b=w(1,"pausa")+.05
     y=y[int(a*S):int(b*S)]
     if len(y)<200: continue
     y*=db(p)/(abs(y).max()+1e-9); m=min(int(.06*S),len(y)//3); y[-m:]*=np.linspace(1,0,m); y[:96]*=np.linspace(0,1,96); soma(FX,y,INI[l]+t)
