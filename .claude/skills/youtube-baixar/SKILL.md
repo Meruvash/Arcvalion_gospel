@@ -1,6 +1,6 @@
 ---
 name: youtube-baixar
-description: Baixa um vídeo público do YouTube em MP4 (até 1080p ou mais), sem login, sem cookies e sem yt-dlp, usando uma instância local do Cobalt e o YouTube.js, com FFmpeg para juntar áudio e vídeo. Diagnostica bloqueio de IP, exigência de login e de PO Token. Use quando pedirem "baixa esse vídeo do YouTube", "trecho do YouTube pro react", "download do YouTube".
+description: Baixa um ou muitos vídeos públicos do YouTube e prepara para análise (MP4 até 1080p, WAV 16 kHz, quadros, transcrição e ficha em JSON). Usa yt-dlp e, quando ele falha, troca sozinho para Cobalt local, YouTube.js e servidores públicos, sem login nem cookies. Use quando pedirem "baixa esse vídeo do YouTube", "baixa esses Shorts", "baixa os vídeos do canal", "trecho do YouTube pro react", "download do YouTube".
 ---
 
 # Baixar vídeo do YouTube
@@ -8,23 +8,24 @@ description: Baixa um vídeo público do YouTube em MP4 (até 1080p ou mais), se
 Ferramenta em `tools/video/youtube_baixar/`. Leia o `LEIAME.md` de lá.
 
 ## Fluxo
-1. Se ainda não houver, rode `npm install` na pasta. Para usar o motor 1, rode também `sh instalar_cobalt.sh`.
-2. Rode `node tools/video/youtube_baixar/baixar.mjs "<URL>" --pasta "<destino>" --qualidade 1080 --json`.
-3. Leia o JSON:
-   - `ok: true`: o arquivo passou no ffprobe. Informe o caminho, a resolução, os codecs e a duração. **Só então** diga
-     que o download terminou.
-   - `ok: false`: diga ao usuário o código e o motivo de cada motor (`falhas`), sem amenizar. Um código 3 significa "o
-     YouTube exige PO Token ou bloqueou o IP"; um código 2, "exige login".
-4. Para recortar um trecho, use `ffmpeg -ss INI -to FIM -i arquivo.mp4 -c:v libx264 -crf 16 -c:a aac trecho.mp4` no
-   arquivo verificado.
+1. Uma vez por máquina: `sh tools/video/youtube_baixar/instalar.sh --cobalt --transcricao`.
+2. Faça a lista (um endereço por linha; `URL | endereço em outro site` se houver) e rode
+   `python3 tools/video/youtube_baixar/lote.py lista.txt --saida <pasta fora do repositório>`. Para um canal:
+   `--canal @nome --max 10`. Lote grande: rode em segundo plano; é um por vez, de propósito.
+3. Leia o fim da saída e `<pasta>/registro/<ID>.json`:
+   - `situacao: ok`: está em `pasta`. **Só então** diga que baixou.
+   - `falhou` ou `impossivel`: diga o tipo e o motivo de `erro`, sem amenizar.
+   - código 3 (alerta) ou 4 (parou): mostre a tabela do `--relatorio` ao editor.
+4. Rodar de novo continua de onde parou e não baixa o que já tem.
+5. Se `ytdlp` cair em tudo com 403, rode `instalar.sh --atualizar`, teste com 1 vídeo e só depois atualize `requisitos.txt`.
+6. Trecho: `ffmpeg -ss INI -to FIM -i video.mp4 -c:v libx264 -crf 16 -c:a aac trecho.mp4`.
 
-5. **Falhou um caminho, ela tenta outro** (editor, 25/12/2026): Cobalt local (religa sozinho), YouTube.js, o mesmo vídeo em
-   outro site (`--tambem "https://www.tiktok.com/...,https://www.instagram.com/reel/..."`) e outros servidores
-   (`servidores.json`). A rodada se repete até 3 vezes, com pausa. A URL principal também pode ser do TikTok ou de outro site.
+Só um vídeo, sem preparo: `node tools/video/youtube_baixar/baixar.mjs "<URL>" --pasta "<destino>" --json`.
 
 ## Não fazer
-- Pedir conta Google, senha ou exportação de cookies.
-- Usar yt-dlp ou serviço pago. Servidor de terceiros só se estiver em `servidores.json`, aceitar acesso anônimo e não pedir CAPTCHA.
-- Contornar bloqueios (gerar token BotGuard, trocar de IP, fingir ser navegador) sem decisão expressa do usuário. Se o
-  controle de permissões barrar, informe e pare.
-- Dizer que baixou sem a linha `VERIFICADO` ou sem `ok: true`.
+- Usar cookies, senha, conta, proxy, token de robô, CAPTCHA, API paga ou plugin do yt-dlp. O yt-dlp é permitido (editor,
+  25/12/2026), **sem** isso. Essas camadas estão desligadas; ligar depende do OK expresso do editor.
+- Contornar vídeo privado, pago, de membros, com idade ou DRM.
+- Pôr em `servidores.json` servidor que peça verificação, ou pôr vídeo não listado na lista.
+- Rodar dois lotes ao mesmo tempo, ou tirar as pausas.
+- Guardar vídeo no repositório (é público) ou republicar o que foi baixado.
