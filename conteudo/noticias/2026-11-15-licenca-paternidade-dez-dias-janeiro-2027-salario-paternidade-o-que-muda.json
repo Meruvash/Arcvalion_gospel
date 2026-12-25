@@ -29,7 +29,7 @@
   "A ampliação para 20 dias em 2029 depende do cumprimento da meta fiscal da Lei de Diretrizes Orçamentárias; se não for cumprida, fica adiada, segundo a Agência Senado. A licença vale também para adoção e guarda judicial para fins de adoção. Se a mãe ou o bebê ficar internado por causa do parto, a licença é prorrogada pelo tempo da internação e volta a contar da alta, informou a Agência Brasil.",
   "O salário-paternidade, novo benefício da Previdência, alcança empregados, avulsos, domésticos, contribuintes individuais e segurados especiais. Para o empregado, a empresa paga e é reembolsada pelo INSS. O pai também pode emendar férias depois da licença, se avisar com 30 dias de antecedência da data esperada do parto."
  ],
- "no_brasil": "A lei vem do PLS 666/2007, da ex-senadora Patrícia Saboya, aprovado pelo Senado em março e sancionado em 31 de março de 2026. Em 2026, a licença continua de cinco dias, segundo a Agência Brasil.",
+ "no_brasil": "Atualização (25/12): o Decreto 13.213, de 23 de dezembro, regulamentou o salário-paternidade. O pedido pode ser feito a partir de 1º de janeiro pelo Meu INSS ou pelo telefone 135, com a certidão de nascimento ou o termo de adoção, sem carência.",
  "critica": [
   {
    "fonte": "Roufran dos Santos, pai ouvido pela Agência Senado",
@@ -84,6 +84,12 @@
    "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-03/lula-sanciona-lei-que-amplia-licenca-paternidade",
    "data": "31/03/2026",
    "tipo": "secundaria"
+  },
+  {
+   "nome": "INSS: Salário-paternidade pode ser pedido a partir de 1º de janeiro de 2027",
+   "url": "https://www.gov.br/inss/pt-br/noticias/salario-paternidade-pode-ser-pedido-a-partir-de-1o-de-janeiro-de-2027",
+   "data": "23/12/2026",
+   "tipo": "primaria"
   }
  ],
  "crivo": {
@@ -197,8 +203,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-11-15T02:31:43-03:00",
+  "data": "2026-12-25T14:50:40-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-11-15T02:31:43-03:00"
+ "publicado_em": "2026-11-15T02:31:43-03:00",
+ "atualizado_em": "2026-12-25T14:50:40-03:00"
 }

@@ -6,8 +6,8 @@
  "manchete": false,
  "opiniao_forte": false,
  "selo": "Vale acompanhar",
- "titulo": "TRE-RO declara deputado Jean Oliveira inelegível por 5 a 2 e impede diplomação",
- "lide": "O Ministério Público Eleitoral pediu ao TRE de Rondônia que suspenda a diplomação do deputado estadual reeleito Jean Oliveira (PRD), marcada para o dia 15, e refaça a contagem dos votos para a Assembleia Legislativa. O pedido veio depois que o STJ revogou a liminar que tinha permitido a candidatura. A defesa pediu a manutenção do diploma, informaram o Rondoniagora e O Observador.",
+ "titulo": "TSE suspende decisão do TRE-RO e reabre caminho para Jean Oliveira tomar posse na Assembleia",
+ "lide": "O presidente do TSE, ministro Nunes Marques, concedeu liminar na quinta-feira (24) que suspende a decisão do TRE de Rondônia que declarou o deputado estadual reeleito Jean Oliveira (PRD) inelegível e barrou sua diplomação. O recurso ainda será julgado pelo relator, André Mendonça, informaram O Observador e o g1 Rondônia.",
  "por_que_importa": "O caso decide se uma vaga na Assembleia Legislativa de Rondônia muda de dono depois da eleição, o que mexe com o voto de milhares de eleitores. Também testa até quando a Justiça pode rever uma candidatura já autorizada.",
  "numeros": [
   [
@@ -31,7 +31,7 @@
   "O advogado Nelson Canedo sustenta que o registro transitou em julgado sem recurso do MP e que a Súmula 47 do TSE fixa a data da eleição como limite para novas causas de inelegibilidade. A primeira suplente da federação, Rosangela Donadon, também pediu providências.",
   "Atualização (07/12): a relatora no TRE-RO, juíza Úrsula Gonçalves Theodoro de Faria Souza, adiou a análise do pedido de suspensão, pediu informações urgentes ao STJ e ao TJRO e quer que o colegiado julgue o caso antes da diplomação, informou o Rondoniagora. Atualização (14/12): por 5 votos a 2, o TRE-RO seguiu a relatora, reconheceu a inelegibilidade de Jean Oliveira (PRD), desconstituiu o registro e impediu a diplomação; os votos vão para a federação PRD/Solidariedade, com retotalização, e Rosângela Donadon será convocada, informou o Rondoniagora. Ficaram vencidos os desembargadores Daniel Lagos e Raduan Miguel."
  ],
- "no_brasil": "O TRE-RO ainda vai decidir. Se acolher o MP, os votos de Jean Oliveira podem ser recontados e a cadeira pode mudar de mãos; se acolher a defesa, ele é diplomado normalmente. Cabe recurso ao TSE em qualquer dos casos.",
+ "no_brasil": "Atualização (25/12): com a liminar, Jean pode ser diplomado e tomar posse em 1º de fevereiro. Se o TSE rejeitar o recurso, a decisão do TRE-RO volta a valer e os votos para a Assembleia podem ser retotalizados.",
  "critica": [
   {
    "fonte": "Procurador regional eleitoral Leonardo Trevizani Caberlon, segundo o Rondoniagora",
@@ -86,6 +86,18 @@
    "url": "https://www.rondoniagora.com/eleicoes/por-5-votos-a-2-tre-ro-declara-deputado-jean-oliveira-inelegivel-e-impede-diplomacao",
    "data": "14/12/2026",
    "tipo": "reportagem_local"
+  },
+  {
+   "nome": "O Observador: TSE concede liminar a Jean Oliveira e abre caminho para posse em Rondônia",
+   "url": "https://www.oobservador.com/2026/12/virada-na-vespera-de-natal-tse-concede.html",
+   "data": "24/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "g1 Rondônia: TSE suspende decisão que tornou Jean Oliveira inelegível em Rondônia",
+   "url": "https://g1.globo.com/ro/rondonia/noticia/2026/12/25/tse-suspende-decisao-que-tornou-jean-oliveira-inelegivel-em-rondonia.ghtml",
+   "data": "25/12/2026",
+   "tipo": "reportagem"
   }
  ],
  "crivo": {
@@ -176,7 +188,7 @@
    "atualizacao": "decisão do TRE-RO e diplomação em 15/12"
   }
  },
- "descricao_seo": "MP Eleitoral pede ao TRE-RO suspender a diplomação de Jean Oliveira após o STJ revogar liminar; defesa diz que decisão não pode mudar a eleição.",
+ "descricao_seo": "Nunes Marques, presidente do TSE, suspende decisão do TRE-RO que declarou Jean Oliveira inelegível; deputado pode tomar posse até o julgamento do recurso.",
  "instituicao": "Tribunal Regional Eleitoral de Rondônia",
  "editora": "Rondoniagora",
  "estudos": [],
@@ -196,9 +208,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-15T02:36:43-03:00",
+  "data": "2026-12-25T14:50:13-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-12-07T02:27:40-03:00",
- "atualizado_em": "2026-12-15T02:36:43-03:00"
+ "atualizado_em": "2026-12-25T14:50:13-03:00"
 }
