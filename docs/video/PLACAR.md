@@ -9,6 +9,8 @@ Cada vídeo leva o modelo de roteiro com que foi feito. **Comparar sempre com a 
 | Terra pisada | E se...? | 14 h | 2.268 | 6,0 | 1.600 |
 | Surdo de mentira | E se...? com história da Jenny | 5 h | 1.882 | 4,9 | 140 |
 | Espantalho do banco | Chuck | não postado | | | |
+| Pausa (recuperação judicial), curto 60 s | Jenny + Chuck, tese rentável | não postado | | | |
+| Pausa, longo 3 min deitado (YouTube) | Jenny + Chuck, tese rentável | não postado | não se aplica | | |
 
 Correção de 25/12: com 47 minutos no ar, o surdo tinha 156 visualizações e eu apontei o roteiro como causa provável. Cedo demais: em 5 h foi a 1.882. **Nenhum veredito antes de 24 h.**
 

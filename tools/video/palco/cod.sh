@@ -1,0 +1,3 @@
+# ./cod.sh L|V saida crf maxk
+cd "$(dirname "$0")"; [ $1 = L ] && t="1920:1080" || t="1080:1920"; N=$(python3 -c "import json;s=json.load(open('seq_$1.json'))[-1];print(s[1]+s[2])"); [ $(ls f$1 | grep -c '^[0-9]*.jpg$') = $N ] || { echo "faltam quadros"; exit 1; }
+ffmpeg -v error -y -framerate 24 -i f$1/%05d.jpg -i mix_$1.wav -map 0:v -map 1:a -vf "scale=$t:in_range=pc:in_color_matrix=bt601:out_color_matrix=bt709:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p,setsar=1" -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:v libx264 -preset ${PRE:-medium} -profile:v high -crf $3 -maxrate ${4}k -bufsize $(($4*2))k -g 48 -frames:v $N -c:a aac -b:a 256k -ar 48000 -movflags +faststart $2.mp4 && ls -la $2.mp4 | awk '{print $5,$9}'

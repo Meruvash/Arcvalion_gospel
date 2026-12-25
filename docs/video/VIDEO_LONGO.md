@@ -5,4 +5,5 @@
 - **Escrever os dois juntos.** No roteiro longo, marcar as falas que formam o curto; ele precisa fechar sozinho.
 - **Ordem:** ideia, título e 3 capas; roteiro longo com o curto marcado; aprovação do editor; som no crivo de pronúncia; cenas; os dois vídeos.
 - **Por que 3 minutos é etapa, não destino:** nos canais animados estudados, os campeões têm de 8 a 20 minutos (`CAPAS_YOUTUBE.md`). Subir a duração só quando a retenção dos de 3 minutos mostrar que o público fica.
-- **Tempo de máquina, pelo espantalho** (578 quadros em 16,6 min): cerca de 2 h de render para 3 minutos, mais 40 min para o curto. Preparo de cenas, som e revisão vêm à parte.
+- **Tempo de máquina:** com o motor novo (`tools/video/palco/`, sem Blender) o render de 3 minutos leva uns 2,5 min, e o do curto, 1 min. No Blender do espantalho seriam cerca de 2 h. O que demora agora é desenho, voz e revisão.
+- **Tema primeiro:** partir de `TESES_RENTAVEIS.md` (tese que atrai o cliente certo) e cruzar com um motor de `pesquisa-chuck/MOTORES.md`.

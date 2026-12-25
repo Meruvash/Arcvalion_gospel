@@ -1,0 +1,273 @@
+[
+{
+"id": 1,
+"quem": "narrador",
+"texto": "E se você apertasse pausa, e todo cobrador da sua fazenda congelasse?",
+"curto": 1
+},
+{
+"id": 2,
+"quem": "narrador",
+"texto": "Duas safras ruins. No mesmo dia, vieram cobrar a loja de adubo, o posto e o banco.",
+"curto": 0
+},
+{
+"id": 3,
+"quem": "gerente",
+"texto": "Eu só vim buscar o trator.",
+"curto": 1,
+"tom": "[smug, cheerful]"
+},
+{
+"id": 4,
+"quem": "narrador",
+"texto": "O produtor estava com o controle da televisão na mão. Apertou. E não é que funcionou?",
+"curto": 0
+},
+{
+"id": 5,
+"quem": "produtor",
+"texto": "Que silêncio bom.",
+"curto": 0,
+"tom": "[relieved, calm]"
+},
+{
+"id": 6,
+"quem": "narrador",
+"texto": "Só que a pilha acabou.",
+"curto": 1
+},
+{
+"id": 7,
+"quem": "gerente",
+"texto": "O trator! Agora, com juros.",
+"curto": 1,
+"tom": "[shouting, annoyed]"
+},
+{
+"id": 8,
+"quem": "narrador",
+"texto": "Ele vendeu três vacas. Só deu pra pagar os juros. E, sem trator, não tem colheita. Sem colheita, ninguém recebe.",
+"curto": 0
+},
+{
+"id": 9,
+"quem": "narrador",
+"texto": "Aí ele procurou o doutor Pelicioni.",
+"curto": 0
+},
+{
+"id": 10,
+"quem": "editor",
+"texto": "Esse controle não pausa dívida. Este papel, sim.",
+"curto": 1
+},
+{
+"id": 11,
+"quem": "produtor",
+"texto": "Um papel?",
+"curto": 0,
+"tom": "[puzzled]"
+},
+{
+"id": 12,
+"quem": "editor",
+"texto": "Recuperação judicial. A gente pediu, e o juiz aceitou hoje.",
+"curto": 1
+},
+{
+"id": 13,
+"quem": "narrador",
+"texto": "Na mesma hora, as cobranças pararam. A lei dá cento e oitenta dias de pausa, pra você se organizar e continuar plantando.",
+"curto": 1
+},
+{
+"id": 14,
+"quem": "produtor",
+"texto": "Mas isso não é só pra empresa?",
+"curto": 0,
+"tom": "[curious]"
+},
+{
+"id": 15,
+"quem": "editor",
+"texto": "Não. Vale pra quem vive da roça há mais de dois anos, prova isso nos papéis e se registra na Junta Comercial.",
+"curto": 0
+},
+{
+"id": 16,
+"quem": "narrador",
+"texto": "Tudo parado. Menos um.",
+"curto": 0
+},
+{
+"id": 17,
+"quem": "gerente",
+"texto": "Trator financiado não entra na pausa!",
+"curto": 1,
+"tom": "[triumphant, smug]"
+},
+{
+"id": 18,
+"quem": "editor",
+"texto": "Nisso, ele está certo.",
+"curto": 1
+},
+{
+"id": 19,
+"quem": "produtor",
+"texto": "Doutor!",
+"curto": 0,
+"tom": "[shocked]"
+},
+{
+"id": 20,
+"quem": "editor",
+"texto": "A dívida do trator continua. Mas levar o trator agora, ele não pode.",
+"curto": 1
+},
+{
+"id": 21,
+"quem": "gerente",
+"texto": "Quem disse?",
+"curto": 0,
+"tom": "[indignant]"
+},
+{
+"id": 22,
+"quem": "editor",
+"texto": "A lei. Durante a pausa, ninguém tira da fazenda o que é essencial pro trabalho.",
+"curto": 1
+},
+{
+"id": 23,
+"quem": "narrador",
+"texto": "O gerente foi embora. E voltou de bigode.",
+"curto": 0
+},
+{
+"id": 24,
+"quem": "gerente",
+"texto": "Sou o mecânico. Vim buscar o trator pra revisão.",
+"curto": 0,
+"tom": "[fake cheerful]"
+},
+{
+"id": 25,
+"quem": "editor",
+"texto": "E a ferramenta?",
+"curto": 0
+},
+{
+"id": 26,
+"quem": "gerente",
+"texto": "Tá aqui.",
+"curto": 0,
+"tom": "[nervous]"
+},
+{
+"id": 27,
+"quem": "narrador",
+"texto": "Um mês depois, o trator resolveu passear.",
+"curto": 1
+},
+{
+"id": 28,
+"quem": "produtor",
+"texto": "O que é isso aí?",
+"curto": 1,
+"tom": "[suspicious]"
+},
+{
+"id": 29,
+"quem": "gerente",
+"texto": "Um sofá.",
+"curto": 1,
+"tom": "[squeaky, trying to act natural]"
+},
+{
+"id": 30,
+"quem": "produtor",
+"texto": "Sofá com farol?",
+"curto": 1,
+"tom": "[deadpan]"
+},
+{
+"id": 31,
+"quem": "gerente",
+"texto": "É pra ler de noite.",
+"curto": 1,
+"tom": "[nervous, quick]"
+},
+{
+"id": 32,
+"quem": "narrador",
+"texto": "Enquanto isso, o produtor fez a parte dele: um plano, com quanto ele colhe, quanto paga e quando.",
+"curto": 0
+},
+{
+"id": 33,
+"quem": "editor",
+"texto": "Porque pausa não é perdão. Sem o plano em sessenta dias, pode virar falência.",
+"curto": 1
+},
+{
+"id": 34,
+"quem": "narrador",
+"texto": "Quem decide o plano são os credores, no voto. O do adubo fez a conta: fazenda quebrada paga uma vez. Fazenda colhendo compra todo ano.",
+"curto": 0
+},
+{
+"id": 35,
+"quem": "narrador",
+"texto": "Plano aprovado. E o trator colheu.",
+"curto": 0
+},
+{
+"id": 36,
+"quem": "produtor",
+"texto": "Toma. A parcela do trator.",
+"curto": 0,
+"tom": "[proud, calm]"
+},
+{
+"id": 37,
+"quem": "gerente",
+"texto": "Mas eu queria o trator!",
+"curto": 0,
+"tom": "[whining]"
+},
+{
+"id": 38,
+"quem": "produtor",
+"texto": "Tá trabalhando.",
+"curto": 0,
+"tom": "[calm, amused]"
+},
+{
+"id": 39,
+"quem": "editor",
+"texto": "Dívida apertou? Procura um advogado antes de virem buscar a máquina. Nem toda dívida entra, e cada caso é um caso.",
+"curto": 1
+},
+{
+"id": 40,
+"quem": "narrador",
+"texto": "O gerente saiu sem o trator. Só que a chefe dele estava esperando na porteira.",
+"curto": 1
+},
+{
+"id": 41,
+"quem": "gerente",
+"texto": "Pausa! Pausa!",
+"curto": 1,
+"tom": "[panicking, shouting]"
+},
+{
+"id": 42,
+"quem": "produtor",
+"texto": "Tá sem pilha.",
+"curto": 1,
+"tom": "[deadpan, amused]"
+}
+]

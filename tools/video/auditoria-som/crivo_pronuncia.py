@@ -71,8 +71,18 @@ def compara(texto,L):
         elif b=="d": W[E[i-1][1]][1]+=cdi(i-1); i-=1
         else: k=E[max(0,i-1)][1]; W[k][1]+=cij(j-1); W[k][2]=O[j-1]+W[k][2]; j-=1
     return W
+def extenso(n):
+    """0 a 999 por extenso: o transcritor escreve "180" quando ouve "cento e oitenta" """
+    U="zero um dois três quatro cinco seis sete oito nove dez onze doze treze quatorze quinze dezesseis dezessete dezoito dezenove".split(); D="_ _ vinte trinta quarenta cinquenta sessenta setenta oitenta noventa".split(); C="_ cento duzentos trezentos quatrocentos quinhentos seiscentos setecentos oitocentos novecentos".split()
+    if n==100: return "cem"
+    if n>=100: return C[n//100]+(" e "+extenso(n%100) if n%100 else "")
+    return U[n] if n<20 else D[n//10]+(" e "+U[n%10] if n%10 else "")
 def mesmo_som(a,b):
-    """os dois textos soam iguais? ("300" e "trezentos" não: escreva o número por extenso no roteiro)"""
+    """os dois textos soam iguais? Número em algarismo (até 999) vale o mesmo que por extenso"""
+    a,b=(re.sub(r"\b\d{1,3}\b",lambda m:extenso(int(m[0])),x) for x in(a,b))
+    IG={"para":"pra","está":"tá","estão":"tão","estava":"tava"}      # o transcritor passa a fala para a escrita formal; o som quem confere é o ouvido de fonemas
+    a,b=(re.sub(r"\w+",lambda m:IG.get(m[0].lower(),m[0]),x) for x in(a,b))
+    a,b=(re.sub(r"\bpra os\b","pros",re.sub(r"\bpra o\b","pro",re.sub(r"\bpra a\b","pra",x))) for x in(a,b))
     s=lambda t:re.sub(r"(.)\1",r"\1","".join(pal(w).replace("ˈ","") for w in re.sub(r"[^\w\sáéíóúâêôãõàç]"," ",t).split()).replace("E","e").replace("O","o"))
     return s(a)==s(b)
 _w={}

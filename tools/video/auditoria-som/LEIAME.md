@@ -19,6 +19,8 @@ O editor não ouve fala por fala. O programa grava, julga e regrava até passar.
 - **Conferir também o som de dentro do vídeo pronto.** No espantalho, "Que seca?" e "Socorro!" passaram limpas e reprovaram no vídeo: a trilha (mesmo 40 dB abaixo) e o trovão cobriam a primeira sílaba. Fala curta que abre com consoante muda: trilha calada de vez e nenhum efeito em cima da primeira palavra.
 - Recorte para o crivo: 0,06 s do som real antes da fala. Silêncio artificial cria vogal fantasma ("a quando"), e atraso em um canal só cria eco e reprova tudo.
 
+- **Régua errada também custa caro:** o crivo reprovava "mesmo", "pros" e número lido em algarismo. Desde 25/12/2026, algarismo vale o mesmo que por extenso, e para/pra e está/tá contam como iguais. Reprovou três vezes a mesma palavra que soa certa? Confira a palavra no `g2p.py` antes de regravar.
+
 ## Limites
 Não julga entonação, emoção nem ênfase. O modelo tende a fechar "é" e "ó": vogal aberta ouvida como fechada só reprova junto com outro sinal.
 
