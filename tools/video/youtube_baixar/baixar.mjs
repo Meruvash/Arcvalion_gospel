@@ -3,6 +3,7 @@
 //   Motor 1: instância LOCAL do Cobalt (imputnet/cobalt, AGPL-3.0), via POST JSON.
 //   Motor 2: YouTube.js (LuanRT/YouTube.js, MIT) + FFmpeg para juntar vídeo e áudio.
 //   Motor 3: outros sites (editor, 27/12/2026): o mesmo vídeo no TikTok, Instagram, Facebook etc., pelos endereços de --tambem.
+//   A servidor de terceiros só vai o endereço público do vídeo.
 //   Motor 4: outros servidores com a API do Cobalt, listados em servidores.json ou --servidores.
 //   Falhou um, tenta o seguinte; falhou a rodada inteira, espera e tenta de novo (--rodadas, padrão 3). Cobalt parado: religa sozinho.
 //   A URL principal também pode ser de outro site: aí só o Cobalt e os outros servidores são usados.
@@ -14,6 +15,7 @@
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
+import os from 'node:os';
 
 // ------------------------------------------------------------------ argumentos
 const argv = process.argv.slice(2);
@@ -202,7 +204,13 @@ const outros = opt.tambem.split(',').map(x => x.trim()).filter(Boolean);
 const TODOS = [['cobalt', () => viaCobalt()], ...(DO_YT ? [['youtubejs', viaYoutubeJs]] : []),
   ...outros.map(u => [`outro_site:${new URL(u).hostname.replace(/^www\./, '')}`, () => viaCobalt(opt.cobalt, u)]),
   ...servidores.map(u => [`servidor:${new URL(u).hostname}`, () => viaCobalt(u)])];
-const base = opt.motor === 'auto' ? TODOS : TODOS.filter(m => m[0] === opt.motor);
+// Rodízio (editor, 25/12/2026: "não ficar baixando num lugar só"): cada vídeo começa por uma fonte diferente; a que falhou há menos de 10 min vai para o fim.
+const VEZ = path.join(os.tmpdir(), 'youtube_baixar_rodizio.json');
+const vez = (() => { try { return JSON.parse(fs.readFileSync(VEZ, 'utf8')); } catch { return { n: 0, falhou: {} }; } })();
+const marca = (nome, ok) => { if (ok) delete vez.falhou[nome]; else vez.falhou[nome] = Date.now(); try { fs.writeFileSync(VEZ, JSON.stringify(vez)); } catch {} };
+const gira = [...TODOS.slice(vez.n % TODOS.length), ...TODOS.slice(0, vez.n % TODOS.length)]; vez.n++; try { fs.writeFileSync(VEZ, JSON.stringify(vez)); } catch {}
+const recente = (m) => Date.now() - (vez.falhou[m[0]] || 0) < 600000;
+const base = opt.motor === 'auto' ? [...gira.filter(m => !recente(m)), ...gira.filter(recente)] : TODOS.filter(m => m[0] === opt.motor);
 const rodadas = Math.max(1, parseInt(opt.rodadas, 10) || 1);
 const motores = Array.from({ length: rodadas }, (_, k) => [...(k ? [['pausa', () => espera(8000 * k)]] : []), ...base]).flat();
 const falhas = [];
@@ -213,13 +221,13 @@ for (const [nome, fn] of motores) {
     const arq = await fn();
     const p = ffprobe(arq);
     if (!p.ok) { fs.renameSync(arq, arq + '.invalido'); throw new Falha('verificacao', `arquivo baixado não passou na verificação (${p.erro || 'falta vídeo, áudio ou duração'})`, 1, p); }
-    log('verificado', { motor: nome, arquivo: arq, ...p, abaixo_do_pedido: p.altura < Math.min(alvoQ, 1080) });
+    marca(nome, true); log('verificado', { motor: nome, arquivo: arq, ...p, abaixo_do_pedido: p.altura < Math.min(alvoQ, 1080) });
     const res = { ok: true, motor: nome, arquivo: arq, ...p };
     console.log(opt.json ? JSON.stringify(res) : `VERIFICADO: ${arq} · ${p.video} + ${p.audio} · ${p.duracao_s.toFixed(1)} s · ${(p.bytes / 1e6).toFixed(1)} MB`);
     process.exit(0);
   } catch (e) {
     const f = e instanceof Falha ? e : new Falha('inesperado', String(e.message || e), 1);
-    falhas.push({ motor: nome, tipo: f.tipo, mensagem: f.message, codigo: f.codigo, ...f.extra });
+    marca(nome, false); falhas.push({ motor: nome, tipo: f.tipo, mensagem: f.message, codigo: f.codigo, ...f.extra });
     log('falha', { motor: nome, tipo: f.tipo, mensagem: f.message });
   }
 }

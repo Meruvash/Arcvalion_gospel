@@ -15,7 +15,9 @@ Ordem de cada rodada: Cobalt local → YouTube.js → endereços de `--tambem` �
 ```sh
 node baixar.mjs "https://youtu.be/ID" --tambem "https://www.tiktok.com/@autor/video/123" --json
 ```
-**Testado em 25/12/2026:** 27 de 31 Shorts da lista principal na 1ª rodada; TikTok direto, sim; religar sozinho, sim. J37, J69 e N03 falharam nas três rodadas. `--tambem` como resgate de um vídeo que falhou ainda não foi testado. Os servidores públicos do Invidious recusam o acesso por programa (403), por isso `servidores.json` está vazio.
+**Testado em 25/12/2026:** 27 de 31 Shorts da lista principal na 1ª rodada; TikTok direto, sim; religar sozinho, sim. J37, J69 e N03 falharam nas três rodadas. `--tambem` como resgate de um vídeo que falhou ainda não foi testado. Os servidores públicos do Invidious recusam o acesso por programa (403).
+
+**Rodízio de fontes (editor, 25/12/2026: "não ficar baixando num lugar só"):** cada vídeo começa por uma fonte diferente, e a que falhou há menos de 10 minutos vai para o fim. `servidores.json` tem dois servidores públicos do Cobalt que aceitam acesso anônimo. Com o YouTube recusando as duas fontes locais, `api.cobalt.liubquanti.click` baixou 12 vídeos seguidos. Outros 13 servidores testados exigem verificação e ficaram de fora. Servidor público cai sem aviso: testar antes de lote grande.
 
 ## Instalação
 ```sh
