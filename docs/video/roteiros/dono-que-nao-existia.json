@@ -1,0 +1,161 @@
+{
+ "titulo": "O homem que vendeu um pedaço do Pará e nunca existiu",
+ "fim": 58,
+ "voz": "gravada",
+ "assinatura": "Wan Anderson Pelicioni de Castro, advogado, narra e assina",
+ "falas": [
+  {
+   "t": 0.0,
+   "quem": "narrador",
+   "fala": "Este homem vendeu, no Pará, terras quase do tamanho de Portugal.",
+   "tipo": "acontece",
+   "cor": "laranja",
+   "imagem": "O terno vazio entrega a escritura; o comprador sorri e paga",
+   "fonte": "Incra, Retratos de Grilagem, caso Carlos Medeiros"
+  },
+  {
+   "t": 4.0,
+   "quem": "narrador",
+   "fala": "E ninguém nunca viu o rosto dele.",
+   "tipo": "acontece",
+   "cor": "laranja",
+   "imagem": "Chegamos perto: entre a gola e o chapéu, só céu",
+   "fonte": "Incra, Retratos de Grilagem, caso Carlos Medeiros"
+  },
+  {
+   "t": 6.5,
+   "quem": "narrador",
+   "fala": "O nome dele é Carlos Medeiros. Tem fazendas em 83 municípios.",
+   "tipo": "situacao",
+   "cor": "verde",
+   "imagem": "Vista de cima: a sombra do chapéu cobre o Pará, município por município",
+   "fonte": "Incra, Retratos de Grilagem, caso Carlos Medeiros"
+  },
+  {
+   "t": 11.0,
+   "quem": "narrador",
+   "fala": "Madeireiro compra. Fazendeiro compra.",
+   "tipo": "acontece",
+   "cor": "verde",
+   "imagem": "Duas mãos agarram pedaços do mapa",
+   "fonte": "((o))eco, O latifundiário fantasma, 10/09/2007"
+  },
+  {
+   "t": 14.0,
+   "quem": "narrador",
+   "fala": "Na hora de assinar, o Carlos não aparece. Manda outro no lugar.",
+   "tipo": "acontece",
+   "cor": "ocre",
+   "imagem": "Cadeira vazia enorme; um sujeito suado assina",
+   "fonte": "((o))eco, O latifundiário fantasma, 10/09/2007"
+  },
+  {
+   "t": 18.5,
+   "quem": "narrador",
+   "fala": "Na hora de falar com o juiz, o Carlos não aparece. Manda advogado.",
+   "tipo": "acontece",
+   "cor": "ocre",
+   "imagem": "A mesma cadeira, vazia, maior; o juiz olha para nós",
+   "fonte": "((o))eco, O latifundiário fantasma, 10/09/2007"
+  },
+  {
+   "t": 23.0,
+   "quem": "narrador",
+   "fala": "Um dia, investigadores procuram os antigos donos de uma floresta derrubada.",
+   "tipo": "acontece",
+   "cor": "cinza",
+   "imagem": "A investigadora, pequena, num mar de tocos",
+   "fonte": "((o))eco, O latifundiário fantasma, 10/09/2007"
+  },
+  {
+   "t": 27.5,
+   "quem": "narrador",
+   "fala": "Carlos Medeiros.",
+   "tipo": "acontece",
+   "cor": "azul",
+   "imagem": "Noite, luminária: o dedo para no nome",
+   "fonte": "((o))eco, O latifundiário fantasma, 10/09/2007"
+  },
+  {
+   "t": 29.0,
+   "quem": "narrador",
+   "fala": "Procuram os donos de outra terra. Carlos Medeiros.",
+   "tipo": "acontece",
+   "cor": "azul",
+   "imagem": "Segunda pasta bate na mesa",
+   "fonte": "((o))eco, O latifundiário fantasma, 10/09/2007"
+  },
+  {
+   "t": 32.0,
+   "quem": "narrador",
+   "fala": "Mais uma. Carlos Medeiros.",
+   "tipo": "acontece",
+   "cor": "azul",
+   "imagem": "Terceira pasta; ela arregala os olhos",
+   "fonte": "((o))eco, O latifundiário fantasma, 10/09/2007"
+  },
+  {
+   "t": 34.5,
+   "quem": "narrador",
+   "fala": "A polícia sai atrás dele. Nem os advogados dele sabem onde ele está.",
+   "tipo": "acontece",
+   "cor": "branco",
+   "imagem": "Corredor branco; porta aberta, quarto vazio",
+   "fonte": "Incra, Retratos de Grilagem, caso Carlos Medeiros"
+  },
+  {
+   "t": 39.5,
+   "quem": "narrador",
+   "fala": "Porque o Carlos nunca existiu.",
+   "tipo": "acontece",
+   "cor": "vermelho",
+   "imagem": "Silêncio de um segundo. O terno desaba; atrás, quatro sombras que o seguravam",
+   "fonte": "Incra, Retratos de Grilagem, caso Carlos Medeiros"
+  },
+  {
+   "t": 43.0,
+   "quem": "narrador",
+   "fala": "Mas tinha CPF. Tinha identidade. Tinha endereço.",
+   "tipo": "situacao",
+   "cor": "vermelho",
+   "imagem": "Cada documento cai com a foto em branco",
+   "fonte": "((o))eco, O latifundiário fantasma, 10/09/2007"
+  },
+  {
+   "t": 46.0,
+   "quem": "narrador",
+   "fala": "Uma quadrilha inventou o Carlos para vender terra do governo.",
+   "tipo": "acontece",
+   "cor": "vermelho",
+   "imagem": "As quatro sombras repartem o dinheiro",
+   "fonte": "Incra, Retratos de Grilagem, caso Carlos Medeiros"
+  },
+  {
+   "t": 50.0,
+   "quem": "narrador",
+   "fala": "Quem comprou descobre que não é dono de nada.",
+   "tipo": "acontece",
+   "cor": "cinza",
+   "imagem": "O comprador da 1ª cena; a escritura vira pó na mão dele",
+   "fonte": "((o))eco, O latifundiário fantasma, 10/09/2007"
+  },
+  {
+   "t": 53.5,
+   "quem": "narrador",
+   "fala": "E o Carlos nunca foi preso.",
+   "tipo": "acontece",
+   "cor": "laranja",
+   "imagem": "Algema fechada em volta de uma manga vazia",
+   "fonte": "((o))eco, O latifundiário fantasma, 10/09/2007"
+  },
+  {
+   "t": 55.5,
+   "quem": "narrador",
+   "fala": "Não dá para prender quem não nasceu.",
+   "tipo": "acontece",
+   "cor": "laranja",
+   "imagem": "A manga escorrega e cai. O chapéu sai voando pelo céu laranja. Corta",
+   "graca": true
+  }
+ ]
+}

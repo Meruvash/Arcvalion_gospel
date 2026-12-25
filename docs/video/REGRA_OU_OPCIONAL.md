@@ -3,6 +3,8 @@
 
 Sete agentes analisaram a pesquisa em separado: dois julgadores cegos, estatística, regras do YouTube, mercado brasileiro, os nossos vídeos e um advogado do diabo. Um oitavo, o juiz final, tentou derrubar este texto e mudou a regra principal. Relatórios em `auditoria-visualizacoes/`; IFNation em `pesquisa-ifnation/`.
 
+**Complemento de 26/12/2026:** `PADRAO_PISO.md` mostra o que os três canais têm sempre e nós não tínhamos. Ele define roteiro e imagem; aqui ficam tema, canal e teste.
+
 ## Resposta curta
 1. **Nenhuma regra garante visualização.** O mesmo canal, com a mesma receita, varia de 8 a 24 vezes (IFNation) e 14 vezes no mesmo tema (O Fazendeiro Raiz).
 2. **O maior freio que achamos é o tema técnico.** Shorts de direito rural técnico em português (crédito, dívida, reserva): mediana de 354 em 58 vídeos, 2% acima de 100 mil. Usucapião, explicado do mesmo jeito: 4.750 em 62.

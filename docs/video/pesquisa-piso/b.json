@@ -1,0 +1,407 @@
+{
+"V01": {
+"f": "AAAASAAAAASSAAAAA",
+"prot": 1,
+"meta_s": 1,
+"viradas": 5,
+"causa": 8,
+"aberto": 8,
+"imagem": 9
+},
+"V02": {
+"f": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+"prot": 1,
+"meta_s": 12,
+"viradas": 4,
+"causa": 7,
+"aberto": 6,
+"imagem": 6
+},
+"V03": {
+"f": "AAASAAAAAASAAAAESSSAAAAAAAS",
+"prot": 1,
+"meta_s": 5,
+"viradas": 2,
+"causa": 6,
+"aberto": 4,
+"imagem": 8
+},
+"V04": {
+"f": "QEEEEEEEEQCCEC",
+"prot": 0,
+"meta_s": 0,
+"viradas": 1,
+"causa": 3,
+"aberto": 3,
+"imagem": 2
+},
+"V05": {
+"f": "QAAAAAAASAASAAAAAAAAAAAAAAAAQEEAA",
+"prot": 1,
+"meta_s": 3,
+"viradas": 3,
+"causa": 7,
+"aberto": 6,
+"imagem": 7
+},
+"V06": {
+"f": "AAAAASAAAAAAAAAAAAAAAAAAAC",
+"prot": 1,
+"meta_s": 6,
+"viradas": 1,
+"causa": 7,
+"aberto": 8,
+"imagem": 8
+},
+"V07": {
+"f": "QSSSSASSSSSSSSSSSSAASSSASSAAASSASASSSSAS",
+"prot": 1,
+"meta_s": 0,
+"viradas": 1,
+"causa": 3,
+"aberto": 1,
+"imagem": 9
+},
+"V08": {
+"f": "QAAAAC",
+"prot": 0,
+"meta_s": 0,
+"viradas": 0,
+"causa": 1,
+"aberto": 6,
+"imagem": 4
+},
+"V09": {
+"f": "QEEEEEEEEQ",
+"prot": 0,
+"meta_s": 0,
+"viradas": 1,
+"causa": 3,
+"aberto": 2,
+"imagem": 4
+},
+"V10": {
+"f": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+"prot": 1,
+"meta_s": 8,
+"viradas": 2,
+"causa": 7,
+"aberto": 6,
+"imagem": 6
+},
+"V11": {
+"f": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+"prot": 1,
+"meta_s": 6,
+"viradas": 1,
+"causa": 6,
+"aberto": 9,
+"imagem": 9
+},
+"V12": {
+"f": "AAAEAEAAAAEASA",
+"prot": 0,
+"meta_s": 1,
+"viradas": 1,
+"causa": 5,
+"aberto": 7,
+"imagem": 7
+},
+"V13": {
+"f": "SSSAEAASEAQA",
+"prot": 1,
+"meta_s": 2,
+"viradas": 0,
+"causa": 6,
+"aberto": 8,
+"imagem": 8
+},
+"V14": {
+"f": "EESSEEEEESSAAASAEEEAAAQ",
+"prot": 1,
+"meta_s": 3,
+"viradas": 1,
+"causa": 5,
+"aberto": 4,
+"imagem": 8
+},
+"V15": {
+"f": "QEEEEEEEAEEAAEAAAEQCCEC",
+"prot": 0,
+"meta_s": 0,
+"viradas": 3,
+"causa": 4,
+"aberto": 2,
+"imagem": 3
+},
+"V16": {
+"f": "SAAAAAAASAAAAAESSAAASEEEAA",
+"prot": 1,
+"meta_s": 1,
+"viradas": 2,
+"causa": 6,
+"aberto": 5,
+"imagem": 8
+},
+"V17": {
+"f": "ASASSASAAAAAAAAAESAAAAAA",
+"prot": 1,
+"meta_s": 4,
+"viradas": 5,
+"causa": 8,
+"aberto": 9,
+"imagem": 8
+},
+"V18": {
+"f": "ASSAQAAAAAAAASSSESASA",
+"prot": 1,
+"meta_s": 20,
+"viradas": 2,
+"causa": 7,
+"aberto": 7,
+"imagem": 8
+},
+"V19": {
+"f": "AASEESSSSAAAAE",
+"prot": 1,
+"meta_s": 1,
+"viradas": 1,
+"causa": 3,
+"aberto": 5,
+"imagem": 7
+},
+"V20": {
+"f": "AAAAAAAAAAAAAAAAAAAAAASAAAAAAAA",
+"prot": 1,
+"meta_s": 10,
+"viradas": 3,
+"causa": 8,
+"aberto": 6,
+"imagem": 6
+},
+"V21": {
+"f": "ASSSSASSSSSASSSSASAAAAAAA",
+"prot": 1,
+"meta_s": 11,
+"viradas": 4,
+"causa": 9,
+"aberto": 8,
+"imagem": 9
+},
+"V22": {
+"f": "ASAAAASASASAAASAAAAAAAAAAASA",
+"prot": 1,
+"meta_s": 1,
+"viradas": 7,
+"causa": 8,
+"aberto": 7,
+"imagem": 10
+},
+"V23": {
+"f": "AAAAAAAAASSAAAAAAAAAASEEAA",
+"prot": 1,
+"meta_s": 3,
+"viradas": 3,
+"causa": 6,
+"aberto": 4,
+"imagem": 9
+},
+"V24": {
+"f": "ASSSAAAASSSSASSASAAAAAAASAAA",
+"prot": 0,
+"meta_s": 9,
+"viradas": 4,
+"causa": 8,
+"aberto": 8,
+"imagem": 9
+},
+"V25": {
+"f": "QEEEEEEEEEEQ",
+"prot": 0,
+"meta_s": 0,
+"viradas": 1,
+"causa": 3,
+"aberto": 2,
+"imagem": 3
+},
+"V26": {
+"f": "AAAASSAAAAAAASAAAAASAASAA",
+"prot": 1,
+"meta_s": 4,
+"viradas": 5,
+"causa": 8,
+"aberto": 8,
+"imagem": 9
+},
+"V27": {
+"f": "AAAAAAAAAAAAAAAAAAAAAAAAAAA",
+"prot": 1,
+"meta_s": 12,
+"viradas": 3,
+"causa": 7,
+"aberto": 7,
+"imagem": 8
+},
+"V28": {
+"f": "AAAAAAAAAAAAASAAAAASSAAAAAAAAAAAAAAAA",
+"prot": 1,
+"meta_s": 5,
+"viradas": 1,
+"causa": 6,
+"aberto": 9,
+"imagem": 8
+},
+"V29": {
+"f": "QAAAAAEEAAESASAAAAAQCC",
+"prot": 1,
+"meta_s": 14,
+"viradas": 4,
+"causa": 7,
+"aberto": 5,
+"imagem": 8
+},
+"V30": {
+"f": "AAASCAAAAAAAAAA",
+"prot": 1,
+"meta_s": 1,
+"viradas": 1,
+"causa": 7,
+"aberto": 7,
+"imagem": 8
+},
+"V31": {
+"f": "AAAASASAAAAEAAESAASAAAAAASAAAAAAA",
+"prot": 1,
+"meta_s": 1,
+"viradas": 2,
+"causa": 5,
+"aberto": 4,
+"imagem": 9
+},
+"V32": {
+"f": "QEEEEEEEQQ",
+"prot": 0,
+"meta_s": 0,
+"viradas": 1,
+"causa": 3,
+"aberto": 2,
+"imagem": 2
+},
+"V33": {
+"f": "ASASAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+"prot": 1,
+"meta_s": 6,
+"viradas": 6,
+"causa": 7,
+"aberto": 6,
+"imagem": 8
+},
+"V34": {
+"f": "ASSAAQ",
+"prot": 1,
+"meta_s": 1,
+"viradas": 1,
+"causa": 6,
+"aberto": 8,
+"imagem": 8
+},
+"V35": {
+"f": "ASSASAAAASSSSAAAAAAAAAAAAAA",
+"prot": 1,
+"meta_s": 6,
+"viradas": 5,
+"causa": 9,
+"aberto": 9,
+"imagem": 10
+},
+"V36": {
+"f": "AAAAAAASAAAASSSAASSAASASAASS",
+"prot": 1,
+"meta_s": 2,
+"viradas": 2,
+"causa": 6,
+"aberto": 5,
+"imagem": 9
+},
+"V37": {
+"f": "ASASSAAAASAAAAAASAAAAAS",
+"prot": 1,
+"meta_s": 8,
+"viradas": 4,
+"causa": 8,
+"aberto": 6,
+"imagem": 9
+},
+"V38": {
+"f": "SSAAASAAAAASSSAAAASSAASSAAA",
+"prot": 1,
+"meta_s": 14,
+"viradas": 3,
+"causa": 5,
+"aberto": 5,
+"imagem": 9
+},
+"V39": {
+"f": "SAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAE",
+"prot": 1,
+"meta_s": 4,
+"viradas": 4,
+"causa": 8,
+"aberto": 6,
+"imagem": 7
+},
+"V40": {
+"f": "ASAAAAAAAAAAASAAAAAAA",
+"prot": 1,
+"meta_s": 7,
+"viradas": 4,
+"causa": 9,
+"aberto": 9,
+"imagem": 10
+},
+"V41": {
+"f": "ASSASAAESSSASAASASAQ",
+"prot": 1,
+"meta_s": 8,
+"viradas": 2,
+"causa": 6,
+"aberto": 5,
+"imagem": 5
+},
+"V42": {
+"f": "QEEEEEEEQCC",
+"prot": 0,
+"meta_s": 0,
+"viradas": 1,
+"causa": 3,
+"aberto": 2,
+"imagem": 2
+},
+"V43": {
+"f": "AAAAAAAAAAAAAAAAAAAAAAA",
+"prot": 1,
+"meta_s": 1,
+"viradas": 0,
+"causa": 4,
+"aberto": 4,
+"imagem": 7
+},
+"V44": {
+"f": "QAAAASASSSQAAAAAAAAAA",
+"prot": 0,
+"meta_s": 1,
+"viradas": 2,
+"causa": 6,
+"aberto": 7,
+"imagem": 8
+},
+"V45": {
+"f": "QASSAAAAAAAAAAAAAAACQEC",
+"prot": 1,
+"meta_s": 4,
+"viradas": 4,
+"causa": 8,
+"aberto": 7,
+"imagem": 7
+}
+}

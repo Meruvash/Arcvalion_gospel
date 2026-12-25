@@ -7,8 +7,13 @@ description: Escreve e confere roteiro de vídeo curto com história para o agro
 
 Base: 46 vídeos da Jenny assistidos e com ficha (`docs/video/pesquisa-jenny/`), 84 primeiros quadros (`docs/video/GANCHO.md`) e o nosso placar (`docs/video/PLACAR.md`). Vale acima de `FORMULA_ROTEIRO.md` e do tempo de 50 a 62 s para vídeo **com história**.
 
-## Antes de tudo: regra e opcional
+## Antes de tudo: o piso
+`docs/video/PADRAO_PISO.md` vale acima de tudo aqui: 5 regras de roteiro, 5 de imagem e a régua `conferir_piso.py`. Roteiro reprovado nela não vai ao editor.
+
+## Regra e opcional do tema
 Leia `docs/video/REGRA_OU_OPCIONAL.md`; ele vale acima do resto desta skill. **Só barram a ideia:** (1) tema que qualquer um entende e vê (terra, casa, vizinho, herança), nunca crédito, norma ou papel; (2) 1ª frase com alguém fazendo ou perdendo algo que se vê, sem termo de lei. Aposta nº 1: briga por dentro, lei como virada, título em pergunta útil. Os passos 3, 4 e 5 e as medidas abaixo são cardápio: escolha um ou dois; nota do conferidor não aprova nem reprova. Nenhum vídeo é produzido sem o OK do editor.
+
+**Formato atual: caso histórico** (`docs/video/FORMATO_CASO_HISTORICO.md`). O Dr. Pelicioni desenhado não explica lei; os passos 6 e 7 abaixo só valem para história inventada, se o editor pedir. Rode `checar_persona.py`.
 
 ## Ordem (não pule)
 1. **Tema:** terra ou bem em risco por causa de alguém conhecido (vizinho, irmão, comprador, gerente). No nosso placar, esse grupo rendeu cerca de 8 vezes mais que banco e papel. Cruze com `TESES_RENTAVEIS.md`.
