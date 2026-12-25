@@ -12,6 +12,8 @@ Versão 2, corrigida por um leitor simulado, que as pôs nesta ordem (e "Assina 
 
 **O que falta, pela pergunta 6:** hoje só as moedas crescem. Fazer a terra crescer junto: ano 1 o vizinho põe duas vacas; ano 3, casa; ano 7, silo; ano 12, já chama de "minha fazenda" e pinta o nome na porteira. Quanto maior ele fica, mais boba parece a moeda. **Frase com "você", a testar:** E se você alugasse uma terra de um milhão por um real?
 
+**Depois da auditoria (`REGRA_OU_OPCIONAL.md`):** a ideia passa nas 2 regras (terra, vizinho). Mudar três coisas: abrir na briga, com o vizinho dizendo "Quinze anos plantando aqui. A terra é minha!" e o dono pondo um pote de moedas na mesa; título em pergunta útil, "Quem mora de favor pode tomar sua terra?"; a terra crescendo e o "E se você" passam a opcionais.
+
 ## 2. "Ele pagou o comprador"
 **Primeira frase:** O irmão vendeu a parte dele da fazenda escondido, e ele foi pagar o comprador.
 **Quadro zero:** o comprador de botas na mesa da família; o produtor contando dinheiro na frente dele.

@@ -7,13 +7,13 @@ description: Escreve e confere roteiro de vídeo curto com história para o agro
 
 Base: 46 vídeos da Jenny assistidos e com ficha (`docs/video/pesquisa-jenny/`), 84 primeiros quadros (`docs/video/GANCHO.md`) e o nosso placar (`docs/video/PLACAR.md`). Vale acima de `FORMULA_ROTEIRO.md` e do tempo de 50 a 62 s para vídeo **com história**.
 
-## Antes de tudo: a hipótese em teste
-`docs/video/HIPOTESE.md` tem 5 perguntas tiradas do Zelva (22 vídeos assistidos, com teste às cegas). **Uma resposta "não" barra a ideia**, por melhor que seja o gancho. A mais esquecida: quem faz a loucura é o produtor, não o vilão, e o porquê só aparece depois da metade. Nenhum vídeo é produzido sem o editor aprovar a ideia nessa régua.
+## Antes de tudo: regra e opcional
+Leia `docs/video/REGRA_OU_OPCIONAL.md`; ele vale acima do resto desta skill. **Só barram a ideia:** (1) tema que qualquer um entende e vê (terra, casa, vizinho, herança), nunca crédito, norma ou papel; (2) 1ª frase com alguém fazendo ou perdendo algo que se vê, sem termo de lei. Aposta nº 1: briga por dentro, lei como virada, título em pergunta útil. Os passos 3, 4 e 5 e as medidas abaixo são cardápio: escolha um ou dois; nota do conferidor não aprova nem reprova. Nenhum vídeo é produzido sem o OK do editor.
 
 ## Ordem (não pule)
 1. **Tema:** terra ou bem em risco por causa de alguém conhecido (vizinho, irmão, comprador, gerente). No nosso placar, esse grupo rendeu cerca de 8 vezes mais que banco e papel. Cruze com `TESES_RENTAVEIS.md`.
 2. **Quadro zero:** desenhe antes do texto. O crime ou o resultado já acontecendo, duas pessoas grandes, contradição que se entende sem som.
-3. **A pergunta que se repete:** uma frase de até 4 palavras que cabe em 3 ou 4 rodadas ("Assina aqui?"). Sem ela, troque a ideia.
+3. **A pergunta que se repete:** uma frase de até 4 palavras que cabe em 3 ou 4 rodadas ("Assina aqui?"). Opcional.
 4. **O que piora a cada rodada:** algo que se vê sumindo, quebrando ou crescendo, com placar de ícones no alto.
 5. **O segredo:** o que nós vemos e a vítima não vê, claro até os 6 s.
 6. **A virada:** o Dr. Pelicioni quebra a rodada com uma frase da lei. Sem ele, não se resolve.
@@ -24,7 +24,7 @@ Base: 46 vídeos da Jenny assistidos e com ficha (`docs/video/pesquisa-jenny/`),
 | Item | Alvo |
 |---|---|
 | Duração | 25 a 40 s em cena falada pelos personagens; história narrada pode ir a 75 a 105 s (no Zelva a duração não separou fortes de fracos). O conferidor só mede o primeiro tipo |
-| 1ª frase | até 8 palavras |
+| 1ª frase | entendida de uma vez, sem limite de palavras |
 | 2ª pessoa fala | até 3 s |
 | Narrador | até um terço das palavras |
 | Pergunta repetida | 3 vezes ou mais, a última com outra pessoa |

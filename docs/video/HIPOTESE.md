@@ -1,4 +1,6 @@
 # Hipótese em teste (25/12/2026)
+**Substituída em 25/12/2026 por `REGRA_OU_OPCIONAL.md`**, depois da auditoria com oito agentes. As 5 perguntas viram ideias opcionais, não barreira: só 1 dos 22 vídeos do Zelva passaria nelas. A pergunta 6 não separou nada no IFNation. O texto abaixo fica como registro.
+
 > Editor: "Não vamos produzir nenhum vídeo enquanto a gente não chegar numa hipótese mínima que aumente a probabilidade do algoritmo entregar os nossos vídeos."
 
 **Um produtor comum, prejudicado por alguém que ele conhece, faz de propósito uma coisa que parece loucura. A gente só entende por quê quando ela funciona.**
