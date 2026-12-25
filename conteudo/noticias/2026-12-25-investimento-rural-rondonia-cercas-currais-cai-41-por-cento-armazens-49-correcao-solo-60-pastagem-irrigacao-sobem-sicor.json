@@ -1,0 +1,173 @@
+{
+ "slug": "investimento-rural-rondonia-cercas-currais-cai-41-por-cento-armazens-49-correcao-solo-60-pastagem-irrigacao-sobem-sicor",
+ "data": "2026-12-25",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Crédito para cercas, currais e armazéns cai em Rondônia; pastagem e irrigação sobem",
+ "lide": "O crédito rural de investimento em cercas, currais, cochos e porteiras caiu 41% em Rondônia de julho a novembro de 2026, de R$ 201,3 milhões para R$ 118,8 milhões, e o de armazéns e galpões, 49,5%, mostram dados do Banco Central levantados pelo portal. Pastagem e irrigação cresceram.",
+ "por_que_importa": "Investimento é o que melhora a propriedade para as próximas safras. A queda em estrutura e na correção do solo, enquanto sobe a reforma de pasto, mostra onde o produtor do estado está colocando o pouco crédito que conseguiu.",
+ "numeros": [
+  [
+   "-59,8%",
+   "foi a queda do crédito para correção intensiva do solo, de R$ 37,5 milhões para R$ 15 milhões",
+   "Banco Central, Sicor"
+  ],
+  [
+   "112 para 483",
+   "contratos de investimento em pastagem, com o valor subindo de R$ 23,4 milhões para R$ 31,9 milhões",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma as operações de investimento por produto registradas no Sicor, o sistema do crédito rural do Banco Central, para Rondônia, de julho a novembro de cada ano, em valores nominais. O investimento total caiu 8,2%, de R$ 890 milhões para R$ 816,9 milhões. A queda só não foi maior porque o investimento em bovinos subiu 2,2%, para R$ 381,6 milhões, e o café saltou para R$ 63,8 milhões.",
+  "Armazéns, depósitos, silos e galpões passaram de R$ 41 milhões para R$ 20,7 milhões. Máquinas e implementos caíram 33,4%, e tratores, 16,7%. A irrigação foi na direção contrária: de R$ 3,1 milhões para R$ 7,1 milhões, com os contratos de 52 para 108. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "Quem adiou a obra ou a correção do solo pode procurar linhas próprias do Plano Safra, como Inovagro, RenovAgro e o programa de armazéns, e comparar o custo com a linha sem programa. O projeto técnico costuma ser exigido pelo banco.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O investimento em cercas, currais, cochos e porteiras em Rondônia caiu de R$ 201,3 milhões em julho a novembro de 2025 para R$ 118,8 milhões no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Pecuaristas e produtores de grãos de Rondônia",
+  "Técnicos que elaboram projetos de crédito"
+ ],
+ "nao_e_para": [
+  "Os dados não mostram investimento feito com recurso próprio"
+ ],
+ "veredito": "Estrutura e solo corrigido são o que segura a produtividade nos anos seguintes. Cortar aí é economia que cobra a conta depois. O crédito de investimento do estado precisa voltar a alcançar armazém e calcário, não só pasto.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "24/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "24/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "quente",
+  "abrangencia": "rondonia",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito de investimento na estrutura das propriedades rurais de Rondônia"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 10,
+    "porque": "Mais de R$ 100 milhões a menos em estrutura, armazéns e correção de solo no estado"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Crédito rural de investimento para o produtor de Rondônia"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados de julho a novembro de 2026, consultados em 24/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Levantamento próprio por item financiado, não publicado por outro veículo"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 1
+   },
+   "criterios": [
+    "Perto de casa: propriedades de Rondônia (3)",
+    "Números concretos: queda de 41% (2)",
+    "Documento primário: dados do BC (2)",
+    "Utilidade: linhas do Plano Safra (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, investimento por produto em Rondônia",
+  "nucleo": "B - Rondônia",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-25",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, filtrados por RO e item de investimento",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa das variações; não atribuímos a banco ou governo"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural em Rondônia safra 2026/27",
+   "itens": [
+    "Investimento por item RO"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-22-credito-rural-rondonia-cai-28-por-cento-julho-novembro-safra-2026-27-custeio-38-pecuaria-pronamp-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber como está o crédito de investimento rural em Rondônia",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Rondônia",
+    "Plano Safra"
+   ],
+   "termos": [
+    "crédito investimento rural Rondônia",
+    "financiamento armazém Rondônia",
+    "crédito correção de solo calcário Rondônia"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor que adiou obra, armazém ou correção de solo pode buscar linhas específicas do Plano Safra",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Pecuaristas e produtores de grãos de Rondônia"
+  }
+ },
+ "descricao_seo": "Crédito de investimento em cercas e currais cai 41% e o de armazéns 49,5% em Rondônia; pastagem e irrigação sobem, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; nenhuma causa atribuída a governo ou banco sem fonte; nenhuma pessoa citada. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/investimento-rural-rondonia-cercas-currais-cai-41-por-cento-armazens-49-correcao-solo-60-pastagem-irrigacao-sobem-sicor.jpg",
+  "credito": "Aelbert Cuyp, Vista de Vianen com vaqueiro e gado à beira do rio (c. 1643-45), The Art Institute of Chicago",
+  "alt": "Pintura de Aelbert Cuyp: vaqueiro apoiado no cajado junto a vacas e ovelhas à beira de um rio, com uma cidade ao fundo",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/571dac0d-3f2e-3463-814a-e56951bbe722/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/181702"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-25T15:02:50-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-25T15:02:50-03:00"
+}
