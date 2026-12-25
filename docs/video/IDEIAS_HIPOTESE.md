@@ -10,6 +10,8 @@ Versão 2, corrigida por um leitor simulado, que as pôs nesta ordem (e "Assina 
 **Cuidado:** recibo é prova forte, não garantia; arrendamento rural tem regras próprias de preço e prazo.
 **Busca:** o Google completa "quem paga aluguel pode pedir usucapião".
 
+**O que falta, pela pergunta 6:** hoje só as moedas crescem. Fazer a terra crescer junto: ano 1 o vizinho põe duas vacas; ano 3, casa; ano 7, silo; ano 12, já chama de "minha fazenda" e pinta o nome na porteira. Quanto maior ele fica, mais boba parece a moeda. **Frase com "você", a testar:** E se você alugasse uma terra de um milhão por um real?
+
 ## 2. "Ele pagou o comprador"
 **Primeira frase:** O irmão vendeu a parte dele da fazenda escondido, e ele foi pagar o comprador.
 **Quadro zero:** o comprador de botas na mesa da família; o produtor contando dinheiro na frente dele.

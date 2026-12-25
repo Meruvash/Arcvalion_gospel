@@ -21,6 +21,23 @@
 
 **Erro que se repete:** a loucura fica com o vilão. No Zelva, quem faz a coisa estranha é quem a gente torce para vencer.
 
+## A falha que o Terra pisada mostrou (25/12/2026)
+O nosso mais visto no YouTube não tem culpado nem plano. Pelas 5 perguntas, seria barrado. Então elas estão incompletas.
+Três dos quatro começam com "E se", e só um andou no YouTube. **Não é a frase, é o que vem depois dela:**
+
+| | Terra pisada | Surdo | Espantalho |
+|---|---|---|---|
+| O que o "E se" oferece | um poder que todo mundo deseja | um truque para sair de um problema | uma desgraça e uma mentira de outro |
+| Precisa saber algo antes? | não | o que é procuração | o que é dívida de custeio |
+| Primeiros 20 s | várzea, morro, município, estado: cresce | papel, corrida e escritório | o mesmo milharal |
+| Quem vive a história | "você" | "você", mas o golpista conduz | o gerente |
+
+No canal What If, a mesma coisa: cozinhar melhor que qualquer chef e entender todas as línguas passaram de 1,9 milhão; confiança infinita, que não se desenha, fez 86 mil com a mesma estrutura.
+
+**O que une Terra pisada e os fortes do Zelva:** uma ideia que qualquer pessoa entende em uma frase, dá vontade de saber no que vai dar, e cresce aos olhos de quem vê.
+**Pergunta 6 (nova):** algo visível cresce ou muda a cada 5 s, ligado a uma coisa que todo mundo deseja ou estranha? "Culpado com rosto" passa a ser reforço, não barreira.
+**Limites:** é um vídeo só; horário e sorte pesam.
+
 ## Como provar ou derrubar
 > Editor, 25/12/2026: "o nosso objetivo é que a distribuição seja melhor... se o vídeo não for promovido pelo algoritmo, tem alguma coisa errada para ser consertado."
 

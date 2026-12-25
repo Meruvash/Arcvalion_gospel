@@ -33,6 +33,17 @@ Mediana: 1.114. Idades de 3 a 6 semanas, então não é comparação na mesma id
 **O que os números permitem dizer:** os testes novos passam da mediana, mas os três com mais de 12 h já perderam força entre 2 e 3 mil. O tema separa mais do que o modelo de roteiro. **O que não permitem:** saber em que segundo o público sai; isso exige a retenção, que só o editor vê.
 **Regra a rever:** `PADRAO_CASEIRO.md`, 5.2.1, manda nunca pôr família contra família. O campeão do canal é um conflito de irmãos.
 
+## Leitura de 25/12/2026, 22h06 UTC
+| Vídeo | Idade | Instagram | YouTube | YouTube na mesma idade |
+|---|---|---|---|---|
+| Terra pisada ("E se" de desejo) | 31 h | 2.717 | **2.139** | 1.600 com 14 h |
+| Vizinho construiu | 41 h | 2.801 | 1.144 | 1.100 com 24 h |
+| Surdo | 19 h no YouTube, 22 h no Instagram | 2.114 | 776 | 596 com 16 h |
+| Espantalho | 4 h | 2.145 | 243 | 243 com 4 h; o surdo tinha 140 com 5 h |
+
+**No Instagram os quatro estão juntos (2,1 a 2,8 mil); quem separa é o YouTube.** O espantalho está à frente do surdo na mesma idade: cedo para chamar de fraco. Horário pode pesar: o surdo saiu na noite de Natal e o espantalho na tarde do dia 25.
+No YouTube, a ordem do agro é: terra pisada 2.139, caseiro 1.601, gado na roça 1.272, vizinho 1.144, novela 905, surdo 776, irmão 616. O campeão do Instagram (irmão) não foi campeão ali.
+
 ## Antes de declarar vencedor
 - Mesma idade, e pelo menos 3 vídeos por modelo: com um só, tema, horário e sorte pesam tanto quanto o roteiro.
 - Mudar **uma coisa por vez** quando der (modelo, tema, duração ou capa).
