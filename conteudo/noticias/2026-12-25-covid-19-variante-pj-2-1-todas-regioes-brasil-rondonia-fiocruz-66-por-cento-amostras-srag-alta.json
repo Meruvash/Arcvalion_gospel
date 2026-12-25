@@ -1,0 +1,169 @@
+{
+ "slug": "covid-19-variante-pj-2-1-todas-regioes-brasil-rondonia-fiocruz-66-por-cento-amostras-srag-alta",
+ "data": "2026-12-25",
+ "categoria": "familia-e-valores",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Nova variante da covid chega a todas as regiões do país, inclusive Rondônia, diz Fiocruz",
+ "lide": "A linhagem PJ.2.1 do coronavírus, que chegou ao Brasil no fim de agosto, já foi encontrada em 17 unidades da federação, de todas as regiões, incluindo Rondônia, segundo levantamento da Fiocruz com dados até 20 de dezembro. Ela virou a variante mais frequente entre as amostras sequenciadas no país.",
+ "por_que_importa": "As festas de fim de ano juntam famílias inteiras, com idosos e bebês, num momento em que os casos graves de covid sobem em boa parte do país. Saber o que a ciência já diz evita tanto o pânico quanto o descuido.",
+ "numeros": [
+  [
+   "66%",
+   "das 411 amostras sequenciadas de 15 de novembro a 12 de dezembro eram da linhagem PJ.2.1",
+   "Fiocruz"
+  ],
+  [
+   "17",
+   "unidades da federação já registraram a variante",
+   "Fiocruz"
+  ]
+ ],
+ "corpo": [
+  "Identificada no Canadá em maio, a PJ.2.1 foi classificada em novembro pela Organização Mundial da Saúde como variante sob monitoramento. O Boletim InfoGripe da Fiocruz de 24 de dezembro mostrou alta de síndrome respiratória aguda grave por covid no Sudeste, no Sul, no Centro-Oeste e em parte do Nordeste. No Norte, onde a variante apareceu pontualmente em Rondônia, essa alta não foi observada.",
+  "A virologista Paola Cristina Resende, do Instituto Oswaldo Cruz, disse que a coincidência não basta para culpar a variante pelo aumento de casos. Segundo ela, não há evidência de que a PJ.2.1 cause doença mais grave, e testes e vacinas atuais seguem eficazes."
+ ],
+ "no_brasil": "Quem vai reunir a família deve manter a vacina em dia, principalmente idosos, gestantes e pessoas com doenças crônicas, e evitar visitar parentes frágeis com sintomas de gripe. Lavar as mãos e usar máscara em caso de sintomas continuam recomendados pela Fiocruz.",
+ "critica": [
+  {
+   "fonte": "Paola Cristina Resende, virologista do IOC/Fiocruz, à Agência Fiocruz",
+   "texto": "Essa correlação não é suficiente para apontar a variante como a causadora do aumento da Covid-19, mas sugere que ela pode estar contribuindo para esse cenário",
+   "citacao": true,
+   "url": "https://agencia.fiocruz.br/covid-19-linhagem-pj21-do-sars-cov-2-se-espalha-para-todas-regioes-do-brasil"
+  }
+ ],
+ "para_quem": [
+  "Famílias que vão reunir idosos e crianças nas festas",
+  "Moradores de Rondônia"
+ ],
+ "nao_e_para": [
+  "Não há evidência de que a variante seja mais grave"
+ ],
+ "veredito": "Nem pânico, nem descaso. Cuidar dos mais frágeis é amor ao próximo em forma prática: vacina em dia, quem estiver gripado fica em casa e a ceia segue com quem está bem.",
+ "fontes": [
+  {
+   "nome": "Agência Fiocruz: Covid-19, linhagem PJ.2.1 do Sars-CoV-2 se espalha para todas as regiões do Brasil",
+   "url": "https://agencia.fiocruz.br/covid-19-linhagem-pj21-do-sars-cov-2-se-espalha-para-todas-regioes-do-brasil",
+   "data": "23/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Covid-19, nova variante já se espalhou para todas as regiões do Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
+   "data": "25/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 58,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Saúde das famílias nas festas de fim de ano diante de nova variante da covid"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Variante predominante em todas as regiões, com alta de casos graves em parte do país"
+   },
+   "afinidade": {
+    "pontos": 8,
+    "porque": "Cuidado com idosos e crianças nas reuniões de família"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Levantamento de 23/12 e InfoGripe de 24/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 14,
+    "porque": "Levantamento oficial da Fiocruz e reportagem da Agência Brasil"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Destaque para a situação de Rondônia e orientação para as festas"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 4,
+    "viral": 4,
+    "cristao": 2
+   },
+   "criterios": [
+    "Perto de casa: Rondônia na lista (3)",
+    "Utilidade: cuidados nas festas (3)",
+    "Documento primário: Fiocruz (2)",
+    "Família (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Covid-19: nova variante já se espalhou para todas as regiões do Brasil",
+  "nucleo": "A - Brasil",
+  "categoria": "Saúde",
+  "coleta": "2026-12-25",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "dados e frases lidos na Agência Fiocruz",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "maior transmissibilidade, ainda em estudo segundo a Fiocruz"
+  },
+  "duplicidade": {
+   "grupo": "Covid-19",
+   "itens": [
+    "Variante PJ.2.1"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que é a variante PJ.2.1 da covid e se ela é mais grave",
+   "entidades": [
+    "Fiocruz",
+    "PJ.2.1",
+    "OMS",
+    "InfoGripe",
+    "Rondônia"
+   ],
+   "termos": [
+    "variante PJ.2.1 covid Brasil",
+    "nova variante covid dezembro 2026",
+    "covid Rondônia variante"
+   ],
+   "atualizacao": "atualizar com novo boletim InfoGripe"
+  }
+ },
+ "descricao_seo": "Variante PJ.2.1 da covid chega a todas as regiões do Brasil, inclusive Rondônia, e já é 66% das amostras, diz Fiocruz. Veja se é mais grave.",
+ "instituicao": "Fundação Oswaldo Cruz",
+ "editora": "Fundação Oswaldo Cruz",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura do levantamento da Fiocruz e da reportagem, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: dados e avaliações atribuídos à Fiocruz; nenhuma afirmação de gravidade além do que a fonte diz; orientações de saúde genéricas, conforme a Fiocruz; citação literal lida na Agência Fiocruz. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/covid-19-variante-pj-2-1-todas-regioes-brasil-rondonia-fiocruz-66-por-cento-amostras-srag-alta.jpg",
+  "credito": "Foto: Rovena Rosa/Agência Brasil (arquivo)",
+  "alt": "Rua de comércio movimentada, com muitas pessoas caminhando e decoração de Natal ao fundo (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/au9RXCffUSIBdvXKFxZivmaHFjA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/03/0g0a8133.jpg?itok=0tFeE0jv",
+  "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-25T14:59:17-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-25T14:59:17-03:00"
+}
