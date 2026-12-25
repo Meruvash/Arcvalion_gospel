@@ -1,0 +1,16 @@
+{
+ "base": ["ytdlp"],
+ "reserva": ["cobalt", "youtubejs", "servidores"],
+ "limite_s": {"ytdlp": 300, "cobalt": 240, "youtubejs": 240, "servidor": 300, "outro_site": 240},
+ "ritmo": {"pausa_min_s": 4, "pausa_max_s": 9, "descanso_base_s": 60, "descanso_max_s": 3600, "rodadas": 2, "espera_max_s": 120},
+ "alerta": {"janela": 10, "minimo": 4, "falha_maxima": 0.3, "parar_apos_falhas_seguidas": 4},
+ "quadros": {"gancho_s": 3, "gancho_passo_s": 0.33, "passo_s": 1, "largura": 540},
+ "desligadas": {
+  "cookies": "Cookie de conta logada. Risco: o Google pode suspender a conta; o arquivo dá acesso a ela. Grátis.",
+  "proxy_residencial": "Troca o IP por um de casa (HTTP ou SOCKS5). Pago, por GB. Risco: origem duvidosa dos IPs.",
+  "plugin_token": "Plugin do yt-dlp que gera token de robô (PO Token). Grátis. Risco: é contornar a checagem do YouTube.",
+  "sites_navegador": "loader.to, notube.net e y2down.cc num navegador (código no ramo claude/baixador-youtube-playwright). Grátis. Risco: sites cheios de anúncio.",
+  "api_paga": "RapidAPI ou Apify. Pago por uso, exige conta e chave.",
+  "gravacao_de_tela": "Tocar o vídeo num navegador e gravar. Grátis. Pior qualidade, tempo real, e o player sofre o mesmo bloqueio."
+ }
+}

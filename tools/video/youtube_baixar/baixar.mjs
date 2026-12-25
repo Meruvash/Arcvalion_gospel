@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Baixa um vídeo público do YouTube em MP4, sem login, sem cookies e sem yt-dlp.
+// Baixa um vídeo público do YouTube em MP4, sem login e sem cookies. Um vídeo por vez; para listas, use lote.py.
 //   Motor 1: instância LOCAL do Cobalt (imputnet/cobalt, AGPL-3.0), via POST JSON.
 //   Motor 2: YouTube.js (LuanRT/YouTube.js, MIT) + FFmpeg para juntar vídeo e áudio.
 //   Motor 3: outros sites (editor, 27/12/2026): o mesmo vídeo no TikTok, Instagram, Facebook etc., pelos endereços de --tambem.
@@ -58,17 +58,18 @@ const idDoVideo = (u) => {
 const DO_YT = Boolean(idDoVideo(URL_IN)); const ID = idDoVideo(URL_IN) || (/^https:\/\//.test(URL_IN) ? new URL(URL_IN).pathname.replace(/\W+/g, '_').slice(-40) : null);
 if (!ID) { log('erro', { tipo: 'url_invalida', url: URL_IN }); process.exit(1); }
 const limpa = (s) => (s || ID).replace(/[\\/:*?"<>|\n\r]+/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 150);
+const lado = (f) => Math.min(f.height || 0, f.width || f.height || 0);   // qualidade se mede pelo menor lado: Short 1080p é 1080x1920
 const alvoQ = opt.qualidade === 'max' ? 4320 : parseInt(opt.qualidade, 10) || 1080;
 
 class Falha extends Error { constructor(tipo, msg, codigo, extra = {}) { super(msg); this.tipo = tipo; this.codigo = codigo; this.extra = extra; } }
 
 function ffprobe(arq) {
-  const r = spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration,size:stream=codec_type,codec_name,width,height', '-of', 'json', arq], { encoding: 'utf8' });
+  const r = spawnSync('ffprobe', ['-v', 'error', '-protocol_whitelist', 'file', '-format_whitelist', 'mov,mp4,m4a,3gp,3g2,mj2,matroska,webm', '-show_entries', 'format=duration,size:stream=codec_type,codec_name,width,height', '-of', 'json', arq], { encoding: 'utf8' });
   if (r.status !== 0) return { ok: false, erro: (r.stderr || '').trim().slice(0, 300) };
   const j = JSON.parse(r.stdout);
   const v = j.streams.find(s => s.codec_type === 'video'), a = j.streams.find(s => s.codec_type === 'audio');
   const dur = parseFloat(j.format?.duration || '0');
-  return { ok: Boolean(v && a && dur > 0), video: v ? `${v.codec_name} ${v.width}x${v.height}` : null, altura: v?.height || 0, audio: a?.codec_name || null, duracao_s: dur, bytes: Number(j.format?.size || 0) };
+  return { ok: Boolean(v && a && dur > 0), video: v ? `${v.codec_name} ${v.width}x${v.height}` : null, altura: v?.height || 0, lado_menor: v ? Math.min(v.width, v.height) : 0, audio: a?.codec_name || null, duracao_s: dur, bytes: Number(j.format?.size || 0) };
 }
 
 async function baixarParaArquivo(url, destino, { pedacos = false, total = 0 } = {}) {
@@ -164,7 +165,7 @@ async function viaYoutubeJs() {
       continue;
     }
     const fmts = info.streaming_data?.adaptive_formats || [];
-    const vids = fmts.filter(f => f.has_video && !f.has_audio && f.height <= alvoQ).sort((a, b) => (b.height - a.height) || ((/avc1/.test(b.mime_type) ? 1 : 0) - (/avc1/.test(a.mime_type) ? 1 : 0)) || (b.bitrate - a.bitrate));
+    const vids = fmts.filter(f => f.has_video && !f.has_audio && lado(f) <= alvoQ).sort((a, b) => (lado(b) - lado(a)) || ((/avc1/.test(b.mime_type) ? 1 : 0) - (/avc1/.test(a.mime_type) ? 1 : 0)) || (b.bitrate - a.bitrate));
     const auds = fmts.filter(f => f.has_audio && !f.has_video).sort((a, b) => ((/mp4a/.test(b.mime_type) ? 1 : 0) - (/mp4a/.test(a.mime_type) ? 1 : 0)) || (b.bitrate - a.bitrate));
     if (!vids.length || !auds.length) { tentativas.push({ client, erro: 'sem formatos adaptativos de vídeo e áudio' }); continue; }
     const v = vids[0], a = auds[0];
@@ -172,13 +173,13 @@ async function viaYoutubeJs() {
     let uv, ua;
     try { uv = await urlDe(v); ua = await urlDe(a); } catch (e) { tentativas.push({ client, erro: 'decifrar: ' + String(e.message || e).slice(0, 120) }); continue; }
     const teste = await fetch(`${uv}&range=0-1023`).catch(e => ({ status: 'rede ' + (e.cause?.code || e.message) }));
-    if (teste.status !== 200 && teste.status !== 206) { tentativas.push({ client, formato: `${v.height}p`, fluxo: teste.status }); continue; }
-    log('youtubejs_formato', { client, video: `${v.height}p ${v.mime_type.split(';')[0]}`, audio: a.mime_type.split(';')[0] });
+    if (teste.status !== 200 && teste.status !== 206) { tentativas.push({ client, formato: `${lado(v)}p`, fluxo: teste.status }); continue; }
+    log('youtubejs_formato', { client, video: `${lado(v)}p ${v.mime_type.split(';')[0]}`, audio: a.mime_type.split(';')[0] });
     const nome = limpa(info.basic_info?.title);
     const tv = path.join(opt.pasta, `.${ID}.video`), ta = path.join(opt.pasta, `.${ID}.audio`);
     await baixarParaArquivo(uv, tv, { pedacos: true, total: Number(v.content_length || 0) });
     await baixarParaArquivo(ua, ta, { pedacos: true, total: Number(a.content_length || 0) });
-    const destino = path.join(opt.pasta, `${nome} (${v.height}p).mp4`);
+    const destino = path.join(opt.pasta, `${nome} (${lado(v)}p).mp4`);
     // Junta com FFmpeg: copia o vídeo; áudio Opus vira AAC para caber em MP4 com compatibilidade ampla.
     const acodec = /mp4a/.test(a.mime_type) ? ['-c:a', 'copy'] : ['-c:a', 'aac', '-b:a', '192k'];
     const vcodec = /avc1|av01|vp09|vp9/.test(v.mime_type) ? ['-c:v', 'copy'] : ['-c:v', 'libx264', '-crf', '18'];
@@ -199,7 +200,7 @@ async function viaYoutubeJs() {
 
 // ------------------------------------------------------------------ execução
 const arqServ = new URL('./servidores.json', import.meta.url);
-const servidores = [...opt.servidores.split(','), ...(fs.existsSync(arqServ) ? JSON.parse(fs.readFileSync(arqServ, 'utf8')) : [])].map(x => x.trim()).filter(Boolean);
+const servidores = [...new Set([...opt.servidores.split(','), ...(fs.existsSync(arqServ) ? JSON.parse(fs.readFileSync(arqServ, 'utf8')) : [])].map(x => x.trim()).filter(Boolean))];
 const outros = opt.tambem.split(',').map(x => x.trim()).filter(Boolean);
 const TODOS = [['cobalt', () => viaCobalt()], ...(DO_YT ? [['youtubejs', viaYoutubeJs]] : []),
   ...outros.map(u => [`outro_site:${new URL(u).hostname.replace(/^www\./, '')}`, () => viaCobalt(opt.cobalt, u)]),
@@ -221,7 +222,7 @@ for (const [nome, fn] of motores) {
     const arq = await fn();
     const p = ffprobe(arq);
     if (!p.ok) { fs.renameSync(arq, arq + '.invalido'); throw new Falha('verificacao', `arquivo baixado não passou na verificação (${p.erro || 'falta vídeo, áudio ou duração'})`, 1, p); }
-    marca(nome, true); log('verificado', { motor: nome, arquivo: arq, ...p, abaixo_do_pedido: p.altura < Math.min(alvoQ, 1080) });
+    marca(nome, true); log('verificado', { motor: nome, arquivo: arq, ...p, abaixo_do_pedido: p.lado_menor < Math.min(alvoQ, 1080) });
     const res = { ok: true, motor: nome, arquivo: arq, ...p };
     console.log(opt.json ? JSON.stringify(res) : `VERIFICADO: ${arq} · ${p.video} + ${p.audio} · ${p.duracao_s.toFixed(1)} s · ${(p.bytes / 1e6).toFixed(1)} MB`);
     process.exit(0);
