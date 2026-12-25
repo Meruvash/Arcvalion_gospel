@@ -13,7 +13,7 @@ Pedido do editor (24/12/2026): dar aos agentes funções realmente úteis e mant
 6. **Vocabulário fechado.** Desenho: BATE, ADAPTAÇÃO ACEITÁVEL ou FOGE. Vídeo: APROVA, CORRIGIR ou REFAZER. No máximo 8 correções, da mais grave para a menos grave.
 7. **Segunda volta só confere.** Cada correção é "resolvida", "em parte" ou "não resolvida", pelo que se vê, não pelo que o agente disse. Sem lista nova.
 
-**Portão do som (25/12/2026):** nenhuma onda começa sem a narração auditada (`tools/video/auditoria-som/`) e aprovada pelo editor. Som errado depois do render obriga a refazer bocas e tempos.
+**Portão do som (25/12/2026):** nenhuma onda começa sem a narração inteira aprovada no crivo de pronúncia (`tools/video/auditoria-som/`). Som errado depois do render obriga a refazer bocas e tempos.
 
 ## As funções, em três ondas
 | Onda | Função | Entrega | Não faz |

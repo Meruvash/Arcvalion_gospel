@@ -1,24 +1,24 @@
-# Auditoria de som: pronúncia (pedido do editor, 25/12/2026)
-**Por que existe:** no "Espantalho do banco", a conferência era transcrever a fala. O transcritor adivinha a palavra pelo sentido e deu confiança máxima para "guévida" (dívida). O editor ouviu os erros; a conferência, não.
+# Crivo de pronúncia do português (pedido do editor, 25/12/2026)
+O editor não ouve fala por fala. O programa grava, julga e regrava até passar.
 
-**Como escuta:** dois modelos independentes escrevem os **sons** ouvidos, sem saber o texto. O programa compara com a pronúncia brasileira, palavra por palavra, e só alarma quando os dois concordam. Mede também sotaque ("di/ti" sem chiado, "s" chiado) e fim de palavra cortado.
+## Três juízes, nenhum vê o texto
+1. **Ouvido de fonemas** treinado com fala de brasileiros: [`caiocrocha/wav2vec2-large-xlsr-53-phoneme-portuguese`](https://huggingface.co/caiocrocha/wav2vec2-large-xlsr-53-phoneme-portuguese) (UFJF, licença Apache 2.0). Escreve os sons; `g2p.py` diz qual é a pronúncia certa.
+2 e 3. **Dois transcritores** (faster-whisper `medium` e `large-v3`), ideia da auditoria de vozes do jogo do editor: os dois têm de ouvir o texto certo.
 
-**Prova da régua (25/12/2026):** 12 erros plantados de propósito, 10 achados; 3 alarmes falsos em 12 gravações certas. Repetir com `--prova` quando mudar a régua (`plantar.py` gera os áudios).
+**Prova (25/12/2026):** pegou as 3 falas que o editor reprovou ("Que **séca**", "gerentch**ia** foi", "deci**dir** sou eu") e 10 de 12 erros plantados (`plantados.json`, `plantar.py`); 1 alarme falso em 12. Rode `--prova` ao mexer na régua.
 
-**Limites:** não ouve entonação, emoção nem ênfase errada. Palavras com "lh" (espantalho) dão mais alarme falso. O ouvido do editor decide.
+## Uso
+- `python gravar_ate_passar.py falas.json vozes.json SAIDA`: grava até passar.
+- `python crivo_pronuncia.py falas.json PASTA`: audita a narração **final** (depois de cortar, acelerar e nivelar). Som reprovado não entra em vídeo.
 
-**O ouvido do editor corrigiu a régua (25/12/2026):**
-- Ela perdoava vogal aberta no lugar da fechada: a voz disse "Que **séca**?" (verbo) e o certo é "**sêca**". Agora há a lista `ABERTA` (é/ê, ó/ô): inclua as palavras do roteiro novo que tiverem dúvida.
-- **Nunca escrever a palavra torta para forçar a pronúncia** ("Dji noitchi", "decidji"): as duas falas gravadas assim foram reprovadas. Só vale acento que tira a dúvida ("sêca").
-- **Fala que passou não se mexe.** "Di/ti" duro do narrador é o jeito dele: sotaque é aviso, nunca motivo para regravar.
-- A transcrição ainda serve para uma coisa: se ela escrever palavra **diferente** do roteiro ("decidir" por "decide"), a gravação cai.
+## O que já custou caro
+- Transcrição sozinha não serve: deu nota máxima para "guévida". O primeiro crivo (dois modelos genéricos + espeak) também foi reprovado pelo editor: perdoava "é/ê" e reclamava de sotaque.
+- **Palavra de dois sons** (seca, jogo, gosto, acordo, cerca): pôr a vogal certa em `FORTE` ou `FIXO`, no `g2p.py`, antes de gravar. "Seca" vai para a voz como "sêca".
+- Nunca escrever a palavra torta ("Dji noitchi") nem regravar fala que passou.
+- Acelerar acima de 1,10 e cortar rente estragam a pronúncia.
 
-## Ordem obrigatória, antes de desenhar
-1. Gerar de 6 a 10 gravações por fala (`exemplo_candidatas.py`): `eleven_v3` com `language_code="pt"`; na voz do editor, `eleven_multilingual_v2`, style 0, com `previous_text` em português do Brasil.
-2. `auditar_som.py falas.json --candidatas PASTA`: fica a de menor erro.
-3. Montar no tempo final. **Acelerar estraga a pronúncia** (de 0,5 para 2,8 na fala 23): no máximo 1,12, e só se a nota não piorar. Corte com folga: 0,12 s depois do último som.
-4. `auditar_som.py falas.json PASTA` no áudio **final**. Fala reprovada volta ao passo 1 ou é avisada ao editor.
-5. **O editor ouve a narração e aprova. Só então começam cenas e bocas.**
+## Limites
+Não julga entonação, emoção nem ênfase. O modelo tende a fechar "é" e "ó": vogal aberta ouvida como fechada só reprova junto com outro sinal.
 
-## Instalação (sem custo)
-`pip install onnxruntime librosa espeakng-loader phonemizer-fork transformers torch` (torch de CPU). Em `SOM_MODELOS`: `model.onnx` e `vocab.json` de `onnx-community/wav2vec2-lv-60-espeak-cv-ft-ONNX`; em `xlsr/`, os arquivos de `facebook/wav2vec2-xlsr-53-espeak-cv-ft`. São 1,3 GB cada; não vão ao repositório.
+## Instalação (de graça; 6 GB em `SOM_MODELOS`)
+`pip install torch transformers faster-whisper` (torch de CPU). `ptm/`: `config.json`, `vocab.json`, `preprocessor_config.json` e `model.safetensors` do modelo da UFJF. `ptbr.txt`: `data/pt_BR.txt` de [open-dict-data/ipa-dict](https://github.com/open-dict-data/ipa-dict). O Whisper baixa sozinho.
