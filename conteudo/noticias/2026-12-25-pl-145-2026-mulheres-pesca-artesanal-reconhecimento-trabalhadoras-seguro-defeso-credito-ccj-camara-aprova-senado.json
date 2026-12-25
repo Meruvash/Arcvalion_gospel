@@ -1,0 +1,173 @@
+{
+ "slug": "pl-145-2026-mulheres-pesca-artesanal-reconhecimento-trabalhadoras-seguro-defeso-credito-ccj-camara-aprova-senado",
+ "data": "2026-12-25",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Projeto reconhece como pescadoras as mulheres que limpam, salgam e vendem o peixe artesanal",
+ "lide": "A Comissão de Constituição e Justiça da Câmara aprovou o projeto de lei 145/2026, da deputada Laura Carneiro (PSD-RJ), que reconhece como trabalhadoras da pesca artesanal as mulheres de toda a cadeia, do preparo das redes à venda do pescado. O texto pode seguir direto para o Senado se não houver recurso ao Plenário, informou a Agência Câmara.",
+ "por_que_importa": "Na família pescadora, parte do trabalho é feita em terra, no beneficiamento e na venda. O projeto põe esse trabalho das mulheres na lei e liga a ele direitos como seguro-defeso, crédito e proteção na maternidade.",
+ "numeros": [
+  [
+   "4",
+   "grupos de direitos listados: seguro-defeso, fomento e crédito, proteção na maternidade e na doença e prioridade em políticas para comunidades tradicionais",
+   "Agência Câmara"
+  ],
+  [
+   "5 sessões",
+   "é o prazo para recurso ao Plenário, contado a partir de 28 de dezembro",
+   "Câmara dos Deputados"
+  ]
+ ],
+ "corpo": [
+  "Pelo texto aprovado, contam como trabalho da pesca o preparo de redes e embarcações, a captura, o cultivo e o manejo de organismos aquáticos, o beneficiamento, como limpeza, salga e embalagem, o transporte, a comercialização e até a gestão e a produção de conhecimento ligadas à cultura pesqueira.",
+  "O relator na CCJ, Ricardo Ayres (Republicanos-TO), manteve o substitutivo da Comissão de Defesa dos Direitos da Mulher. A proposta tramita em caráter conclusivo. Para virar lei, ainda precisa ser aprovada pelo Senado e sancionada."
+ ],
+ "no_brasil": "Por enquanto, valem as regras atuais do seguro-defeso e do registro de pescador. Mulheres que trabalham no beneficiamento devem guardar provas da atividade, como notas de venda e declaração da colônia, para quando a lei mudar.",
+ "critica": [
+  {
+   "fonte": "Agência Câmara, sobre o texto aprovado",
+   "texto": "A proposta garante às trabalhadoras da pesca artesanal acesso ao seguro-defeso, a políticas de fomento e crédito e proteção em caso de maternidade e adoecimento.",
+   "citacao": false,
+   "url": "https://www.camara.leg.br/noticias/1331588-comissao-aprova-reconhecimento-de-direitos-previdenciarios-a-mulheres-da-pesca-artesanal"
+  }
+ ],
+ "para_quem": [
+  "Mulheres de famílias pescadoras",
+  "Colônias e associações de pesca"
+ ],
+ "nao_e_para": [
+  "Ainda não é lei; falta o Senado"
+ ],
+ "veredito": "Reconhecer quem limpa, salga e vende o peixe é justiça com o trabalho da família pescadora. O cuidado agora é na regulamentação: proteger a pescadora de verdade sem abrir brecha para fraude no seguro-defeso.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados: PL 145/2026, ficha de tramitação",
+   "url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600325",
+   "data": "23/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Câmara: Comissão aprova reconhecimento de direitos previdenciários a mulheres da pesca artesanal",
+   "url": "https://www.camara.leg.br/noticias/1331588-comissao-aprova-reconhecimento-de-direitos-previdenciarios-a-mulheres-da-pesca-artesanal",
+   "data": "18/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Direitos e acesso a crédito e seguro-defeso das mulheres da pesca artesanal"
+  },
+  "origem": {
+   "nome": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1331588-comissao-aprova-reconhecimento-de-direitos-previdenciarios-a-mulheres-da-pesca-artesanal"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Alcança mulheres de comunidades pesqueiras de todo o país"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Pesca artesanal, crédito e seguro-defeso para famílias do campo e das águas"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Aprovado na CCJ em 18/12; prazo de recurso a partir de 28/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Ficha de tramitação da Câmara e reportagem da Agência Câmara"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Orientamos sobre provas da atividade enquanto a lei não muda"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Família pescadora (2)",
+    "Utilidade: guardar provas (3)",
+    "Ato de quem tem poder: CCJ aprova (2)",
+    "Documento primário: tramitação (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Comissão aprova reconhecimento de direitos previdenciários a mulheres da pesca artesanal",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Pesca",
+  "coleta": "2026-12-25",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "situação conferida na API de dados abertos da Câmara (aguardando recurso, prazo a partir de 28/12)",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "texto final do substitutivo, não lido na íntegra"
+  },
+  "duplicidade": {
+   "grupo": "Pesca artesanal",
+   "itens": [
+    "PL 145/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-05-pl-436-pesca-artesanal-unidades-conservacao-uso-sustentavel-reservas-extrativistas-comissao-aprova"
+  },
+  "seo": {
+   "intencao": "saber se mulheres da pesca artesanal têm direito a seguro-defeso",
+   "entidades": [
+    "Câmara dos Deputados",
+    "Laura Carneiro",
+    "Ricardo Ayres",
+    "seguro-defeso"
+   ],
+   "termos": [
+    "mulheres pesca artesanal direitos",
+    "seguro-defeso pescadora beneficiamento",
+    "PL 145/2026"
+   ],
+   "atualizacao": "atualizar quando chegar ao Senado"
+  },
+  "agro": {
+   "demanda": "Pescadora de beneficiamento que tem seguro-defeso negado por não provar a atividade",
+   "prazo": "Recurso ao Plenário em 5 sessões a partir de 28/12/2026; depois, Senado",
+   "quem": "Mulheres que trabalham na cadeia da pesca artesanal"
+  }
+ },
+ "descricao_seo": "CCJ da Câmara aprova PL 145/2026, que reconhece como pescadoras as mulheres do beneficiamento e da venda do peixe artesanal. Veja os direitos.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da reportagem e da tramitação, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: situação do projeto conforme a Câmara; deixa claro que ainda não é lei; nenhuma promessa de benefício; orientação genérica sobre provas, sem oferecer serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pl-145-2026-mulheres-pesca-artesanal-reconhecimento-trabalhadoras-seguro-defeso-credito-ccj-camara-aprova-senado.jpg",
+  "credito": "Simon de Vlieger, Pescadores secando redes na praia de Scheveningen (desenho, década de 1630), The Art Institute of Chicago",
+  "alt": "Desenho de Simon de Vlieger: pescadores trabalham com redes na praia, com barcos ancorados à direita",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/dd4a403c-d911-8c37-65ef-972081c541eb/full/843,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/11514"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-25T14:54:31-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-25T14:54:31-03:00"
+}
