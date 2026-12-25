@@ -624,8 +624,8 @@
   "lastmod": null
  },
  "https://opaladino.com.br/noticias/categoria/noticias-gospel/": {
-  "hash": "158172302126ff90",
-  "lastmod": "2026-12-13T18:08:10+00:00"
+  "hash": "f6559c9e3640fa24",
+  "lastmod": "2026-12-25T17:48:59+00:00"
  },
  "https://opaladino.com.br/noticias/categoria/politica-e-sociedade/": {
   "hash": "c3e2b7664575e70a",
@@ -1043,6 +1043,10 @@
   "hash": "f77be398e9e5434c",
   "lastmod": "2026-11-05T00:18:58+00:00"
  },
+ "https://opaladino.com.br/noticias/mocambique-ataque-comunidade-crista-nipepe-niassa-arcebispo-nampula-32-mortos-policia-nega-raptados-natal/": {
+  "hash": "22506515b8df1fe8",
+  "lastmod": "2026-12-25T14:48:31-03:00"
+ },
  "https://opaladino.com.br/noticias/moderfrota-financiamento-maquinas-agricolas-cai-40-por-cento-julho-novembro-2026-norte-62-sicor/": {
   "hash": "204582aaddcb811a",
   "lastmod": "2026-12-23T02:36:55-03:00"
@@ -1068,8 +1072,8 @@
   "lastmod": "2026-12-13T15:07:58-03:00"
  },
  "https://opaladino.com.br/noticias/mp-1408-brb-emprestimo-caixa-3-bilhoes-estatal-assume-depositos-judiciais-precatorios-banco-master/": {
-  "hash": "741ce025c9c8e476",
-  "lastmod": "2026-12-24T05:32:02+00:00"
+  "hash": "b1aa6b44145c3a0b",
+  "lastmod": "2026-12-25T17:48:59+00:00"
  },
  "https://opaladino.com.br/noticias/mp-dividas-rurais-cpr-vencida-nova-cedula-oito-anos-fundo-garantidor/": {
   "hash": "a1d21f190919eef8",
@@ -1096,40 +1100,44 @@
   "lastmod": "2026-12-21T02:43:35-03:00"
  },
  "https://opaladino.com.br/noticias/pagina/10/": {
-  "hash": "30b7ad3b149dc25d",
-  "lastmod": "2026-12-25T08:34:35+00:00"
+  "hash": "0bdd3bb89004bd82",
+  "lastmod": "2026-12-25T17:48:59+00:00"
+ },
+ "https://opaladino.com.br/noticias/pagina/11/": {
+  "hash": "0514f4f6469855b9",
+  "lastmod": null
  },
  "https://opaladino.com.br/noticias/pagina/2/": {
-  "hash": "b87220922997d979",
-  "lastmod": "2026-12-25T08:34:35+00:00"
+  "hash": "00e2c5bdce225115",
+  "lastmod": "2026-12-25T17:48:59+00:00"
  },
  "https://opaladino.com.br/noticias/pagina/3/": {
-  "hash": "d950990988b2b45f",
-  "lastmod": "2026-12-25T08:34:35+00:00"
+  "hash": "b5be9aeed0433782",
+  "lastmod": "2026-12-25T17:48:59+00:00"
  },
  "https://opaladino.com.br/noticias/pagina/4/": {
-  "hash": "13369bdc3df7fc2e",
-  "lastmod": "2026-12-25T08:34:35+00:00"
+  "hash": "e306296a5e53f361",
+  "lastmod": "2026-12-25T17:48:59+00:00"
  },
  "https://opaladino.com.br/noticias/pagina/5/": {
-  "hash": "d6a4b49c26c9830b",
-  "lastmod": "2026-12-25T08:34:35+00:00"
+  "hash": "0d530eff2fff9b09",
+  "lastmod": "2026-12-25T17:48:59+00:00"
  },
  "https://opaladino.com.br/noticias/pagina/6/": {
-  "hash": "32ce2e1ce12b3d7a",
-  "lastmod": "2026-12-25T08:34:35+00:00"
+  "hash": "92d3acbb951212fb",
+  "lastmod": "2026-12-25T17:48:59+00:00"
  },
  "https://opaladino.com.br/noticias/pagina/7/": {
-  "hash": "1e31a12e06fb1cb7",
-  "lastmod": "2026-12-25T08:34:35+00:00"
+  "hash": "9c86a157d0e785e7",
+  "lastmod": "2026-12-25T17:48:59+00:00"
  },
  "https://opaladino.com.br/noticias/pagina/8/": {
-  "hash": "37309d75726536a2",
-  "lastmod": "2026-12-25T08:34:35+00:00"
+  "hash": "d434b905f6f7596d",
+  "lastmod": "2026-12-25T17:48:59+00:00"
  },
  "https://opaladino.com.br/noticias/pagina/9/": {
-  "hash": "6ce1b4cf70ace78e",
-  "lastmod": "2026-12-25T08:34:35+00:00"
+  "hash": "dc97f8825212b0ff",
+  "lastmod": "2026-12-25T17:48:59+00:00"
  },
  "https://opaladino.com.br/noticias/pec-seguranca-votacao-senado-maioridade-penal/": {
   "hash": "fd88ce94bc6c1f13",

@@ -1,0 +1,180 @@
+{
+ "slug": "mocambique-ataque-comunidade-crista-nipepe-niassa-arcebispo-nampula-32-mortos-policia-nega-raptados-natal",
+ "data": "2026-12-25",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Arcebispo denuncia massacre de 32 cristãos em capela no norte de Moçambique; polícia nega mortes",
+ "lide": "O arcebispo de Nampula e presidente da Conferência Episcopal de Moçambique, dom Inácio Saúre, denunciou o ataque a uma comunidade cristã no distrito de Nipepe, no Niassa, no domingo (20), com 32 mortos e cerca de 700 deslocados, informou o Vatican News nesta sexta-feira (25). A polícia diz não ter registro de mortes.",
+ "por_que_importa": "Enquanto o mundo celebra o Natal, cristãos do norte de Moçambique fogem de casa depois de verem a capela invadida no culto de domingo. A violência que começou em Cabo Delgado avança para o Niassa, e o número de vítimas ainda está em disputa.",
+ "numeros": [
+  [
+   "32",
+   "mortos, segundo o arcebispo de Nampula; a polícia diz não ter registro de mortes, e o site Zitamar fala em ao menos dois",
+   "Vatican News; Rio Times; Zitamar"
+  ],
+  [
+   "cerca de 50",
+   "fiéis católicos teriam sido levados pelos atacantes, segundo fontes do site moçambicano Zitamar",
+   "Zitamar"
+  ]
+ ],
+ "corpo": [
+  "Segundo o Vatican News, homens armados invadiram uma capela durante a celebração. Dom Inácio Saúre disse que a violência ligada ao terrorismo, antes concentrada em Cabo Delgado, está chegando a outras regiões do norte. Ele falou do caso ao governador de Nampula, Eduardo Mariamo Abdula, que prometeu ajuda humanitária às famílias que fugiram para o distrito de Lalaua.",
+  "O porta-voz da polícia no Niassa, Nelson de Sousa, disse em 21 de dezembro que os atacantes mantiveram os fiéis como reféns e levaram comida, sem registro de mortes nem de sequestros até aquele momento, segundo o Rio Times. Foi o segundo ataque no posto de Muipite neste mês. Nenhum grupo assumiu a autoria, segundo o mesmo jornal."
+ ],
+ "no_brasil": "Moçambique fala português e tem igrejas irmãs de denominações brasileiras. Quem quiser ajudar pode orar pela Igreja do norte do país e apoiar apenas organizações de ajuda conhecidas, desconfiando de pedidos de dinheiro em nome das vítimas que circulem pelas redes.",
+ "critica": [
+  {
+   "fonte": "Vatican News, sobre a denúncia de dom Inácio Saúre",
+   "texto": "denuncia um autêntico massacre e alerta para o alastramento do terrorismo",
+   "citacao": true,
+   "url": "https://www.vaticannews.va/pt/africa/news/2026-12/terrorismo-mocambique-ataque-comunidade-crista-bispos-governo.html"
+  },
+  {
+   "fonte": "Polícia da República de Moçambique no Niassa, segundo o Rio Times",
+   "texto": "O porta-voz Nelson de Sousa disse em 21 de dezembro que, até então, não havia registro de mortes nem de pessoas sequestradas.",
+   "citacao": false,
+   "url": "https://www.riotimesonline.com/mozambique-insurgents-raid-church-nipepe-niassa/"
+  }
+ ],
+ "para_quem": [
+  "Igrejas e intercessores pela Igreja perseguida",
+  "Famílias com missionários na África"
+ ],
+ "nao_e_para": [
+  "O número de mortos não foi confirmado de forma independente"
+ ],
+ "veredito": "Invadir uma capela no culto de domingo é ataque à fé, e a Igreja brasileira não pode tratar isso como nota de rodapé. A divergência de números pede transparência do governo de Moçambique; enquanto isso, cabe orar, ajudar os deslocados e não deixar o assunto morrer.",
+ "fontes": [
+  {
+   "nome": "Vatican News: Moçambique, ataque a comunidade cristã de Nipepe deixa 32 mortos no Niassa",
+   "url": "https://www.vaticannews.va/pt/africa/news/2026-12/terrorismo-mocambique-ataque-comunidade-crista-bispos-governo.html",
+   "data": "25/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Rio Times: Insurgents Raid Church in Mozambique",
+   "url": "https://www.riotimesonline.com/mozambique-insurgents-raid-church-nipepe-niassa/",
+   "data": "22/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Zitamar News: Insurgents abduct dozens of worshippers from Niassa church",
+   "url": "https://www.zitamar.com/insurgents-abduct-dozens-of-worshippers-from-niassa-church/",
+   "data": "21/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 60,
+  "trilha": "quente",
+  "abrangencia": "internacional",
+  "tema": {
+   "eixo": "liberdade",
+   "porque": "Ataque a cristãos durante o culto e avanço do terrorismo no norte de Moçambique"
+  },
+  "origem": {
+   "nome": "Vatican News",
+   "url": "https://www.vaticannews.va/pt/africa/news/2026-12/terrorismo-mocambique-ataque-comunidade-crista-bispos-governo.html"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "Dezenas de vítimas denunciadas e cerca de 700 deslocados num país de língua portuguesa"
+   },
+   "afinidade": {
+    "pontos": 15,
+    "porque": "Perseguição a cristãos durante o culto, na semana do Natal"
+   },
+   "atualidade": {
+    "pontos": 15,
+    "porque": "Ataque em 20/12 e denúncia do arcebispo divulgada em 25/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 10,
+    "porque": "Denúncia do presidente da conferência episcopal pelo veículo oficial do Vaticano, com versão da polícia e de site local; números divergentes"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Reunimos as três versões sobre o número de vítimas, inclusive a negativa da polícia, ausente da cobertura brasileira"
+   }
+  },
+  "publico": {
+   "pontos": 7,
+   "eixos": {
+    "valor": 2,
+    "viral": 2,
+    "cristao": 3
+   },
+   "criterios": [
+    "Igreja perseguida (3)",
+    "Gatilho: ataque no culto (2)",
+    "Contraditório: polícia nega (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Moçambique: Ataque a Comunidade cristã de Nipepe deixa 32 mortos no Niassa",
+  "nucleo": "D - Mundo cristão",
+  "categoria": "Igreja perseguida",
+  "coleta": "2026-12-25",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "ataque confirmado por polícia, Igreja e imprensa; número de mortos divergente",
+   "contradicoes": "arcebispo: 32 mortos; Zitamar: ao menos 2 mortos e cerca de 50 raptados; polícia, em 21/12: nenhuma morte nem sequestro registrado. O Rio Times grafa Manliha; outras fontes, Manlia",
+   "sem_confirmacao": "número final de mortos, paradeiro dos raptados e autoria"
+  },
+  "duplicidade": {
+   "grupo": "Terrorismo no norte de Moçambique",
+   "itens": [
+    "Ataque em Nipepe, 20/12/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que aconteceu no ataque a cristãos em Nipepe, Moçambique",
+   "entidades": [
+    "Inácio Saúre",
+    "Conferência Episcopal de Moçambique",
+    "Nipepe",
+    "Niassa",
+    "Cabo Delgado"
+   ],
+   "termos": [
+    "ataque cristãos Moçambique Natal",
+    "Nipepe Niassa ataque capela",
+    "perseguição cristãos Moçambique 2026"
+   ],
+   "atualizacao": "atualizar com número oficial de vítimas e notícias dos raptados"
+  }
+ },
+ "descricao_seo": "Arcebispo de Nampula denuncia 32 mortos em ataque a capela em Nipepe, no Niassa; polícia diz não ter registro de mortes. Veja o que se sabe.",
+ "instituicao": "Conferência Episcopal de Moçambique",
+ "editora": "Conferência Episcopal de Moçambique",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das reportagens, comparação das versões e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números atribuídos a cada fonte, com a divergência explícita no título e no texto; nenhuma autoria atribuída a grupo sem fonte; citação literal lida no Vatican News; versão da polícia sem aspas, como relatada pelo Rio Times. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/mocambique-ataque-comunidade-crista-nipepe-niassa-arcebispo-nampula-32-mortos-policia-nega-raptados-natal.jpg",
+  "credito": "Emanuel de Witte, Interior da Oude Kerk, Delft (c. 1680), The Art Institute of Chicago",
+  "alt": "Pintura de Emanuel de Witte: interior de uma igreja com colunas altas e um pregador no púlpito diante dos fiéis",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/0905c8a0-b2f1-b534-fa37-0f1aa016bec5/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/43211"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-25T14:48:31-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-25T14:48:31-03:00"
+}
