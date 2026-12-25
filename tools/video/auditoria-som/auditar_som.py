@@ -74,6 +74,16 @@ def avalia(p,texto,R=None):
     for w in W:
         if w["e"]=="nÃU" and w["o"] in("nU","nUN","nO","nON","nÃ","nÃN"): w["n"]=.1     # "num", "nũ": fala corrida normal
     return W
+# vogal aberta ou fechada (é/ê, ó/ô): "sêca" (falta de chuva) não é "séca" (verbo). Palavra: vogal certa da sílaba forte.
+ABERTA={"seca":"ê","perda":"ê","novo":"ô","nova":"ó","pouco":"ô","foto":"ó","agora":"ó","discreta":"é","bônus":"ô","produtor":"ô","favor":"ô","socorro":"ô","sexta":"ê","prova":"ó","mostra":"ó","consegue":"é","pede":"é","é":"é","ué":"é","qualquer":"é","cadê":"ê","choveu":"ê","perdeu":"ê","levou":"ô","vencer":"ê","roça":"ó","negócio":"ó","jogo":"ô","porco":"ô","corpo":"ô","dono":"ô","hora":"ó","ele":"ê","ela":"é","leva":"é","certo":"é","terra":"é","serra":"é","cerca":"ê","erro":"ê","acordo":"ô","posse":"ó","cobra":"ó","gosto":"ô"}
+SOM={"e":"ê","eː":"ê","eɪ":"ê","ɛ":"é","ɛː":"é","o":"ô","oː":"ô","oʊ":"ô","ɔ":"ó","ɔː":"ó"}
+def abertura(w,R,t):
+    """devolve a troca ("ê>é") se o som forte da palavra saiu com a vogal errada"""
+    k=re.sub(r"[^\w]","",w.lower()); c=ABERTA.get(k)
+    if not c: return None
+    fam="êé" if c in "êé" else "ôó"; L=[(SOM[f],p) for f,a,b,p in R if f in SOM and SOM[f] in fam and t[0]-.03<=a<=t[1]+.03]
+    if k in("consegue","levou","favor","produtor","vencer","socorro","agora","choveu","mostra","discreta") : L=L[-1:] if k!="agora" else L[-1:]
+    return f"{c}>{L[0][0]}" if L and all(x!=c and p>=.5 for x,p in L) else None
 def sotaque(R):
     """marcas de português de Portugal: vogal ɨ e s chiado antes de consoante"""
     s=[f for f,*_ in R]; return sum(f=="ɨ" for f in s)/max(1,sum(cls(f)[:1] in tuple(VO) for f in s if cls(f)))
@@ -85,7 +95,11 @@ def ouve2(p):
     with torch.no_grad(): P=torch.softmax(M2(torch.tensor(x)[None]).logits[0],-1).numpy()
     return ouve(p,P)
 def dois(p,t):
-    r1,r2=ouve(p),ouve2(p); a,b=avalia(p,t,r1),avalia(p,t,r2); return [dict(p=x["p"],e=x["e"],o1=x["o"],o2=y["o"],n1=x["n"],n2=y["n"],s=[z for z in x["s"] if z in y["s"]],t=x["t"]) for x,y in zip(a,b)],r1,r2
+    r1,r2=ouve(p),ouve2(p); a,b=avalia(p,t,r1),avalia(p,t,r2); O=[]
+    for x,y in zip(a,b):
+        v1,v2=abertura(x["p"],r1,x["t"]),abertura(y["p"],r2,y["t"]); e=.9 if v1 and v1==v2 else 0
+        O.append(dict(p=x["p"]+(f"({v1})" if e else ""),e=x["e"],o1=x["o"],o2=y["o"],n1=x["n"]+e,n2=y["n"]+e,s=[z for z in x["s"] if z in y["s"]],t=x["t"]))
+    return O,r1,r2
 def nota(p,t):
     W,_,_=dois(p,t); m=[min(w["n1"],w["n2"]) for w in W]; x,_=librosa.load(p,sr=16000); e=librosa.feature.rms(y=x,frame_length=640,hop_length=160)[0]; db=20*np.log10(e/e.max()+1e-9); v=np.where(db>-40)[0]
     return dict(erro=round(sum(z for z in m if z>=.3),2),pior=round(max(m),2),sot=sum(len(w["s"]) for w in W),dur=round((v[-1]-v[0])/100,2),fim=round(float(db[-3:].mean()),0),pal=[f"{w['p']}[{w['e']}>{w['o1']},{w['o2']}]" for w,z in zip(W,m) if z>=.4],som=[w["p"]+"".join(w["s"]) for w in W if w["s"]])
