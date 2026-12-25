@@ -14,7 +14,7 @@
 | Explicação nas 6 primeiras frases | 0% | 0% | 0% | 0% | **83%** |
 | Frases em que algo acontece | 74% | 72% | 71% | 92% | **4%** |
 | Pergunta a quem assiste e convite | 0% | 0% | 5% | 0% | **22%** |
-| Uma pessoa seguida do começo ao fim | quase todos | todos | quase todos | todos | **3 de 9** |
+| Uma pessoa seguida do começo ao fim | 9 de 10 | 6 de 6 | 7 de 10 | 10 de 10 | **3 de 9** |
 
 Os nossos de novembro e o do vizinho são aulas. **Terra pisada, surdo e espantalho já têm história** (59% a 79% de acontecimento), e mesmo assim não passaram de 2.139. Então o texto sozinho não basta.
 
