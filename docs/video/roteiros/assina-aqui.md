@@ -8,7 +8,7 @@ Um produtor sem óculos assina três papéis e vende a fazenda inteira sem perce
 | s | Quem | Fala | O que aparece |
 |---|---|---|---|
 | 0 | Golpista | Assina aqui? | Papel enorme virado para nós: VENDO O TRATOR. O produtor, sem óculos, com o nariz quase no papel. O golpista pisca e pede silêncio. O trator já sai puxado por uma corda |
-| 1,2 | Produtor | Assino. | Assina feliz. Placar no alto: trator, gado, casa, terra. O trator apaga |
+| 1,2 | Produtor | Assino. | Assina feliz. Placar no alto: trator, gado e terra. O trator apaga |
 | 2,6 | Produtor | Que barulho é esse? | O trator some atrás dele |
 | 3,9 | Golpista | É o vento. | Cara de santo |
 | 5,0 | Narrador | Ele acha que é recibo de adubo. | Os óculos, na testa do cachorro |
@@ -17,7 +17,7 @@ Um produtor sem óculos assina três papéis e vende a fazenda inteira sem perce
 | 11,0 | Produtor | O vento mugiu? | Uma vaca para e olha para nós |
 | 12,3 | Golpista | É o eco. | Suando |
 | 13,9 | Golpista | Assina aqui? É o último. | VENDO A TERRA. Sobra só o banquinho em que ele está sentado |
-| 15,1 | Produtor | Assino. | A terra apaga. Meio segundo de silêncio |
+| 15,5 | Produtor | Assino. | A terra apaga. Meio segundo de silêncio |
 | 16,6 | Golpista | A fazenda é minha! | Dança. A mão do Dr. Pelicioni entra e segura o papel |
 | 18,2 | Dr. Pelicioni | Não é. Terra só passa com escritura e registro no cartório. | A terra acende de novo no placar. Na tela: Código Civil, arts. 108 e 1.245; imóvel acima de 30 salários mínimos |
 | 22,0 | Produtor | E o meu trator?! | Pôs os óculos. Vê o terreiro vazio |
