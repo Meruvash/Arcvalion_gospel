@@ -5,3 +5,5 @@ Scripts da produção. Base comum (base.py, comum.py, bocas.py, folha.py, corta.
 3. `cena_a.py` (falas 1 a 9, 22, 24, 25) e `cena_b.py` (10 a 21, 23); antes, `prep_b.py` e `prep_b13.py`.
 4. `planos.py`, prévia com `compoe.py --de`, auditoria com `aud/PEDIDO.md` **antes** do render.
 5. `fila.sh LOG CENA FALAS...` (4 falas ao mesmo tempo; `final.sh` sozinho usa 1 núcleo) e `monta_final.sh`.
+
+`v3/`: versão final, com a narração do crivo de pronúncia (67,8 s). `mixa3.py` faz o som; `fecha3.sh` junta e audita.

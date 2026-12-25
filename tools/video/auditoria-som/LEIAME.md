@@ -16,6 +16,8 @@ O editor não ouve fala por fala. O programa grava, julga e regrava até passar.
 - **Palavra de dois sons** (seca, jogo, gosto, acordo, cerca): pôr a vogal certa em `FORTE` ou `FIXO`, no `g2p.py`, antes de gravar. "Seca" vai para a voz como "sêca".
 - Nunca escrever a palavra torta ("Dji noitchi") nem regravar fala que passou.
 - Acelerar acima de 1,10 e cortar rente estragam a pronúncia.
+- **Conferir também o som de dentro do vídeo pronto.** No espantalho, "Que seca?" e "Socorro!" passaram limpas e reprovaram no vídeo: a trilha (mesmo 40 dB abaixo) e o trovão cobriam a primeira sílaba. Fala curta que abre com consoante muda: trilha calada de vez e nenhum efeito em cima da primeira palavra.
+- Recorte para o crivo: 0,06 s do som real antes da fala. Silêncio artificial cria vogal fantasma ("a quando"), e atraso em um canal só cria eco e reprova tudo.
 
 ## Limites
 Não julga entonação, emoção nem ênfase. O modelo tende a fechar "é" e "ó": vogal aberta ouvida como fechada só reprova junto com outro sinal.
