@@ -84,8 +84,8 @@ def ouvido(p,texto):
     W=compara(texto,post(p)); e=[(w,round(c,2),o) for w,c,o in W if c>=.6]; return round(sum(c for _,c,_ in W if c>=.25),2),e
 
 def julga(p,t):
-    s,e=ouvido(p,t); m,l=whisper(p,"medium"),whisper(p,"large-v3"); a,b=mesmo_som(t,m),mesmo_som(t,l); curta=len(t.split())<=3
-    return (not e and s<=.8 and (a and b or curta and s<=.25 and (a or b))),dict(sons=dec(post(p)),erros=e,medium=m,large=l)
+    s,e=ouvido(p,t); m,l=whisper(p,"medium"),whisper(p,"large-v3"); a,b=mesmo_som(t,m),mesmo_som(t,l)
+    return (not e and s<=.8 and (a and b)),dict(sons=dec(post(p)),erros=e,medium=m,large=l)
 if __name__=="__main__":
     a=sys.argv[1:]
     if a[0]=="--prova":
