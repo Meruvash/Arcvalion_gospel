@@ -7,3 +7,5 @@ Scripts da produção. Base comum (base.py, comum.py, bocas.py, folha.py, corta.
 5. `fila.sh LOG CENA FALAS...` (4 falas ao mesmo tempo; `final.sh` sozinho usa 1 núcleo) e `monta_final.sh`.
 
 `v3/`: versão final, com a narração do crivo de pronúncia (67,8 s). `mixa3.py` faz o som; `fecha3.sh` junta e audita.
+
+**Cabeça que deforma (reprovado pelo editor, 25/12/2026):** ao girar parte de um desenho único, a área da mão não pode alcançar a cabeça, e a cabeça gira inteira (`cab`: rígida até o queixo, só o pescoço cede). O dedo gira do punho (`mao_dedo`), não do cotovelo. Antes de renderizar, rode `mede_deformacao.py`: o alvo é 0%; o dedo chegou a 66% e ficou em 7% no pior ponto da borda da nuca, conferido quadro a quadro.

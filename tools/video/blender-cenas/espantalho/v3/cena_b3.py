@@ -10,12 +10,19 @@ IMG=lambda n:bpy.data.images.load(D+f"tx/{n}.png",check_existing=True)
 def quadro(k,zt,mt,H0,H1,x0,x1,az0=0,az1=0,ro0=0,ro1=0,l=45,low=0,y=0,lin=.2):
     """zt = altura do topo da cabeça; mt = fração do quadro acima dela; H = metros visíveis na vertical; az>0 = câmera à direita"""
     e=ez(k)*(1-lin)+k*lin; H=lerp(H0,H1,e); d=H*l/36; zc=zt+mt*H-.5*H; a=math.radians(lerp(az0,az1,e)); x=lerp(x0,x1,e); return cam(V(x+d*s_(a),y-d*c_(a),zc+low*(1-e)),V(x,y,zc),l,lerp(ro0,ro1,e))
+_sm=lambda t:(lambda u:u*u*(3-2*u))(np.clip(t,0,1))
+def cab(y0,y1,x0=None,x1=None):
+    """cabeça rígida: gira inteira (peso 1 até o queixo, y0) e só o pescoço cede (até y1); x0..x1 = vão livre entre a mão erguida e a nuca"""
+    return lambda X,Y:_sm((y1-Y)/(y1-y0))*(1 if x0 is None else _sm((X-x0)/(x1-x0)))
+def mao_dedo(X,Y): return _sm((750-Y)/100)*_sm((np.where(Y<430,314,350)-X)/np.where(Y<430,38,42))   # só mão e dedo, em volta do punho: não encosta na cabeça
 class Gesto:
     """gira de leve partes do desenho em volta da junta, com passagem macia: R = [(centro, raio x, raio y, junta)] em pixels"""
-    def __init__(s,o,regs,nx=40,ny=56):
+    def __init__(s,o,regs,nx=80,ny=112):
         i=o.data.materials[0].node_tree.nodes["img"].image; W,H=i.size; c=np.array([v.co[:] for v in o.data.vertices]); x0,z0,x1,z1=c[:,0].min(),c[:,2].min(),c[:,0].max(),c[:,2].max(); X,Y=np.meshgrid(np.linspace(0,W,nx+1),np.linspace(0,H,ny+1)); s.X,s.Y=X.ravel(),Y.ravel(); s.e=(x1-x0)/W; s.x0,s.z1=x0,z1; m=o.data.materials[0]; me=bpy.data.meshes.new("g"); w=nx+1
         me.from_pydata([(0,0,0)]*len(s.X),[],[((j+1)*w+k,(j+1)*w+k+1,j*w+k+1,j*w+k) for j in range(ny) for k in range(nx)]); u=me.uv_layers.new(); L=np.zeros(len(me.loops),np.int32); me.loops.foreach_get("vertex_index",L); u.data.foreach_set("uv",np.stack([s.X[L]/W,1-s.Y[L]/H],1).astype(np.float32).ravel()); me.materials.append(m); o.data=me; s.me=me; s.P=[]
-        for (cx,cy),rx,ry,j in regs: d=np.sqrt(((s.X-cx)/rx)**2+((s.Y-cy)/ry)**2); t=np.clip((1.45-d)/.75,0,1); s.P.append((t*t*(3-2*t),j))
+        for R_ in regs:
+            if callable(R_[0]): s.P.append((R_[0](s.X,s.Y),R_[1])); continue
+            (cx,cy),rx,ry,j=R_; d=np.sqrt(((s.X-cx)/rx)**2+((s.Y-cy)/ry)**2); t=np.clip((1.45-d)/.75,0,1); s.P.append((t*t*(3-2*t),j))
         s.poe([0]*len(regs))
     def poe(s,angs):
         """ângulo > 0 = horário na tela"""
@@ -27,10 +34,10 @@ def golpe(t,W,a=1,d=.16):
     for w in W: x=t-w+.06; v=max(v,(ez(x/.12) if x<.12 else math.exp(-(x-.12)/d/1.6)) if x>0 else 0)
     return a*v
 def mola(t,f=2.2,a=6.): return 1-math.exp(-a*max(0,t))*c_(2*math.pi*f*max(0,t))
-OLHA_=[((265,110),105,130,(225,215))]
-DEDO_=[((525,230),240,280,(500,440)),((220,520),170,300,(180,1050))]
-ABRE_=[((611,200),230,270,(600,400)),((120,740),230,200,(330,930))]
-FINAL_=[((502,230),210,280,(510,450)),((838,1080),200,170,(980,1230))]
+OLHA_=[(cab(198,262),(225,215))]
+DEDO_=[(cab(450,590,276,314),(500,440)),(mao_dedo,(190,690))]
+ABRE_=[(cab(390,530),(600,400)),((120,740),230,200,(330,930))]
+FINAL_=[(cab(440,580),(510,450)),((838,1080),200,170,(980,1230))]
 ES_=[((500,250),260,220,(500,410))]
 # ---------- lugares fixos do contrato
 EX,EY=.55,.6; DX,DY=-.60,.1; OX,OY=-1.35,.9; AX,AY=-.15,3.0
@@ -168,8 +175,8 @@ def f():
 def busto(n,alt,f,t0,R,x=DX,y=DY): n=T_(n,"dr_olha"); fb=Fala(n,alt,(x,y,1.80-alt),f,t0); return fb,Gesto(fb.o,R)
 @pl(19,0,2.0)
 def f():
-    L=campo("dia"); produtor("do_fr"); fb,G=busto("dr_dedo",.86,19,0,DEDO_)
-    def g(k,q): venta(L,q); fb.poe(q); t=q/24; n=.05*s_((t-.02)*21)*ez(t/.08)*(1-ez((t-.42)/.15)); G.poe([.035*golpe(t,(.82,1.52),1,.3)+n*.7,-.09+.12*golpe(t,(.31,.82,1.52),1,.25)]); return quadro(k,1.80,.215,1.08,1.0,DX+.02,DX+.02,12,8,0,0,48,0,DY)
+    L=campo("dia"); produtor("do_fr"); fb,G=busto("dr_dedo",.86,19,0,DEDO_)   # o dedo diz "não" a partir do punho
+    def g(k,q): venta(L,q); fb.poe(q); t=q/24; n=.05*s_((t-.02)*21)*ez(t/.08)*(1-ez((t-.42)/.15)); G.poe([.035*golpe(t,(.82,1.52),1,.3)+n*.7,-.05+.065*s_((t-.02)*15)*ez(t/.08)*(1-ez((t-.62)/.2))+.08*golpe(t,(.82,1.52),1,.25)]); return quadro(k,1.80,.215,1.08,1.0,DX+.02,DX+.02,12,8,0,0,48,0,DY)
     return g
 # ---------- 19b "alongar a dívida rural é direito do produtor": o produtor, atrás do Dr., ergue a cabeça
 @pl(19,2.0,4.2)
