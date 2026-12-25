@@ -1,0 +1,656 @@
+{
+ "A01": {
+  "acao_estranha": 0,
+  "plano": 1,
+  "plano_escondido": 1,
+  "injustica": 1,
+  "virada_do_fraco": 1,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "A02": {
+  "acao_estranha": 1,
+  "plano": 1,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "A03": {
+  "acao_estranha": 1,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "A04": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 0,
+  "sofrimento": 1,
+  "ultima_muda": 1,
+  "entende_em_5s": 1
+ },
+ "A05": {
+  "acao_estranha": 1,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 1,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "A06": {
+  "acao_estranha": 0,
+  "plano": 1,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 1,
+  "sofrimento": 1,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "A07": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 0,
+  "sofrimento": 1,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "A08": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 1,
+  "sofrimento": 0,
+  "ultima_muda": 1,
+  "entende_em_5s": 0
+ },
+ "A09": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 1,
+  "entende_em_5s": 1
+ },
+ "A10": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 1,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "A11": {
+  "acao_estranha": 1,
+  "plano": 1,
+  "plano_escondido": 1,
+  "injustica": 0,
+  "virada_do_fraco": 1,
+  "sofrimento": 0,
+  "ultima_muda": 1,
+  "entende_em_5s": 0
+ },
+ "A12": {
+  "acao_estranha": 1,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 1,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "A13": {
+  "acao_estranha": 1,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 1,
+  "sofrimento": 0,
+  "ultima_muda": 1,
+  "entende_em_5s": 0
+ },
+ "A14": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 1,
+  "sofrimento": 1,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "A15": {
+  "acao_estranha": 1,
+  "plano": 1,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 1,
+  "sofrimento": 0,
+  "ultima_muda": 1,
+  "entende_em_5s": 1
+ },
+ "A16": {
+  "acao_estranha": 1,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 1,
+  "sofrimento": 0,
+  "ultima_muda": 1,
+  "entende_em_5s": 1
+ },
+ "A17": {
+  "acao_estranha": 1,
+  "plano": 1,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 1,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "A18": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 1,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "A19": {
+  "acao_estranha": 1,
+  "plano": 1,
+  "plano_escondido": 1,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "A20": {
+  "acao_estranha": 0,
+  "plano": 1,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 1,
+  "ultima_muda": 1,
+  "entende_em_5s": 0
+ },
+ "A21": {
+  "acao_estranha": 0,
+  "plano": 1,
+  "plano_escondido": 1,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 1,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "A22": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "B01": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "B02": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "B03": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "B04": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "B05": {
+  "acao_estranha": 0,
+  "plano": 1,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 1,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "B06": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "B07": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "B08": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "B09": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "B10": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "B11": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "B12": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "B13": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "B14": {
+  "acao_estranha": 0,
+  "plano": 1,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "B15": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "B16": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "B17": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 1,
+  "virada_do_fraco": 1,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 1
+ },
+ "B18": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "B19": {
+  "acao_estranha": 0,
+  "plano": 0,
+  "plano_escondido": 0,
+  "injustica": 0,
+  "virada_do_fraco": 0,
+  "sofrimento": 0,
+  "ultima_muda": 0,
+  "entende_em_5s": 0
+ },
+ "C01": {
+  "de_proposito": 1,
+  "pergunta_tecnica": 0
+ },
+ "C02": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 1
+ },
+ "C03": {
+  "de_proposito": 1,
+  "pergunta_tecnica": 0
+ },
+ "C04": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 1
+ },
+ "C05": {
+  "de_proposito": 1,
+  "pergunta_tecnica": 0
+ },
+ "C06": {
+  "de_proposito": 1,
+  "pergunta_tecnica": 0
+ },
+ "C07": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 1
+ },
+ "C08": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C09": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C10": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 1
+ },
+ "C11": {
+  "de_proposito": 1,
+  "pergunta_tecnica": 0
+ },
+ "C12": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 1
+ },
+ "C13": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C14": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C15": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C16": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C17": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C18": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 1
+ },
+ "C19": {
+  "de_proposito": 1,
+  "pergunta_tecnica": 0
+ },
+ "C20": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C21": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 1
+ },
+ "C22": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C23": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C24": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C25": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 1
+ },
+ "C26": {
+  "de_proposito": 1,
+  "pergunta_tecnica": 0
+ },
+ "C27": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 1
+ },
+ "C28": {
+  "de_proposito": 1,
+  "pergunta_tecnica": 0
+ },
+ "C29": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C30": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C31": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C32": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C33": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C34": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C35": {
+  "de_proposito": 1,
+  "pergunta_tecnica": 0
+ },
+ "C36": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C37": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C38": {
+  "de_proposito": 1,
+  "pergunta_tecnica": 0
+ },
+ "C39": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C40": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C41": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C42": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C43": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C44": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 1
+ },
+ "C45": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C46": {
+  "de_proposito": 1,
+  "pergunta_tecnica": 0
+ },
+ "C47": {
+  "de_proposito": 1,
+  "pergunta_tecnica": 0
+ },
+ "C48": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 1
+ },
+ "C49": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C50": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C51": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C52": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C53": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 1
+ },
+ "C54": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C55": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C56": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C57": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C58": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C59": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ },
+ "C60": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 1
+ },
+ "C61": {
+  "de_proposito": 0,
+  "pergunta_tecnica": 0
+ }
+}

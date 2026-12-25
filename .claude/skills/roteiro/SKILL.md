@@ -7,6 +7,9 @@ description: Escreve e confere roteiro de vídeo curto com história para o agro
 
 Base: 46 vídeos da Jenny assistidos e com ficha (`docs/video/pesquisa-jenny/`), 84 primeiros quadros (`docs/video/GANCHO.md`) e o nosso placar (`docs/video/PLACAR.md`). Vale acima de `FORMULA_ROTEIRO.md` e do tempo de 50 a 62 s para vídeo **com história**.
 
+## Antes de tudo: a hipótese em teste
+`docs/video/HIPOTESE.md` tem 5 perguntas tiradas do Zelva (22 vídeos assistidos, com teste às cegas). **Uma resposta "não" barra a ideia**, por melhor que seja o gancho. A mais esquecida: quem faz a loucura é o produtor, não o vilão, e o porquê só aparece depois da metade. Nenhum vídeo é produzido sem o editor aprovar a ideia nessa régua.
+
 ## Ordem (não pule)
 1. **Tema:** terra ou bem em risco por causa de alguém conhecido (vizinho, irmão, comprador, gerente). No nosso placar, esse grupo rendeu cerca de 8 vezes mais que banco e papel. Cruze com `TESES_RENTAVEIS.md`.
 2. **Quadro zero:** desenhe antes do texto. O crime ou o resultado já acontecendo, duas pessoas grandes, contradição que se entende sem som.
@@ -20,7 +23,7 @@ Base: 46 vídeos da Jenny assistidos e com ficha (`docs/video/pesquisa-jenny/`),
 ## Medidas
 | Item | Alvo |
 |---|---|
-| Duração | 25 a 40 s |
+| Duração | 25 a 40 s em cena falada pelos personagens; história narrada pode ir a 75 a 105 s (no Zelva a duração não separou fortes de fracos). O conferidor só mede o primeiro tipo |
 | 1ª frase | até 8 palavras |
 | 2ª pessoa fala | até 3 s |
 | Narrador | até um terço das palavras |
