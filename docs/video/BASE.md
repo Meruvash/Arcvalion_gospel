@@ -267,6 +267,8 @@ As porcentagens de 75% a 90% vêm do que os três criadores fazem, não de exper
 Prometer e não entregar. O YouTube mede satisfação, e o Dr. Pelicioni vende confiança.
 
 ### Como provar
+**A retenção vem por API, não por foto** (editor, 26/12/2026): `canal/LIGAR_RETENCAO.md`. O programa roda na conta dele, grava uma planilha e eu leio pelo Google Drive. A medida mais útil é `stoppedWatching`, o ponto em que as pessoas foram embora.
+
 A previsão está escrita em `pesquisa-retencao/TESTES.md`: a curva deve cair mais rápido logo depois da resposta. Dá para conferir nos vídeos que já postamos, sem produzir nada.
 
 ---

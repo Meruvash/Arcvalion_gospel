@@ -58,3 +58,12 @@ Desde 25/11/2026 o YouTube Studio mostra a retenção segundo a segundo. Nos ví
 - **Derruba:** em 10 ou menos.
 - Entre os dois: sem conclusão.
 Depois disso, o teste de verdade: a mesma história em duas versões, com a resposta cedo e tarde, em lote.
+
+## 5. Tese contra tempo assistido de verdade: em andamento
+Base pública SnapUGC (vídeos curtos do Snapchat; ECCV 2024), na cópia publicada no Hugging Face (`tcm03/SnapUGC_0`). Cada vídeo traz a nota 0, 1 ou 2, tirada do tempo assistido e de quantos pularam. Amostra sorteada: 350 com nota 0 e 350 com nota 2.
+**Plano escrito antes de ver qualquer resultado:**
+1. Entram só vídeos de 15 s ou mais, com 25 palavras ou mais de fala que não seja letra de música.
+2. Dois leitores marcam às cegas, com a mesma ficha do teste 3: pergunta aberta, mudança de situação, ponto da resposta, segredo e perda.
+3. **Previsão:** os que seguraram têm mais trechos com pergunta aberta e resposta mais tarde. Vale se a chance de ser acaso ficar abaixo de 1% (são cinco medidas).
+4. Se der diferente, fica escrito que deu diferente.
+**Limites:** Snapchat, não YouTube; 60 s no máximo; a nota junta duas medidas; a cópia não é a página dos autores.
