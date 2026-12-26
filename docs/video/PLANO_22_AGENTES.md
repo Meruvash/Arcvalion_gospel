@@ -4,9 +4,9 @@
 **Meta:** padrões que acertem, em vídeos nunca vistos, quais passam e quais não passam. **Ninguém garante 10 mil para um vídeo;** o objetivo é a maior chance possível e saber de quanto ela é.
 
 ## O que muda em relação ao que já foi feito
-1. **Canais que fracassaram entram na amostra.** Antes só estudávamos quem deu certo.
+1. **Só canais que deram certo** (correção do editor, 26/12/2026: "eu quero que você aprenda padrões de sucesso"). Nenhum canal fracassado é procurado.
 2. **Metade dos canais fica escondida.** O padrão é descoberto numa metade e testado na outra. Padrão que não acerta na metade escondida cai.
-3. **Comparação dentro do mesmo canal:** o vídeo que subiu contra o que não subiu.
+3. **Comparação dentro do mesmo canal:** o vídeo bom de um criador contra o fraco **dele mesmo**.
 4. **Só animação narrada em Shorts,** o nosso formato.
 
 ## Os 22
@@ -14,7 +14,7 @@
 |---|---|---|
 | 1 | Caçador Brasil | canais brasileiros de desenho narrado, de todo tamanho |
 | 2 | Caçador internacional | canais novos em inglês e espanhol, no molde do Zelva |
-| 3 | Caçador de fracassos | quem fez igual e não andou, e quem demorou e virou |
+| 3 | Caçador de arrancadas | canais novos que deram certo rápido, o caso mais parecido com o nosso |
 | 4 | Arquivista | baixa, transcreve, separa a metade escondida |
 | 5 | Copywriter de títulos | título e promessa |
 | 6 | Especialista em gancho | quadro zero e 3 primeiros segundos |
@@ -42,4 +42,4 @@
 - **Regra aprovada:** acerta na metade escondida e aparece em mais de um canal. O resto vira opcional ou sai.
 
 ## Limites já conhecidos
-A sorte pesa muito: a mesma ideia variou de 8 a 24 vezes no IFNation. Sem o Studio, ninguém vê retenção. Marca, nome e personagem são decisão do editor.
+A sorte pesa muito: a mesma ideia variou de 8 a 24 vezes no IFNation. Como só entram canais de sucesso, o estudo diz o que os bons fazem, não o quanto isso bastaria sozinho. Sem o Studio, ninguém vê retenção. Marca, nome e personagem são decisão do editor.
