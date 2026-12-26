@@ -31,3 +31,4 @@ Cada etapa de estudo termina com um roteiro na mão do editor. Mesma história s
 | 17 | Releitura de todas as pesquisas e regras | `BASE.md` e a trava `consultar_base.py` | um lugar só para consultar; regras velhas desligadas | a preencher |
 | 18 | "Um real" refeito pela base e lido por sete leitores | `roteiros/um-real.md` | cada perda causa a próxima; o Dr. segura o plano no meio; acaba no cadeado | a preencher |
 | 19 | Novelinhas de IA do YouTube e teste cego dos auditores | `BASE.md`, seções 6B e 14B; `auditar_historia.py` | entra o formato "desprezo, aviso, queda e reparação"; auditor lê a base e responde a 8 perguntas | a preencher |
+| 20 | Cinco ideias no formato das novelinhas, auditadas antes das falas | `roteiros/ideias-novelinha.md` | a ideia é auditada primeiro; a tese vira coisa que se vê | a preencher |

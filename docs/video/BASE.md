@@ -367,6 +367,10 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 - Escrevi as perguntas já sabendo por que "Um real" foi reprovado. Falta provar em roteiro novo.
 - **"Terra pisada", nosso melhor do agro no YouTube, tira 2.** A prova vale para história com vilão. Não se aplica ao formato "E se...?".
 
+- **Primeira prova em ideia nova (26/12):** reprovou duas de cinco e mostrou furos de verdade. Mas, depois de duas correções, as cinco passaram. Quem escreve sabendo as perguntas aprende a passar. **O útil são o furo apontado e a ordem entre as ideias, não o 8 de 8.**
+- **Falta uma pergunta que a nota não cobre: tire o Dr. Pelicioni; a história ainda se resolve?** (R5). O auditor responde à parte. Das cinco, só "O fusquinha rosa" passou nisso com os dois auditores.
+- **Os oito passos cansam em série.** O leitor ingênuo viu cinco seguidas e disse que o perdão no fim "cansa e parece mentira". Variar o castigo e o fim de um vídeo para o outro.
+
 ### Como se audita
 1. **A ideia primeiro**, em oito linhas, uma por passo da seção 6B. Reprovou: outra ideia, sem remendo.
 2. `python3 tools/video/auditar_historia.py pedido roteiro.json` gera o pedido. Ele vai **igual** a dois auditores que não escreveram nada.
