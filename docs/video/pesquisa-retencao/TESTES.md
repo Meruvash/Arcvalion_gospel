@@ -59,11 +59,27 @@ Desde 25/11/2026 o YouTube Studio mostra a retenção segundo a segundo. Nos ví
 - Entre os dois: sem conclusão.
 Depois disso, o teste de verdade: a mesma história em duas versões, com a resposta cedo e tarde, em lote.
 
-## 5. Tese contra tempo assistido de verdade: em andamento
-Base pública SnapUGC (vídeos curtos do Snapchat; ECCV 2024), na cópia publicada no Hugging Face (`tcm03/SnapUGC_0`). Cada vídeo traz a nota 0, 1 ou 2, tirada do tempo assistido e de quantos pularam. Amostra sorteada: 350 com nota 0 e 350 com nota 2.
+## 5. Tese contra tempo assistido de verdade: primeira rodada
+Base pública SnapUGC (vídeos curtos do Snapchat; ECCV 2024), na cópia publicada no Hugging Face (`tcm03/SnapUGC_0`). Cada vídeo traz a nota 0, 1 ou 2, tirada do tempo assistido e de quantos pularam. Amostra sorteada; nesta rodada, 373 com nota 2 e 359 com nota 0. O limite de acesso do site fez mudar o tamanho planejado (350 e 350) e a ordem da coleta.
 **Plano escrito antes de ver qualquer resultado:**
 1. Entram só vídeos de 15 s ou mais, com 25 palavras ou mais de fala que não seja letra de música.
 2. Dois leitores marcam às cegas, com a mesma ficha do teste 3: pergunta aberta, mudança de situação, ponto da resposta, segredo e perda.
 3. **Previsão:** os que seguraram têm mais trechos com pergunta aberta e resposta mais tarde. Vale se a chance de ser acaso ficar abaixo de 1% (são cinco medidas).
 4. Se der diferente, fica escrito que deu diferente.
 **Limites:** Snapchat, não YouTube; 60 s no máximo; a nota junta duas medidas; a cópia não é a página dos autores.
+
+### Resultado (26/12/2026)
+115 textos marcados às cegas; saíram 12 de música. Ficaram 64 que seguraram e 39 que não, com duração parecida (39 e 38 s).
+| | Seguraram | Não seguraram | Chance de ser acaso |
+|---|---|---|---|
+| **Pergunta concreta já no primeiro quinto** | **61%** | **42%** | 3,9% |
+| Trechos com pergunta aberta (de 5) | 2,4 | 2,0 | 18% |
+| Trechos em que a situação muda (de 5) | 1,7 | 1,3 | 16% |
+| Ponto da resposta | 60% | 55% | 42% |
+| Segredo | 6% | 10% | 57% |
+
+**Não passou no corte que eu tinha escrito (1%).** Quatro das cinco medidas principais apontam para o lado previsto, mas isso ainda cabe no acaso. "Pergunta no início" foi medida extra, não estava nas cinco.
+**Achado que eu não procurava:** nos vídeos de 15 s ou mais, 66% dos que seguraram têm fala de verdade, contra 39% dos que não seguraram (99 de 149; 50 de 129; menos de 0,1% de ser acaso). Pode ser a fala ou o tipo de vídeo que tem fala.
+
+## 6. Confirmação, com uma só previsão (escrita antes)
+**Vídeos novos, que ninguém marcou.** Previsão única: os que seguraram dão ao público uma pergunta concreta no primeiro quinto mais vezes que os que não seguraram. **Corte: 5%.** Meta: 80 ou mais de cada lado. Se não der, "pergunta no começo" volta a ser só hipótese.

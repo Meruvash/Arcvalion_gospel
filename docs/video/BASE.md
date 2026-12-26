@@ -260,6 +260,9 @@ Dentro de cada criador de sucesso, isso não separa o vídeo forte do fraco (106
 
 As porcentagens de 75% a 90% vêm do que os três criadores fazem, não de experimento.
 
+### Contra tempo assistido de verdade (Snapchat, 732 vídeos)
+Primeira rodada: pergunta concreta no primeiro quinto em 61% dos que seguraram e 42% dos que não (3,9% de ser acaso; o corte era 1%). **Sinal, não prova.** Vídeo com gente falando segura mais: 66% contra 39%. Confirmação em andamento: `pesquisa-retencao/TESTES.md`, 6.
+
 ### Mitos que não entram
 "Atenção de 8 segundos do peixinho" (ninguém achou a pesquisa); efeito Zeigarnik (metanálise de 2025 não o confirmou); "quanto mais mistério, melhor"; "corte a cada 3 segundos segura"; barra de progresso na tela; gancho no fim para a pessoa voltar (experimento sem efeito); molde de três atos (sem relação com nota).
 
