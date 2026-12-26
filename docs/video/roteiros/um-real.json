@@ -1,58 +1,58 @@
 {
  "titulo": "E se você alugasse a sua fazenda por um real?",
  "ficcao": true,
- "fim": 87,
+ "fim": 89,
  "falas": [
   {
    "t": 0.0,
    "parte": "cena",
    "quem": "narrador",
-   "fala": "O vizinho assina um papel, rindo, embrulha uma moeda nele e joga na sua mão.",
-   "imagem": "Close na caneta e no riso; a moeda voa na nossa direção. Na tela: E se você alugasse a sua fazenda por um real?",
+   "fala": "O vizinho ri, rabisca um papel, embrulha um real nele e joga na sua mão.",
+   "imagem": "Close na caneta e no riso; o embrulho voa na nossa direção. Na tela: E se você alugasse a sua fazenda por um real?",
    "origem": "I05: a nota aparece antes da regra"
   },
   {
    "t": 6.0,
    "parte": "regra",
    "quem": "narrador",
-   "fala": "Ele pediu a fazenda emprestada, de graça. Você cobrou um real por ano.",
-   "imagem": "A câmera sobe: a fazenda inteira atrás de vocês",
-   "origem": "I05: a regra em uma frase"
+   "fala": "É o aluguel da fazenda. Do ano inteiro.",
+   "imagem": "A câmera sobe: a fazenda enorme atrás da moeda",
+   "origem": "I05: \"Every time someone lies to you, you get a dollar\""
   },
   {
-   "t": 11.0,
+   "t": 9.0,
    "parte": "plano que parece loucura",
    "quem": "narrador",
-   "fala": "A cidade inteira acha que você ficou doido.",
-   "imagem": "Todos rindo na praça; você pequeno no meio",
+   "fala": "Ele pediu a terra de graça. Você cobrou um real. A cidade te chama de doido.",
+   "imagem": "Todos rindo na praça; você no meio, sério",
    "origem": "Z03: \"he's going crazy\""
   },
   {
-   "t": 14.5,
-   "parte": "plano que parece loucura",
+   "t": 15.5,
+   "parte": "pergunta aberta",
    "quem": "narrador",
-   "fala": "Só o seu advogado, o Dr. Pelicioni, não ri. Ele põe um pote vazio na sua mesa.",
-   "imagem": "A moeda cai no pote, ainda no papel",
-   "origem": "Z03: \"pulls a little bottle out of his pocket and smiles\""
+   "fala": "Só o seu advogado não ri. O Dr. Pelicioni põe um pote vazio na sua mesa.",
+   "imagem": "O embrulho cai inteiro no pote",
+   "origem": "Z03: \"what's in the bottle?\""
   },
   {
-   "t": 21.0,
+   "t": 21.5,
    "parte": "laço 1",
    "quem": "narrador",
-   "fala": "O vizinho solta cem vacas, e a cerca cai.",
-   "imagem": "A cerca deita como dominó",
+   "fala": "O vizinho enche tudo de vaca, até a sua porta. Então você faz uma cerca pra segurar.",
+   "imagem": "Vacas até a sua porta; você batendo a estaca",
+   "origem": "Desmontando: \"Então você...\""
+  },
+  {
+   "t": 28.0,
+   "parte": "laço 2",
+   "quem": "narrador",
+   "fala": "Ele arranca a sua e levanta outra, bem alta, com cadeado. Agora ninguém entra. Nem você.",
+   "imagem": "O cadeado fecha na sua cara",
    "origem": "Desmontando: a saída cria o problema"
   },
   {
-   "t": 24.5,
-   "parte": "laço 2",
-   "quem": "narrador",
-   "fala": "Então ele levanta outra cerca, bem alta, com cadeado. Agora ninguém entra. Nem você.",
-   "imagem": "O cadeado fecha na sua cara",
-   "origem": "Desmontando"
-  },
-  {
-   "t": 30.0,
+   "t": 34.5,
    "parte": "perigo anunciado",
    "quem": "vizinho",
    "fala": "Na porteira, ele faz uma marca por ano: Quinze marcas, e a terra é minha!",
@@ -60,55 +60,47 @@
    "origem": "I04: \"In June, 20,000 people...\""
   },
   {
-   "t": 36.0,
-   "parte": "ação estranha",
-   "quem": "produtor",
-   "fala": "E você? Você só grita da estrada: Um real, vizinho!",
-   "imagem": "Você, pequeno, do lado de fora",
-   "origem": "Z02: faz o que ninguém entende"
+   "t": 40.5,
+   "parte": "laço 3",
+   "quem": "vizinho",
+   "fala": "O rio ficou do lado de lá. Você pede água pro gado. Ele joga outro embrulho: Toma o seu aluguel!",
+   "imagem": "O embrulho bate no seu peito; atrás dele, o rio cheio",
+   "origem": "Z19: cada tentativa piora"
   },
   {
-   "t": 40.0,
-   "parte": "contagem",
+   "t": 48.0,
+   "parte": "laço 4",
    "quem": "narrador",
-   "fala": "Por um real, ele paga rindo. Mais uma no pote.",
-   "imagem": "A moeda gira no ar, no papel, e cai no pote",
-   "origem": "Desmontando: refrão"
+   "fala": "Sem água, você vende o gado. Você quer arrombar o cadeado. O Dr. Pelicioni segura o seu braço e aponta pro pote. Dez marcas.",
+   "imagem": "O último boi vai embora; a mão do Dr. no seu braço; o pote pela metade",
+   "origem": "Z02: o plano que ninguém entende segue; Z01: a contagem"
   },
   {
-   "t": 44.0,
-   "parte": "contagem",
+   "t": 57.0,
+   "parte": "laço 5",
    "quem": "narrador",
-   "fala": "Dez marcas. Ele fecha o rio, e o seu gado fica sem água. Mais uma no pote.",
-   "imagem": "A represa sobe; o seu gado parado no barro seco",
-   "origem": "Desmontando: cada volta custa mais caro"
-  },
-  {
-   "t": 50.5,
-   "parte": "contagem",
-   "quem": "narrador",
-   "fala": "Quatorze marcas. Ele pinta o nome dele na porteira. Na cidade, ninguém mais lembra que a terra é sua.",
-   "imagem": "A tinta escorre por cima do seu nome; as pessoas cumprimentam o vizinho, não você",
+   "fala": "Sem gado, a cidade esquece que a terra é sua. Ele pinta o nome dele na porteira. Quatorze.",
+   "imagem": "A tinta escorre por cima do seu nome",
    "origem": "Z01: \"five down, one left\""
   },
   {
-   "t": 58.0,
+   "t": 64.0,
    "parte": "clímax público",
    "quem": "vizinho",
-   "fala": "Quinze. Ele vai à Justiça: Moro aqui há quinze anos. É tudo meu!",
-   "imagem": "O dedo dele batendo na mesa",
-   "origem": "IFNation: clímax com todos olhando"
+   "fala": "Quinze. Ele vai ao juiz: Moro aqui há quinze anos. É tudo meu!",
+   "imagem": "A sala cheia; o dedo dele batendo na mesa",
+   "origem": "I06: a hora da verdade ao vivo"
   },
   {
-   "t": 63.0,
+   "t": 69.0,
    "parte": "tenta sozinho",
    "quem": "narrador",
-   "fala": "Você põe o pote na mesa do juiz.",
+   "fala": "Você põe o pote na mesa.",
    "imagem": "O pote parece minúsculo na sala",
-   "origem": "Z02: o dia marcado chega"
+   "origem": "Z02: \"Day 11. The whole court gathers to watch\""
   },
   {
-   "t": 66.5,
+   "t": 71.5,
    "parte": "piora",
    "quem": "vizinho",
    "fala": "O vizinho gargalha: Moeda não tem nome!",
@@ -116,23 +108,23 @@
    "origem": "Z01: \"The killer laughs\""
   },
   {
-   "t": 69.0,
-   "parte": "virada",
-   "quem": "narrador",
-   "fala": "Mas o Dr. Pelicioni não olha para a moeda. Ele desamassa o papel.",
-   "imagem": "Silêncio. Só o barulho do papel",
-   "origem": "I05: o objeto comum guarda a resposta"
-  },
-  {
    "t": 74.5,
    "parte": "virada",
    "quem": "narrador",
-   "fala": "Aluguel do ano um, pago. Assinado: o vizinho. Ano dois. Ano três. Ano quinze.",
-   "imagem": "A mesma assinatura, papel sobre papel",
-   "origem": "I05: \"Forty-one tally marks\""
+   "fala": "Mas o Dr. Pelicioni não olha para as moedas. Ele desamassa os papéis.",
+   "imagem": "Silêncio. Só o barulho do papel",
+   "origem": "I05: o caderno guarda a resposta"
   },
   {
    "t": 80.0,
+   "parte": "virada",
+   "quem": "narrador",
+   "fala": "Aluguel, ano um. Assinado: o vizinho. Ano dois. Ano três. Ano quinze.",
+   "imagem": "A mesma assinatura, papel sobre papel, cobrindo a mesa",
+   "origem": "I05: \"Forty-one tally marks\""
+  },
+  {
+   "t": 84.5,
    "parte": "virada",
    "quem": "Dr. Pelicioni",
    "fala": "Dono paga aluguel?",
@@ -140,63 +132,52 @@
    "origem": "I05: uma pergunta decide tudo"
   },
   {
-   "t": 81.5,
-   "parte": "queda",
+   "t": 86.0,
+   "parte": "fim: a cena do começo volta ao contrário",
    "quem": "narrador",
    "fala": "O riso acaba. O cadeado abre.",
-   "imagem": "O rosto dele; o cadeado cai no chão",
-   "origem": "Z02: os cães lambem quem iam matar"
-  },
-  {
-   "t": 84.0,
-   "parte": "última frase muda a história",
-   "quem": "narrador",
-   "fala": "Nunca foi pelo real. Era pela assinatura.",
-   "imagem": "O pote cheio na sua mesa, no lugar da primeira cena. Corta",
-   "origem": "Z03: \"The real gold wasn't in the river. It was in selling the tools\""
+   "imagem": "O mesmo rosto do primeiro quadro, agora sério; o cadeado cai no chão. Corta",
+   "origem": "Jenny: corta na resposta (J38)"
   }
  ],
  "consulta": {
   "R1": {
-   "prova": "Ele pediu a fazenda emprestada, de graça."
+   "prova": "Ele pediu a terra de graça."
   },
   "R2": {
-   "prova": "O vizinho assina um papel, rindo, embrulha uma moeda nele e joga na sua mão.",
-   "em_parte": "há um papel na 1ª frase, e quem age é o vizinho, não o produtor"
+   "prova": "O vizinho ri, rabisca um papel, embrulha um real nele e joga na sua mão."
   },
   "R3": {
-   "prova": "Você cobrou um real por ano."
+   "prova": "O Dr. Pelicioni põe um pote vazio na sua mesa."
   },
   "R4": {
-   "prova": "Aluguel do ano um, pago. Assinado: o vizinho."
+   "prova": "Assinado: o vizinho."
   },
   "R5": {
-   "prova": "Mas o Dr. Pelicioni não olha para a moeda. Ele desamassa o papel."
+   "prova": "Mas o Dr. Pelicioni não olha para as moedas. Ele desamassa os papéis."
   },
   "R6": {
    "prova": "Dono paga aluguel?"
   },
   "R7": {
-   "prova": "Então ele levanta outra cerca, bem alta, com cadeado.",
-   "em_parte": "da marca dez em diante os problemas pioram, mas um não causa o outro"
+   "prova": "Sem gado, a cidade esquece que a terra é sua."
   },
   "R8": {
    "prova": "Quinze marcas, e a terra é minha!"
   },
   "R9": {
-   "prova": "Ele põe um pote vazio na sua mesa.",
-   "em_parte": "dois leitores adivinharam a saída antes da virada"
+   "prova": "O Dr. Pelicioni põe um pote vazio na sua mesa.",
+   "em_parte": "três dos quatro leitores desconfiam na fala 4, com o pote; o papel assinado eles só pegam no fim"
   },
   "R10": {
-   "prova": "Era pela assinatura.",
-   "em_parte": "os leitores acharam que esta frase explica demais"
+   "prova": "O riso acaba. O cadeado abre."
   },
   "R11": {
-   "prova": "A cidade inteira acha que você ficou doido."
+   "prova": "A cidade te chama de doido."
   },
   "R12": {
-   "prova": "Por um real, ele paga rindo.",
-   "em_parte": "não se diz por que ele assina todo ano sem desconfiar"
+   "prova": "Toma o seu aluguel!",
+   "em_parte": "ainda não se diz por que o vizinho assina todo ano"
   }
  }
 }

@@ -1,50 +1,61 @@
-# "E se você alugasse a sua fazenda por um real?" (versão pelos padrões, 26/12/2026: aguarda o editor, nada produzido)
-Cada batida cita o trecho lido de onde veio (`PADROES_DE_ATENCAO.md`). 218 palavras, cerca de 87 s (o Zelva vai de 76 a 119 s). História inventada, dito na descrição.
+# "E se você alugasse a sua fazenda por um real?" (versão pela `BASE.md`, 26/12/2026: aguarda o editor, nada produzido)
+225 palavras, cerca de 89 s. História inventada, dito na descrição. O esperto é o Dr. Pelicioni, a favor do produtor.
 
 | s | Parte | Quem | Fala | O que aparece | De onde vem |
 |---|---|---|---|---|---|
-| 0 | cena | narrador | O vizinho assina um papel, rindo, embrulha uma moeda nele e joga na sua mão. | Close na caneta e no riso; a moeda voa na nossa direção. Na tela: E se você alugasse a sua fazenda por um real? | I05: a nota aparece antes da regra |
-| 6 | regra | narrador | Ele pediu a fazenda emprestada, de graça. Você cobrou um real por ano. | A câmera sobe: a fazenda inteira atrás de vocês | I05: a regra em uma frase |
-| 11 | plano que parece loucura | narrador | A cidade inteira acha que você ficou doido. | Todos rindo na praça; você pequeno no meio | Z03: "he's going crazy" |
-| 14,5 | plano que parece loucura | narrador | Só o seu advogado, o Dr. Pelicioni, não ri. Ele põe um pote vazio na sua mesa. | A moeda cai no pote, ainda no papel | Z03: "pulls a little bottle out of his pocket and smiles" |
-| 21 | laço 1 | narrador | O vizinho solta cem vacas, e a cerca cai. | A cerca deita como dominó | Desmontando: a saída cria o problema |
-| 24,5 | laço 2 | narrador | Então ele levanta outra cerca, bem alta, com cadeado. Agora ninguém entra. Nem você. | O cadeado fecha na sua cara | Desmontando |
-| 30 | perigo anunciado | vizinho | Na porteira, ele faz uma marca por ano: Quinze marcas, e a terra é minha! | A faca corta a madeira | I04: "In June, 20,000 people..." |
-| 36 | ação estranha | produtor | E você? Você só grita da estrada: Um real, vizinho! | Você, pequeno, do lado de fora | Z02: faz o que ninguém entende |
-| 40 | contagem | narrador | Por um real, ele paga rindo. Mais uma no pote. | A moeda gira no ar, no papel, e cai no pote | Desmontando: refrão |
-| 44 | contagem | narrador | Dez marcas. Ele fecha o rio, e o seu gado fica sem água. Mais uma no pote. | A represa sobe; o seu gado parado no barro seco | Desmontando: cada volta custa mais caro |
-| 50,5 | contagem | narrador | Quatorze marcas. Ele pinta o nome dele na porteira. Na cidade, ninguém mais lembra que a terra é sua. | A tinta escorre por cima do seu nome; as pessoas cumprimentam o vizinho, não você | Z01: "five down, one left" |
-| 58 | clímax público | vizinho | Quinze. Ele vai à Justiça: Moro aqui há quinze anos. É tudo meu! | O dedo dele batendo na mesa | IFNation: clímax com todos olhando |
-| 63 | tenta sozinho | narrador | Você põe o pote na mesa do juiz. | O pote parece minúsculo na sala | Z02: o dia marcado chega |
-| 66,5 | piora | vizinho | O vizinho gargalha: Moeda não tem nome! | A sala ri junto. O juiz pega o martelo | Z01: "The killer laughs" |
-| 69 | virada | narrador | Mas o Dr. Pelicioni não olha para a moeda. Ele desamassa o papel. | Silêncio. Só o barulho do papel | I05: o objeto comum guarda a resposta |
-| 74,5 | virada | narrador | Aluguel do ano um, pago. Assinado: o vizinho. Ano dois. Ano três. Ano quinze. | A mesma assinatura, papel sobre papel | I05: "Forty-one tally marks" |
-| 80 | virada | Dr. Pelicioni | Dono paga aluguel? | Ele vira o papel para o vizinho | I05: uma pergunta decide tudo |
-| 81,5 | queda | narrador | O riso acaba. O cadeado abre. | O rosto dele; o cadeado cai no chão | Z02: os cães lambem quem iam matar |
-| 84 | última frase muda a história | narrador | Nunca foi pelo real. Era pela assinatura. | O pote cheio na sua mesa, no lugar da primeira cena. Corta | Z03: "The real gold wasn't in the river. It was in selling the tools" |
+| 0 | cena | narrador | O vizinho ri, rabisca um papel, embrulha um real nele e joga na sua mão. | Close na caneta e no riso; o embrulho voa na nossa direção. Na tela: E se você alugasse a sua fazenda por um real? | I05: a nota aparece antes da regra |
+| 6 | regra | narrador | É o aluguel da fazenda. Do ano inteiro. | A câmera sobe: a fazenda enorme atrás da moeda | I05: "Every time someone lies to you, you get a dollar" |
+| 9 | plano que parece loucura | narrador | Ele pediu a terra de graça. Você cobrou um real. A cidade te chama de doido. | Todos rindo na praça; você no meio, sério | Z03: "he's going crazy" |
+| 15,5 | pergunta aberta | narrador | Só o seu advogado não ri. O Dr. Pelicioni põe um pote vazio na sua mesa. | O embrulho cai inteiro no pote | Z03: "what's in the bottle?" |
+| 21,5 | laço 1 | narrador | O vizinho enche tudo de vaca, até a sua porta. Então você faz uma cerca pra segurar. | Vacas até a sua porta; você batendo a estaca | Desmontando: "Então você..." |
+| 28 | laço 2 | narrador | Ele arranca a sua e levanta outra, bem alta, com cadeado. Agora ninguém entra. Nem você. | O cadeado fecha na sua cara | Desmontando: a saída cria o problema |
+| 34,5 | perigo anunciado | vizinho | Na porteira, ele faz uma marca por ano: Quinze marcas, e a terra é minha! | A faca corta a madeira | I04: "In June, 20,000 people..." |
+| 40,5 | laço 3 | vizinho | O rio ficou do lado de lá. Você pede água pro gado. Ele joga outro embrulho: Toma o seu aluguel! | O embrulho bate no seu peito; atrás dele, o rio cheio | Z19: cada tentativa piora |
+| 48 | laço 4 | narrador | Sem água, você vende o gado. Você quer arrombar o cadeado. O Dr. Pelicioni segura o seu braço e aponta pro pote. Dez marcas. | O último boi vai embora; a mão do Dr. no seu braço; o pote pela metade | Z02: o plano que ninguém entende segue; Z01: a contagem |
+| 57 | laço 5 | narrador | Sem gado, a cidade esquece que a terra é sua. Ele pinta o nome dele na porteira. Quatorze. | A tinta escorre por cima do seu nome | Z01: "five down, one left" |
+| 64 | clímax público | vizinho | Quinze. Ele vai ao juiz: Moro aqui há quinze anos. É tudo meu! | A sala cheia; o dedo dele batendo na mesa | I06: a hora da verdade ao vivo |
+| 69 | tenta sozinho | narrador | Você põe o pote na mesa. | O pote parece minúsculo na sala | Z02: "Day 11. The whole court gathers to watch" |
+| 71,5 | piora | vizinho | O vizinho gargalha: Moeda não tem nome! | A sala ri junto. O juiz pega o martelo | Z01: "The killer laughs" |
+| 74,5 | virada | narrador | Mas o Dr. Pelicioni não olha para as moedas. Ele desamassa os papéis. | Silêncio. Só o barulho do papel | I05: o caderno guarda a resposta |
+| 80 | virada | narrador | Aluguel, ano um. Assinado: o vizinho. Ano dois. Ano três. Ano quinze. | A mesma assinatura, papel sobre papel, cobrindo a mesa | I05: "Forty-one tally marks" |
+| 84,5 | virada | Dr. Pelicioni | Dono paga aluguel? | Ele vira o papel para o vizinho | I05: uma pergunta decide tudo |
+| 86 | fim: a cena do começo volta ao contrário | narrador | O riso acaba. O cadeado abre. | O mesmo rosto do primeiro quadro, agora sério; o cadeado cai no chão. Corta | Jenny: corta na resposta (J38) |
 
-## Finais reprovados
-"Me aluga outra vez? Dois reais" (piada à toa) e "depois de quinze anos, você entra" (inventado, sem padrão). Nenhum contava algo novo sobre a história.
+## Leitores (simulados por IA: acham defeito, não provam sucesso)
+**Rodada 1, três leitores:** todos escolheram o texto lido por último (2 a antiga, 1 a nova). Placar descartado; as críticas foram usadas.
+**Rodada 2, quatro leitores, metade em cada ordem:** 4 de 4 preferiram a nova, com nota 7 contra 6.
+| Defeito | Quantos | O que mudou |
+|---|---|---|
+| o dono só apanha na venda do gado | 4 de 4 | ele quer arrombar, e o Dr. Pelicioni segura o braço dele |
+| a cerca do começo confunde | 3 de 4 | "até a sua porta. Então você faz uma cerca pra segurar" |
+| por que o vizinho assina todo ano? | 3 de 4 | **continua sem resposta** |
+| por que cobrar só um real? | 2 de 4 | fica como mistério até a virada |
 
-## Leitor novo
-Dois leitores simulados, um por versão, sem contexto. **Esta versão, já corrigida, ainda não foi relida.**
-| O que travou | O que mudou |
-|---|---|
-| por que cobrar um real? por que o vizinho paga? | ele pediu de graça; paga rindo |
-| "esperto para planejar 15 anos, burro para assinar" | ele assina rindo, na primeira imagem |
-| o meio repete e nada piora | agora perde a entrada, depois a água, depois o nome |
-| a pergunta final para o público soa falsa | saiu |
-| a última frase explica | encurtada; ainda é o ponto mais fraco |
+**As duas mudanças vieram depois da leitura e não foram relidas.** Melhor fala para os sete leitores: "Dono paga aluguel?".
 
-Os dois, sem combinar, apontaram a mesma melhor frase: **"Dono paga aluguel?"**. Se o editor preferir, o vídeo acaba no cadeado abrindo. Os dois também adivinharam a saída antes da virada (linhas 4 e 7): o mistério ainda está fraco.
+## Versão anterior, para comparar
+1. O vizinho assina um papel, rindo, embrulha uma moeda nele e joga na sua mão.
+2. Ele pediu a fazenda emprestada, de graça. Você cobrou um real por ano.
+3. A cidade inteira acha que você ficou doido.
+4. Só o seu advogado, o Dr. Pelicioni, não ri. Ele põe um pote vazio na sua mesa.
+5. O vizinho solta cem vacas, e a cerca cai.
+6. Então ele levanta outra cerca, bem alta, com cadeado. Agora ninguém entra. Nem você.
+7. Na porteira, ele faz uma marca por ano: Quinze marcas, e a terra é minha!
+8. E você? Você só grita da estrada: Um real, vizinho!
+9. Por um real, ele paga rindo. Mais uma no pote.
+10. Dez marcas. Ele fecha o rio, e o seu gado fica sem água. Mais uma no pote.
+11. Quatorze marcas. Ele pinta o nome dele na porteira. Na cidade, ninguém mais lembra que a terra é sua.
+12. Quinze. Ele vai à Justiça: Moro aqui há quinze anos. É tudo meu!
+13. Você põe o pote na mesa do juiz.
+14. O vizinho gargalha: Moeda não tem nome!
+15. Mas o Dr. Pelicioni não olha para a moeda. Ele desamassa o papel.
+16. Aluguel do ano um, pago. Assinado: o vizinho. Ano dois. Ano três. Ano quinze.
+17. Dono paga aluguel?
+18. O riso acaba. O cadeado abre.
+19. Nunca foi pelo real. Era pela assinatura.
 
-## Consulta à base (`consultar_base.py`: passou, com 5 pontos fracos)
-- **R2:** há papel na 1ª frase, e quem age é o vizinho.
-- **R7:** da marca dez em diante os problemas pioram, mas um não causa o outro.
-- **R9:** os leitores adivinharam a saída cedo.
-- **R10:** a última frase explica demais.
-- **R12:** não se diz por que o vizinho assina todo ano sem desconfiar.
+Finais reprovados pelo editor: "Me aluga outra vez? Dois reais" e "depois de quinze anos, você entra".
 
 ## Cuidados
 - **Lei (lida em 25/12/2026):** Código Civil, arts. 1.203, 1.208 e 1.238. Papel assinado é prova forte, não garantia. Arrendamento rural tem regra própria de preço e prazo. Isso vai na descrição, não na fala.
-- O cadeado que cai não diz o que acontece com a casa e o silo; de propósito, porque obra em terra alheia tem regra própria.
+- "O cadeado abre" não diz o que acontece com a casa e o silo; de propósito, porque obra em terra alheia tem regra própria.

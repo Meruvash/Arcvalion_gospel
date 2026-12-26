@@ -278,6 +278,8 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 `python3 tools/video/consultar_base.py roteiro.json` lê as regras deste arquivo e reprova regra sem resposta, prova que não está no roteiro e fala sem `origem`.
 **Ela confere se consultei, não se ficou bom.** Depois dela: `checar_persona.py` e um leitor sem contexto.
 
+**Comparar duas versões com leitores:** metade lê numa ordem, metade na outra, sem saber qual é a nova. Em 26/12, três de três escolheram a última que leram, e o placar não valeu.
+
 ---
 ## 15. O que caiu (não usar, mesmo que outro arquivo mande)
 | Regra velha | Por que caiu |
@@ -329,7 +331,7 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 - Se o que vale em inglês, em canal grande, vale para 296 inscritos.
 - Os canais estudados deram certo. Quem fez igual e fracassou não aparece.
 
-**Decisões em aberto, do editor:** onde "Um real" acaba; cenário rico ou simples; canal novo ou o atual; voz gravada ou clonada; conta no Metricool; os 22 agentes.
+**Decisões em aberto, do editor:** aprovar "Um real"; cenário rico ou simples; canal novo ou o atual; voz gravada ou clonada; conta no Metricool; os 22 agentes.
 
 ---
 ## 18. Onde está cada coisa
