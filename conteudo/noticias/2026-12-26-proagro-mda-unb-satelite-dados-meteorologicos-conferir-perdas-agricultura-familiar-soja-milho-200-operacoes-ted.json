@@ -1,0 +1,179 @@
+{
+ "slug": "proagro-mda-unb-satelite-dados-meteorologicos-conferir-perdas-agricultura-familiar-soja-milho-200-operacoes-ted",
+ "data": "2026-12-26",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Proagro: governo vai usar satélite e dados do clima para conferir perdas da agricultura familiar",
+ "lide": "O Ministério do Desenvolvimento Agrário firmou parceria com a Universidade de Brasília para criar, em 2027, ferramentas que comparam o que o agricultor declara no Proagro com imagens de satélite e dados meteorológicos da lavoura, informou o ministério. O projeto começa por soja e milho em áreas-piloto do Nordeste e do Sul.",
+ "por_que_importa": "O Proagro paga quando seca, geada ou chuva demais derrubam a lavoura financiada, mas exige comprovar a perda. Com satélite e clima, o pedido sem prova consistente tende a ir para análise detalhada ou vistoria em campo.",
+ "numeros": [
+  [
+   "200",
+   "operações do Proagro serão usadas para testar e validar a metodologia",
+   "Ministério do Desenvolvimento Agrário"
+  ],
+  [
+   "R$ 975,6 mil",
+   "é a soma das três parcelas previstas no plano de trabalho do termo com a UnB",
+   "MDA, plano de trabalho do TED"
+  ]
+ ],
+ "corpo": [
+  "Segundo o plano de trabalho, soja e milho foram escolhidos por concentrarem o maior volume de pedidos de cobertura do Proagro na agricultura familiar. As áreas-piloto ficam em Sergipe, Alagoas e Bahia, no Nordeste, e no Paraná e em Santa Catarina, no Sul. O sensoriamento remoto deve identificar a cultura, as datas de plantio e colheita e a ocorrência, a data e a intensidade de eventos adversos.",
+  "Ao final, o ministério terá relatórios de satélite, rotinas de processamento, uma matriz com indicadores de alerta e um guia para os técnicos, que serão treinados. A iniciativa continua as regras de março de 2025 para a supervisão dos peritos que comprovam perdas, que já previam imagens de satélite."
+ ],
+ "no_brasil": "Quem tem lavoura no Proagro deve registrar a perda com fotos datadas e com localização, guardar o laudo e comunicar o sinistro ao banco no prazo. Quanto mais o pedido bater com o clima e a imagem da área, menor a chance de travar na análise.",
+ "critica": [
+  {
+   "fonte": "Ministério do Desenvolvimento Agrário",
+   "texto": "Isso ajudará a identificar possíveis inconsistências e a indicar os casos que precisam de análise mais detalhada ou de verificação em campo.",
+   "citacao": true,
+   "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/mda-e-unb-firmam-parceria-para-aprimorar-a-supervisao-do-proagro-na-agricultura-familiar"
+  }
+ ],
+ "para_quem": [
+  "Agricultores familiares com lavoura no Proagro",
+  "Técnicos e peritos que comprovam perdas"
+ ],
+ "nao_e_para": [
+  "Ainda é piloto; as regras do Proagro não mudaram"
+ ],
+ "veredito": "Satélite é aliado de quem perdeu de verdade: dá prova objetiva e acelera o pagamento. O cuidado é não transformar a ferramenta em desculpa para negar cobertura sem vistoria. Prova automática precisa vir com direito de contestar.",
+ "fontes": [
+  {
+   "nome": "Ministério do Desenvolvimento Agrário: MDA e UnB firmam parceria para aprimorar a supervisão do Proagro na agricultura familiar",
+   "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/mda-e-unb-firmam-parceria-para-aprimorar-a-supervisao-do-proagro-na-agricultura-familiar",
+   "data": "19/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Ministério do Desenvolvimento Agrário: plano de trabalho do TED 30879420260080-006875 com a UnB",
+   "url": "https://www.gov.br/mda/pt-br/acesso-a-informacao/convenios-termos-de-cooperacao-e-termos-de-execucao-descentralizada/termos-de-execucao-descentralizada/2026-1/ted-no-30879420260080-006875-celebrado-entre-o-mda-e-a-unb/pt.pdf",
+   "data": "12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Canal Rural: MDA e UnB firmam parceria para reforçar supervisão do Proagro",
+   "url": "https://www.canalrural.com.br/politica/mda-e-unb-firmam-parceria-para-reforcar-supervisao-do-proagro/",
+   "data": "12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 51,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Como o governo vai conferir as perdas cobertas pelo Proagro"
+  },
+  "origem": {
+   "nome": "Ministério do Desenvolvimento Agrário",
+   "url": "https://www.gov.br/mda/pt-br/noticias/2026/12/mda-e-unb-firmam-parceria-para-aprimorar-a-supervisao-do-proagro-na-agricultura-familiar"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 9,
+    "porque": "Piloto com 200 operações que pode mudar a análise de perdas do Proagro"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Proagro e seguro da lavoura financiada da agricultura familiar"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Parceria anunciada em 19/12/2026, com trabalho previsto para 2027"
+   },
+   "comprovacao": {
+    "pontos": 14,
+    "porque": "Nota do ministério e plano de trabalho oficial do termo"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Valor e escopo lidos no plano de trabalho, com orientação ao produtor"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 1
+   },
+   "criterios": [
+    "Utilidade: como comprovar perda (3)",
+    "Documento primário: plano de trabalho (2)",
+    "Ato de quem tem poder: ministério (2)",
+    "Bolso: cobertura do Proagro (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "MDA e UnB firmam parceria para aprimorar a supervisão do Proagro na agricultura familiar",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Proagro",
+  "coleta": "2026-12-26",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "dados lidos na nota do MDA e no plano de trabalho do TED",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data exata de assinatura do termo"
+  },
+  "duplicidade": {
+   "grupo": "Proagro e sensoriamento remoto",
+   "itens": [
+    "TED MDA-UnB"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber como o Proagro vai conferir as perdas da lavoura",
+   "entidades": [
+    "Proagro",
+    "Ministério do Desenvolvimento Agrário",
+    "UnB",
+    "sensoriamento remoto"
+   ],
+   "termos": [
+    "Proagro satélite comprovação de perdas",
+    "Proagro agricultura familiar 2027",
+    "como comprovar perda Proagro"
+   ],
+   "atualizacao": "atualizar com os resultados do piloto"
+  },
+  "agro": {
+   "demanda": "Agricultor com cobertura do Proagro negada por falta de prova pode contestar com laudo, fotos e dados do clima",
+   "prazo": "Prazo de comunicação de perdas ao agente financeiro, conforme o Manual de Crédito Rural",
+   "quem": "Agricultores familiares com lavoura no Proagro"
+  }
+ },
+ "descricao_seo": "MDA e UnB vão usar satélite e dados do clima para conferir perdas do Proagro na agricultura familiar, a partir de soja e milho. Veja como provar a perda.",
+ "instituicao": "Ministério do Desenvolvimento Agrário",
+ "editora": "Ministério do Desenvolvimento Agrário",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota e do plano de trabalho, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: fatos atribuídos ao ministério e ao plano de trabalho; a nota deixa claro que é piloto e que as regras não mudaram; citação literal lida na nota do MDA; orientação genérica de documentação, sem oferecer serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/proagro-mda-unb-satelite-dados-meteorologicos-conferir-perdas-agricultura-familiar-soja-milho-200-operacoes-ted.jpg",
+  "credito": "Georges Michel, A tempestade (c. 1814-30), The Art Institute of Chicago",
+  "alt": "Pintura de Georges Michel: carroça puxada por cavalos atravessa um campo aberto sob nuvens de tempestade, com um moinho ao fundo",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/ff7cae53-a6f6-9965-70e9-7e264ead9265/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/21914"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-26T02:44:28-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-26T02:44:28-03:00"
+}
