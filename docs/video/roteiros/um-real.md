@@ -38,9 +38,8 @@ Dois leitores simulados, um por versão, sem contexto. **Esta versão, já corri
 
 Os dois, sem combinar, apontaram a mesma melhor frase: **"Dono paga aluguel?"**. Se o editor preferir, o vídeo acaba no cadeado abrindo. Os dois também adivinharam a saída antes da virada (linhas 4 e 7): o mistério ainda está fraco.
 
-## Consulta à base (`consultar_base.py`: passou, com 6 pontos fracos)
+## Consulta à base (`consultar_base.py`: passou, com 5 pontos fracos)
 - **R2:** há papel na 1ª frase, e quem age é o vizinho.
-- **R3:** a esperteza é mais do advogado que do produtor.
 - **R7:** da marca dez em diante os problemas pioram, mas um não causa o outro.
 - **R9:** os leitores adivinharam a saída cedo.
 - **R10:** a última frase explica demais.

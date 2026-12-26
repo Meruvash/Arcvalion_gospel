@@ -26,7 +26,7 @@
 | Princípio | Por que entra |
 |---|---|
 | A marca é o **Dr. Pelicioni**, especialista em direito do agronegócio que **resolve o problema do produtor** | é o que atrai o cliente certo; tudo o que foge disso joga fora o que foi construído |
-| **O produtor é o protegido e o esperto.** Quem cai é quem tenta passar a perna nele | esperteza engaja, desde que do lado certo |
+| **O produtor é o protegido, e a esperteza trabalha a favor dele.** Ela pode ser do Dr. Pelicioni: o plano é dele (editor, 24 e 26/12). Quem cai é quem tenta passar a perna no produtor | esperteza engaja, desde que do lado certo |
 | **Sem o Dr. Pelicioni não se resolve.** O produtor tenta sozinho e não consegue | posiciona o especialista. É marca: não há prova de que traga visualização |
 | **Ele age na história. Não explica lei, não aconselha, não oferece serviço**, nem dentro da cena | quem quer conselho procura no Instagram. Também afasta da regra do YouTube (seção 11) |
 | **Base IFNation, com o laço de problemas do Desmontando o Mundo** | escolha do editor em 26/12. Do Desmontando, só a construção, nunca a cópia |
@@ -67,7 +67,7 @@ A trava lê esta tabela (seção 14).
 |---|---|---|---|---|
 | R1 | O assunto é terra, casa, vizinho ou herança. Nunca papel, prazo ou norma | qualquer pessoa entende e vê | Forte | nossos números; mercado brasileiro |
 | R2 | A 1ª frase mostra alguém fazendo ou perdendo algo que se vê, sem termo de lei | no Short a pessoa decide ficar ou passar no começo | Média | Zelva: "Six men ride up to the farm and shoot a man dead" |
-| R3 | Quem assiste torce pelo produtor, e ele é esperto | decisão; e Z02 e Z03, com quem vence pela cabeça, passam de 2 milhões | Decisão | Z02, Z03 |
+| R3 | Quem assiste torce pelo produtor, e a esperteza está do lado dele, seja dele ou do Dr. Pelicioni | decisão; e Z02 e Z03, em que se vence pela cabeça, passam de 2 milhões | Decisão | Z02, Z03 |
 | R4 | Quem engana cai pelo que ele mesmo fez | castigo merecido agrada mais que azar | Decisão | teoria da disposição (Raney e Bryant) |
 | R5 | O produtor tenta sozinho e falha; o Dr. Pelicioni resolve **agindo** | é a marca | Decisão | editor |
 | R6 | Ninguém explica lei, aconselha ou oferece serviço | decisão, e regra do YouTube | Decisão | `checar_persona.py` |
@@ -315,7 +315,8 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 4. Transformo um achado fraco em regra dura.
 5. Copio a forma sem a função: a pergunta final em "Um real".
 6. Conserto a última frase quando o defeito está no começo.
-7. Escrevo mais um arquivo em vez de atualizar este.
+7. Estico uma fala do editor até virar regra que ele não deu: "a esperteza tem que ser do produtor".
+8. Escrevo mais um arquivo em vez de atualizar este.
 
 **Antídoto:** achado novo entra **aqui**, com força e porquê, e risca o que ele derruba.
 
