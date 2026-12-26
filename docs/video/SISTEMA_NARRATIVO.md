@@ -27,6 +27,8 @@
 
 - **O fim fecha a história, não faz graça** (editor, 26/12/2026: "a piada à toa não ficou legal"). A última frase responde a algo plantado no meio.
 
+- **Nada sem origem** (editor, 26/12/2026: "Você está inventando coisa sem parâmetro"): toda batida cita o trecho lido em `PADROES_DE_ATENCAO.md`; copiar a forma só quando ela faz a mesma função na nossa história.
+
 ## O que não copiamos do Desmontando
 Nomes técnicos ("essa é a..."), "Parabéns, você construiu", boneco, tema de obra e a frase de abertura "Se você...".
 

@@ -1,133 +1,159 @@
 {
  "titulo": "E se você alugasse a sua fazenda por um real?",
  "ficcao": true,
- "fim": 76,
+ "fim": 87,
  "falas": [
   {
    "t": 0.0,
    "parte": "cena",
    "quem": "narrador",
-   "fala": "O vizinho ri e joga uma moeda na sua mão, embrulhada num papel.",
-   "imagem": "A moeda voa na nossa direção. Na tela: E se você alugasse a sua fazenda por um real?"
+   "fala": "O vizinho assina um papel, rindo, embrulha uma moeda nele e joga na sua mão.",
+   "imagem": "Close na caneta e no riso; a moeda voa na nossa direção. Na tela: E se você alugasse a sua fazenda por um real?",
+   "origem": "I05: a nota aparece antes da regra"
   },
   {
-   "t": 5.0,
+   "t": 6.0,
    "parte": "regra",
    "quem": "narrador",
-   "fala": "Você acaba de alugar uma fazenda de um milhão por um real por ano.",
-   "imagem": "A câmera sobe: a fazenda inteira atrás de vocês"
+   "fala": "Ele pediu a fazenda emprestada, de graça. Você cobrou um real por ano.",
+   "imagem": "A câmera sobe: a fazenda inteira atrás de vocês",
+   "origem": "I05: a regra em uma frase"
   },
   {
-   "t": 10.5,
-   "parte": "no começo é ótimo",
+   "t": 11.0,
+   "parte": "plano que parece loucura",
    "quem": "narrador",
-   "fala": "No começo, é ótimo. Ele cuida do pasto, e você só põe a moeda no pote.",
-   "imagem": "A moeda, ainda no papel, cai no pote"
+   "fala": "A cidade inteira acha que você ficou doido.",
+   "imagem": "Todos rindo na praça; você pequeno no meio",
+   "origem": "Z03: \"he's going crazy\""
   },
   {
-   "t": 16.5,
+   "t": 14.5,
+   "parte": "plano que parece loucura",
+   "quem": "narrador",
+   "fala": "Só o seu advogado, o Dr. Pelicioni, não ri. Ele põe um pote vazio na sua mesa.",
+   "imagem": "A moeda cai no pote, ainda no papel",
+   "origem": "Z03: \"pulls a little bottle out of his pocket and smiles\""
+  },
+  {
+   "t": 21.0,
    "parte": "laço 1",
    "quem": "narrador",
-   "fala": "Mas ele solta cem vacas, e a cerca cai.",
-   "imagem": "A cerca deita como dominó"
+   "fala": "O vizinho solta cem vacas, e a cerca cai.",
+   "imagem": "A cerca deita como dominó",
+   "origem": "Desmontando: a saída cria o problema"
   },
   {
-   "t": 20.0,
+   "t": 24.5,
    "parte": "laço 2",
    "quem": "narrador",
-   "fala": "Então ele faz outra, bem alta, com cadeado. Agora ninguém entra. Nem você.",
-   "imagem": "O cadeado fecha na sua cara"
+   "fala": "Então ele levanta outra cerca, bem alta, com cadeado. Agora ninguém entra. Nem você.",
+   "imagem": "O cadeado fecha na sua cara",
+   "origem": "Desmontando"
   },
   {
-   "t": 25.0,
-   "parte": "laço 3",
-   "quem": "produtor",
-   "fala": "Então você grita da estrada: Um real, vizinho!",
-   "imagem": "Você, pequeno, do lado de fora"
-  },
-  {
-   "t": 28.0,
-   "parte": "laço 3",
-   "quem": "narrador",
-   "fala": "A moeda voa por cima da cerca, embrulhada. Mais uma no pote.",
-   "imagem": "Gira no ar e cai no pote"
-  },
-  {
-   "t": 32.5,
-   "parte": "laço 4",
-   "quem": "narrador",
-   "fala": "Mas lá dentro sobe uma casa. Mais uma no pote. Depois um silo. Mais uma no pote.",
-   "imagem": "Cada obra sobe e a sombra cobre você; o pote enche"
-  },
-  {
-   "t": 39.0,
-   "parte": "laço 4",
-   "quem": "narrador",
-   "fala": "Até que ele pinta o nome dele na porteira.",
-   "imagem": "A tinta escorre por cima do seu nome"
-  },
-  {
-   "t": 42.5,
-   "parte": "laço 5",
+   "t": 30.0,
+   "parte": "perigo anunciado",
    "quem": "vizinho",
-   "fala": "No ano quinze, ele vai à Justiça: Moro aqui há quinze anos. É tudo meu!",
-   "imagem": "O dedo dele batendo na mesa"
+   "fala": "Na porteira, ele faz uma marca por ano: Quinze marcas, e a terra é minha!",
+   "imagem": "A faca corta a madeira",
+   "origem": "I04: \"In June, 20,000 people...\""
   },
   {
-   "t": 48.5,
+   "t": 36.0,
+   "parte": "ação estranha",
+   "quem": "produtor",
+   "fala": "E você? Você só grita da estrada: Um real, vizinho!",
+   "imagem": "Você, pequeno, do lado de fora",
+   "origem": "Z02: faz o que ninguém entende"
+  },
+  {
+   "t": 40.0,
+   "parte": "contagem",
+   "quem": "narrador",
+   "fala": "Por um real, ele paga rindo. Mais uma no pote.",
+   "imagem": "A moeda gira no ar, no papel, e cai no pote",
+   "origem": "Desmontando: refrão"
+  },
+  {
+   "t": 44.0,
+   "parte": "contagem",
+   "quem": "narrador",
+   "fala": "Dez marcas. Ele fecha o rio, e o seu gado fica sem água. Mais uma no pote.",
+   "imagem": "A represa sobe; o seu gado parado no barro seco",
+   "origem": "Desmontando: cada volta custa mais caro"
+  },
+  {
+   "t": 50.5,
+   "parte": "contagem",
+   "quem": "narrador",
+   "fala": "Quatorze marcas. Ele pinta o nome dele na porteira. Na cidade, ninguém mais lembra que a terra é sua.",
+   "imagem": "A tinta escorre por cima do seu nome; as pessoas cumprimentam o vizinho, não você",
+   "origem": "Z01: \"five down, one left\""
+  },
+  {
+   "t": 58.0,
+   "parte": "clímax público",
+   "quem": "vizinho",
+   "fala": "Quinze. Ele vai à Justiça: Moro aqui há quinze anos. É tudo meu!",
+   "imagem": "O dedo dele batendo na mesa",
+   "origem": "IFNation: clímax com todos olhando"
+  },
+  {
+   "t": 63.0,
    "parte": "tenta sozinho",
    "quem": "narrador",
-   "fala": "Então você põe o pote na mesa do juiz.",
-   "imagem": "O pote parece minúsculo na sala"
-  },
-  {
-   "t": 52.0,
-   "parte": "piora",
-   "quem": "vizinho",
-   "fala": "O vizinho gargalha: Moeda não tem nome!",
-   "imagem": "A sala ri junto. O juiz pega o martelo"
-  },
-  {
-   "t": 54.5,
-   "parte": "virada",
-   "quem": "narrador",
-   "fala": "Mas o Dr. Pelicioni, seu advogado, não olha para a moeda. Ele desamassa o papel.",
-   "imagem": "Silêncio. Só o barulho do papel"
-  },
-  {
-   "t": 60.5,
-   "parte": "virada",
-   "quem": "narrador",
-   "fala": "Aluguel do ano um, pago. Com a assinatura do vizinho. Ano dois. Ano três. Ano quinze.",
-   "imagem": "A mesma letra, a mesma assinatura, papel sobre papel"
+   "fala": "Você põe o pote na mesa do juiz.",
+   "imagem": "O pote parece minúsculo na sala",
+   "origem": "Z02: o dia marcado chega"
   },
   {
    "t": 66.5,
+   "parte": "piora",
+   "quem": "vizinho",
+   "fala": "O vizinho gargalha: Moeda não tem nome!",
+   "imagem": "A sala ri junto. O juiz pega o martelo",
+   "origem": "Z01: \"The killer laughs\""
+  },
+  {
+   "t": 69.0,
+   "parte": "virada",
+   "quem": "narrador",
+   "fala": "Mas o Dr. Pelicioni não olha para a moeda. Ele desamassa o papel.",
+   "imagem": "Silêncio. Só o barulho do papel",
+   "origem": "I05: o objeto comum guarda a resposta"
+  },
+  {
+   "t": 74.5,
+   "parte": "virada",
+   "quem": "narrador",
+   "fala": "Aluguel do ano um, pago. Assinado: o vizinho. Ano dois. Ano três. Ano quinze.",
+   "imagem": "A mesma assinatura, papel sobre papel",
+   "origem": "I05: \"Forty-one tally marks\""
+  },
+  {
+   "t": 80.0,
    "parte": "virada",
    "quem": "Dr. Pelicioni",
    "fala": "Dono paga aluguel?",
-   "imagem": "Ele vira o papel para o vizinho"
+   "imagem": "Ele vira o papel para o vizinho",
+   "origem": "I05: uma pergunta decide tudo"
   },
   {
-   "t": 68.0,
-   "parte": "resposta",
+   "t": 81.5,
+   "parte": "queda",
    "quem": "narrador",
-   "fala": "O vizinho não responde.",
-   "imagem": "O riso some; ele olha para a própria assinatura"
+   "fala": "O riso acaba. O cadeado abre.",
+   "imagem": "O rosto dele; o cadeado cai no chão",
+   "origem": "Z02: os cães lambem quem iam matar"
   },
   {
-   "t": 70.0,
-   "parte": "volta ao começo",
+   "t": 84.0,
+   "parte": "última frase muda a história",
    "quem": "narrador",
-   "fala": "O cadeado abre.",
-   "imagem": "O cadeado cai na lama. Silêncio"
-  },
-  {
-   "t": 72.0,
-   "parte": "volta ao começo",
-   "quem": "narrador",
-   "fala": "E, depois de quinze anos, você entra.",
-   "imagem": "Sua mão empurra a porteira; a fazenda inteira se abre, em luz dourada. O pote fica em cima do mourão. Corta"
+   "fala": "Nunca foi pelo real. Era pela assinatura.",
+   "imagem": "O pote cheio na sua mesa, no lugar da primeira cena. Corta",
+   "origem": "Z03: \"The real gold wasn't in the river. It was in selling the tools\""
   }
  ]
 }

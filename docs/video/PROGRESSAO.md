@@ -27,3 +27,4 @@ Cada etapa de estudo termina com um roteiro na mão do editor. Mesma história s
 | 13 | Volta à ideia escolhida, com o piso aplicado | `roteiros/um-real.md` | produtor protegido, plano escondido do advogado, cobrança que piora | a preencher |
 | 14 | Como criadores de sucesso usam IA (cerca de 40, com conferência) | `ARQUITETURA_22.md`, `ANCORA_DESMONTANDO.md` e um rascunho no molde novo | parte do que já funciona em português, no nosso formato | a preencher |
 | 15 | Base IFNation com o laço do Desmontando | `SISTEMA_NARRATIVO.md` e `roteiros/um-real.md` refeito | cada solução cria o próximo problema; o bordão esconde a saída | a preencher |
+| 16 | Finais e laços relidos no Zelva, IFNation, Desmontando e Jenny; psicologia da atenção | `PADROES_DE_ATENCAO.md` e `roteiros/um-real.md` refeito | cada batida cita de onde veio; o perigo é anunciado e contado; o aluguel de um real ganha motivo | a preencher |
