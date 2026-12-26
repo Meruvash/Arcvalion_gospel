@@ -1,0 +1,194 @@
+{
+ "slug": "incendio-lar-idosos-porto-belo-sc-14-mortos-lirio-do-campo-alvara-regular-fiscalizacao-ilpi-como-escolher",
+ "data": "2026-12-26",
+ "categoria": "familia-e-valores",
+ "status": "publicado",
+ "manchete": true,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Incêndio em lar de idosos mata 14 em Porto Belo (SC); casa tinha alvará, diz prefeitura",
+ "lide": "Catorze pessoas, a maioria idosos moradores, morreram no incêndio da casa de repouso Lírio do Campo, em Porto Belo, no litoral norte de Santa Catarina, na noite de sexta-feira (25). Sete foram levadas a hospitais. A prefeitura e os bombeiros disseram que o local tinha os alvarás em dia, informou a Agência Brasil.",
+ "por_que_importa": "Muitas famílias confiam pais e avós a casas de repouso. A tragédia mostra que alvará não basta: estrutura, plano de fuga e equipe treinada fazem a diferença quando todos os moradores têm dificuldade de andar.",
+ "numeros": [
+  [
+   "24",
+   "pessoas estavam na casa no momento do incêndio, todas com algum grau de limitação de mobilidade, segundo os bombeiros",
+   "Agência Brasil"
+  ],
+  [
+   "10 minutos",
+   "foi o tempo até a primeira viatura chegar; o fogo já tinha tomado os 240 metros quadrados do imóvel",
+   "Agência Brasil"
+  ]
+ ],
+ "corpo": [
+  "Segundo o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, o fogo se espalhou muito rápido: a casa era de alvenaria, mas tinha forro de PVC, telhado de madeira e cilindros de oxigênio usados no tratamento dos idosos. Um vizinho entrou várias vezes e ajudou a tirar cerca de cinco pessoas; ele teve queimaduras e está bem, segundo os bombeiros.",
+  "O prefeito Joel Lucinda disse que a casa funcionava havia 13 anos, para até 30 pessoas, sem registro de denúncias, e passou por vistoria com o Ministério Público em fevereiro e pela Vigilância Sanitária em setembro. A causa será apurada por bombeiros e Polícia Científica, com prazo de 30 dias. O presidente Lula prometeu fiscalizar casas de repouso em todo o país."
+ ],
+ "no_brasil": "Quem tem parente em casa de repouso pode pedir para ver o alvará sanitário e o dos bombeiros, perguntar pelo plano de saída de emergência e pelo treinamento da equipe à noite. As regras de funcionamento estão na RDC 502/2021 da Anvisa; denúncias vão à Vigilância Sanitária e ao Ministério Público.",
+ "critica": [
+  {
+   "fonte": "Tenente-coronel Silva Martins, do Corpo de Bombeiros de SC, à Agência Brasil",
+   "texto": "Por se tratar dessa estrutura de acolhimento, de cuidado com os idosos, havia também aqueles cilindros de oxigenoterapia. Então o oxigênio, como combustível, acaba acelerando também",
+   "citacao": true,
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo"
+  },
+  {
+   "fonte": "Luiz Inácio Lula da Silva, presidente, à Agência Brasil",
+   "texto": "Uma coisa que temos que começar a fazer é vistoriar todas as casas de repouso que existem no Brasil para saber se elas estão atendendo aquilo que diz o Estatuto do Idoso e a Anvisa",
+   "citacao": true,
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao"
+  }
+ ],
+ "para_quem": [
+  "Famílias com pais ou avós em casas de repouso",
+  "Igrejas e ministérios que visitam idosos"
+ ],
+ "nao_e_para": [
+  "A causa do incêndio ainda não foi apontada"
+ ],
+ "veredito": "Honrar pai e mãe inclui saber onde e como eles vivem os últimos anos. Papel em dia não substitui segurança de verdade, e a fiscalização prometida precisa sair do discurso. Que as famílias de Porto Belo sejam consoladas e que a perícia diga com clareza o que falhou.",
+ "fontes": [
+  {
+   "nome": "Anvisa: Instituições de Longa Permanência para Idosos (RDC 502/2021)",
+   "url": "https://www.gov.br/anvisa/pt-br/assuntos/servicosdesaude/instituicoes-de-longa-permanencia-para-idosos",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc",
+   "data": "26/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Agência Brasil: Casa de idosos em Porto Belo estava com alvará regular, diz prefeitura",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura",
+   "data": "26/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Agência Brasil: Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo",
+   "data": "26/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Agência Brasil: Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
+   "data": "26/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 72,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Segurança dos idosos em casas de repouso após tragédia com 14 mortos"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/incendio-em-lar-de-idosos-deixa-14-mortos-em-porto-belo-sc"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 18,
+    "porque": "14 mortos numa casa de repouso e anúncio de fiscalização nacional pelo presidente"
+   },
+   "afinidade": {
+    "pontos": 15,
+    "porque": "Cuidado com pais e avós, dever da família cristã"
+   },
+   "atualidade": {
+    "pontos": 20,
+    "porque": "Incêndio na noite de 25/12 e coletiva das autoridades em 26/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Falas de bombeiros, prefeito e presidente reportadas pela Agência Brasil e norma da Anvisa"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Guia do que a família deve checar numa casa de repouso"
+   }
+  },
+  "publico": {
+   "pontos": 14,
+   "eixos": {
+    "valor": 5,
+    "viral": 6,
+    "cristao": 3
+   },
+   "criterios": [
+    "Gatilho: tragédia com idosos (3)",
+    "Utilidade: o que checar na casa de repouso (3)",
+    "Família: honrar pai e mãe (3)",
+    "Ato de quem tem poder: fiscalização prometida (2)",
+    "Herói: vizinho que salvou cinco (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Incêndio em lar de idosos deixa 14 mortos em Porto Belo (SC)",
+  "nucleo": "A - Brasil",
+  "categoria": "Família / Idosos",
+  "coleta": "2026-12-26",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "números e falas das autoridades na coletiva, relatados pela Agência Brasil; norma conferida no site da Anvisa",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa do incêndio, identidade das vítimas e se a casa tinha plano de emergência"
+  },
+  "duplicidade": {
+   "grupo": "Incêndio em Porto Belo",
+   "itens": [
+    "Casa de repouso Lírio do Campo"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber o que aconteceu no incêndio do lar de idosos em Porto Belo e como checar uma casa de repouso",
+   "entidades": [
+    "Porto Belo",
+    "Lírio do Campo",
+    "Corpo de Bombeiros de Santa Catarina",
+    "Anvisa",
+    "RDC 502/2021"
+   ],
+   "termos": [
+    "incêndio lar de idosos Porto Belo",
+    "casa de repouso Lírio do Campo",
+    "como escolher casa de repouso segura"
+   ],
+   "atualizacao": "atualizar com a causa apontada pela perícia"
+  }
+ },
+ "descricao_seo": "Incêndio na casa de repouso Lírio do Campo, em Porto Belo (SC), mata 14; local tinha alvará, diz prefeitura. Veja o que checar numa casa de idosos.",
+ "instituicao": "Corpo de Bombeiros Militar de Santa Catarina",
+ "editora": "Corpo de Bombeiros Militar de Santa Catarina",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das reportagens e da norma, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: nenhum culpado apontado; causa tratada como em apuração; responsáveis pela casa não nomeados; o nome do vizinho, citado só pela imprensa local, foi omitido; falas literais lidas na Agência Brasil. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/incendio-lar-idosos-porto-belo-sc-14-mortos-lirio-do-campo-alvara-regular-fiscalizacao-ilpi-como-escolher.jpg",
+  "credito": "Foto: Agência Brasil",
+  "alt": "Autoridades de Porto Belo e do Corpo de Bombeiros de Santa Catarina em entrevista coletiva sobre o incêndio",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/SRFMiBSIP1Pcmrjl25p7wUVp8M4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/coletiva.jpg?itok=08lgAFaL",
+  "pagina": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-idosos-em-porto-belo-estava-com-alvara-regular-diz-prefeitura"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-26T14:49:23-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-26T14:49:23-03:00"
+}
