@@ -1,0 +1,173 @@
+{
+ "slug": "pronaf-credito-casa-rural-triplica-1-5-bilhao-143-mil-contratos-julho-novembro-2026-nordeste-residencias-rurais-sicor",
+ "data": "2026-12-26",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Crédito do Pronaf para a casa do agricultor triplica e chega a 143 mil contratos",
+ "lide": "O crédito rural de investimento em residências rurais somou R$ 1,51 bilhão de julho a novembro de 2026, contra R$ 499 milhões no mesmo período de 2025, mostram dados do Banco Central levantados pelo portal. Quase tudo veio do Pronaf, e os contratos dobraram, de 72,5 mil para 143,4 mil, com o Nordeste à frente.",
+ "por_que_importa": "Num ano de crédito rural em queda, a linha que financia a casa da família no campo foi na direção contrária. Moradia digna pode ajudar a manter os filhos na roça e a família unida perto da terra.",
+ "numeros": [
+  [
+   "R$ 1,49 bilhão",
+   "saíram pelo Pronaf para residências rurais, ante R$ 461 milhões em 2025",
+   "Banco Central, Sicor"
+  ],
+  [
+   "R$ 10,5 mil",
+   "é o valor médio aproximado por contrato em 2026",
+   "cálculo do portal com dados do Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma, para os 26 estados e o Distrito Federal, as operações de investimento no item residências rurais registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. A Bahia liderou, com R$ 233,5 milhões e 27 mil contratos, seguida de Minas Gerais, com R$ 187 milhões, e Piauí, com R$ 143,5 milhões.",
+  "Ceará, Pernambuco, Paraíba e Maranhão vieram logo atrás, todos acima de R$ 115 milhões. No resto do investimento rural, o movimento foi de queda: o total recuou 14,5% no período, com tratores, máquinas e armazéns em baixa. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "O agricultor familiar que quer reformar ou ampliar a casa da propriedade pode procurar o banco com o CAF em dia e o projeto técnico da assistência técnica. As condições de valor e prazo dependem da linha do Pronaf e do Manual de Crédito Rural.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O investimento em residências rurais passou de R$ 499 milhões em julho a novembro de 2025 para R$ 1,51 bilhão no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Agricultores familiares que querem reformar a casa",
+  "Técnicos de assistência rural"
+ ],
+ "nao_e_para": [
+  "Os dados não dizem quantas casas foram construídas ou reformadas"
+ ],
+ "veredito": "É das melhores notícias do crédito rural deste ano: dinheiro chegando ao lar da família do campo, sobretudo no Nordeste. Casa boa é raiz; que a linha siga forte e chegue também ao Norte.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 55,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito do Pronaf para a moradia da família rural na safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "143 mil contratos e R$ 1,5 bilhão para casas de agricultores familiares"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Família do campo e crédito do Pronaf"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados de julho a novembro de 2026, consultados em 26/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 9,
+    "porque": "Levantamento próprio, não publicado por outro veículo"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 3
+   },
+   "criterios": [
+    "Família e lar (3)",
+    "Números concretos: triplica (3)",
+    "Documento primário: dados do BC (2)",
+    "Utilidade: como pedir (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, investimento por item em todos os estados",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-26",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado; um mês da Paraíba, que falhou na primeira consulta, foi baixado de novo",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa do salto; não atribuímos a programa ou governo sem fonte"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Investimento em residências rurais"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se o Pronaf financia a casa do agricultor familiar",
+   "entidades": [
+    "Pronaf",
+    "Banco Central",
+    "Sicor",
+    "Nordeste"
+   ],
+   "termos": [
+    "Pronaf reforma casa rural",
+    "crédito residência rural agricultor familiar",
+    "Pronaf moradia 2026"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Agricultor familiar que quer financiar a reforma da casa pelo Pronaf precisa de CAF e projeto técnico",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Agricultores familiares de todo o país"
+  }
+ },
+ "descricao_seo": "Crédito do Pronaf para residências rurais triplica, de R$ 499 mi para R$ 1,5 bi, e chega a 143 mil contratos de julho a novembro, mostram dados do BC.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; nenhuma causa atribuída a governo; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pronaf-credito-casa-rural-triplica-1-5-bilhao-143-mil-contratos-julho-novembro-2026-nordeste-residencias-rurais-sicor.jpg",
+  "credito": "Meindert Hobbema, Paisagem arborizada com casa de campo e cavaleiro (1663), The Art Institute of Chicago",
+  "alt": "Pintura de Meindert Hobbema: casa de campo de telhado vermelho entre árvores altas, com um cavaleiro na estrada de terra",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/b68961a6-eed0-da9d-2196-fe5732503064/full/843,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/4770"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-26T16:07:36-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-26T16:07:36-03:00"
+}
