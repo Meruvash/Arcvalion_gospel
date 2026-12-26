@@ -1,0 +1,174 @@
+{
+ "slug": "funrural-produtor-pessoa-fisica-escolhe-em-janeiro-folha-ou-comercializacao-opcao-irretratavel-ano-2027-lei-13606",
+ "data": "2026-12-26",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Funrural: produtor pessoa física escolhe em janeiro se paga sobre a venda ou sobre a folha",
+ "lide": "O produtor rural pessoa física que tem empregados decide em janeiro de 2027 se a contribuição previdenciária, o Funrural, será calculada sobre a receita da venda da produção ou sobre a folha de salários. A escolha é feita com o pagamento da contribuição de janeiro e vale para o ano inteiro, sem volta, pela Lei 13.606/2018.",
+ "por_que_importa": "A conta muda muito de uma fazenda para outra. Quem fatura muito e tem poucos empregados pode pagar menos pela folha; quem tem folha grande e venda pequena, pela comercialização. Errar a escolha custa o ano todo.",
+ "numeros": [
+  [
+   "0,2%",
+   "sobre a venda da produção continua indo para o Senar, qualquer que seja a escolha",
+   "CNA, Sistema Faesc/Senar"
+  ],
+  [
+   "12 meses",
+   "é o tempo em que a opção não pode ser mudada: ela vale para todo o ano-calendário",
+   "CNA, Sistema Faesc/Senar"
+  ]
+ ],
+ "corpo": [
+  "A possibilidade de escolha está no parágrafo 13 do artigo 25 da Lei 8.212/1991, incluído pela Lei 13.606/2018. Quem opta pela folha manifesta a escolha pagando, por Darf, a contribuição sobre a folha relativa a janeiro, com as informações prestadas no eSocial. Quem começa a atividade no meio do ano escolhe na primeira competência depois do início.",
+  "Quem opta pela folha deve apresentar uma declaração à empresa compradora sempre que vender a produção, para que o Funrural não seja descontado na nota. Sem a opção, o recolhimento segue sobre a comercialização do mês, com pagamento até o dia 20 do mês seguinte, segundo o Senar de Santa Catarina."
+ ],
+ "no_brasil": "Antes de janeiro, faça as contas com o contador ou o sindicato rural, com o faturamento e a folha previstos para 2027. O Sistema Faesc/Senar oferece um simulador gratuito na internet para comparar as duas formas.",
+ "critica": [
+  {
+   "fonte": "Emerson Cardozo Gava, coordenador de arrecadação do Senar/SC, segundo a CNA",
+   "texto": "A opção escolhida é irretratável e vale para todo o ano-calendário, e a contribuição ao Senar continua calculada sobre a venda da produção.",
+   "citacao": false,
+   "url": "https://cnabrasil.org.br/noticias/produtor-rural-pessoa-fisica-deve-definir-em-janeiro-forma-de-recolhimento-do-funrural"
+  }
+ ],
+ "para_quem": [
+  "Produtores rurais pessoa física com empregados",
+  "Contadores e sindicatos rurais"
+ ],
+ "nao_e_para": [
+  "Produtor pessoa jurídica e segurado especial sem empregados"
+ ],
+ "veredito": "É uma das poucas escolhas tributárias que está nas mãos do produtor, e vale a pena fazer a conta em vez de deixar no automático. Janeiro é o mês de sentar com os números: a decisão errada não tem conserto até 2028.",
+ "fontes": [
+  {
+   "nome": "Senado Federal, legislação: Lei 13.606/2018",
+   "url": "https://normas.leg.br/?urn=urn:lex:br:federal:lei:2018-01-09;13606",
+   "data": "09/01/2018",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "CNA: Produtor rural pessoa física deve definir em janeiro forma de recolhimento do Funrural",
+   "url": "https://cnabrasil.org.br/noticias/produtor-rural-pessoa-fisica-deve-definir-em-janeiro-forma-de-recolhimento-do-funrural",
+   "data": "11/11/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 54,
+  "trilha": "atemporal",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Escolha anual da base do Funrural pelo produtor pessoa física"
+  },
+  "origem": {
+   "nome": "CNA",
+   "url": "https://cnabrasil.org.br/noticias/produtor-rural-pessoa-fisica-deve-definir-em-janeiro-forma-de-recolhimento-do-funrural"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Alcança todo produtor pessoa física com empregados, em todo o país"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Funrural, tributo central na conta do produtor"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "A escolha vence com o pagamento de janeiro de 2027, a poucos dias"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Lei 13.606/2018 e orientação do Senar publicada pela CNA"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Guia prático do que fazer antes de janeiro"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 7,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Utilidade: como escolher (3)",
+    "Prazo concreto: janeiro (3)",
+    "Bolso: tributo (3)",
+    "Documento primário: lei (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Produtor rural pessoa física deve definir em janeiro forma de recolhimento do Funrural",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Tributos",
+  "coleta": "2026-12-26",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "regra conferida na orientação do Senar/SC publicada pela CNA e na Lei 13.606/2018",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "alíquotas de 2027, que não citamos por terem mudado com a legislação recente"
+  },
+  "duplicidade": {
+   "grupo": "Funrural",
+   "itens": [
+    "Opção anual pela folha"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-11-14-funrural-stf-inconstitucional-antes-2018-produtor-o-que-muda"
+  },
+  "seo": {
+   "intencao": "saber como escolher entre Funrural sobre a venda ou sobre a folha",
+   "entidades": [
+    "Funrural",
+    "Lei 13.606/2018",
+    "Lei 8.212/1991",
+    "Senar",
+    "eSocial"
+   ],
+   "termos": [
+    "opção Funrural folha de salários janeiro 2027",
+    "Funrural pessoa física comercialização ou folha",
+    "como optar Funrural folha"
+   ],
+   "atualizacao": "repetir a orientação em dezembro de cada ano"
+  },
+  "agro": {
+   "demanda": "Produtor pessoa física com empregados precisa decidir a base do Funrural e, se optar pela folha, avisar os compradores por declaração",
+   "prazo": "Pagamento da contribuição de janeiro de 2027, em fevereiro",
+   "quem": "Produtores rurais pessoa física empregadores"
+  }
+ },
+ "descricao_seo": "Produtor rural pessoa física escolhe em janeiro se o Funrural incide sobre a venda ou sobre a folha, e a opção vale o ano todo. Veja como fazer.",
+ "instituicao": "Senar",
+ "editora": "Confederação da Agricultura e Pecuária do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da orientação do Senar e da lei, organização das regras e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: regra atribuída à lei e à orientação do Senar/SC; nenhuma alíquota previdenciária citada para não induzir a erro; a fala do coordenador vai sem aspas, como resumo; orientação de procurar contador ou sindicato, sem oferecer serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/funrural-produtor-pessoa-fisica-escolhe-em-janeiro-folha-ou-comercializacao-opcao-irretratavel-ano-2027-lei-13606.jpg",
+  "credito": "Jean-François Millet, Camponeses indo para o trabalho (gravura, 1863), The Art Institute of Chicago",
+  "alt": "Gravura de Jean-François Millet: um casal de camponeses caminha pelo campo, ele com um forcado no ombro e ela com um cesto",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/e107534f-f556-38fc-4344-4484c582d2d3/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/7733"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-26T02:36:09-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-26T02:36:09-03:00"
+}
