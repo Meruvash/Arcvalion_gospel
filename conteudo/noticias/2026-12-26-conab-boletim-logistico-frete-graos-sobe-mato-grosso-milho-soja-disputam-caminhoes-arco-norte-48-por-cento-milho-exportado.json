@@ -1,0 +1,174 @@
+{
+ "slug": "conab-boletim-logistico-frete-graos-sobe-mato-grosso-milho-soja-disputam-caminhoes-arco-norte-48-por-cento-milho-exportado",
+ "data": "2026-12-26",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Frete de grãos sobe em Mato Grosso com milho e soja disputando caminhões, diz Conab",
+ "lide": "O frete rodoviário de grãos subiu em todas as rotas analisadas em Mato Grosso em novembro, com altas de 2,17% a 11,11%, porque o milho ainda armazenado disputa caminhões com a preparação dos armazéns para a soja, informou a Conab no Boletim Logístico divulgado na quarta-feira (23).",
+ "por_que_importa": "Frete caro sai do bolso do produtor, descontado no preço do grão na porta da fazenda. A Conab não espera queda antes do fim do primeiro trimestre de 2027, quando passa o pico da colheita da soja.",
+ "numeros": [
+  [
+   "48,1%",
+   "do milho exportado de janeiro a novembro saiu pelos portos do Arco Norte, contra 31,8% por Santos",
+   "Conab"
+  ],
+  [
+   "36,2 milhões de toneladas",
+   "de fertilizantes importados até novembro, 10,1 milhões delas pelo Arco Norte",
+   "Conab"
+  ]
+ ],
+ "corpo": [
+  "Em Mato Grosso do Sul, 12 das 17 rotas subiram, e no Distrito Federal todas encareceram, com a disputa entre o escoamento de grãos e a chegada de insumos para o plantio. Em São Paulo, o frete médio até Santos avançou 1,52%, para R$ 167,25 por tonelada. Minas Gerais, Bahia e Maranhão tiveram queda ou estabilidade, com entressafra e menos grão para transportar.",
+  "As exportações de milho somaram 32,2 milhões de toneladas até novembro, e as de soja, 110,3 milhões. O Arco Norte respondeu por 37,23% dos embarques de soja. Barcarena (PA) e Santarém (PA) ganharam participação no milho, segundo a Conab."
+ ],
+ "no_brasil": "Para Rondônia, que escoa grãos pelo rio Madeira rumo aos portos do Arco Norte, o recado é planejar a venda e o transporte da soja com antecedência: o frete deve seguir alto até março, segundo a projeção da Conab para Mato Grosso.",
+ "critica": [
+  {
+   "fonte": "Thomé Guth, superintendente de Logística Operacional da Conab",
+   "texto": "não se espera uma reversão do quadro e um recuo de preços dos fretes rodoviários antes do encerramento no primeiro trimestre de 2027",
+   "citacao": true,
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/alta-demanda-por-caminhoes-pressiona-fretes-rodoviarios-em-importantes-estados-produtores-em-novembro"
+  }
+ ],
+ "para_quem": [
+  "Produtores de soja e milho do Centro-Oeste e de Rondônia",
+  "Cooperativas e transportadores de grãos"
+ ],
+ "nao_e_para": [
+  "O boletim não traz rotas de Rondônia"
+ ],
+ "veredito": "Quando o frete come a margem, o produtor do interior paga a conta da logística que o país não resolveu. O Arco Norte cresce e ajuda, mas estrada e hidrovia precisam acompanhar a safra, não correr atrás dela.",
+ "fontes": [
+  {
+   "nome": "Conab: Alta demanda por caminhões pressiona fretes rodoviários em importantes estados produtores em novembro",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/alta-demanda-por-caminhoes-pressiona-fretes-rodoviarios-em-importantes-estados-produtores-em-novembro",
+   "data": "23/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Conab: Boletim Logístico",
+   "url": "https://www.gov.br/conab/pt-br/atuacao/logistica/boletim-logistico",
+   "data": "23/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Custo do frete e escoamento da safra de grãos"
+  },
+  "origem": {
+   "nome": "Conab",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/alta-demanda-por-caminhoes-pressiona-fretes-rodoviarios-em-importantes-estados-produtores-em-novembro"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Frete mais caro nas principais rotas de grãos do Centro-Oeste"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Custo de escoamento que pesa no preço recebido pelo produtor"
+   },
+   "atualidade": {
+    "pontos": 14,
+    "porque": "Boletim de 23/12/2026 com dados de novembro, às vésperas da colheita da soja em fevereiro"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Boletim e nota oficial da Conab"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Leitura do boletim para o produtor de Rondônia"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 1
+   },
+   "criterios": [
+    "Bolso: frete mais caro (3)",
+    "Documento primário: boletim da Conab (2)",
+    "Números concretos: até 11,11% (2)",
+    "Perto de casa: Arco Norte (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Alta demanda por caminhões pressiona fretes rodoviários em importantes estados produtores em novembro",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Logística",
+  "coleta": "2026-12-26",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "dados e frase lidos na nota oficial da Conab",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "fretes em rotas de Rondônia, não analisadas no boletim"
+  },
+  "duplicidade": {
+   "grupo": "Logística de grãos",
+   "itens": [
+    "Boletim Logístico dezembro/2026"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se o frete de grãos vai subir na colheita da soja",
+   "entidades": [
+    "Conab",
+    "Boletim Logístico",
+    "Arco Norte",
+    "Mato Grosso",
+    "Thomé Guth"
+   ],
+   "termos": [
+    "frete grãos Mato Grosso dezembro 2026",
+    "frete soja colheita 2027",
+    "Arco Norte exportação milho"
+   ],
+   "atualizacao": "atualizar com o boletim de janeiro"
+  },
+  "agro": {
+   "demanda": "Produtor que vende soja com entrega na colheita precisa conferir quem paga o frete no contrato",
+   "prazo": "Colheita da soja, com pico em fevereiro e março de 2027",
+   "quem": "Produtores de soja e milho do Centro-Oeste e de Rondônia"
+  }
+ },
+ "descricao_seo": "Frete de grãos sobe até 11% em Mato Grosso com milho e soja disputando caminhões, e a Conab não vê queda antes de março. Veja os números.",
+ "instituicao": "Companhia Nacional de Abastecimento",
+ "editora": "Companhia Nacional de Abastecimento",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota da Conab, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números e projeções atribuídos à Conab; a referência ao rio Madeira é fato geográfico, sem dado de frete atribuído a Rondônia; citação literal lida na nota da Conab. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/conab-boletim-logistico-frete-graos-sobe-mato-grosso-milho-soja-disputam-caminhoes-arco-norte-48-por-cento-milho-exportado.jpg",
+  "credito": "Jules Dupré, Na estrada (1856), The Art Institute of Chicago",
+  "alt": "Pintura de Jules Dupré: carroça carregada, puxada por cavalos e empurrada por um homem, sobe uma estrada de terra sob nuvens",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/e0d8a305-15b0-bdcd-1e83-06d8594a2f7e/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/890"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-26T02:33:39-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-26T02:33:39-03:00"
+}
