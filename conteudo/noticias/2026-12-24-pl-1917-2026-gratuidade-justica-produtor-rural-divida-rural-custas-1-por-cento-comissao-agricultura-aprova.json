@@ -2,7 +2,7 @@
  "slug": "pl-1917-2026-gratuidade-justica-produtor-rural-divida-rural-custas-1-por-cento-comissao-agricultura-aprova",
  "data": "2026-12-24",
  "categoria": "chamada-agro",
- "status": "publicado",
+ "status": "despublicado",
  "manchete": false,
  "opiniao_forte": true,
  "selo": "Vale acompanhar",
@@ -183,5 +183,13 @@
   "data": "2026-12-24T02:37:52-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-24T02:37:52-03:00"
+ "publicado_em": "2026-12-24T02:37:52-03:00",
+ "historico": [
+  {
+   "data": "2026-12-26T02:30:47-03:00",
+   "acao": "despublicado",
+   "por": "anderson-pelicioni-de-castro",
+   "motivo": "Assunto já publicado em 01/12/2026; a aprovação na comissão virou atualização da nota original."
+  }
+ ]
 }
