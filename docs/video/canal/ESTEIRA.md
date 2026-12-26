@@ -1,4 +1,5 @@
 # Esteira de publicação (26/12/2026)
+**Marca:** a definir pelo editor. O kit "Causos do Seu Jovino" foi inventado pelo agente sem perguntar, reprovado e retirado.
 > Editor: "Você vai subir thumbnail, vai escrever descrição, tudo que der para fazer de gestão de social media para colocar um vídeo no ar, você vai fazer."
 
 ## Como o pessoal faz (lido em 26/12/2026)
