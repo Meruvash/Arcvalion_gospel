@@ -100,6 +100,17 @@ R1 e R2 barram a ideia. As outras corrigem o roteiro.
 
 As notas são estimativa minha. A última coluna é sugestão, sem teste.
 
+**Teste da ideia, antes de escrever qualquer fala** (nasceu da auditoria de "Um real", 26/12)
+| Pergunta | De onde vem |
+|---|---|
+| Quem assiste queria viver isso, ou queria muito ver isso dar certo? | IFNation; "Terra pisada" |
+| Alguém do nosso lado **faz** alguma coisa, e a gente vê o plano andar? | Z02: os cães param de rosnar e abanam o rabo |
+| Há vitória antes da perda? | IFNation, 12 de 12; "Terra pisada" |
+| Existe alguém que ele ama ou pode perder? | IFNation; Z08; "Terra pisada": o filho |
+| A virada se entende **olhando**, sem ler nem saber lei? | Z02: os cães lambem o rosto dele |
+
+Um "não" manda de volta para a ideia. Remendar fala não conserta.
+
 **Como gerar:** muitas ideias, uma escolhida (Jenny junta 100 e fica com 1; Paddy Galloway mostra 5 de centenas). Quem escolhe é o editor. Banco de situações: `pesquisa-chuck/MOTORES.md`. O enredo não se repete de um vídeo para outro.
 
 **Não entra:** ensinar alguém a cobrar o produtor; direito previdenciário; mito que já é ditado; ideia que não se desenha em uma imagem.
@@ -123,7 +134,7 @@ As notas são estimativa minha. A última coluna é sugestão, sem teste.
 |---|---|---|
 | 1. Cena | a regra acontece | I06: ele cresce no cinema a cada "desculpa" |
 | 2. Regra | uma frase com "você" | "every time you say sorry, you grow an inch" |
-| 3. No começo é ótimo | o prazer da ideia, **curto** no nosso tamanho | "At first, it's amazing", 12 de 12. Em "Um real" o leitor quis sair aqui |
+| 3. No começo é ótimo | o prazer da ideia, **curto** no nosso tamanho | "At first, it's amazing", 12 de 12. **Não cortar:** em "Um real" cortei por causa de um leitor simulado, e sobrou só perda |
 | 4. Fica maior | a escala cresce aos olhos | escola, cidade, país |
 | 5. O preço | o que era bom cobra | I05: o dinheiro mostra que o amigo mente |
 | 6. Clímax com todos olhando | a hora da verdade | arena, estádio, TV |
@@ -276,7 +287,7 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
              "R9": {"prova": "Ele põe um pote vazio na sua mesa.", "em_parte": "dois leitores adivinharam cedo"}}
 ```
 `python3 tools/video/consultar_base.py roteiro.json` lê as regras deste arquivo e reprova regra sem resposta, prova que não está no roteiro e fala sem `origem`.
-**Ela confere se consultei, não se ficou bom.** Depois dela: `checar_persona.py` e um leitor sem contexto.
+**Ela confere se consultei, não se ficou bom.** "Um real" passou nela e o editor achou muito fraco: citar o trecho não prova que a batida faz o mesmo trabalho. Depois dela: `checar_persona.py` e um leitor sem contexto.
 
 **Comparar duas versões com leitores:** metade lê numa ordem, metade na outra, sem saber qual é a nova. Em 26/12, três de três escolheram a última que leram, e o placar não valeu.
 
@@ -318,7 +329,8 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 5. Copio a forma sem a função: a pergunta final em "Um real".
 6. Conserto a última frase quando o defeito está no começo.
 7. Estico uma fala do editor até virar regra que ele não deu: "a esperteza tem que ser do produtor".
-8. Escrevo mais um arquivo em vez de atualizar este.
+8. Remendo fala por fala o que está errado na ideia. "Um real" teve várias versões e o mesmo defeito.
+9. Escrevo mais um arquivo em vez de atualizar este.
 
 **Antídoto:** achado novo entra **aqui**, com força e porquê, e risca o que ele derruba.
 
@@ -331,7 +343,7 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 - Se o que vale em inglês, em canal grande, vale para 296 inscritos.
 - Os canais estudados deram certo. Quem fez igual e fracassou não aparece.
 
-**Decisões em aberto, do editor:** aprovar "Um real"; cenário rico ou simples; canal novo ou o atual; voz gravada ou clonada; conta no Metricool; os 22 agentes.
+**Decisões em aberto, do editor:** "Um real": refazer a ideia ou guardar; cenário rico ou simples; canal novo ou o atual; voz gravada ou clonada; conta no Metricool; os 22 agentes.
 
 ---
 ## 18. Onde está cada coisa

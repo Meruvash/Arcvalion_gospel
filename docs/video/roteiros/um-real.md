@@ -1,4 +1,4 @@
-# "E se você alugasse a sua fazenda por um real?" (versão pela `BASE.md`, 26/12/2026: aguarda o editor, nada produzido)
+# "E se você alugasse a sua fazenda por um real?" (versão pela `BASE.md`, 26/12/2026: reprovada pelo editor: "ainda está muito fraco"; nada produzido)
 225 palavras, cerca de 89 s. História inventada, dito na descrição. O esperto é o Dr. Pelicioni, a favor do produtor.
 
 | s | Parte | Quem | Fala | O que aparece | De onde vem |
@@ -20,6 +20,18 @@
 | 80 | virada | narrador | Aluguel, ano um. Assinado: o vizinho. Ano dois. Ano três. Ano quinze. | A mesma assinatura, papel sobre papel, cobrindo a mesa | I05: "Forty-one tally marks" |
 | 84,5 | virada | Dr. Pelicioni | Dono paga aluguel? | Ele vira o papel para o vizinho | I05: uma pergunta decide tudo |
 | 86 | fim: a cena do começo volta ao contrário | narrador | O riso acaba. O cadeado abre. | O mesmo rosto do primeiro quadro, agora sério; o cadeado cai no chão. Corta | Jenny: corta na resposta (J38) |
+
+## Auditoria contra as pesquisas (26/12/2026)
+| Erro | No nosso | Na referência |
+|---|---|---|
+| 1. A ideia não dá vontade | ninguém quer alugar a fazenda por um real | "Terra pisada": poder que todo mundo quer |
+| 2. Só perda, nenhuma vitória antes | perde cerca, água, gado e nome | IFNation: "At first, it's amazing", 12 de 12 |
+| 3. Quem conduz é o vilão | o plano do Dr. fica parado num pote por 15 anos | Z02: ele alimenta, lava, e os cães mudam |
+| 4. Ninguém para amar | o dono não tem família nem motivo | Z08, a esposa; "Terra pisada", o filho |
+| 5. A virada é leitura de papel | recibo lido no tribunal; precisa saber da regra dos 15 anos | Z02: os cães lambem o rosto dele |
+| 6. O vilão é burro e o mistério vaza | assina 15 recibos; o pote entrega na 4ª fala | Z03: a garrafa responde com ouro na mão |
+
+**O que se salva:** "Dono paga aluguel?", o cadeado e a contagem na porteira.
 
 ## Leitores (simulados por IA: acham defeito, não provam sucesso)
 **Rodada 1, três leitores:** todos escolheram o texto lido por último (2 a antiga, 1 a nova). Placar descartado; as críticas foram usadas.
