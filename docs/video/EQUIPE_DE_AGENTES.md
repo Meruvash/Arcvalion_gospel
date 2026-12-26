@@ -7,6 +7,8 @@ Pedido do editor (24/12/2026): dar aos agentes funções realmente úteis e mant
 
 **De onde vem:** leitura dos manuais internos de animação do editor (uma função por sessão; um personagem mestre, feito uma vez e usado sempre) e dos papéis de produtor de imagens e de revisor final da skill `impeccable` (`.claude/skills/impeccable/reference/`). Não havia um guia único de agentes; este arquivo reúne o que serve.
 
+**Auditor de roteiro (26/12/2026):** segue a seção 14B da `BASE.md`. Lê a base inteira, responde às 8 perguntas com a frase que prova, e a ferramenta `auditar_historia.py` dá o veredito.
+
 ## 7 regras
 1. **Um mestre por personagem.** Uma ficha aprovada antes de qualquer pose. Toda pose usa a ficha como referência. Ninguém cria outra versão.
 2. **Contrato único.** Um arquivo com história, tempos, nomes dos desenhos, dono de cada um, estilo e erros que não voltam. Tempo e áudio congelados antes de começar.

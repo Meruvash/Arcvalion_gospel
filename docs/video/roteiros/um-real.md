@@ -71,3 +71,9 @@ Finais reprovados pelo editor: "Me aluga outra vez? Dois reais" e "depois de qui
 ## Cuidados
 - **Lei (lida em 25/12/2026):** Código Civil, arts. 1.203, 1.208 e 1.238. Papel assinado é prova forte, não garantia. Arrendamento rural tem regra própria de preço e prazo. Isso vai na descrição, não na fala.
 - "O cadeado abre" não diz o que acontece com a casa e o silo; de propósito, porque obra em terra alheia tem regra própria.
+
+## Auditoria com critério fixo (26/12/2026)
+Às cegas, dois auditores deram 5 e 6 de 8. Depois, com a base lida e a ferramenta, **4 de 8: REPROVA** (corte 7). Essa segunda não foi cega: a base cita este roteiro.
+- **B3:** a virada depende de saber por que recibo de aluguel derruba a posse.
+- **B7:** nada dá certo para o produtor antes da metade.
+- **B6 e B8:** explica prazo em anos; o vizinho só para de rir, não repara nada.

@@ -202,3 +202,12 @@ recebida.
 | imputnet/cobalt (API) | 11.7.1, commit `a636575` (6/4/2026) | Node ≥ 18.17; pnpm 9. Depende de `youtubei.js` **17.0.1** (fixo) e de `isolated-vm` 6 (módulo nativo, compilou no Node 22). PO Token só com `YOUTUBE_SESSION_SERVER`. Cookies são opcionais (`COOKIE_PATH`) e **não** são usados aqui |
 | LuanRT/YouTube.js (`youtubei.js`) | 18.3.0 (23/10/2026) | Usado direto no motor 2. Precisa de `Platform.shim.eval` para os scripts do player |
 | FFmpeg / ffprobe | do sistema | Junção e verificação |
+
+## Só a legenda e os quadros, sem baixar o vídeo (26/12/2026)
+Para estudar muitos vídeos de uma vez. Sem login, cookie nem token. Na pesquisa das novelinhas, 49 vídeos saíram em menos de 3 minutos.
+```
+node tools/video/youtube_baixar/legendas.mjs PASTA ID1 ID2 ...
+python3 tools/video/youtube_baixar/legenda_texto.py PASTA/legendas/ID1.xml --passo 30
+```
+- `PASTA/legendas/ID.xml`: legenda automática do YouTube. Erra nomes e às vezes junta duas pessoas; `>>` marca troca de quem fala.
+- `PASTA/quadros/ID_N.jpg`: as folhas de miniaturas que o próprio YouTube usa na barra de tempo. Servem para ver a imagem, não para medir movimento nem som.

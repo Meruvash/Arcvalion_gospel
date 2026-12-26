@@ -7,12 +7,13 @@
 | Vou fazer | Leio |
 |---|---|
 | Escolher ideia | 1, 2, 4 e 14 |
-| Escrever ou mudar roteiro | 2, 3, 5, 6, 7 e 14 |
+| Escrever ou mudar roteiro | 2, 3, 5, 6, 6B, 7 e 14 |
+| **Auditar** (todo agente auditor) | o documento inteiro; a prova vem em 14B |
 | Desenhar ou animar | 1 e 8 |
 | Gravar voz e som | 9 |
 | Título, capa e publicação | 10 |
 | Ler números | 11 e 13 |
-| Montar agentes | 12 |
+| Montar agentes | 12 e 14B |
 
 **Força da prova**, usada em todo o texto:
 - **Decisão:** o editor mandou. Não precisa de número.
@@ -178,6 +179,45 @@ Dois leitores de teste acharam que explicar depois da melhor frase enfraquece. *
 A graça cai em quem engana. O que as séries do Chuck Lorre ensinam: o público sabe antes; a segunda mentira é pior que a primeira; a palavra que vira fica no fim; o ponto alto é silêncio ou gesto. Detalhe em `MODELO_CHUCK.md`. **Piada que não nasce da história não entra.**
 
 ---
+## 6B. As novelinhas de IA (pesquisa de 26/12/2026)
+Pedido do editor: descobrir o que há nas novelinhas que o brasileiro consome. Lidas mais de 70 histórias, comparando vídeos do **mesmo canal**. Dados e trechos: `pesquisa-novelinhas/LEITURAS.md`.
+
+### O achado principal: o formato dá o piso
+**O Fazendeiro Raiz** nasceu em 1/11/2026 e tem 237 mil inscritos. Nos 48 Shorts mais recentes, 46 mostram o número: mediana de 526 mil, **o pior com 56 mil**, o melhor com 11 milhões. Todos contam a mesma briga, de 2min20 a 3 min, em pé:
+
+| Passo | O que acontece | Trecho |
+|---|---|---|
+| 1. Desprezo | quem manda humilha, expulsa ou manda derrubar | "Velho maluco. Árvore não manda em escritura nenhuma." |
+| 2. Aviso | o desprezado diz o que vai acontecer, com calma | "Pode cortar, patrão. Mas amanhã essa terra não é mais sua." |
+| 3. Teimosia | o poderoso confia no celular, na máquina, no comprador | "0% de chuva, velho. A tecnologia não erra." |
+| 4. Pequena vitória | o público vê que o desprezado sabe | o cavalo bravo deixa o velho encostar |
+| 5. A conta chega | o poderoso perde ou se perde | cai pedra na lavoura; o drone não acha o touro |
+| 6. Ele precisa de quem desprezou | bate na porta e pede | "Errou de porta, patrão. Aqui é museu, lembra?" |
+| 7. Virada que se vê | resolve-se com o que já tinha sido mostrado | o sino, a corda, a semente, a jabuticabeira |
+| 8. Reparação | perdão e coisa concreta, na frente de todos | emprego, casa, sociedade; o velho pede pouco |
+
+**Por que prende:** a injustiça abre a vontade de justiça, o aviso cria a espera, e o público sabe antes do poderoso. Isso é leitura minha com a psicologia das seções 2 e 6. O número prova o formato, não a causa.
+
+### O vídeo que mais nos interessa
+**`PjkYhAcOFLQ`, 5,6 milhões, é direito rural puro, sem uma aula.** O patrão manda cortar a jabuticabeira. O vizinho torce, porque ela é o marco da divisa: "sem o marco a divisa volta pro córrego", e metade da fazenda vai embora. A lei virou uma árvore.
+**O contrário:** `EeP6lyWaSA8`, viúva e usucapião, 8,2 mil em um canal que já fez 3,1 milhões. "Precisamos provar os requisitos." "Saiu a proteção." A lei virou processo.
+**Regra que sai daqui: a tese jurídica vira uma coisa que se vê e que alguém quer destruir.** Força: Aposta boa, são dois vídeos.
+
+### O que mais se aprendeu
+| Achado | A prova | Força |
+|---|---|---|
+| Título com humilhação ou com segredo ("sem saber que...") | 1,7 vez a mediana, em 460 vídeos | Média |
+| Quem só sofre, perdoa e vai embora faz pouco | 17 mil e 7,8 mil, em canal que fez 2,5 milhões | Média |
+| Papel entra como arma do vilão ou resposta curta na porteira, nunca como assunto | Histórias dos Caipiras, 2,7 milhões, com hipoteca e procuração | Média |
+| Vencer por processo, notícia ou registro esfria | `EeP6lyWaSA8` | Aposta |
+| Dentro do mesmo formato, o texto quase não separa o vídeo de 200 mil do de 1 milhão | 29 vídeos testados às cegas | **Forte** |
+
+**Caiu no teste:** "abrir com aposta ou previsão rende mais". Vi isso em dez vídeos, testei em outros 29 e não se confirmou (562 mil contra 475 mil, cabe na sorte). Pode usar; não é regra.
+**Tamanho:** há sucesso em Short de 2min40 e em deitado de 6 a 57 min. Nos canais de vídeo longo, os Shorts deles quase não andam.
+**Imagem:** quase todos usam gente realista de IA. Fortes e fracos são iguais nisso. **A nossa regra continua:** sem gente realista de IA, a menos que o editor mude.
+**Limites:** um canal de 237 mil não é o nosso, de 296. Só vemos quem sobreviveu. Vi miniaturas, não o movimento nem o som.
+
+---
 ## 7. Verdade, lei e ética (obrigatório, não é por visualização)
 - Lei e fato lidos na fonte, com link e data. A exceção vai na descrição.
 - História inventada é identificada como ficção na descrição.
@@ -292,6 +332,50 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 **Comparar duas versões com leitores:** metade lê numa ordem, metade na outra, sem saber qual é a nova. Em 26/12, três de três escolheram a última que leram, e o placar não valeu.
 
 ---
+## 14B. A auditoria: critério fixo e nota de corte
+### Por que os auditores falharam em "Um real"
+1. Eu mandei que lessem só o roteiro. **Nenhum conheceu esta base.**
+2. Nenhum recebeu critério nem nota de corte. Eram leitores dando opinião.
+3. Compararam a nossa versão nova com a nossa velha, nunca com um vídeo que deu certo.
+4. Ninguém testou os auditores em vídeos de resultado conhecido.
+5. Julgaram as falas. O defeito estava na ideia.
+
+### O teste dos auditores (26/12/2026, sem título, canal ou número)
+| Método | Resultado | Decisão |
+|---|---|---|
+| 12 critérios com nota de 0 a 2 | não separou forte de fraco; deu 20 e 21 de 24 a "Um real" | **descartado** |
+| Comparar histórias, **sem** ler a base | acertou 47% e 53%: cara ou coroa | não usar |
+| Comparar histórias, **lendo** a base | acertou 65% e 68% | ajuda; poucos casos. "Um real" ainda ficou em 3º e 6º de 12 |
+| **8 perguntas de sim ou não** | os dois concordaram em 155 de 160; 13 de 15 histórias do canal tiraram 7 ou 8; "Um real", 5 e 6 | **é a que vale** |
+
+### As 8 perguntas
+**Nota de corte: 7 de 8**, contando só o sim que os dois auditores deram.
+
+| Código | Pergunta | Quantas do canal cumprem |
+|---|---|---|
+| B1 | Nas 5 primeiras falas, alguém despreza, expulsa ou tira algo do nosso lado, na cara dele? | 87% |
+| B2 | Quem desprezou ou tirou acaba precisando de quem ele desprezou, ou perde algo concreto, em cena? | 90% |
+| B3 | A virada se entende sem conhecer lei, contrato, posse, registro ou processo? Se for preciso saber por que um papel vale, é 0. | 93% |
+| B4 | A virada acontece em cena, por ação, coisa ou fala entre os envolvidos? Notícia de fora, carta de despedida ou resultado de processo é 0. | 93% |
+| B5 | O que faz a virada (saber, objeto, bicho, bondade feita, segredo) já tinha aparecido na primeira metade? | 100% |
+| B6 | Nenhuma fala explica regra, requisito, prazo legal ou passo de procedimento? Se alguma explica, é 0. | 100% |
+| B7 | Antes da metade do texto, pelo menos uma coisa dá certo em cena para o nosso lado, mesmo pequena? | 90% |
+| B8 | Quem errou paga, pede perdão ou repara na frente do nosso lado? | 93% |
+
+### O que isto garante, e o que não garante
+- Garante que a história **tem a forma** de um formato que não teve vídeo abaixo de 56 mil. **Não prevê visualização.** Dentro do canal, 8 de 8 fez de 56 mil a 3,2 milhões.
+- Escrevi as perguntas já sabendo por que "Um real" foi reprovado. Falta provar em roteiro novo.
+- **"Terra pisada", nosso melhor do agro no YouTube, tira 2.** A prova vale para história com vilão. Não se aplica ao formato "E se...?".
+
+### Como se audita
+1. **A ideia primeiro**, em oito linhas, uma por passo da seção 6B. Reprovou: outra ideia, sem remendo.
+2. `python3 tools/video/auditar_historia.py pedido roteiro.json` gera o pedido. Ele vai **igual** a dois auditores que não escreveram nada.
+3. **Todo auditor lê esta base inteira.** Ele copia uma frase dela; sem a frase, a ferramenta anula a auditoria. Prova inventada também anula.
+4. `python3 tools/video/auditar_historia.py veredito roteiro.json a.json b.json` soma. O auditor não diz se aprova. Divergência conta como não.
+5. Um **leitor ingênuo**, à parte, lê sem a base e reconta a história. Ele acha o que não se entende; não aprova.
+6. A tabela vai inteira na mensagem ao editor. **Passou na prova não quer dizer bom: quem aprova é ele.**
+
+---
 ## 15. O que caiu (não usar, mesmo que outro arquivo mande)
 | Regra velha | Por que caiu |
 |---|---|
@@ -308,6 +392,7 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 | Pesquisa no autocomplete como barreira | o campeão tinha pouca busca. Serve para achar as palavras do povo |
 | Quadrado 1:1 | em pé no Short |
 | Caso histórico sem produtor e sem o Dr. | largava o que estava sendo construído |
+| Auditor sem esta base, sem critério ou com nota de 0 a 2 | falhou no teste às cegas (seção 14B) |
 | Notas de leitor de IA como prova | deram 8,5 a um roteiro que o editor reprovou. Servem para achar defeito |
 
 ### Regras que brigavam, e a que ficou
@@ -331,6 +416,8 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 7. Estico uma fala do editor até virar regra que ele não deu: "a esperteza tem que ser do produtor".
 8. Remendo fala por fala o que está errado na ideia. "Um real" teve várias versões e o mesmo defeito.
 9. Escrevo mais um arquivo em vez de atualizar este.
+10. Mando auditar sem dar a base, o critério e a nota de corte.
+11. Vejo um padrão em dez vídeos e chamo de regra antes de testar em outros. A "aposta na abertura" caiu assim.
 
 **Antídoto:** achado novo entra **aqui**, com força e porquê, e risca o que ele derruba.
 
@@ -340,15 +427,17 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 - Se o nosso problema maior é o canal ou o roteiro.
 - Se voz gravada rende mais que voz clonada.
 - Onde as pessoas saem dos nossos vídeos.
+- Se o formato da novelinha funciona sem gente realista de IA e em canal pequeno.
 - Se o que vale em inglês, em canal grande, vale para 296 inscritos.
 - Os canais estudados deram certo. Quem fez igual e fracassou não aparece.
 
-**Decisões em aberto, do editor:** "Um real": refazer a ideia ou guardar; cenário rico ou simples; canal novo ou o atual; voz gravada ou clonada; conta no Metricool; os 22 agentes.
+**Decisões em aberto, do editor:** "Um real": refazer a ideia ou guardar; cenário rico ou simples; canal novo ou o atual; voz gravada ou clonada; conta no Metricool; os 22 agentes; adotar ou não o formato das novelinhas (seção 6B).
 
 ---
 ## 18. Onde está cada coisa
 | Arquivo | O que tem | Situação |
 |---|---|---|
+| `pesquisa-novelinhas/` | canais, números e leituras das novelinhas | vale |
 | `PADROES_DE_ATENCAO.md` | 7 padrões com trechos e psicologia | vale |
 | `SISTEMA_NARRATIVO.md` | IFNation com o laço | vale |
 | `REGRA_OU_OPCIONAL.md`, `auditoria-visualizacoes/` | auditoria com oito agentes: números, mercado, algoritmo | vale |
