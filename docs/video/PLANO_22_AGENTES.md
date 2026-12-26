@@ -1,4 +1,5 @@
 # Operação 22 agentes (26/12/2026)
+**Substituído em 26/12/2026 por `ARQUITETURA_22.md`.** O editor mandou partir do que os criadores de sucesso fazem com IA. Fica como registro.
 > Editor: "eu quero 22 agentes especializados em YouTube... até conseguir identificar um padrão de roteiro, um padrão de vídeo, de direção, de imagem, de qualidade gráfica, de animação, que permita eu lançar um vídeo que pegue pelo menos 10 mil visualizações."
 
 **Meta:** padrões que acertem, em vídeos nunca vistos, quais passam e quais não passam. **Ninguém garante 10 mil para um vídeo;** o objetivo é a maior chance possível e saber de quanto ela é.

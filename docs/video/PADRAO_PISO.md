@@ -1,4 +1,5 @@
 # O piso: o que Zelva, IFNation e Jenny têm sempre (26/12/2026)
+**Correção de 26/12/2026:** duas regras daqui caíram. O canal brasileiro mais parecido com o nosso, com 32 de 34 Shorts acima de 1 milhão, explica o tempo todo, começa com "Se você" e termina com convite (`ANCORA_DESMONTANDO.md`). Vale: explicar **só depois** que o problema apareceu na tela. A régua `conferir_piso.py` serve apenas para história no molde do Zelva.
 > Editor: "o nosso padrão é aquilo que foi validado pelo Zelva, pelo IfNation e pela Jenny. Eu quero que você continue trabalhando até conseguirmos fixar os pontos mais relevantes de roteiro e de visual para a gente conseguir bater a barreira de 10.000 visualizações."
 
 `REGRA_OU_OPCIONAL.md` comparou o forte com o fraco **dentro** de cada canal, e quase nada separou. Aqui a pergunta é outra: **o que os três têm em todos os vídeos, fortes e fracos, e nós não temos?** O pior vídeo do Zelva tem 36 mil visualizações.
