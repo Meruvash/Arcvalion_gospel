@@ -1,0 +1,174 @@
+{
+ "slug": "custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central",
+ "data": "2026-12-26",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Motivo de alerta",
+ "titulo": "Crédito de custeio da safra cai 21% no país; boi perde 25% e soja, 22%",
+ "lide": "Os produtores brasileiros contrataram R$ 75,6 bilhões em crédito rural de custeio de julho a novembro de 2026, contra R$ 96,2 bilhões no mesmo período de 2025, queda de 21,4%, mostram dados do Banco Central levantados pelo portal. O custeio da pecuária bovina caiu 24,7%, e o da soja, 22,3%.",
+ "por_que_importa": "Custeio é o dinheiro do dia a dia da safra e do rebanho: semente, adubo, ração, vacina. São R$ 20,6 bilhões a menos nos primeiros cinco meses do Plano Safra, e sem ele o produtor depende de recurso próprio ou de financiamento fora do crédito rural oficial.",
+ "numeros": [
+  [
+   "R$ 20,6 bilhões",
+   "a menos em custeio de julho a novembro de 2026, na comparação com o mesmo período de 2025",
+   "Banco Central, Sicor"
+  ],
+  [
+   "-36%",
+   "foi a queda do custeio de bovinos pelo Pronamp, a linha dos médios produtores, de R$ 14,1 bilhões para R$ 9 bilhões",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma, para os 26 estados e o Distrito Federal, as operações de custeio por produto registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. No boi, Minas Gerais perdeu 34,7% e Goiás, 34,3%; o Rio Grande do Sul subiu 12,8%. Na soja, Goiás caiu 43,2% e Mato Grosso, 42,4%.",
+  "O milho recuou 19,3%, para R$ 8,7 bilhões; o café, 14,3%, para R$ 7,4 bilhões; e o algodão, 34,1%. O custeio do Pronaf, da agricultura familiar, ficou praticamente estável no boi e na soja, enquanto Pronamp e crédito sem programa específico concentraram as perdas. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "Quem não conseguiu custeio no banco e financiou a safra com revenda, cooperativa ou trading deve conferir juros, garantias e prazos da CPR antes de assinar. Em Rondônia, a queda do custeio da soja foi de 34,7%, perto da média dos grandes estados.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O custeio do crédito rural no país caiu de R$ 96,2 bilhões em julho a novembro de 2025 para R$ 75,6 bilhões no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Pecuaristas e produtores de grãos",
+  "Cooperativas, revendas e bancos do crédito rural"
+ ],
+ "nao_e_para": [
+  "Os dados não incluem crédito fora do sistema oficial, como CPR com revendas"
+ ],
+ "veredito": "Um corte de R$ 20 bilhões no custeio em cinco meses não é detalhe de planilha: tende a ser safra plantada com dinheiro mais caro ou com menos insumo. O aperto pegou em cheio o médio produtor, e é para ele que o próximo Plano Safra precisa olhar.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 58,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Queda do crédito de custeio da safra 2026/27 em todo o país"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 16,
+    "porque": "R$ 20,6 bilhões a menos em custeio para produtores de todo o país"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Crédito rural e Plano Safra, eixo central da aba Agro"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados de julho a novembro de 2026, consultados em 26/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Levantamento próprio por produto e estado, não publicado por outro veículo"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 1
+   },
+   "criterios": [
+    "Números concretos: R$ 20,6 bilhões (3)",
+    "Documento primário: dados do BC (2)",
+    "Bolso: crédito da safra (3)",
+    "Perto de casa: Rondônia (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, custeio por produto em todos os estados",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-26",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado, sem mês faltante",
+   "contradicoes": "o balanço do Mapa de 18/12 citou queda de 17% no crédito contratado total; aqui o recorte é só custeio",
+   "sem_confirmacao": "causas da queda; não atribuímos a banco ou governo"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Custeio nacional por produto"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-22-balanco-mapa-2023-2026-plano-safra-525-bilhoes-1-8-trilhao-anunciado-credito-contratado-cai-17"
+  },
+  "seo": {
+   "intencao": "saber quanto caiu o crédito rural de custeio na safra 2026/27",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronamp",
+    "Pronaf",
+    "Plano Safra"
+   ],
+   "termos": [
+    "crédito rural custeio queda 2026",
+    "custeio pecuária soja queda safra 2026/27",
+    "Plano Safra crédito contratado custeio"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor sem custeio bancário que financiou com CPR ou fornecedor e não consegue pagar pode renegociar ou discutir a dívida",
+   "prazo": "Vencimento das CPRs, em geral na colheita de 2027",
+   "quem": "Pecuaristas e produtores de grãos, sobretudo médios"
+  }
+ },
+ "descricao_seo": "Crédito de custeio da safra cai 21,4% no país de julho a novembro, para R$ 75,6 bi; boi perde 25% e soja 22%, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; nenhuma causa atribuída a governo ou banco sem fonte; orientação genérica sobre CPR, sem oferecer serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central.jpg",
+  "credito": "Emile van Marcke de Lummen, Estudo de uma vaca (c. 1875-90), The Art Institute of Chicago",
+  "alt": "Pintura de Emile van Marcke: uma vaca malhada de vermelho e branco amarrada a um mourão no pasto",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/c2bf35ea-3878-ffd1-18c3-311f13db873a/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/86298"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-26T03:08:12-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-26T03:08:12-03:00"
+}
