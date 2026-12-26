@@ -83,3 +83,32 @@ Base pública SnapUGC (vídeos curtos do Snapchat; ECCV 2024), na cópia publica
 
 ## 6. Confirmação, com uma só previsão (escrita antes)
 **Vídeos novos, que ninguém marcou.** Previsão única: os que seguraram dão ao público uma pergunta concreta no primeiro quinto mais vezes que os que não seguraram. **Corte: 5%.** Meta: 80 ou mais de cada lado. Se não der, "pergunta no começo" volta a ser só hipótese.
+
+### Resultado (26/12/2026): confirmou
+165 vídeos novos, sorteados e sem rótulo à vista; dois leitores marcaram separados (concordaram em 94%). Tiradas as
+músicas e as transcrições ilegíveis, sobraram 136.
+
+| Pergunta concreta no primeiro quinto | Seguraram | Não seguraram | Chance de ser acaso |
+|---|---|---|---|
+| **Vídeos novos (a confirmação)** | **27%** de 70 | **9%** de 66 | **0,5%** (corte: 5%) |
+| Só os em inglês | 27% de 66 | 11% de 54 | 2,1% |
+| As duas rodadas juntas | 45% de 134 | 21% de 105 | menos de 0,1% |
+
+A duração média é igual (38 s e 40 s).
+
+**O que diminui a força disto:**
+- Ficou abaixo da meta de 80 de cada lado (70 e 66, depois de tirar músicas).
+- Na segunda fase, os que não seguraram foram coletados à parte, para completar o grupo. O sorteio é por grupo, não do todo.
+- A ficha foi encurtada para duas perguntas, e o texto da pergunta mudou um pouco. Os leitores foram mais duros: 27% contra 61% na
+  primeira rodada. Vale a diferença entre os grupos, não a porcentagem solta.
+- **73% dos que seguraram não tinham a pergunta.** Ela ajuda; não é obrigatória nem basta.
+- São vídeos de gente comum no Snapchat, quase todos em inglês. Não é experimento: não prova que a pergunta *causa* a permanência.
+
+### Olhado depois, sem previsão (só pista)
+- **Ponto de interrogação não segura ninguém.** Frase com "?" nas 12 primeiras palavras: 22% contra 19% (acaso). O que
+  separa é ficar algo concreto por saber: entre os vídeos **sem** "?", 41% contra 19%.
+- **Quem segura fala mais por minuto:** 177 contra 147 palavras (menos de 0,1% de acaso). Pode ser só menos silêncio, não
+  fala mais rápida.
+- Lidas as aberturas: as que seguraram põem um resultado perto de aparecer ("3 dólares ou o presente misterioso?", "raspa minha
+  cabeça por 5 dólares?", "um milhão na conta: vão adivinhar?"). Nas que não seguraram também há pergunta boa ("mortal no
+  pogo stick"), o que mostra que só abrir a pergunta não garante.

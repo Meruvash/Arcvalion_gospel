@@ -224,7 +224,7 @@ Pedido do editor: "Eu quero uma tese que me faça ser capaz de ter um modelo de 
 
 > **A pessoa fica enquanto espera uma resposta que importa, que ainda pode dar errado, e sente que está chegando perto. Sai quando a resposta chega, fica óbvia, para de andar ou dá trabalho entender.**
 
-**Situação: hipótese bem fundamentada, ainda não provada em vídeo curto.** Ninguém publicou experimento que mude só o roteiro e meça retenção em vídeo de 1 a 3 minutos.
+**Situação: uma parte foi confirmada em vídeo curto; o resto é hipótese bem fundamentada.** Confirmada: deixar uma pergunta concreta no primeiro quinto (comparação em 239 vídeos, com repetição). Não confirmadas: viradas e demorar para responder. Ninguém publicou experimento que mude só o roteiro e meça retenção em vídeo de 1 a 3 minutos.
 
 ### As peças, da prova mais forte à mais fraca
 | Peça | A prova | O que a contradiz ou limita | Força |
@@ -252,6 +252,7 @@ Dentro de cada criador de sucesso, isso não separa o vídeo forte do fraco (106
 | Momento | O que fazer | Peça |
 |---|---|---|
 | 1º segundo | um fato concreto já acontecendo, com uma peça faltando | 4, 5, 9 |
+| até 20% | **uma pergunta concreta fica no ar, com ou sem "?"** (confirmado em vídeo curto) | 1, 4 |
 | até 10% | quem pode perder o quê, sem explicar o contexto | 1, 3 |
 | de 10% a 75% | cada trecho muda a situação; ganho e perda se alternam; a resposta fica mais perto e mais incerta | 1, 6, 7, 8 |
 | de 75% a 90% | a resposta, vista e não contada | 1, 9 |
@@ -261,7 +262,12 @@ Dentro de cada criador de sucesso, isso não separa o vídeo forte do fraco (106
 As porcentagens de 75% a 90% vêm do que os três criadores fazem, não de experimento.
 
 ### Contra tempo assistido de verdade (Snapchat, 732 vídeos)
-Primeira rodada: pergunta concreta no primeiro quinto em 61% dos que seguraram e 42% dos que não (3,9% de ser acaso; o corte era 1%). **Sinal, não prova.** Vídeo com gente falando segura mais: 66% contra 39%. Confirmação em andamento: `pesquisa-retencao/TESTES.md`, 6.
+**Confirmado em vídeos novos, com a previsão escrita antes:** quem segura deixa uma pergunta concreta no primeiro quinto mais vezes: 27% contra 9% (0,5% de ser acaso, 136 vídeos). Juntando as duas rodadas: 45% contra 21% em 239 vídeos.
+- **A pergunta não é o "?".** Frase com interrogação no começo não separou nada (22% contra 19%). Separa ficar **algo concreto por saber**: vai conseguir? quem foi? quanto vale?
+- **Limites:** 73% dos que seguraram não tinham a pergunta: ajuda, mas não basta. É comparação, não experimento; Snapchat, quase tudo em inglês.
+- **Pista, ainda sem confirmação:** quem segura fala mais por minuto (177 contra 147 palavras).
+- **Não confirmado:** mais viradas e demorar para dar a resposta. As diferenças da primeira rodada podiam ser acaso.
+- Vídeo com gente falando: 66% contra 39% (achado não procurado). Detalhe: `pesquisa-retencao/TESTES.md`, 5 e 6.
 
 ### Mitos que não entram
 "Atenção de 8 segundos do peixinho" (ninguém achou a pesquisa); efeito Zeigarnik (metanálise de 2025 não o confirmou); "quanto mais mistério, melhor"; "corte a cada 3 segundos segura"; barra de progresso na tela; gancho no fim para a pessoa voltar (experimento sem efeito); molde de três atos (sem relação com nota).
