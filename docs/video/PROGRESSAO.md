@@ -34,3 +34,4 @@ Cada etapa de estudo termina com um roteiro na mão do editor. Mesma história s
 | 20 | Cinco ideias no formato das novelinhas, auditadas antes das falas | `roteiros/ideias-novelinha.md` | a ideia é auditada primeiro; a tese vira coisa que se vê | a preencher |
 | 21 | Primeiro roteiro no formato das novelinhas | `roteiros/fusquinha-rosa.md` | todo em diálogo; o Dr. Pelicioni resolve com quatro falas; o vilão cai pela própria mentira | a preencher |
 | 22 | Releitura lado a lado de Desmontando, IFNation, Zelva e Jenny | `roteiros/cerca-que-anda.md` | volta o narrador; cada referência com uma função; a avó que ninguém escuta é o coração | a preencher |
+| 23 | Escrita suspensa; pesquisa de retenção com ciência, dados e quatro testes nossos | `BASE.md`, seção 6C; `pesquisa-retencao/` | não há roteiro: há uma tese, com o que a apoia e o que falhou | a preencher |

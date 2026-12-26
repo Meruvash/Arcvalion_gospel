@@ -1,5 +1,5 @@
 # A cerca que anda (título provisório)
-> 26/12/2026, depois de o editor reprovar "O fusquinha rosa": "história sem a menor graça, sem reviravolta, sem padrão", "não tá tendo integração". **Aguarda a avaliação dele.** Nada foi desenhado nem gravado.
+> 26/12/2026, depois de o editor reprovar "O fusquinha rosa": "história sem a menor graça, sem reviravolta, sem padrão", "não tá tendo integração". **REPROVADO pelo editor em 26/12/2026** ("você sinceramente não tá no nível de poder escrever nada"). Nada foi desenhado nem gravado.
 
 **Uma função para cada referência, e nenhuma repetida:** IFNation dá a ideia e o "você"; o Desmontando dá o motor (conserto, desastre, conserto); o Zelva dá a contagem e a pergunta aberta; o Chuck dá as mentiras do vizinho, cada uma pior; a Jenny dá a frase que se repete e muda no fim; as novelinhas dão a avó que ninguém escuta; o Dr. Pelicioni é o único que faz a pergunta certa.
 

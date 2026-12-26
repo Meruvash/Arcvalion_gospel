@@ -7,7 +7,7 @@
 | Vou fazer | Leio |
 |---|---|
 | Escolher ideia | 1, 2, 4 e 14 |
-| Escrever ou mudar roteiro | 2, 3, 5, 6, 6B, 7 e 14 |
+| Escrever ou mudar roteiro (suspenso até o editor liberar) | 2, 3, 5, 6, 6B, 6C, 7 e 14 |
 | **Auditar** (todo agente auditor) | o documento inteiro; a prova vem em 14B |
 | Desenhar ou animar | 1 e 8 |
 | Gravar voz e som | 9 |
@@ -38,7 +38,8 @@
 | **Nenhum vídeo sem o OK dele.** Uma entrega por etapa | ele compara e corrige no caminho |
 | **Só estudar quem deu certo.** Comparar cada criador com ele mesmo | |
 | **Primeiro ler e assistir inteiro, depois tirar o padrão; número por último** | na pesquisa da Jenny comecei pelos números e saíram quatro roteiros ruins |
-| A medida é **distribuição** (visualizações). Não pedir retenção a ele | |
+| **Desde 26/12/2026 a meta é retenção**: "fazer as pessoas continuarem querer assistir o vídeo até o final". Antes a medida era só distribuição | sem retenção não há como saber se o roteiro segura |
+| **Nenhum roteiro até ele liberar.** Primeiro aprender, com prova | ele reprovou "Um real", "O fusquinha rosa" e "A cerca que anda" no mesmo dia |
 | Copia-se o **mecanismo**, nunca a fala, o personagem ou a cena | |
 
 **Meta:** 10 mil visualizações. O nosso melhor vídeo do agro no YouTube tem 2.139; no Instagram, 38.430.
@@ -216,6 +217,57 @@ Pedido do editor: descobrir o que há nas novelinhas que o brasileiro consome. L
 **Tamanho:** há sucesso em Short de 2min40 e em deitado de 6 a 57 min. Nos canais de vídeo longo, os Shorts deles quase não andam.
 **Imagem:** quase todos usam gente realista de IA. Fortes e fracos são iguais nisso. **A nossa regra continua:** sem gente realista de IA, a menos que o editor mude.
 **Limites:** um canal de 237 mil não é o nosso, de 296. Só vemos quem sobreviveu. Vi miniaturas, não o movimento nem o som.
+
+---
+## 6C. A tese de retenção (26/12/2026)
+Pedido do editor: "Eu quero uma tese que me faça ser capaz de ter um modelo de roteiro que vai fazer as pessoas continuarem". Fontes, números e limites: `pesquisa-retencao/`.
+
+> **A pessoa fica enquanto espera uma resposta que importa, que ainda pode dar errado, e sente que está chegando perto. Sai quando a resposta chega, fica óbvia, para de andar ou dá trabalho entender.**
+
+**Situação: hipótese bem fundamentada, ainda não provada em vídeo curto.** Ninguém publicou experimento que mude só o roteiro e meça retenção em vídeo de 1 a 3 minutos.
+
+### As peças, da prova mais forte à mais fraca
+| Peça | A prova | O que a contradiz ou limita | Força |
+|---|---|---|---|
+| **1. O fim incerto segura quem já entrou** | Twitch, 104 partidas: mais suspense, menos gente saindo (0,27 ponto por rodada). Mesma direção em Wimbledon e no futebol inglês | é esporte; efeito pequeno; não atrai ninguém para entrar | Forte |
+| **2. Palavra simples e concreta** | 649 mil leituras: textos mais fáceis têm cerca de 25% mais chance de ser terminados | é texto, não vídeo | Forte |
+| **3. Preocupação e esperança seguram; tristeza solta** | experimento: querem continuar 80% com ansiedade, 71% com raiva, 52% com tristeza | escolha declarada, em notícia | Média a forte |
+| **4. Saber um pedaço dá mais curiosidade do que não saber nada** | pico de curiosidade com 50% de certeza, repetido depois; em 8.977 testes, título vago demais perde clique | perguntas e títulos, não história | Média a forte |
+| **5. A maior perda é no começo** | edX: 36,6 de cada 100 sessões saem nos primeiros 3%; MrBeast perde 21 de 60 milhões no 1º minuto | aluno e vídeo longo | Forte |
+| **6. Tédio faz pular** | experimento: 8 trocas com vídeo chato, 4 com interessante | vídeos de 5 a 10 min | Média |
+| **7. Alternar ganho e perda** | as mesmas quatro cenas, só trocando a ordem: nota 4,01 contra 3,41, repetido três vezes | mede gosto, não tempo assistido; mesmos autores | Média |
+| **8. Muitas viradas** | 33 mil obras: mais viradas, nota maior | correlação, explica 2% da nota; **não se repetiu** nos nossos 116 vídeos | Aposta |
+| **9. Fato antes de contexto** | trailers no Facebook: ação e suspense seguram, explicação e texto na tela soltam; em notícia, contexto é o que mais se pula | estudos ainda não publicados | Aposta boa |
+| **10. Acabar sem anunciar o fim** | curvas do MrBeast; a Jenny cortou 1 s e foi de 83% para 88% | relato dos próprios criadores | Aposta boa |
+
+### Onde estamos fora do padrão (medido às cegas)
+| | Nossos 19 | Jenny, Zelva e Fazendeiro Raiz |
+|---|---|---|
+| A resposta chega em | **38%** do texto | **77%** |
+| Trechos em que a situação muda, de 5 | **0,05** | **3,8** |
+
+Dentro de cada criador de sucesso, isso não separa o vídeo forte do fraco (106 vídeos). Parece requisito, não segredo.
+
+### O modelo, com a prova de cada parte
+| Momento | O que fazer | Peça |
+|---|---|---|
+| 1º segundo | um fato concreto já acontecendo, com uma peça faltando | 4, 5, 9 |
+| até 10% | quem pode perder o quê, sem explicar o contexto | 1, 3 |
+| de 10% a 75% | cada trecho muda a situação; ganho e perda se alternam; a resposta fica mais perto e mais incerta | 1, 6, 7, 8 |
+| de 75% a 90% | a resposta, vista e não contada | 1, 9 |
+| depois | acabar logo | 10 |
+| o tempo todo | palavra que uma criança entende | 2 |
+
+As porcentagens de 75% a 90% vêm do que os três criadores fazem, não de experimento.
+
+### Mitos que não entram
+"Atenção de 8 segundos do peixinho" (ninguém achou a pesquisa); efeito Zeigarnik (metanálise de 2025 não o confirmou); "quanto mais mistério, melhor"; "corte a cada 3 segundos segura"; barra de progresso na tela; gancho no fim para a pessoa voltar (experimento sem efeito); molde de três atos (sem relação com nota).
+
+### Truque que não entra
+Prometer e não entregar. O YouTube mede satisfação, e o Dr. Pelicioni vende confiança.
+
+### Como provar
+A previsão está escrita em `pesquisa-retencao/TESTES.md`: a curva deve cair mais rápido logo depois da resposta. Dá para conferir nos vídeos que já postamos, sem produzir nada.
 
 ---
 ## 7. Verdade, lei e ética (obrigatório, não é por visualização)
@@ -435,7 +487,7 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 - Se IFNation com o laço do Desmontando funciona junto. Ninguém mediu.
 - Se o nosso problema maior é o canal ou o roteiro.
 - Se voz gravada rende mais que voz clonada.
-- Onde as pessoas saem dos nossos vídeos.
+- **Onde as pessoas saem dos nossos vídeos.** É a prova que falta à tese da seção 6C.
 - Se o formato da novelinha funciona sem gente realista de IA e em canal pequeno.
 - Se o que vale em inglês, em canal grande, vale para 296 inscritos.
 - Os canais estudados deram certo. Quem fez igual e fracassou não aparece.
@@ -446,6 +498,7 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 ## 18. Onde está cada coisa
 | Arquivo | O que tem | Situação |
 |---|---|---|
+| `pesquisa-retencao/` | ciência, dados de retenção e os nossos quatro testes, com os que falharam | vale |
 | `pesquisa-novelinhas/` | canais, números e leituras das novelinhas | vale |
 | `PADROES_DE_ATENCAO.md` | 7 padrões com trechos e psicologia | vale |
 | `SISTEMA_NARRATIVO.md` | IFNation com o laço | vale |
