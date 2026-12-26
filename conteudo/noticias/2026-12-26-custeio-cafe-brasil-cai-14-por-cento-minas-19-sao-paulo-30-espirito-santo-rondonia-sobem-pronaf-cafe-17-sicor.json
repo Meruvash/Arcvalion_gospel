@@ -1,0 +1,174 @@
+{
+ "slug": "custeio-cafe-brasil-cai-14-por-cento-minas-19-sao-paulo-30-espirito-santo-rondonia-sobem-pronaf-cafe-17-sicor",
+ "data": "2026-12-26",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Custeio do café cai 14% no país, mas cresce no Espírito Santo e em Rondônia",
+ "lide": "Os cafeicultores contrataram R$ 7,45 bilhões em crédito rural de custeio de julho a novembro de 2026, contra R$ 8,70 bilhões no mesmo período de 2025, queda de 14,3%, mostram dados do Banco Central levantados pelo portal. Minas Gerais perdeu 19%, e São Paulo, 29,8%; o Espírito Santo subiu 4,6%, e Rondônia, 28,4%.",
+ "por_que_importa": "Minas Gerais e São Paulo, os estados com mais crédito para o café, perderam custeio, enquanto Espírito Santo e Rondônia ganharam. No meio do aperto, o Pronaf do café cresceu, sinal de que o pequeno cafeicultor conseguiu acessar o banco.",
+ "numeros": [
+  [
+   "+17,1%",
+   "foi a alta do custeio do café pelo Pronaf, de R$ 1,59 bilhão para R$ 1,86 bilhão",
+   "Banco Central, Sicor"
+  ],
+  [
+   "R$ 1,07 bilhão",
+   "a menos para o café em Minas Gerais, maior estado produtor, que passou de R$ 5,61 bilhões para R$ 4,55 bilhões",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma, para os 26 estados e o Distrito Federal, as operações de custeio no produto café registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. O Pronamp, dos médios produtores, caiu de R$ 3,86 bilhões para R$ 2,98 bilhões, e o crédito sem programa específico, de R$ 2,38 bilhões para R$ 1,73 bilhão. O Funcafé ficou estável, em R$ 874,5 milhões.",
+  "Em Rondônia, o custeio subiu de R$ 31,9 milhões para R$ 41 milhões, com cerca de 340 contratos nos dois anos. Na Bahia, a queda foi de 2,1%. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "Para o cafeicultor de Rondônia, o dado confirma que o crédito chegou ao café nesta safra, no custeio e, como o portal mostrou, no investimento pelo Pronaf. Quem ainda não contratou pode procurar o banco até o fim do Plano Safra, em 30 de junho de 2027.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O custeio do café no país caiu de R$ 8,70 bilhões em julho a novembro de 2025 para R$ 7,45 bilhões no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Cafeicultores de Rondônia, Minas, Espírito Santo e São Paulo",
+  "Cooperativas de café"
+ ],
+ "nao_e_para": [
+  "Os dados não separam arábica de conilon"
+ ],
+ "veredito": "O Pronaf do café é a boa notícia: o crédito chegou a quem mais precisa. Mas Minas perder quase um quinto e São Paulo quase um terço do custeio é sinal amarelo para a próxima florada, e o médio cafeicultor precisa de atenção no próximo Plano Safra.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 53,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito de custeio do café na safra 2026/27, com destaque para Rondônia"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "R$ 1,25 bilhão a menos no custeio do café no país"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Crédito rural do café, cultura central em Rondônia"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados de julho a novembro de 2026, consultados em 26/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Levantamento próprio por estado e programa"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Perto de casa: café de Rondônia (3)",
+    "Números concretos: Pronaf +17% (2)",
+    "Documento primário: dados do BC (2)",
+    "Família no campo (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, custeio do café por estado",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-26",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "separação entre arábica e conilon, que o Sicor não traz"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Custeio do café por estado"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-25-pronaf-investimento-cafe-rondonia-salta-95-para-3160-contratos-julho-novembro-2026-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber como está o crédito rural para o café na safra 2026/27",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "Funcafé",
+    "Rondônia"
+   ],
+   "termos": [
+    "crédito custeio café 2026",
+    "custeio café Minas Gerais queda",
+    "Pronaf café crédito"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Cafeicultor sem custeio pode buscar Pronaf, Pronamp ou Funcafé conforme a renda",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Cafeicultores de todo o país"
+  }
+ },
+ "descricao_seo": "Custeio do café cai 14% no país de julho a novembro; Minas perde 19% e São Paulo 30%, mas Espírito Santo e Rondônia sobem, mostram dados do BC.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; nenhuma causa atribuída a governo ou banco; a nota diz que o Sicor não separa arábica de conilon; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/custeio-cafe-brasil-cai-14-por-cento-minas-19-sao-paulo-30-espirito-santo-rondonia-sobem-pronaf-cafe-17-sicor.jpg",
+  "credito": "George Inness, Colheita, Montclair, Nova Jersey (1884), The Art Institute of Chicago",
+  "alt": "Pintura de George Inness: trabalhador caminha num pomar verde sob céu nublado, com feno amontoado ao fundo",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/955e0371-98cc-e4ff-a232-84bf42511ee2/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/47669"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-26T14:54:21-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-26T14:54:21-03:00"
+}
