@@ -1,5 +1,8 @@
 # Equipe de agentes: funções úteis e desenho coerente
 
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
+
 Pedido do editor (24/12/2026): dar aos agentes funções realmente úteis e manter o mesmo padrão em todos os desenhos do vídeo.
 
 **De onde vem:** leitura dos manuais internos de animação do editor (uma função por sessão; um personagem mestre, feito uma vez e usado sempre) e dos papéis de produtor de imagens e de revisor final da skill `impeccable` (`.claude/skills/impeccable/reference/`). Não havia um guia único de agentes; este arquivo reúne o que serve.

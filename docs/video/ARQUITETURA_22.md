@@ -1,4 +1,7 @@
 # Arquitetura dos 22 agentes, copiada de quem já venceu (26/12/2026, aguarda o editor)
+
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
 **Roteiro:** os agentes 11 e 12 seguem `SISTEMA_NARRATIVO.md` (base IFNation, decisão do editor).
 > Editor: "a gente precisa pesquisar o que eles fizeram utilizando IA... Esse é o ponto de partida... e a partir disso fazer o comando certo para os agentes corretos."
 

@@ -1,5 +1,8 @@
 # Política de pesquisa e originalidade de pauta (vídeos do agro)
 
+> **Histórico (26/12/2026).** Não use as regras de roteiro daqui. Vale `BASE.md`, que diz o que ficou e o que caiu (seção 15).
+
+
 Pedido do editor (12/11/2026), depois de quatro roteiros seguidos sobre dívida e crédito rural: "você está num loop
 tratando do mesmo assunto em todos os vídeos". Esta política vale **antes** de qualquer roteiro da skill `video-agro` e
 está acima do hábito de procurar "o assunto da semana no crédito rural".

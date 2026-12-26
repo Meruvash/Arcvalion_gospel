@@ -155,5 +155,49 @@
    "imagem": "O pote cheio na sua mesa, no lugar da primeira cena. Corta",
    "origem": "Z03: \"The real gold wasn't in the river. It was in selling the tools\""
   }
- ]
+ ],
+ "consulta": {
+  "R1": {
+   "prova": "Ele pediu a fazenda emprestada, de graça."
+  },
+  "R2": {
+   "prova": "O vizinho assina um papel, rindo, embrulha uma moeda nele e joga na sua mão.",
+   "em_parte": "há um papel na 1ª frase, e quem age é o vizinho, não o produtor"
+  },
+  "R3": {
+   "prova": "Você cobrou um real por ano.",
+   "em_parte": "a esperteza é mais do advogado que do produtor"
+  },
+  "R4": {
+   "prova": "Aluguel do ano um, pago. Assinado: o vizinho."
+  },
+  "R5": {
+   "prova": "Mas o Dr. Pelicioni não olha para a moeda. Ele desamassa o papel."
+  },
+  "R6": {
+   "prova": "Dono paga aluguel?"
+  },
+  "R7": {
+   "prova": "Então ele levanta outra cerca, bem alta, com cadeado.",
+   "em_parte": "da marca dez em diante os problemas pioram, mas um não causa o outro"
+  },
+  "R8": {
+   "prova": "Quinze marcas, e a terra é minha!"
+  },
+  "R9": {
+   "prova": "Ele põe um pote vazio na sua mesa.",
+   "em_parte": "dois leitores adivinharam a saída antes da virada"
+  },
+  "R10": {
+   "prova": "Era pela assinatura.",
+   "em_parte": "os leitores acharam que esta frase explica demais"
+  },
+  "R11": {
+   "prova": "A cidade inteira acha que você ficou doido."
+  },
+  "R12": {
+   "prova": "Por um real, ele paga rindo.",
+   "em_parte": "não se diz por que ele assina todo ano sem desconfiar"
+  }
+ }
 }

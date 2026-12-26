@@ -1,4 +1,7 @@
 # O que é regra e o que é opcional (auditoria de 25/12/2026)
+
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
 > Editor: "identifique o que é opcional e pode ser bom e o que é regra para o vídeo dar certo."
 
 Sete agentes analisaram a pesquisa em separado: dois julgadores cegos, estatística, regras do YouTube, mercado brasileiro, os nossos vídeos e um advogado do diabo. Um oitavo, o juiz final, tentou derrubar este texto e mudou a regra principal. Relatórios em `auditoria-visualizacoes/`; IFNation em `pesquisa-ifnation/`.

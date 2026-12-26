@@ -1,4 +1,7 @@
 # Modelo Chuck: roteiro com humor
+
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
 Pedido do editor (24/12/2026): "sempre que a gente precisar criar algo com humor, utilizar o modelo do roteiro como referência". Base: `pesquisa-chuck/PADROES.md` (12 padrões, 16 cenas de séries do Chuck Lorre lidas e assistidas). **Protótipo:** vira padrão depois que o editor avaliar o primeiro roteiro.
 
 **Banco de ideias:** `pesquisa-chuck/MOTORES.md` (20 motores de situação tirados de cerca de 480 resumos de episódios de 7 séries, com 24 ideias prontas de tese x motor). São resumos lidos, não cenas assistidas: o YouTube recusou os 36 clipes escolhidos em 25/12/2026.

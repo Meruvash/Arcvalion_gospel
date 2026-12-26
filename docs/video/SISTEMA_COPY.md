@@ -1,5 +1,8 @@
 # Sistema de copy que funcionou (para levar a qualquer sessão)
 
+> **Histórico (26/12/2026).** Não use as regras de roteiro daqui. Vale `BASE.md`, que diz o que ficou e o que caiu (seção 15).
+
+
 Pedido do editor em 23/12/2026: juntar num arquivo só o sistema de roteiro e gancho dos vídeos aprovados e bem vistos. Este é
 o resumo; o detalhe está em `PADRAO_CASEIRO.md`, `AUDITORIA_PADRAO_OURO.md`, `PAUTA_AGRO.md`, `DIRECAO_ARTISTICA.md` e
 `DIRECAO_MOTION.md`. As ferramentas estão em `tools/video/agro-arte/`.

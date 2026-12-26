@@ -1,4 +1,7 @@
 # O que os humanos fazem para prender e para fechar (26/12/2026)
+
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
 > Editor: "Não tô te chamando para inventar nada não, eu tô te chamando para descobrir o que funciona."
 
 **Lido:** 22 Zelva inteiros; IFNation I03 a I06 inteiros de novo e início e fim de mais 12; 8 Desmontando (7 deles de 823 mil a 14 milhões); 21 Jenny (transcrição automática, com finais mudos cortados). **Limite:** estes padrões aparecem também nos vídeos fracos dos mesmos canais. São o ofício comum de quem prende; não garantem visualização. O único traço que separou forte de fraco é o 1.

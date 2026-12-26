@@ -1,5 +1,8 @@
 # Vídeo de 3 minutos para o YouTube, com versão curta para o Instagram (editor, 25/12/2026)
 
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
+
 - **O longo é deitado, 16:9.** Em pé ou quadrado, com até 3 minutos, o YouTube classifica como Short (https://support.google.com/youtube/answer/15424877): perde o teste A/B de capas e disputa outra fila.
 - **O curto é em pé, 9:16, de 50 a 62 s**, com começo, virada e fim próprios. Não é o longo cortado nas laterais: a cena do Blender é a mesma, com **outra câmera** para o quadro em pé.
 - **Escrever os dois juntos.** No roteiro longo, marcar as falas que formam o curto; ele precisa fechar sozinho.

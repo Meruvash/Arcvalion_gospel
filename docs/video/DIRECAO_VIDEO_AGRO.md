@@ -1,5 +1,8 @@
 # Direção de vídeo do agro: roteiro + imagem (padrão a partir de 10/11/2026)
 
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
+
 Pedido do editor (10/11/2026): **todo vídeo de agronegócio segue o modelo do vídeo da MP 1.376
 ("O prazo é quinta, a MP vence quarta"), com mais animação e menos documento na tela.**
 

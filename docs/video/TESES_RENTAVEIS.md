@@ -1,4 +1,7 @@
 # Teses do agro que atraem o cliente certo (pedido do editor, 25/12/2026)
+
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
 > "Eu preciso que a história esteja ligada com uma tese de direito do agronegócio que seja rentável, para eu atrair o cliente certo."
 
 **Regra:** a tese vem antes da história. Todo vídeo longo nasce de uma linha desta tabela.

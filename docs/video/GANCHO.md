@@ -1,5 +1,8 @@
 # O começo do vídeo (pedido do editor, 25/12/2026: "o seu gancho está fraco, os primeiros frames do vídeo não chamam atenção")
 
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
+
 ## O que foi comparado
 Primeiro quadro exato e título dos 7 Shorts mais vistos e dos 7 menos vistos de 6 canais de animação (84 vídeos): Zelva, Dr. Tie, Por Que Será?, Literalmente Isso, What If Toons e GianGiu-Eng. Folhas em `pesquisa-gancho/`. **Não assisti aos vídeos**: vale para o primeiro quadro e a ideia do título, não para o resto. Os menos vistos podem ser mais novos, e isso não foi separado.
 

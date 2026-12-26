@@ -3,6 +3,8 @@ name: roteiro
 description: Escreve e confere roteiro de vídeo curto com história para o agro (Shorts e Reels, 25 a 40 s) pelo que segura o público nos vídeos da Jenny Hoyos — quadro zero, pergunta que se repete e piora, alguém duvidando em cena, placar na tela e corte seco na resposta. Use quando pedirem "roteiro", "gancho", "ideia de vídeo", "melhorar a retenção", "roteiro da Jenny" ou antes de produzir qualquer vídeo com história.
 ---
 
+**Primeiro leia `docs/video/BASE.md`.** Ela vale acima desta skill: tempo de 25 a 40 s, molde "Você sabia", nota de auditoria e assinatura falada caíram (seção 15). Todo roteiro passa por `python3 tools/video/consultar_base.py`.
+
 # Roteiro que segura
 
 Base: 46 vídeos da Jenny assistidos e com ficha (`docs/video/pesquisa-jenny/`), 84 primeiros quadros (`docs/video/GANCHO.md`) e o nosso placar (`docs/video/PLACAR.md`). Vale acima de `FORMULA_ROTEIRO.md` e do tempo de 50 a 62 s para vídeo **com história**.

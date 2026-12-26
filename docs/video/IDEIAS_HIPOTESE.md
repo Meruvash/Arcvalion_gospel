@@ -1,4 +1,7 @@
 # Três ideias na régua da hipótese (25/12/2026, só no papel)
+
+> **Histórico (26/12/2026).** Não use as regras de roteiro daqui. Vale `BASE.md`, que diz o que ficou e o que caiu (seção 15).
+
 **"Um real" virou roteiro em 26/12/2026:** `roteiros/um-real.md`.
 Versão 2, corrigida por um leitor simulado, que as pôs nesta ordem (e "Assina aqui?" em último). A versão 2 não passou por outro leitor.
 

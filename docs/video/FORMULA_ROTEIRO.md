@@ -1,5 +1,8 @@
 # Fórmula de roteiro para histórias (versão 2, 24/12/2026)
 
+> **Histórico (26/12/2026).** Não use as regras de roteiro daqui. Vale `BASE.md`, que diz o que ficou e o que caiu (seção 15).
+
+
 Pedido do editor: tirar do canal IFNation o padrão de roteiro, em fórmulas que dão base e deixam espaço para criar.
 A versão 1 saiu de um vídeo só. Esta foi conferida em mais quatro, os de melhor resultado em menos tempo, e em um que foi mal.
 

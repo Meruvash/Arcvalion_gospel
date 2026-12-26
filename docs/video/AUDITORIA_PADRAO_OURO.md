@@ -1,5 +1,8 @@
 # Auditoria de padrão ouro dos roteiros do agro (desde 19/11/2026)
 
+> **Histórico (26/12/2026).** Não use as regras de roteiro daqui. Vale `BASE.md`, que diz o que ficou e o que caiu (seção 15).
+
+
 Pedido do editor (19/11/2026): "Precisamos de uma auditoria de roteiro sempre comparando com a estrutura do caseiro e do
 irmão vendeu sem avisar. Esse último bateu 5.000 visualizações."
 

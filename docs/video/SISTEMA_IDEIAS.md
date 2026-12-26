@@ -1,5 +1,8 @@
 # Motor de ideias (versão 2, 24/12/2026)
 
+> **Histórico (26/12/2026).** Não use as regras de roteiro daqui. Vale `BASE.md`, que diz o que ficou e o que caiu (seção 15).
+
+
 > **Aviso (24/12/2026):** este motor foi tirado de números, sem leitura prévia, e o roteiro que saiu dele foi reprovado. Vale primeiro `pesquisa-jenny/PADROES.md`, escrito depois de ler e assistir. A nota de leitores de IA não prova qualidade: eles deram 8,5 ao roteiro reprovado.
 
 **Ideia não é formato.** O formato ("E se...?", desenho animado, Dr. Pelicioni na virada) já está escolhido. Este arquivo só escolhe **o que acontece** no vídeo.

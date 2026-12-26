@@ -3,6 +3,8 @@ name: video-agro
 description: Produz vídeo curto de agronegócio (Reels quadrado, ~1 min) no padrão aprovado pelo editor — roteiro "Você sabia" com fatos lidos na fonte oficial, pinturas animadas em código à maneira de mestres em domínio público (Van Gogh, Sisley, Monet, Pissarro), pouco documento na tela, legenda amarela, narração ElevenLabs e conclusão do Dr. Pelicioni. Use quando pedirem "vídeo do agro", "vídeo de agronegócio", "vídeo sobre crédito rural / dívida rural / MP / resolução do CMN".
 ---
 
+**Primeiro leia `docs/video/BASE.md`.** Ela vale acima desta skill: tempo de 25 a 40 s, molde "Você sabia", nota de auditoria e assinatura falada caíram (seção 15). Todo roteiro passa por `python3 tools/video/consultar_base.py`.
+
 # Vídeo do agro
 
 **Sessão nova? Leia primeiro `docs/video/GUIA_SESSAO_NOVA.md`** (o resumo de tudo, com o fluxo e as receitas).

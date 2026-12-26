@@ -1,5 +1,8 @@
 # Direção de motion: todo movimento tem função (pedido do editor, 25/11/2026)
 
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
+
 > "Não se utiliza 3D para fazer um cenário sem que haja uma finalidade, tipo mostrar o mapa por cima, ampliar, tirar daqui
 > e subir para uma imagem de mapa. Precisa ter uma utilidade. […] Você está ignorando os princípios de motion, os
 > princípios de direção." (editor, depois do teste 3D de uma porteira no meio do nada)

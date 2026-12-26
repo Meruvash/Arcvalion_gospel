@@ -1,5 +1,8 @@
 # Padrão "Caseiro" — o que fez o vídeo do agro funcionar (padrão editorial desde 17/11/2026)
 
+> **Histórico (26/12/2026).** Não use as regras de roteiro daqui. Vale `BASE.md`, que diz o que ficou e o que caiu (seção 15).
+
+
 Pedido do editor (17/11/2026): "O caseiro vira dono" passou de **2.200 visualizações**. A tarefa era descobrir os
 motivos e transformar em padrão. Este arquivo vale para **todo** roteiro da skill `video-agro`. Está acima do
 `PROMPT_VIDEO_AGRO.md` e do `PAUTA_AGRO.md` no que os dois disserem de diferente.

@@ -1,5 +1,8 @@
 # Ritmo de câmera do Zelva (visto quadro a quadro, 24/12/2026)
 
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
+
 Pedido do editor: a mudança de câmera existe para impressionar e contar melhor a história, com elementos que prendam a atenção.
 Base: os primeiros 60 s de "Why Millions Cheer A Real Killer", lidos em 150 quadros (2,5 por segundo). Contagem a olho.
 

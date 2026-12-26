@@ -1,5 +1,8 @@
 # Prompt de roteiro para vídeos de agronegócio: estrutura "Você sabia" (web documentário)
 
+> **Histórico (26/12/2026).** Não use as regras de roteiro daqui. Vale `BASE.md`, que diz o que ficou e o que caiu (seção 15).
+
+
 Estrutura padrão para os vídeos de agronegócio a partir de 10/11/2026, por decisão do editor. Substitui o molde
 @saveo.house, que foi descartado. Ela foi tirada de um Reel de referência de 51 s, enviado pelo editor, sobre a cidade
 de Itaubal (AP) e o Bolsa Família. Analisei a transcrição palavra por palavra e as folhas de contato.

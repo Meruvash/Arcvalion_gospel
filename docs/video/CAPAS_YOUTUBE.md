@@ -1,5 +1,8 @@
 # Capas do YouTube (pedido do editor, 25/12/2026: "as suas thumbnails estão muito básicas")
 
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
+
 ## Como o padrão foi achado
 Vi 80 capas de 8 canais de história animada ou rural, lado a lado: as 5 mais vistas e as 5 menos vistas de cada um, com pelo menos algumas semanas no ar. Só conta como prova o vídeo que passou muito da **mediana do próprio canal**. Refazer: `tools/video/placar/lib.mjs` lê canais públicos sem login.
 

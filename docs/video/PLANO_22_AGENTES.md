@@ -1,4 +1,7 @@
 # Operação 22 agentes (26/12/2026)
+
+> **Histórico (26/12/2026).** Não use as regras de roteiro daqui. Vale `BASE.md`, que diz o que ficou e o que caiu (seção 15).
+
 **Substituído em 26/12/2026 por `ARQUITETURA_22.md`.** O editor mandou partir do que os criadores de sucesso fazem com IA. Fica como registro.
 > Editor: "eu quero 22 agentes especializados em YouTube... até conseguir identificar um padrão de roteiro, um padrão de vídeo, de direção, de imagem, de qualidade gráfica, de animação, que permita eu lançar um vídeo que pegue pelo menos 10 mil visualizações."
 

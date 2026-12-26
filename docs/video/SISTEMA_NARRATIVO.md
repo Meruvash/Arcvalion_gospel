@@ -1,4 +1,7 @@
 # Sistema narrativo dos vídeos (26/12/2026)
+
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
 > Editor: "esse modelo é legal porque ele cria um loop de expectativa que faz a pessoa continuar assistindo... Mas copiar exatamente esse mesmo modelo não ficaria bom. Você pode pegar essas referências de construção narrativa para a gente aplicar no nosso sistema. Lembra que a nossa base é do IFNation."
 
 **Base: IFNation. Motor: o laço do Desmontando o Mundo. Alma: o nosso** (produtor protegido e esperto, o Dr. Pelicioni resolve agindo). O nosso vídeo mais visto do agro no YouTube, "Terra pisada", já é filho do IFNation.

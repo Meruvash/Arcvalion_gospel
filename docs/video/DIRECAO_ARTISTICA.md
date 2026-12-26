@@ -1,5 +1,8 @@
 # Direção artística das pinturas em código (pedido do editor, 25/11/2026)
 
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
+
 > "As pessoas se atraem mais pela qualidade da animação. Uma animação bonita, de qualidade, está valendo mais do que as
 > imagens geradas. […] Tem que ser uma imagem completa, bem acabada, com direção artística, atraente para os olhos, com
 > os padrões das obras de arte." (editor, depois de "Multa ambiental prescreve?")

@@ -38,6 +38,14 @@ Dois leitores simulados, um por versão, sem contexto. **Esta versão, já corri
 
 Os dois, sem combinar, apontaram a mesma melhor frase: **"Dono paga aluguel?"**. Se o editor preferir, o vídeo acaba no cadeado abrindo. Os dois também adivinharam a saída antes da virada (linhas 4 e 7): o mistério ainda está fraco.
 
+## Consulta à base (`consultar_base.py`: passou, com 6 pontos fracos)
+- **R2:** há papel na 1ª frase, e quem age é o vizinho.
+- **R3:** a esperteza é mais do advogado que do produtor.
+- **R7:** da marca dez em diante os problemas pioram, mas um não causa o outro.
+- **R9:** os leitores adivinharam a saída cedo.
+- **R10:** a última frase explica demais.
+- **R12:** não se diz por que o vizinho assina todo ano sem desconfiar.
+
 ## Cuidados
 - **Lei (lida em 25/12/2026):** Código Civil, arts. 1.203, 1.208 e 1.238. Papel assinado é prova forte, não garantia. Arrendamento rural tem regra própria de preço e prazo. Isso vai na descrição, não na fala.
 - O cadeado que cai não diz o que acontece com a casa e o silo; de propósito, porque obra em terra alheia tem regra própria.

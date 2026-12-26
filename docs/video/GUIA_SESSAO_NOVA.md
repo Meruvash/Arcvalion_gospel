@@ -1,5 +1,8 @@
 # Guia para sessão nova: vídeos do agro (comece por aqui)
 
+> **Histórico (26/12/2026).** Não use as regras de roteiro daqui. Vale `BASE.md`, que diz o que ficou e o que caiu (seção 15).
+
+
 Resumo de tudo o que foi aprendido e aprovado pelo editor (Dr. Pelicioni) de 10 a 25/11/2026. Leia este arquivo inteiro
 antes de pesquisar pauta, escrever roteiro ou gerar vídeo. Cada regra aponta para o arquivo que a detalha. Em caso de
 conflito, vale o `CLAUDE.md` e, depois, a regra com a data mais recente.

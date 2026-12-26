@@ -1,0 +1,367 @@
+# BASE: tudo o que as pesquisas levantaram, e por que cada coisa entra
+> Editor, 26/12/2026: "você precisa de um documento que você consulte, que tenha todas as informações que foram levantadas nas pesquisas", "porque de vez em quando tu se perde nos próprios padrões... Tu foge dos preceitos, dos princípios, das teses que a gente criou."
+
+**Este arquivo vale acima de todos os outros de `docs/video/`.** Os outros guardam os detalhes e as provas. Se um deles disser o contrário, vale este. A palavra nova do editor vale acima deste, e entra aqui no mesmo dia.
+
+**Como consultar**
+| Vou fazer | Leio |
+|---|---|
+| Escolher ideia | 1, 2, 4 e 14 |
+| Escrever ou mudar roteiro | 2, 3, 5, 6, 7 e 14 |
+| Desenhar ou animar | 1 e 8 |
+| Gravar voz e som | 9 |
+| Título, capa e publicação | 10 |
+| Ler números | 11 e 13 |
+| Montar agentes | 12 |
+
+**Força da prova**, usada em todo o texto:
+- **Decisão:** o editor mandou. Não precisa de número.
+- **Forte:** apareceu em duas fontes diferentes, ou é regra oficial.
+- **Média:** apareceu em um canal, com ressalva.
+- **Ofício:** quem prende gente faz sempre, nos vídeos fortes e nos fracos. Ter não garante; faltar é risco.
+- **Aposta:** faz sentido, ninguém mediu.
+
+---
+## 1. Os princípios (decisões do editor)
+| Princípio | Por que entra |
+|---|---|
+| A marca é o **Dr. Pelicioni**, especialista em direito do agronegócio que **resolve o problema do produtor** | é o que atrai o cliente certo; tudo o que foge disso joga fora o que foi construído |
+| **O produtor é o protegido e o esperto.** Quem cai é quem tenta passar a perna nele | esperteza engaja, desde que do lado certo |
+| **Sem o Dr. Pelicioni não se resolve.** O produtor tenta sozinho e não consegue | posiciona o especialista. É marca: não há prova de que traga visualização |
+| **Ele age na história. Não explica lei, não aconselha, não oferece serviço**, nem dentro da cena | quem quer conselho procura no Instagram. Também afasta da regra do YouTube (seção 11) |
+| **Base IFNation, com o laço de problemas do Desmontando o Mundo** | escolha do editor em 26/12. Do Desmontando, só a construção, nunca a cópia |
+| **O padrão é o que Zelva, IFNation e Jenny validaram** | partir de quem já venceu, e não da minha cabeça |
+| **Nada inventado:** batida e final de roteiro citam o trecho de onde vieram | dois finais meus foram reprovados por não terem parâmetro |
+| **O fim não é piada à toa nem sermão** | "Dois reais" quebrou o andamento, que estava bom |
+| **Marca, nome, personagem, logotipo e slogan: perguntar antes** | inventei o "Seu Jovino" sem perguntar |
+| **Nenhum vídeo sem o OK dele.** Uma entrega por etapa | ele compara e corrige no caminho |
+| **Só estudar quem deu certo.** Comparar cada criador com ele mesmo | |
+| **Primeiro ler e assistir inteiro, depois tirar o padrão; número por último** | na pesquisa da Jenny comecei pelos números e saíram quatro roteiros ruins |
+| A medida é **distribuição** (visualizações). Não pedir retenção a ele | |
+| Copia-se o **mecanismo**, nunca a fala, o personagem ou a cena | |
+
+**Meta:** 10 mil visualizações. O nosso melhor vídeo do agro no YouTube tem 2.139; no Instagram, 38.430.
+
+---
+## 2. O que as pesquisas provaram, do mais forte ao mais fraco
+| O que se sabe | A prova | Força | O que fazer |
+|---|---|---|---|
+| **Terra, casa, vizinho e herança rendem mais que banco, dívida e papel** | nossos 19 vídeos: 7,5 vezes no Instagram, mesma direção no YouTube. Shorts brasileiros de direito rural técnico: mediana de 354, só 2% acima de 100 mil | **Forte** | tema concreto; dívida só escondida dentro de uma história de terra |
+| **Aula perde** | 300 Shorts brasileiros sorteados: aula 1.050, briga 2.400 | Média | contar uma briga; a lei é a virada, não o assunto |
+| **O canal pesa muito** | É o TGB: 99% dos 111 vídeos passam de 5 mil, até os fracos. Os que crescem têm um assunto, um formato e cerca de um vídeo por dia | Média | um público por canal (decisão do editor, em aberto) |
+| **A 1ª frase se entende sem saber direito** | nossos: 2.605 contra 267 no Instagram; no Zelva não se repete | Média | sem termo de lei na abertura |
+| **Problema novo o tempo todo** | Jenny: os fortes têm 6,1 obstáculos por minuto; os fracos, 3,3 | Média (só nela) | o meio nunca para |
+| **Fazer algo escondido de quem pode descobrir** | Jenny: 3,5 contra 0,8 da média do canal, 13 vídeos | Média (só nela) | nós sabemos o que o vilão não sabe |
+| **Plano que parece loucura, entendido só no fim** | Zelva: 2,1 milhões contra 117 mil, mas são 3 vídeos e a data atrapalha. O nosso campeão é o único dos nossos com manobra inesperada | Aposta boa | esconder o porquê |
+| **Suspense segura mais que surpresa** | três estudos com jogos e transmissões ao vivo, não com histórias | Aposta boa | anunciar o perigo antes e contar o que falta |
+| **Tensão segura, tristeza solta** | 600 mil sessões de leitura; no Zelva, sofrimento puro fez 63 mil contra 778 mil, mas a data enfraquece | Aposta boa | indignação e esperança, não luto |
+| **Nenhuma regra garante** | a mesma ideia varia 24 vezes no IFNation; o **mesmo** vídeo postado de novo pela Jenny varia quase 4 vezes | **Forte** | julgar por lote, nunca por um vídeo |
+
+**O que isso quer dizer:** acertar o roteiro aumenta a chance, não compra o resultado. Tema e canal pesam tanto quanto o texto.
+
+---
+## 3. As 12 regras do roteiro
+A trava lê esta tabela (seção 14).
+
+| Código | Regra | Por que entra | Força | Origem |
+|---|---|---|---|---|
+| R1 | O assunto é terra, casa, vizinho ou herança. Nunca papel, prazo ou norma | qualquer pessoa entende e vê | Forte | nossos números; mercado brasileiro |
+| R2 | A 1ª frase mostra alguém fazendo ou perdendo algo que se vê, sem termo de lei | no Short a pessoa decide ficar ou passar no começo | Média | Zelva: "Six men ride up to the farm and shoot a man dead" |
+| R3 | Quem assiste torce pelo produtor, e ele é esperto | decisão; e Z02 e Z03, com quem vence pela cabeça, passam de 2 milhões | Decisão | Z02, Z03 |
+| R4 | Quem engana cai pelo que ele mesmo fez | castigo merecido agrada mais que azar | Decisão | teoria da disposição (Raney e Bryant) |
+| R5 | O produtor tenta sozinho e falha; o Dr. Pelicioni resolve **agindo** | é a marca | Decisão | editor |
+| R6 | Ninguém explica lei, aconselha ou oferece serviço | decisão, e regra do YouTube | Decisão | `checar_persona.py` |
+| R7 | Cada saída cria o próximo problema, e cada volta custa mais caro | se dá para trocar dois degraus de lugar, é lista, e lista cansa | Ofício | Desmontando, 9,5 mi: "lá se vai a sua casa", 5 vezes |
+| R8 | O perigo é avisado antes e contado na frente do público | quem sabe o que vem fica para ver | Aposta | Z01, 3,8 mi: "Two down, four to go"; I06: "One sorry left" |
+| R9 | Uma pergunta fica aberta até perto do fim | curiosidade é saber que falta um pedaço | Ofício | Z03: "what's in the bottle?" |
+| R10 | O fim responde ao começo com algo novo, sem piada gratuita nem lição | nenhum dos 22 do Zelva para na hora da vitória; 10 dos 12 do IFNation refazem a 1ª cena | Ofício | I04: o lápis volta com uma estrela |
+| R11 | Toda batida diz de que vídeo veio o padrão | é o que me impede de inventar | Decisão | editor |
+| R12 | Dá para entender por que cada personagem faz o que faz | os leitores de teste travaram aqui: "por que cobrar um real?", "ele é burro?" | Ofício | testes de "Um real" |
+
+R1 e R2 barram a ideia. As outras corrigem o roteiro.
+
+---
+## 4. Tema e ideia
+**O que procurar**
+- **Briga entre pessoas em volta da terra:** vizinho, irmão, comprador, caseiro. Drama de roça tem mediana de 21 mil no Brasil; usucapião, 4.750.
+- **Família contra família pode,** quando quem assiste é o traído e tem saída. É o assunto do nosso campeão. Não entra quando a outra parte é vítima, como a mãe viúva (287).
+- **Teste do irmão** (tirado do vídeo de 38 mil): alguém próximo passou você para trás? Um estranho ganha com isso? Você tem um poder que não sabia? Existe um prazo?
+- **"E se...?" é opcional.** No Brasil, 40% passam de 100 mil, mas a mediana é 2.941: é loteria. Rende quando a ideia é um desejo que se desenha. "Terra pisada" tinha isso.
+- **Ligação com tese rentável:** o assunto por dentro sai de `TESES_RENTAVEIS.md`; por fora, é história de terra.
+
+| Tese | Nota (30) | Por fora vira |
+|---|---|---|
+| Recuperação judicial | 30 | a fazenda cercada por cobradores |
+| Alongamento da dívida | 28 | a seca levou a safra |
+| Leilão da fazenda | 27 | alguém comprando a sua casa com você dentro |
+| Execução contra avalista | 26 | o compadre que pediu "só uma assinatura" |
+| Desembargo do Ibama | 24 | a terra parada por culpa do dono antigo |
+| Seguro negado | 22 | o perito que não vê o granizo |
+
+As notas são estimativa minha. A última coluna é sugestão, sem teste.
+
+**Como gerar:** muitas ideias, uma escolhida (Jenny junta 100 e fica com 1; Paddy Galloway mostra 5 de centenas). Quem escolhe é o editor. Banco de situações: `pesquisa-chuck/MOTORES.md`. O enredo não se repete de um vídeo para outro.
+
+**Não entra:** ensinar alguém a cobrar o produtor; direito previdenciário; mito que já é ditado; ideia que não se desenha em uma imagem.
+
+---
+## 5. A abertura
+| O que fazer | Por quê |
+|---|---|
+| **Quadro zero com duas coisas que não combinam**, entendido sem som | os fortes têm contradição na ideia: "o preso que cavou um túnel e não fugiu". Quadro bonito, só, não basta |
+| Personagem grande, já agindo; mudança forte antes de 3 s | boneco pequeno em fundo vazio aparece mais nos fracos |
+| Mostrar a regra antes de dizer | I05: a nota aparece no bolso, e só depois "toda vez que mentem, você ganha um dólar" |
+| Frase entendida de uma vez, **sem limite de palavras** | a do nosso campeão tem 28; a contagem não separou nada em três canais |
+| Alguém ri ou duvida do produtor | Z01, Z02 e Z03: soldados, tratador e cidade riem |
+
+**Limite:** o quadro zero abre a porta, e o meio segura. A Jenny tem aberturas excelentes que caíram porque nada piorava depois (J67, J74).
+
+---
+## 6. A história
+### O esqueleto (IFNation)
+| Batida | O que faz | Exemplo lido |
+|---|---|---|
+| 1. Cena | a regra acontece | I06: ele cresce no cinema a cada "desculpa" |
+| 2. Regra | uma frase com "você" | "every time you say sorry, you grow an inch" |
+| 3. No começo é ótimo | o prazer da ideia, **curto** no nosso tamanho | "At first, it's amazing", 12 de 12. Em "Um real" o leitor quis sair aqui |
+| 4. Fica maior | a escala cresce aos olhos | escola, cidade, país |
+| 5. O preço | o que era bom cobra | I05: o dinheiro mostra que o amigo mente |
+| 6. Clímax com todos olhando | a hora da verdade | arena, estádio, TV |
+| 7. Volta ao começo | a mesma coisa, com outro sentido | I04: "Do you have an extra pencil?" |
+
+### O motor do meio (Desmontando o Mundo)
+**Mas** [problema que se vê]. **Então** [saída que se vê]. **Mas** [a saída criou outro].
+- 32 dos 34 Shorts dele passam de 1 milhão. O assunto dele é obra, que todo mundo vê; essa parte não se transfere.
+- **Ensinar não é o problema. É ensinar antes de a pessoa precisar.**
+- Um degrau a cada 5 a 12 s. Na Jenny, 12 s é o comum; no Desmontando, de 12 a 15.
+- Refrão que volta mudado: "lá se vai a sua casa". No nosso, "mais uma no pote".
+- **Cuidado provado em teste:** repetir sem piorar cansa. O leitor sairia em "marca, moeda, pote".
+
+### As ferramentas de atenção
+| Ferramenta | Como funciona na cabeça | Exemplo |
+|---|---|---|
+| Laço aberto | a pessoa sabe que falta um pedaço | Z03: a garrafa, perguntada duas vezes |
+| Perigo com data | ela espera a batida | I04: "In June, 20,000 people are going to go quiet" |
+| Contagem | ela mesma faz a conta | Z02: "10 days"... "Day 11" |
+| Segredo | ela sabe mais que o vilão | Jenny: "what she doesn't know is..." |
+| Troca de sentido | o que era uma coisa vira outra | I05: "One dollar" é lucro, depois prova, depois carinho |
+| Justiça | ela quer ver o castigo | Z14, Z15 |
+
+### O fim
+| Tipo | Exemplo | Quando usar |
+|---|---|---|
+| **A última frase muda a história** | Z03: "The real gold wasn't in the river. It was in selling the tools" | quando ela conta algo novo. Metade do Zelva (11 de 22) |
+| **O destino de cada um** | Z15: o ladrão nunca saiu da cadeia | quando o público quer saber o que houve |
+| **A cena do começo volta** | I03: "You're not fast. Kofi doesn't slow down" | quando há um objeto ou gesto plantado |
+| **Corte na resposta** | Jenny: acaba na reação, sem despedida | quando a melhor frase já foi dita |
+| **A pergunta volta para você** | "So, would you want...?", 12 de 12 no IFNation | só quando a ideia dá vontade. Em "Um real" soou falsa |
+
+Dois leitores de teste acharam que explicar depois da melhor frase enfraquece. **Na dúvida, cortar mais cedo.**
+
+### Tamanho e fala
+- **Sem duração mágica.** Zelva vai de 76 a 119 s; a Jenny, de 25 a 45 s; o YouTube diz que não há ideal. Corta-se o trecho em que nada muda.
+- Fala calma: de 140 a 175 palavras por minuto. Três dos nossos quatro de dezembro passaram de 200.
+- Frase curta, palavra de conversa, ligada por "mas" e "então". Nada de frase poética solta.
+
+### Humor (só quando a história pedir)
+A graça cai em quem engana. O que as séries do Chuck Lorre ensinam: o público sabe antes; a segunda mentira é pior que a primeira; a palavra que vira fica no fim; o ponto alto é silêncio ou gesto. Detalhe em `MODELO_CHUCK.md`. **Piada que não nasce da história não entra.**
+
+---
+## 7. Verdade, lei e ética (obrigatório, não é por visualização)
+- Lei e fato lidos na fonte, com link e data. A exceção vai na descrição.
+- História inventada é identificada como ficção na descrição.
+- Sem promessa de resultado, preço ou oferta (Provimento 205/2021 da OAB).
+- O Dr. Pelicioni nunca engana ninguém.
+- A graça nunca cai no produtor, nem em idade, corpo, sotaque, religião ou deficiência.
+- Agrônoma é "agrônoma", nunca "doutora". A fazenda é a de Rondônia.
+
+---
+## 8. Imagem
+**Referência: Zelva.** O que se mediu em 90 vídeos:
+
+| O que fazer | Por quê |
+|---|---|
+| **A cor muda com a história**: uma paleta por momento | é onde todos os nossos ficaram fora: 43 a 52, contra 58 a 77 |
+| **Três cores por quadro**, personagem mais claro e nítido que o fundo | o olho acha o foco na hora |
+| **Fundo simples e fora de foco** | os nossos têm detalhe demais no alto do quadro |
+| **Mãos fazendo algo** em todo quadro | ninguém posando nem explicando |
+| **O lugar muda** | a história anda |
+| Enquadramento novo a cada 1,2 a 2,3 s, e cada um **revela** algo | é o ritmo do Zelva; se não revela, corta |
+| Todo movimento tem função em uma frase; uma coisa por vez | movimento à toa distrai |
+| **Personagem fixo**, com ficha única e uma folha por estado (limpo, sujo, molhado) | quem redesenha muda o rosto |
+| Quadro parado aprovado antes de animar | quatro dos criadores pesquisados fazem assim |
+| 9:16 no Short; 16:9 só no longo | em pé, até 3 min, é Short |
+
+**Mais corte e mais movimento não são o que nos falta:** já estamos iguais. Desenho bonito também não separa forte de fraco.
+**Erros que não voltam:** cabeça que deforma ao mexer o dedo; busto flutuando; objeto que muda de cara entre poses; personagem que troca de lado no corte; pé que patina; gente realista de IA; vídeo de terceiros; documento na abertura.
+**Antes de entregar:** crivo de qualidade e auditoria de quadros seguidos por quem não produziu (`EQUIPE_DE_AGENTES.md`). Pintura em código, luz e composição: `DIRECAO_ARTISTICA.md`. Câmera: `DIRECAO_MOTION.md`.
+
+---
+## 9. Voz e som
+- Voz do editor sem "S" chiado: `voz_editor_s_neutro.py`, `eleven_multilingual_v2`, style 0.
+- Toda narração passa no **crivo de pronúncia** antes de animar. Som errado obriga a refazer boca e tempo.
+- **A voz vem antes da imagem:** o corte segue o tempo de cada palavra.
+- Um som por ação que se vê. Trilha original e baixa, sem música reconhecível: acima de 60 s, direito autoral bloqueia o Short.
+- Silêncio na hora da resposta. A Jenny segura de 2 a 6 s em vários dos fortes.
+
+---
+## 10. Título, capa e publicação
+- **Título em pergunta útil, briga por dentro.** É a forma do TGB.
+- **No Short, a capa é o quadro zero:** a maioria das capas nunca é vista. No longo, 3 capas de ideias diferentes, até 4 palavras, situação entre duas pessoas, teste A/B.
+- Teste de 1 segundo (MrBeast): a pessoa viu e não sabe dizer do que é? Refazer.
+- Descrição com "história inventada", nome do editor e fontes; 1 a 3 hashtags; categoria certa. É de graça, sem prova de alcance.
+- Publicação pela esteira (`canal/ESTEIRA.md`), com OK do editor no lote. **Não apagar e postar de novo:** o YouTube desaconselha.
+- Tirar "Direct aberto" e tela preta do fim: no YouTube não existe Direct.
+
+---
+## 11. O canal e o algoritmo
+| Fato | Fonte |
+|---|---|
+| Conta a pessoa **escolher ver em vez de passar**, ficar e sair satisfeita | YouTube |
+| O vídeo é testado com um público pequeno e pode parar ali | YouTube (Todd Sherman) |
+| Horário, tags e frequência não decidem o resultado longo | Ajuda do YouTube |
+| Públicos totalmente diferentes pedem canais separados | YouTube, 2022 e 2026 |
+| Vídeo feito com IA não perde recomendação por isso | Ajuda do YouTube |
+| **"Personas de IA" que dão conselho jurídico ou interpretam lei não monetizam** | support.google.com/youtube/answer/1311392 |
+| Mesma situação com o mesmo final, vídeo após vídeo, não monetiza | mesma página |
+
+As duas últimas falam de dinheiro. Não achamos prova de que cortem a entrega.
+**O nosso canal** tem 296 inscritos e mistura agro, Bíblia, jogo e tributário. É a suspeita mais forte fora do roteiro, ainda sem prova.
+
+**Como medir**
+1. Previsão escrita antes de postar.
+2. Lote de 8 a 10; mediana aos 7 dias. Hoje, no YouTube do agro, ela é 397.
+3. **Acima de 2.200, melhorou. Abaixo de 1.000, não.** Entre os dois, sem conclusão. A meta de 10 mil se lê aos 30 dias.
+4. Mesma idade, YouTube e Instagram separados. Nenhum veredito antes de 24 h.
+5. O lote mostra se o conjunto funciona, não qual peça funcionou.
+
+---
+## 12. Trabalhar com IA (cerca de 40 criadores pesquisados)
+| O que eles fazem | Quem |
+|---|---|
+| A IA dá muitas opções; a pessoa escolhe | Jenny, Ali Abdaal, Paddy Galloway, MrBeast |
+| A IA recebe um manual e material próprio, não um pedido solto | Jenny: 50 páginas |
+| A história vem de gente | Neural Viz, Gossip Goblin, AI Bible |
+| A primeira versão não vai ao ar | Felipe Brandt, God Built That |
+| Quem confere cola a frase que prova | Blackman, Jay Clouse |
+| Leitor impaciente marca onde sairia | God Built That |
+| O erro fica guardado e é lido antes da próxima ideia | MrBeast |
+
+**Ninguém provou que a IA, sozinha, aumentou visualizações.** Este documento é o nosso manual. O desenho dos 22 agentes (`ARQUITETURA_22.md`) aguarda o editor.
+
+---
+## 13. Os nossos números
+| Vídeo | Instagram | YouTube | O que ensina |
+|---|---|---|---|
+| Irmão vendeu | 38.430 | 616 | traição, estranho, poder e prazo. Um caso só, e não andou no YouTube |
+| Cerca | 7.502 | não casado | vizinho e terra |
+| Poço | 6.540 | não casado | não precisa haver perda da terra |
+| Caseiro | 3.040 | 1.601 | terra |
+| Vizinho construiu | 2.801 | 1.144 | começa bem e vira aula aos 5 s |
+| **Terra pisada** | 2.717 | **2.139** | o melhor do agro no YouTube; molde IFNation |
+| Espantalho | 2.145 | 243 (4 h) | cedo para julgar |
+| Surdo | 2.114 | 776 | muita regra até os 25 s |
+| Gado na roça | 870 | 1.272 | as duas redes não concordam |
+| Viúva | 287 | não casado | luto, papel e mapa; tinha nota quase máxima |
+| Lei europeia | 95 | não casado | abrir com órgão e número |
+
+Leitura de 25/12/2026. **As diferenças entre os três do YouTube (776, 1.144 e 2.139) cabem na sorte.**
+
+---
+## 14. Ficha de consulta (obrigatória em todo roteiro)
+No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada uma leva a **frase do próprio roteiro que prova**, copiada igual. Se está fraco, escreve-se `"em_parte"` com o motivo, e isso vai na mensagem ao editor.
+
+```json
+"consulta": {"R1": {"prova": "Você cobrou um real por ano."},
+             "R9": {"prova": "Ele põe um pote vazio na sua mesa.", "em_parte": "dois leitores adivinharam cedo"}}
+```
+`python3 tools/video/consultar_base.py roteiro.json` lê as regras deste arquivo e reprova regra sem resposta, prova que não está no roteiro e fala sem `origem`.
+**Ela confere se consultei, não se ficou bom.** Depois dela: `checar_persona.py` e um leitor sem contexto.
+
+---
+## 15. O que caiu (não usar, mesmo que outro arquivo mande)
+| Regra velha | Por que caiu |
+|---|---|
+| 25 a 40 s, 50 a 62 s, "90 é melhor que 60" | nenhuma duração separou forte de fraco |
+| 1ª frase com até 8 palavras | não separou em três canais |
+| Nota 12/16 do Caseiro e 21/23 da auditoria como porta | a viúva tirou 16/16 e 22/23, e fez 287 |
+| "Você sabia", "A lei diz", palavra-chave na 2ª frase, 10 falas | é o molde de aula de novembro; a viúva cumpriu tudo |
+| Assinatura falada e "me segue" no fim; recado para procurar advogado | hoje o contato fica no perfil e na descrição |
+| Pergunta final sempre | vídeo forte termina sem ela; só entra quando a ideia dá vontade |
+| Nunca começar com "Se" ou "E se"; explicar no máximo 1 frase em 20 | o Desmontando faz o contrário com 32 de 34 acima de 1 milhão |
+| As 5 perguntas da hipótese; "desejo que cresce na tela" | só 1 dos 22 do Zelva passaria; no IFNation não separou |
+| Nunca família contra família | é o nosso campeão |
+| Relógio das viradas da `FORMULA_ROTEIRO` em vídeo curto | saiu de vídeos de 19 min |
+| Pesquisa no autocomplete como barreira | o campeão tinha pouca busca. Serve para achar as palavras do povo |
+| Quadrado 1:1 | em pé no Short |
+| Caso histórico sem produtor e sem o Dr. | largava o que estava sendo construído |
+| Notas de leitor de IA como prova | deram 8,5 a um roteiro que o editor reprovou. Servem para achar defeito |
+
+### Regras que brigavam, e a que ficou
+| Briga | O que vale agora |
+|---|---|
+| Vídeo de banco para atrair cliente (24/12) x tema de terra (25/12) | terra por fora, tese por dentro |
+| Final inesperado da Jenny x última frase que muda a história, do Zelva | os dois servem; a história decide. Nunca piada solta |
+| Contar o poder na 1ª frase (irmão) x esconder o plano (Zelva) | escolher um por vídeo |
+| Cenário rico (editor, 24/12) x fundo simples (medido, 26/12) | **a confirmar com o editor.** Proposta: lugar completo, mas fora de foco, com só uma ou duas coisas nítidas |
+| Pintura em código (novembro) x desenho com elenco (dezembro) | história usa o desenho com elenco; a direção de arte da pintura vale para o cenário |
+| Tudo no Blender (24/12) x motor `palco` (25/12) | `palco` pelo tempo; Blender quando a câmera precisa andar no espaço |
+
+---
+## 16. Como eu me perco (ler antes de começar)
+1. Descubro uma coisa nova e largo o que já valia. Foi assim com o caso do Pará.
+2. Explico um resultado com um vídeo só.
+3. Invento para preencher o buraco: "Seu Jovino", "Dois reais", "você entra".
+4. Transformo um achado fraco em regra dura.
+5. Copio a forma sem a função: a pergunta final em "Um real".
+6. Conserto a última frase quando o defeito está no começo.
+7. Escrevo mais um arquivo em vez de atualizar este.
+
+**Antídoto:** achado novo entra **aqui**, com força e porquê, e risca o que ele derruba.
+
+---
+## 17. O que ainda não sabemos
+- Se IFNation com o laço do Desmontando funciona junto. Ninguém mediu.
+- Se o nosso problema maior é o canal ou o roteiro.
+- Se voz gravada rende mais que voz clonada.
+- Onde as pessoas saem dos nossos vídeos.
+- Se o que vale em inglês, em canal grande, vale para 296 inscritos.
+- Os canais estudados deram certo. Quem fez igual e fracassou não aparece.
+
+**Decisões em aberto, do editor:** onde "Um real" acaba; cenário rico ou simples; canal novo ou o atual; voz gravada ou clonada; conta no Metricool; os 22 agentes.
+
+---
+## 18. Onde está cada coisa
+| Arquivo | O que tem | Situação |
+|---|---|---|
+| `PADROES_DE_ATENCAO.md` | 7 padrões com trechos e psicologia | vale |
+| `SISTEMA_NARRATIVO.md` | IFNation com o laço | vale |
+| `REGRA_OU_OPCIONAL.md`, `auditoria-visualizacoes/` | auditoria com oito agentes: números, mercado, algoritmo | vale |
+| `PADRAO_PISO.md`, `pesquisa-piso/` | 45 textos e 90 vídeos medidos | imagem vale; roteiro, só com a correção do topo |
+| `pesquisa-zelva/`, `RITMO_ZELVA.md` | 22 vídeos com ficha | vale |
+| `pesquisa-ifnation/` | 12 fichas e 102 títulos | vale |
+| `ANCORA_DESMONTANDO.md` | o laço | só como referência |
+| `pesquisa-jenny/` | 46 vídeos com ficha, 84 medidos, falas dela | vale; o tempo de 30 s, não |
+| `pesquisa-chuck/`, `MODELO_CHUCK.md` | 16 cenas, 20 motores | só para humor e ideias |
+| `GANCHO.md`, `CAPAS_YOUTUBE.md` | 84 primeiros quadros, 80 capas | vale, menos o limite de 8 palavras |
+| `pesquisa-ia-criadores/`, `ARQUITETURA_22.md` | cerca de 40 criadores | aguarda o editor |
+| `TESES_RENTAVEIS.md` | teses com nota | vale |
+| `DIRECAO_ARTISTICA.md`, `DIRECAO_MOTION.md`, `EQUIPE_DE_AGENTES.md`, `TRILHA_AGRO.md` | arte, câmera, equipe, música | vale |
+| `canal/ESTEIRA.md`, `PLACAR.md`, `PROGRESSAO.md` | publicação, números, histórico | vale |
+| `PADRAO_CASEIRO.md`, `AUDITORIA_PADRAO_OURO.md`, `PROMPT_VIDEO_AGRO.md`, `SISTEMA_COPY.md`, `PAUTA_AGRO.md`, `GUIA_SESSAO_NOVA.md` | molde "Você sabia", de novembro | histórico; valem as fontes, o lado do produtor e as receitas técnicas |
+| `DIRECAO_VIDEO_AGRO.md` | imagem, voz e licenças | valem voz, licença e crivo; formato quadrado, não |
+| `FORMULA_ROTEIRO.md`, `SISTEMA_IDEIAS.md` | fórmula de 19 min e motor de ideias | histórico |
+| `HIPOTESE.md`, `IDEIAS_HIPOTESE.md`, `PLANO_22_AGENTES.md`, `FORMATO_CASO_HISTORICO.md` | tentativas anteriores | substituídos; do último, vale a regra do YouTube |
+| `ESTUDO_DE_REFERENCIA.md` | como ler e assistir uma referência | vale |
+| `PAUTAS_USADAS.md`, `CENAS_USADAS.md` | registro do que já foi feito | consultar para não repetir |
+| `FERRAMENTA_REV.md`, `ANALISE_OPEN_HIGGSFIELD.md`, `PLANO_ARQUIVO_E_REACT.md` | ferramentas e um plano de react | apoio, fora do roteiro |
+| `VIDEO_LONGO.md` | 3 min deitado para o YouTube | parado até o curto funcionar |
+
+## 19. Fontes de fora
+- Curiosidade: [Loewenstein](https://www.cmu.edu/dietrich/sds/docs/loewenstein/WickCandleLearning.pdf)
+- Suspense e surpresa: [Ely, Frankel e Kamenica](https://econpapers.repec.org/RePEc:ucp:jpolec:doi:10.1086/677350); [estudos com jogos e público](https://www.aeaweb.org/conference/2023/program/1348)
+- O que mantém a leitura: [Berger, Moe e Schweidel](https://www.ama.org/2023/03/21/the-challenge-of-keeping-an-audience-engaged-how-language-shapes-attention/)
+- Vilão e justiça: [Raney e Bryant](https://www.uky.edu/~dlowe2/documents/2.RaneyandBryant2002IntegratedTheoryofEnjoyment.pdf)
+- YouTube: [monetização e personas de IA](https://support.google.com/youtube/answer/1311392), [Shorts de até 3 min](https://support.google.com/youtube/answer/15424877)
+
+Destes estudos li os resumos, não os artigos completos.

@@ -1,4 +1,7 @@
 # O piso: o que Zelva, IFNation e Jenny têm sempre (26/12/2026)
+
+> **Detalhe de `BASE.md`** (26/12/2026). Se os dois discordarem, vale a base.
+
 **Correção de 26/12/2026:** duas regras daqui caíram. O canal brasileiro mais parecido com o nosso, com 32 de 34 Shorts acima de 1 milhão, explica o tempo todo, começa com "Se você" e termina com convite (`ANCORA_DESMONTANDO.md`). Vale: explicar **só depois** que o problema apareceu na tela. A régua `conferir_piso.py` serve apenas para história no molde do Zelva.
 > Editor: "o nosso padrão é aquilo que foi validado pelo Zelva, pelo IfNation e pela Jenny. Eu quero que você continue trabalhando até conseguirmos fixar os pontos mais relevantes de roteiro e de visual para a gente conseguir bater a barreira de 10.000 visualizações."
 
