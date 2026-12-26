@@ -1,0 +1,226 @@
+{
+ "titulo": "O fusquinha rosa",
+ "falas": [
+  {
+   "quem": "SEGURO",
+   "fala": "Não olha pro carro. Olha pra mim. O seguro não vai pagar.",
+   "imagem": "Homem enorme, de gravata, entalado na porta de um fusquinha rosa. Atrás, a lavoura toda furada. Na varanda, ao fundo, o Dr. Pelicioni toma café.",
+   "origem": "LVyMlwlAc9A: desprezo na abertura"
+  },
+  {
+   "quem": "PRODUTOR",
+   "fala": "Moço, o granizo acabou com tudo. Quarta-feira, três da tarde.",
+   "imagem": "Ele segura uma folha que parece peneira.",
+   "origem": "D86pooxD49U: a vítima diz o fato certo"
+  },
+  {
+   "quem": "SEGURO",
+   "fala": "Que granizo? Isso é lagarta.",
+   "imagem": "Solta-se do carro com um tranco e pisa numa planta.",
+   "origem": "D86pooxD49U: \"Balança não mente\", o vilão nega o que se vê"
+  },
+  {
+   "quem": "PRODUTOR",
+   "fala": "E o telhado? Foi lagarta também?",
+   "imagem": "A luz do sol passa por dezenas de furos nas telhas.",
+   "origem": "D86pooxD49U: a vítima insiste e falha"
+  },
+  {
+   "quem": "SEGURO",
+   "fala": "Quarta fez sol. Céu azul. Eu vi.",
+   "imagem": "Olha para cima, muito sério.",
+   "origem": "jr4WZzP2CB8: o vilão garante o que vai cair"
+  },
+  {
+   "quem": "MULHER",
+   "fala": "Sem esse dinheiro, o banco leva nosso trator hoje.",
+   "imagem": "Na estrada, longe, já vem a poeira de um caminhão.",
+   "origem": "PTbdOEKymKM: prazo dito cedo"
+  },
+  {
+   "quem": "SEGURO",
+   "fala": "Então dá uma lavadinha nele. Pra entregar limpo.",
+   "imagem": "Ri sozinho.",
+   "origem": "L5KZZldiF8Q: o vilão zomba"
+  },
+  {
+   "quem": "MULHER",
+   "fala": "Lagarta bota ovo desse tamanho?",
+   "imagem": "Ela abre o congelador e bate na mesa uma pedra de gelo do tamanho de um limão. Os vizinhos riem na cerca.",
+   "origem": "0dXq7qnlXyE: pequena vitória antes da metade"
+  },
+  {
+   "quem": "SEGURO",
+   "fala": "Gelo de geladeira. Qualquer um faz.",
+   "imagem": "Engole seco. Afrouxa a gravata.",
+   "origem": "D86pooxD49U: a prova da vítima é desfeita"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "Bonito, o fusquinha. É seu?",
+   "imagem": "Desce da varanda, com a xícara na mão.",
+   "origem": "D86pooxD49U: a pergunta calma antes da queda"
+  },
+  {
+   "quem": "SEGURO",
+   "fala": "Da minha esposa. O meu está no lava-jato.",
+   "imagem": "Responde rápido demais.",
+   "origem": "Z03: a pista à vista"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "A vila tem lava-jato?",
+   "imagem": "Pergunta baixinho para a mulher.",
+   "origem": "D86pooxD49U: conferir a conta do vilão"
+  },
+  {
+   "quem": "MULHER",
+   "fala": "Tem nada. Só a oficina.",
+   "imagem": "O Dr. Pelicioni sorri. Cochicha no ouvido do produtor, que arregala os olhos, monta na bicicleta e some.",
+   "origem": "Z02 e Z03: o plano começa sem ser explicado"
+  },
+  {
+   "quem": "SEGURO",
+   "fala": "Aonde ele vai?",
+   "imagem": "Desconfiado.",
+   "origem": "NBQeusWC_n4: o vilão não sabe o que o público desconfia"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "O senhor já provou esse bolo?",
+   "imagem": "Um bolo inteiro na mesa. Ele puxa a cadeira.",
+   "origem": "Z01: ganhar tempo"
+  },
+  {
+   "quem": "MOTORISTA",
+   "fala": "Vim buscar o trator!",
+   "imagem": "O caminhão do banco para na porteira. A rampa desce.",
+   "origem": "PTbdOEKymKM: o caminhão chega na hora marcada"
+  },
+  {
+   "quem": "SEGURO",
+   "fala": "Assina, dona. É a recusa. Tenho pressa.",
+   "imagem": "Põe um papel na mesa. Lê-se uma palavra só, enorme: LAGARTA.",
+   "origem": "Kx_05f3a3z8: o papel que depois vira contra o vilão"
+  },
+  {
+   "quem": "MULHER",
+   "fala": "Assino. Mas come mais um pedaço.",
+   "imagem": "Ela entendeu o jogo. Metade do bolo já foi. O trator sobe a rampa.",
+   "origem": "R7 da base: piora enquanto se espera"
+  },
+  {
+   "quem": "SEGURO",
+   "fala": "Chega de bolo! Assina!",
+   "imagem": "Boca cheia. Só resta uma fatia. O trator já está em cima do caminhão. A caneta encosta no papel.",
+   "origem": "Z01: a tensão no último segundo"
+  },
+  {
+   "quem": "MECÂNICO",
+   "fala": "Patrão! O homem disse que o senhor estava com pressa!",
+   "imagem": "Buzina. Uma caminhonete branca entra. O mecânico dirige; o produtor vem ao lado, com a bicicleta na carroceria.",
+   "origem": "PTbdOEKymKM: quem falta chega na hora"
+  },
+  {
+   "quem": "SEGURO",
+   "fala": "Leva isso daqui!",
+   "imagem": "Corre e se joga de braços abertos na frente do capô.",
+   "origem": "D86pooxD49U: o vilão se entrega"
+  },
+  {
+   "quem": "MECÂNICO",
+   "fala": "Levar? Trinta e dois buracos, patrão! Granizo feio esse que o senhor pegou aqui na quarta!",
+   "imagem": "Ele é largo, mas o capô é mais. Os buracos aparecem dos dois lados dele.",
+   "origem": "D86pooxD49U: \"Deu 2 kg\", a coisa do vilão o desmente"
+  },
+  {
+   "quem": "PRODUTOR",
+   "fala": "Quarta. Três da tarde.",
+   "imagem": "Desce da caminhonete, sem levantar a voz.",
+   "origem": "PTbdOEKymKM: a frase do começo volta"
+  },
+  {
+   "quem": "MULHER",
+   "fala": "Olha só. Lagarta.",
+   "imagem": "Ela põe a pedra de gelo num dos buracos. Toc. Cabe certinho. A cerca inteira cai na risada.",
+   "origem": "0dXq7qnlXyE: o objeto do começo resolve"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "O senhor queria uma assinatura. Pode assinar.",
+   "imagem": "Estende a ele o pedido do produtor, onde está escrito GRANIZO. Ele procura uma saída. Dez celulares na cerca, todos filmando. Ele assina.",
+   "origem": "Kx_05f3a3z8: o papel muda de lado"
+  },
+  {
+   "quem": "MOTORISTA",
+   "fala": "Gerente? O seguro assinou... Sim, senhor. Vou descer.",
+   "imagem": "No telefone. A rampa baixa e o trator volta para o chão.",
+   "origem": "TqW4NM-5Zbg: a reparação concreta"
+  },
+  {
+   "quem": "SEGURO",
+   "fala": "Me dá a chave da minha caminhonete.",
+   "imagem": "Vermelho, sem olhar para ninguém.",
+   "origem": "_2OirWK1Mb0: o vilão procura saída"
+  },
+  {
+   "quem": "MECÂNICO",
+   "fala": "Falta pagar o para-brisa que eu troquei.",
+   "imagem": "Guarda a chave no bolso.",
+   "origem": "vsV8anviiAg: mais uma volta depois da virada"
+  },
+  {
+   "quem": "SEGURO",
+   "fala": "O meu seguro paga!",
+   "imagem": "Quase grita.",
+   "origem": "I04: o começo volta trocado"
+  },
+  {
+   "quem": "MECÂNICO",
+   "fala": "Ih, patrão... aqui tá escrito lagarta.",
+   "imagem": "Ele pega da mesa a recusa. Corte: o homem entalado de novo no fusquinha rosa, indo embora. O Dr. Pelicioni come a última fatia do bolo.",
+   "origem": "_2OirWK1Mb0: \"Com a porteira que a gente mesmo fechou\"; I03: a cena do começo volta"
+  }
+ ],
+ "consulta": {
+  "R1": {
+   "prova": "Moço, o granizo acabou com tudo.",
+   "em_parte": "é lavoura e trator, não terra, casa, vizinho ou herança"
+  },
+  "R2": {
+   "prova": "Não olha pro carro. Olha pra mim. O seguro não vai pagar."
+  },
+  "R3": {
+   "prova": "A vila tem lava-jato?"
+  },
+  "R4": {
+   "prova": "Quarta fez sol. Céu azul. Eu vi."
+  },
+  "R5": {
+   "prova": "E o telhado? Foi lagarta também?"
+  },
+  "R6": {
+   "prova": "O senhor queria uma assinatura. Pode assinar."
+  },
+  "R7": {
+   "prova": "Metade do bolo já foi. O trator sobe a rampa.",
+   "em_parte": "a pressão cresce, mas a saída não cria o próximo problema, como no Desmontando"
+  },
+  "R8": {
+   "prova": "Sem esse dinheiro, o banco leva nosso trator hoje."
+  },
+  "R9": {
+   "prova": "Aonde ele vai?"
+  },
+  "R10": {
+   "prova": "Ih, patrão... aqui tá escrito lagarta."
+  },
+  "R11": {
+   "prova": "O senhor já provou esse bolo?"
+  },
+  "R12": {
+   "prova": "Leva isso daqui!",
+   "em_parte": "não se diz por que ele nega; fica como vontade de não pagar"
+  }
+ }
+}
