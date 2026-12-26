@@ -1,5 +1,5 @@
 # Três ideias na régua da hipótese (25/12/2026, só no papel)
-**Em espera desde 25/12/2026:** as três dependem de explicar uma regra da lei. O formato atual é o caso histórico (`FORMATO_CASO_HISTORICO.md`).
+**"Um real" virou roteiro em 26/12/2026:** `roteiros/um-real.md`.
 Versão 2, corrigida por um leitor simulado, que as pôs nesta ordem (e "Assina aqui?" em último). A versão 2 não passou por outro leitor.
 
 ## 1. "Um real" (a preferida)

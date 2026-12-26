@@ -1,4 +1,5 @@
 # "O homem que vendeu um pedaço do Pará e nunca existiu" (25/12/2026: aguarda o editor, nada produzido)
+**Guardado em 26/12/2026, fora da produção:** não protege o produtor nem mostra o especialista resolvendo.
 Caso histórico (`FORMATO_CASO_HISTORICO.md`). Cerca de 58 s, uma voz só. **Versão 4**, no padrão de `PADRAO_PISO.md`, depois de dois leitores de fora.
 
 ![Quatro quadros de estilo](img/dono-que-nao-existia-folha.jpg)

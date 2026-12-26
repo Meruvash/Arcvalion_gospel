@@ -13,7 +13,7 @@ Base: 46 vídeos da Jenny assistidos e com ficha (`docs/video/pesquisa-jenny/`),
 ## Regra e opcional do tema
 Leia `docs/video/REGRA_OU_OPCIONAL.md`; ele vale acima do resto desta skill. **Só barram a ideia:** (1) tema que qualquer um entende e vê (terra, casa, vizinho, herança), nunca crédito, norma ou papel; (2) 1ª frase com alguém fazendo ou perdendo algo que se vê, sem termo de lei. Aposta nº 1: briga por dentro, lei como virada, título em pergunta útil. Os passos 3, 4 e 5 e as medidas abaixo são cardápio: escolha um ou dois; nota do conferidor não aprova nem reprova. Nenhum vídeo é produzido sem o OK do editor.
 
-**Formato atual: caso histórico** (`docs/video/FORMATO_CASO_HISTORICO.md`). O Dr. Pelicioni desenhado não explica lei; os passos 6 e 7 abaixo só valem para história inventada, se o editor pedir. Rode `checar_persona.py`.
+**O Dr. Pelicioni age na história e resolve;** não explica lei nem aconselha quem assiste (`docs/video/FORMATO_CASO_HISTORICO.md`).
 
 ## Ordem (não pule)
 1. **Tema:** terra ou bem em risco por causa de alguém conhecido (vizinho, irmão, comprador, gerente). No nosso placar, esse grupo rendeu cerca de 8 vezes mais que banco e papel. Cruze com `TESES_RENTAVEIS.md`.

@@ -1,4 +1,5 @@
 # Caso histórico de terra: o formato que se afasta da "persona de IA" (25/12/2026)
+**Corrigido em 26/12/2026.** O editor apontou que o caso do Pará largava o que estava sendo construído. Vale o que diz a regra do YouTube e o cuidado com voz e assinatura. **Não vale mais** a parte que tirava o Dr. Pelicioni da história e suspendia "sem o advogado não se resolve": ele continua na história, agindo, sem explicar lei a quem assiste. Roteiro atual: `roteiros/um-real.md`.
 > Editor: "não vamos interpretar a lei, nós vamos dar informações"; "Acredito que informação histórica fique melhor"; "A gente tem que se posicionar como um especialista que resolve problemas. Mas temos que nos distanciar dessa restrição do personagem"; "é a minha voz e sou eu".
 
 ## O que a regra diz (lida na página do YouTube em 25/12/2026)
@@ -38,9 +39,6 @@ Conferência: `python3 tools/video/checar_persona.py roteiro.json`. Ela reprova 
 - **Risco:** virar aula de história. No YouTube, vídeos que explicam grilagem ficaram abaixo de 65 mil; os da revolta de 1957, abaixo de 35 mil. Contar um caso, nunca explicar um tema.
 - Diálogo inventado não entra: é caso real.
 - Cada caso tem enredo próprio. O YouTube também não paga a mesma situação repetida com o mesmo fim.
-
-## Regras antigas que não valem neste formato
-"Sem o advogado o problema não se resolve", assinatura falada do Dr. Pelicioni, fecho "procure um advogado" e pergunta final. Continuam: proteger quem produz, fato lido na fonte, nada de promessa.
 
 ## Casos para o lote
 | Caso | A imagem | Fonte | Estado |

@@ -1,0 +1,135 @@
+{
+ "titulo": "Ele alugou uma terra de um milhão por um real",
+ "ficcao": true,
+ "fim": 60,
+ "falas": [
+  {
+   "t": 0,
+   "quem": "narrador",
+   "fala": "Seu Bento cobra um real de aluguel por uma terra de um milhão.",
+   "tipo": "acontece",
+   "cor": "dourado",
+   "imagem": "Seu Bento, sério, com a mão aberta; o vizinho gargalha e pinga uma moeda nela"
+  },
+  {
+   "t": 4,
+   "quem": "narrador",
+   "fala": "O vizinho paga rindo. A cidade ri junto.",
+   "tipo": "acontece",
+   "cor": "dourado",
+   "imagem": "Rostos rindo na janela do bar"
+  },
+  {
+   "t": 6,
+   "quem": "narrador",
+   "fala": "Ele solta as vacas no pasto.",
+   "tipo": "acontece",
+   "cor": "verde",
+   "imagem": "Porteira aberta, gado entrando"
+  },
+  {
+   "t": 8.5,
+   "quem": "narrador",
+   "fala": "Todo ano, Seu Bento atravessa a estrada, cobra a moeda e guarda num pote.",
+   "tipo": "acontece",
+   "cor": "verde",
+   "imagem": "A moeda cai no pote; chuva, frio, Natal. De relance, o vizinho rabisca um papel sem olhar"
+  },
+  {
+   "t": 14.5,
+   "quem": "narrador",
+   "fala": "No ano três, o vizinho levanta uma casa. No ano sete, um silo.",
+   "tipo": "acontece",
+   "cor": "ocre",
+   "imagem": "As construções sobem e a sombra cobre Seu Bento"
+  },
+  {
+   "t": 19.5,
+   "quem": "narrador",
+   "fala": "No ano doze, pinta o próprio nome na porteira.",
+   "tipo": "acontece",
+   "cor": "ocre",
+   "imagem": "Tinta vermelha escorrendo na madeira"
+  },
+  {
+   "t": 23,
+   "quem": "Seu Bento",
+   "fala": "Um real, vizinho.",
+   "tipo": "acontece",
+   "cor": "cinza",
+   "imagem": "Seu Bento, pequeno, diante do casarão"
+  },
+  {
+   "t": 24.5,
+   "quem": "narrador",
+   "fala": "Ele joga a moeda na lama. Seu Bento se abaixa e pega.",
+   "tipo": "acontece",
+   "cor": "cinza",
+   "imagem": "A mão dele na lama; botas do vizinho ao lado"
+  },
+  {
+   "t": 29,
+   "quem": "filha",
+   "fala": "Pai, por que o senhor se humilha por um real?",
+   "tipo": "acontece",
+   "cor": "cinza",
+   "imagem": "A filha segura o braço dele; ele só olha para o pote"
+  },
+  {
+   "t": 32.5,
+   "quem": "narrador",
+   "fala": "No ano quinze, o vizinho entra na Justiça. Moro aqui há quinze anos. A terra é minha!",
+   "tipo": "acontece",
+   "cor": "vermelho",
+   "imagem": "O vizinho aponta o chão; Seu Bento perde a cor"
+  },
+  {
+   "t": 38.5,
+   "quem": "narrador",
+   "fala": "Na audiência, a filha chora. O advogado dele, Dr. Pelicioni, põe o pote na mesa.",
+   "tipo": "acontece",
+   "cor": "azul",
+   "imagem": "Sala azul, luz só no pote"
+  },
+  {
+   "t": 43.5,
+   "quem": "narrador",
+   "fala": "Quinze moedas. Quinze recibos. Todos com a assinatura do vizinho.",
+   "tipo": "situacao",
+   "cor": "azul",
+   "imagem": "As moedas rolam; os recibos se abrem em leque"
+  },
+  {
+   "t": 47.5,
+   "quem": "Dr. Pelicioni",
+   "fala": "Dono paga aluguel?",
+   "tipo": "acontece",
+   "cor": "azul",
+   "imagem": "O Dr. Pelicioni vira o recibo para o vizinho"
+  },
+  {
+   "t": 49.5,
+   "quem": "narrador",
+   "fala": "O vizinho não responde. O juiz devolve a terra.",
+   "tipo": "acontece",
+   "cor": "azul",
+   "imagem": "O nome na porteira é raspado"
+  },
+  {
+   "t": 53,
+   "quem": "narrador",
+   "fala": "Quinze anos antes, o Dr. Pelicioni deu a ele um conselho estranho.",
+   "tipo": "acontece",
+   "cor": "dourado",
+   "imagem": "Os dois mais jovens; o pote vazio na mesa"
+  },
+  {
+   "t": 57,
+   "quem": "Dr. Pelicioni",
+   "fala": "Cobra um real. Mas nunca perde o recibo.",
+   "tipo": "acontece",
+   "cor": "dourado",
+   "imagem": "O Dr. Pelicioni empurra o pote vazio para ele. Corta"
+  }
+ ]
+}
