@@ -3,26 +3,26 @@ A ideia que o editor escolheu ("Essa dá R$1 parece boa"), reescrita com o que Z
 
 | s | Cor | Quem | Fala | O que aparece |
 |---|---|---|---|---|
-| 0 | dourado | narrador | Seu Bento cobra um real de aluguel por uma terra de um milhão. | Seu Bento, sério, com a mão aberta; o vizinho gargalha e pinga uma moeda nela |
+| 0 | dourado | narrador | Seu Jovino cobra um real de aluguel por uma terra de um milhão. | Seu Jovino, sério, com a mão aberta; o vizinho gargalha e pinga uma moeda nela |
 | 4 | dourado | narrador | O vizinho paga rindo. A cidade ri junto. | Rostos rindo na janela do bar |
 | 6 | verde | narrador | Ele solta as vacas no pasto. | Porteira aberta, gado entrando |
-| 8,5 | verde | narrador | Todo ano, Seu Bento atravessa a estrada, cobra a moeda e guarda num pote. | A moeda cai no pote; chuva, frio, Natal. De relance, o vizinho rabisca um papel sem olhar |
-| 14,5 | ocre | narrador | No ano três, o vizinho levanta uma casa. No ano sete, um silo. | As construções sobem e a sombra cobre Seu Bento |
+| 8,5 | verde | narrador | Todo ano, Seu Jovino atravessa a estrada, cobra a moeda e guarda num pote. | A moeda cai no pote; chuva, frio, Natal. De relance, o vizinho rabisca um papel sem olhar |
+| 14,5 | ocre | narrador | No ano três, o vizinho levanta uma casa. No ano sete, um silo. | As construções sobem e a sombra cobre Seu Jovino |
 | 19,5 | ocre | narrador | No ano doze, pinta o próprio nome na porteira. | Tinta vermelha escorrendo na madeira |
-| 23 | cinza | Seu Bento | Um real, vizinho. | Seu Bento, pequeno, diante do casarão |
-| 24,5 | cinza | narrador | Ele joga a moeda na lama. Seu Bento se abaixa e pega. | A mão dele na lama; botas do vizinho ao lado |
+| 23 | cinza | Seu Jovino | Um real, vizinho. | Seu Jovino, pequeno, diante do casarão |
+| 24,5 | cinza | narrador | Ele joga a moeda na lama. Seu Jovino se abaixa e pega. | A mão dele na lama; botas do vizinho ao lado |
 | 29 | cinza | filha | Pai, por que o senhor se humilha por um real? | A filha segura o braço dele; ele só olha para o pote |
-| 32,5 | vermelho | narrador | No ano quinze, o vizinho entra na Justiça. Moro aqui há quinze anos. A terra é minha! | O vizinho aponta o chão; Seu Bento perde a cor |
+| 32,5 | vermelho | narrador | No ano quinze, o vizinho entra na Justiça. Moro aqui há quinze anos. A terra é minha! | O vizinho aponta o chão; Seu Jovino perde a cor |
 | 38,5 | azul | narrador | Na audiência, a filha chora. O advogado dele, Dr. Pelicioni, põe o pote na mesa. | Sala azul, luz só no pote |
 | 43,5 | azul | narrador | Quinze moedas. Quinze recibos. Todos com a assinatura do vizinho. | As moedas rolam; os recibos se abrem em leque |
 | 47,5 | azul | Dr. Pelicioni | Dono paga aluguel? | O Dr. Pelicioni vira o recibo para o vizinho |
 | 49,5 | azul | narrador | O vizinho não responde. O juiz devolve a terra. | O nome na porteira é raspado |
-| 53 | dourado | narrador | Quinze anos antes, Seu Bento sai do escritório do Dr. Pelicioni com um pote vazio na mão. | Os dois mais jovens na porta; Seu Bento olha o pote vazio, e a primeira moeda cai. Corta no som da moeda |
+| 53 | dourado | narrador | Quinze anos antes, Seu Jovino sai do escritório do Dr. Pelicioni com um pote vazio na mão. | Os dois mais jovens na porta; Seu Jovino olha o pote vazio, e a primeira moeda cai. Corta no som da moeda |
 
 ## O que foi mantido
 | O que construímos | Onde está |
 |---|---|
-| Produtor protegido e esperto | Seu Bento vence sem brigar |
+| Produtor protegido e esperto | Seu Jovino vence sem brigar |
 | O advogado é a solução | a prova e o plano de quinze anos antes são dele; sem ele, a terra se perde |
 | Tema que atrai cliente | terra ocupada, arrendamento e usucapião |
 | Zelva | plano que parece loucura e só se entende no fim; a cor muda com a história |

@@ -6,10 +6,10 @@
   {
    "t": 0,
    "quem": "narrador",
-   "fala": "Seu Bento cobra um real de aluguel por uma terra de um milhão.",
+   "fala": "Seu Jovino cobra um real de aluguel por uma terra de um milhão.",
    "tipo": "acontece",
    "cor": "dourado",
-   "imagem": "Seu Bento, sério, com a mão aberta; o vizinho gargalha e pinga uma moeda nela"
+   "imagem": "Seu Jovino, sério, com a mão aberta; o vizinho gargalha e pinga uma moeda nela"
   },
   {
    "t": 4,
@@ -30,7 +30,7 @@
   {
    "t": 8.5,
    "quem": "narrador",
-   "fala": "Todo ano, Seu Bento atravessa a estrada, cobra a moeda e guarda num pote.",
+   "fala": "Todo ano, Seu Jovino atravessa a estrada, cobra a moeda e guarda num pote.",
    "tipo": "acontece",
    "cor": "verde",
    "imagem": "A moeda cai no pote; chuva, frio, Natal. De relance, o vizinho rabisca um papel sem olhar"
@@ -41,7 +41,7 @@
    "fala": "No ano três, o vizinho levanta uma casa. No ano sete, um silo.",
    "tipo": "acontece",
    "cor": "ocre",
-   "imagem": "As construções sobem e a sombra cobre Seu Bento"
+   "imagem": "As construções sobem e a sombra cobre Seu Jovino"
   },
   {
    "t": 19.5,
@@ -53,16 +53,16 @@
   },
   {
    "t": 23,
-   "quem": "Seu Bento",
+   "quem": "Seu Jovino",
    "fala": "Um real, vizinho.",
    "tipo": "acontece",
    "cor": "cinza",
-   "imagem": "Seu Bento, pequeno, diante do casarão"
+   "imagem": "Seu Jovino, pequeno, diante do casarão"
   },
   {
    "t": 24.5,
    "quem": "narrador",
-   "fala": "Ele joga a moeda na lama. Seu Bento se abaixa e pega.",
+   "fala": "Ele joga a moeda na lama. Seu Jovino se abaixa e pega.",
    "tipo": "acontece",
    "cor": "cinza",
    "imagem": "A mão dele na lama; botas do vizinho ao lado"
@@ -81,7 +81,7 @@
    "fala": "No ano quinze, o vizinho entra na Justiça. Moro aqui há quinze anos. A terra é minha!",
    "tipo": "acontece",
    "cor": "vermelho",
-   "imagem": "O vizinho aponta o chão; Seu Bento perde a cor"
+   "imagem": "O vizinho aponta o chão; Seu Jovino perde a cor"
   },
   {
    "t": 38.5,
@@ -118,10 +118,10 @@
   {
    "t": 53,
    "quem": "narrador",
-   "fala": "Quinze anos antes, Seu Bento sai do escritório do Dr. Pelicioni com um pote vazio na mão.",
+   "fala": "Quinze anos antes, Seu Jovino sai do escritório do Dr. Pelicioni com um pote vazio na mão.",
    "tipo": "acontece",
    "cor": "dourado",
-   "imagem": "Os dois mais jovens na porta; Seu Bento olha o pote vazio, e a primeira moeda cai. Corta no som da moeda"
+   "imagem": "Os dois mais jovens na porta; Seu Jovino olha o pote vazio, e a primeira moeda cai. Corta no som da moeda"
   }
  ]
 }
