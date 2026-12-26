@@ -423,6 +423,11 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 10. Mando auditar sem dar a base, o critério e a nota de corte.
 11. Vejo um padrão em dez vídeos e chamo de regra antes de testar em outros. A "aposta na abertura" caiu assim.
 
+12. Somo referência como quem confere lista. "O fusquinha rosa" citava 12 vídeos e tinha uma virada só. **Cada referência tem uma função, e só uma:** IFNation, a ideia e o "você"; Desmontando, o motor do meio; Zelva, a contagem e a pergunta aberta; Chuck, as mentiras que pioram; Jenny, a frase que volta mudada; novelinhas, quem é desprezado; e o Dr. Pelicioni, a pergunta que ninguém fez.
+13. Aceito 8 de 8 e leitor simulado como sinal de que está bom. O fusquinha teve os dois, e o editor o reprovou.
+
+**Antes de mostrar roteiro, escrever ao lado de cada fala o que MUDOU na situação.** Fala sem mudança sai. Os textos fortes mudam a cada 6 a 10 segundos (contagem à mão em três deles). E responder: **de quem eu gosto nesta história, e por quê?**
+
 **Antídoto:** achado novo entra **aqui**, com força e porquê, e risca o que ele derruba.
 
 ---

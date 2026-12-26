@@ -1,0 +1,281 @@
+{
+ "titulo": "A cerca que anda (provisório)",
+ "falas": [
+  {
+   "quem": "NARRADOR",
+   "fala": "Toda noite, a sua cerca anda um passo. Pra dentro da sua terra.",
+   "imagem": "Noite de lua. A cerca inteira anda na ponta dos pés: por baixo dela, um par de botas.",
+   "origem": "IFNation I05: a regra acontece em cena antes de ser explicada",
+   "muda": "a regra absurda"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Você só percebe quando a sua mangueira amanhece do lado do vizinho.",
+   "imagem": "A rede do vizinho já está pendurada nela. Ao lado, homens cavam uma piscina.",
+   "origem": "Zelva Z01: a perda já aconteceu quando você olha",
+   "muda": "perdeu a árvore"
+  },
+  {
+   "quem": "VIZINHO",
+   "fala": "Sempre foi minha.",
+   "imagem": "Deitado na rede, chupando uma manga.",
+   "origem": "Chuck: a primeira mentira é pequena",
+   "muda": "mentira 1"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Então você conta os passos, da casa até a cerca. Cem. No outro dia, noventa e nove.",
+   "imagem": "O número na tela: 100. Cai para 99.",
+   "origem": "Zelva Z01: \"Two down, four to go\"",
+   "muda": "a contagem começa"
+  },
+  {
+   "quem": "VIZINHO",
+   "fala": "Sua perna cresceu.",
+   "imagem": "Muito sério.",
+   "origem": "Chuck: a segunda mentira é pior",
+   "muda": "mentira 2"
+  },
+  {
+   "quem": "AVÓ",
+   "fala": "Seu avô não confiava em cerca.",
+   "imagem": "Na cadeira de balanço, sem levantar os olhos do crochê.",
+   "origem": "Zelva Z03: \"what's in the bottle?\"",
+   "muda": "abre a pergunta"
+  },
+  {
+   "quem": "VOCÊ",
+   "fala": "Agora não, vó.",
+   "imagem": "Você passa rolando uma pedra enorme.",
+   "origem": "Jenny N01: a mesma fala volta e muda no fim",
+   "muda": "ninguém escuta"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Você amarra a cerca numa pedra de duzentos quilos. E funciona. Uma semana inteira, noventa e nove.",
+   "imagem": "Você dança em volta da pedra.",
+   "origem": "Desmontando, encosta (9,5 mi): o conserto dá certo",
+   "muda": "primeira vitória"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Até o vizinho comprar um trator. Oitenta.",
+   "imagem": "Marcas de pneu na grama. A pedra, vinte passos para dentro.",
+   "origem": "Desmontando, encosta (9,5 mi): \"mas\", e o conserto cai",
+   "muda": "perde a vitória"
+  },
+  {
+   "quem": "AVÓ",
+   "fala": "Nem em pedra. Toda noite ele sumia com um saco de carvão.",
+   "imagem": "O crochê já está bem maior.",
+   "origem": "Zelva Z03: a pergunta volta",
+   "muda": "a pergunta cresce"
+  },
+  {
+   "quem": "VOCÊ",
+   "fala": "Agora não, vó!",
+   "imagem": "Você leva um colchão para o pasto.",
+   "origem": "Jenny N01",
+   "muda": "erra de novo"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Então você dorme em cima da pedra. E acorda em cima dela. Só que agora faltam quarenta.",
+   "imagem": "Você, de pijama, em cima da pedra, no meio do curral. As vacas olhando.",
+   "origem": "Jenny J45: o conserto seguinte fica mais ridículo",
+   "muda": "ele moveu você junto"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Agora ele nem espera a noite. Trinta: lá se vai o poço. Vinte: lá se vai a horta. Dez: lá se vai a varanda.",
+   "imagem": "O número despenca. A cada corte, a cerca salta para mais perto.",
+   "origem": "Desmontando, encosta (9,5 mi): \"e lá se vai a sua casa\"",
+   "muda": "três perdas"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Zero. A cerca passa no meio da sua cama. A sua mulher dorme na sua terra. Você dorme na dele.",
+   "imagem": "A cerca divide o colchão. A pedra está no pé da cama, em cima do tapete.",
+   "origem": "IFNation I06: a escala vai ao absurdo",
+   "muda": "o fundo do poço"
+  },
+  {
+   "quem": "VIZINHO",
+   "fala": "O travesseiro é por mês ou por noite?",
+   "imagem": "Na janela, de pijama, com um bloquinho de recibo.",
+   "origem": "Chuck: coisa enorme em tom pequeno",
+   "muda": "ele cobra aluguel"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Sua mulher chama o Dr. Pelicioni. Ele não olha a cerca. Não olha a pedra. Senta do lado da sua avó.",
+   "imagem": "A família inteira parada, olhando para ele.",
+   "origem": "Zelva Z02: o plano que parece loucura",
+   "muda": "ninguém entende"
+  },
+  {
+   "quem": "AVÓ",
+   "fala": "Ele voltava com a mão preta. Quarenta anos eu achando que era mulher.",
+   "imagem": "Ela para o crochê.",
+   "origem": "IFNation I05: o \"book club\" da mãe esconde outra coisa",
+   "muda": "a dor dela"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "E churrasco, ele fazia?",
+   "imagem": "Bem baixinho.",
+   "origem": "Zelva Z03: a pergunta que ninguém fez",
+   "muda": "só ele desconfia"
+  },
+  {
+   "quem": "AVÓ",
+   "fala": "Nunca.",
+   "imagem": "O Dr. Pelicioni tira o paletó e pega uma enxada.",
+   "origem": "Zelva Z02",
+   "muda": "ele entendeu, você não"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "Vizinho, essa pedra sempre esteve aqui?",
+   "imagem": "De manhã. A vila inteira espremida dentro do seu quarto.",
+   "origem": "Chuck: ele leva a mentira a sério",
+   "muda": "a armadilha"
+  },
+  {
+   "quem": "VIZINHO",
+   "fala": "Desde o meu bisavô!",
+   "imagem": "Peito estufado.",
+   "origem": "Chuck: a mentira que custa caro",
+   "muda": "mentira 3, a maior"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "O Dr. Pelicioni levanta a pedra. Embaixo dela está o tapete que a sua mulher comprou em julho.",
+   "imagem": "O tapete, amassado, ainda com a etiqueta do preço.",
+   "origem": "Zelva Z02: a prova se vê",
+   "muda": "ele cai"
+  },
+  {
+   "quem": "VIZINHO",
+   "fala": "E daí? Então cadê a divisa?",
+   "imagem": "A vila ri dele. Ele cruza os braços.",
+   "origem": "Chuck: a última desculpa",
+   "muda": "ele escapa"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "Se a gente achar, quem leva a cerca de volta?",
+   "imagem": "Com a enxada no ombro.",
+   "origem": "Chuck: ele leva a bravata a sério",
+   "muda": "a segunda armadilha"
+  },
+  {
+   "quem": "VIZINHO",
+   "fala": "Eu! Nas costas!",
+   "imagem": "Gargalhando para a vila.",
+   "origem": "Zelva Z01: \"You came all this way to die, kid?\"",
+   "muda": "ele mesmo se amarra"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Você conta os passos de volta, e cava. Cem. Nada.",
+   "imagem": "A vila inteira olha o buraco vazio. O seu rosto cai.",
+   "origem": "Zelva Z01: a contagem agora sobe",
+   "muda": "parece que ele errou"
+  },
+  {
+   "quem": "VIZINHO",
+   "fala": "Acabou, doutor?",
+   "imagem": "Rindo, na beira da piscina nova dele.",
+   "origem": "Zelva Z01: \"You came all this way to die, kid?\"",
+   "muda": "ele zomba"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Mas o Dr. Pelicioni continua andando. Entra na piscina de sapato e tudo. Sai do outro lado. Cento e vinte. Carvão.",
+   "imagem": "Pingando, ele crava a enxada, e a terra abre preta: uma linha reta até sumir de vista.",
+   "origem": "Zelva Z03: abre-se a garrafa",
+   "muda": "a resposta"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Cerca anda. Pedra anda. Então o seu avô marcou a divisa com uma coisa que não apodrece, e que ladrão nenhum enxerga.",
+   "imagem": "O avô, jovem, sozinho, de noite, enterrando carvão em linha reta. Na janela, longe, a avó moça espera acordada.",
+   "origem": "Desmontando, encosta (9,5 mi): \"é por isso que...\", depois do problema",
+   "muda": "você aprende"
+  },
+  {
+   "quem": "AVÓ",
+   "fala": "Não era mulher.",
+   "imagem": "Ela passa a mão no carvão. A mão fica preta, igual à dele.",
+   "origem": "IFNation I05: \"never tells you why\", e o porquê chega no fim",
+   "muda": "o que ela carregava cai"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "O vizinho já roubava vinte passos antes de você começar a contar. A piscina é sua.",
+   "imagem": "De cima: a linha preta. A piscina nova, inteira, do seu lado.",
+   "origem": "Zelva Z03: \"Here's the catch\"",
+   "muda": "era pior. E a piscina é sua"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Naquela noite, a cerca anda de novo. Cento e vinte passos, de uma vez.",
+   "imagem": "A mesma imagem do começo. Mas agora é o vizinho que carrega a cerca de volta, sozinho, gemendo.",
+   "origem": "IFNation I03 e I04: a primeira cena volta com outro sentido",
+   "muda": "o começo ao contrário"
+  },
+  {
+   "quem": "VIZINHO",
+   "fala": "Posso dar só um mergulho?",
+   "imagem": "Atrás da cerca, de toalha no ombro.",
+   "origem": "Jenny J45: a última fala é de outra pessoa",
+   "muda": "ele pede"
+  },
+  {
+   "quem": "AVÓ",
+   "fala": "Agora não.",
+   "imagem": "De óculos escuros, numa boia, no meio da piscina. Corte seco.",
+   "origem": "Jenny N01: a frase repetida muda na última vez",
+   "muda": "fim"
+  }
+ ],
+ "consulta": {
+  "R1": {
+   "prova": "Pra dentro da sua terra."
+  },
+  "R2": {
+   "prova": "Toda noite, a sua cerca anda um passo."
+  },
+  "R3": {
+   "prova": "Agora não."
+  },
+  "R4": {
+   "prova": "Desde o meu bisavô!"
+  },
+  "R5": {
+   "prova": "Então você dorme em cima da pedra."
+  },
+  "R6": {
+   "prova": "E churrasco, ele fazia?"
+  },
+  "R7": {
+   "prova": "Até o vizinho comprar um trator."
+  },
+  "R8": {
+   "prova": "Cem. No outro dia, noventa e nove."
+  },
+  "R9": {
+   "prova": "Seu avô não confiava em cerca."
+  },
+  "R10": {
+   "prova": "Naquela noite, a cerca anda de novo."
+  },
+  "R11": {
+   "prova": "uma coisa que não apodrece"
+  },
+  "R12": {
+   "prova": "Sempre foi minha."
+  }
+ }
+}

@@ -33,3 +33,4 @@ Cada etapa de estudo termina com um roteiro na mão do editor. Mesma história s
 | 19 | Novelinhas de IA do YouTube e teste cego dos auditores | `BASE.md`, seções 6B e 14B; `auditar_historia.py` | entra o formato "desprezo, aviso, queda e reparação"; auditor lê a base e responde a 8 perguntas | a preencher |
 | 20 | Cinco ideias no formato das novelinhas, auditadas antes das falas | `roteiros/ideias-novelinha.md` | a ideia é auditada primeiro; a tese vira coisa que se vê | a preencher |
 | 21 | Primeiro roteiro no formato das novelinhas | `roteiros/fusquinha-rosa.md` | todo em diálogo; o Dr. Pelicioni resolve com quatro falas; o vilão cai pela própria mentira | a preencher |
+| 22 | Releitura lado a lado de Desmontando, IFNation, Zelva e Jenny | `roteiros/cerca-que-anda.md` | volta o narrador; cada referência com uma função; a avó que ninguém escuta é o coração | a preencher |

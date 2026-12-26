@@ -1,5 +1,5 @@
 # O fusquinha rosa (roteiro, versão 3)
-> Pedido do editor, 26/12/2026: "para avaliar a ideia eu tenho que ver um roteiro". **Aguarda a avaliação dele.** Nada foi desenhado nem gravado.
+> Pedido do editor, 26/12/2026: "para avaliar a ideia eu tenho que ver um roteiro". **REPROVADO pelo editor em 26/12/2026** ("sem a menor graça, sem reviravolta, sem padrão"). Nada foi desenhado nem gravado.
 
 - **Tese por dentro:** seguro agrícola negado. **Formato:** novelinha (`BASE.md`, 6B), em pé, 30 falas, 195 palavras. Estimativa: perto de 2 minutos com as pausas; não cronometrado.
 - **Personagens sem nome.** Imagem em desenho, sem gente realista de IA.
@@ -49,3 +49,25 @@ Duas rodadas, cada uma com um leitor comum e dois auditores que leram a base. A 
 | O banco devolve o trator fácil demais | o motorista liga para o gerente e recebe a ordem. Continua rápido |
 | O meio, com o bolo, enrola um pouco | duas falas a menos; o bolo acabando conta o tempo. **Continua sendo o ponto mais fraco** |
 | A caminhonete se adivinha em "lava-jato" | ficou: vira espera ("fiquei esperando ele se lascar"). O fim ninguém adivinhou |
+
+## Os defeitos, contra os textos de referência
+1. Uma cena e uma virada em dois minutos. O Pistol Pete muda a situação a cada 7 s; a casa na encosta, a cada 8 a 15.
+2. A virada se adivinha na fala 11.
+3. Ninguém para gostar: produtor e mulher não têm história.
+4. Não há ideia nova. É uma discussão num terreiro.
+5. Nada cresce: não há escala, só espera.
+6. O bolo segura o vilão, e segura também quem assiste.
+7. Não se aprende nada.
+8. O plano não parece loucura; parece telefonar para a oficina.
+9. O vilão mente, mas as mentiras não pioram.
+10. O gelo resolve cedo, é desfeito e volta igual.
+11. Nenhuma tentativa do produtor custa caro.
+12. O perigo é um trator, distante de quem assiste.
+13. Não há contagem que se acompanhe.
+14. Nenhuma pergunta aberta além da caminhonete.
+15. O mecânico resolve por acaso.
+16. O banco desiste num telefonema.
+17. O lugar não muda.
+18. Larguei o narrador e o "você", que eram a base escolhida pelo editor.
+19. O Dr. Pelicioni fala pouco e também faz pouco.
+20. As notas de origem eram enfeite: a fala citava um vídeo e não fazia o trabalho dele.
