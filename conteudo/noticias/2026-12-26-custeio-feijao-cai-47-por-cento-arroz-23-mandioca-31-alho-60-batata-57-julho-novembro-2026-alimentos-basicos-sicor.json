@@ -1,0 +1,174 @@
+{
+ "slug": "custeio-feijao-cai-47-por-cento-arroz-23-mandioca-31-alho-60-batata-57-julho-novembro-2026-alimentos-basicos-sicor",
+ "data": "2026-12-26",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Crédito para plantar feijão cai 47% na safra; arroz, mandioca, alho e batata também encolhem",
+ "lide": "O crédito rural de custeio para o feijão caiu de R$ 367 milhões para R$ 194,7 milhões de julho a novembro de 2026, queda de 46,9% sobre o mesmo período de 2025, mostram dados do Banco Central levantados pelo portal. O arroz perdeu 22,7%, a mandioca, 31%, o alho, 60,1%, e a batata, 57%.",
+ "por_que_importa": "São lavouras da comida de todo dia. Menos crédito na hora de plantar pode significar menos área e menos oferta mais adiante; o dado não prova isso sozinho, mas acende o alerta para o abastecimento.",
+ "numeros": [
+  [
+   "-84,6%",
+   "foi a queda do custeio do feijão em Goiás, de R$ 66,3 milhões para R$ 10,2 milhões; em Minas Gerais, -58,2%",
+   "Banco Central, Sicor"
+  ],
+  [
+   "R$ 1,49 bilhão",
+   "em custeio para arroz, ante R$ 1,93 bilhão; no Rio Grande do Sul, que concentra a lavoura, a queda foi de 25,5%",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma, para os 26 estados e o Distrito Federal, as operações de custeio por produto registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. No feijão, o crédito sem programa específico caiu de R$ 238 milhões para R$ 80,9 milhões; o Pronaf ficou estável, em R$ 48,2 milhões. O Paraná, maior tomador, perdeu 11,5%.",
+  "Na mandioca, o Paraná caiu 34,2%. O tomate recuou 23,3%, e a cebola, 24,2%. No arroz, o Pronaf subiu de R$ 274,5 milhões para R$ 307,3 milhões, enquanto o Pronamp perdeu 27,9%. Julho a novembro não cobre todo o calendário dessas lavouras, e os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "Quem planta feijão, arroz ou mandioca e ficou sem custeio pode verificar se se enquadra no Pronaf ou no Pronamp, que resistiram melhor. O enquadramento depende da renda bruta anual e do CAF ou da DAP, conferidos pelo banco.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O custeio do feijão no país caiu de R$ 367 milhões em julho a novembro de 2025 para R$ 194,7 milhões no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Produtores de feijão, arroz, mandioca e hortaliças",
+  "Famílias atentas ao preço da comida"
+ ],
+ "nao_e_para": [
+  "Os dados não medem área plantada nem preço ao consumidor"
+ ],
+ "veredito": "Feijão com arroz é a base da mesa do brasileiro, e o crédito para plantá-los não pode ser o primeiro a sumir no aperto. Um país que financia dezenas de bilhões em soja e boi precisa garantir também o custeio de quem põe comida no prato da família.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 56,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito de custeio das lavouras de alimentos básicos na safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Lavouras de feijão, arroz e mandioca em todo o país, com reflexo possível na oferta de comida"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Crédito rural e comida na mesa da família"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados de julho a novembro de 2026, consultados em 26/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 9,
+    "porque": "Levantamento próprio por produto e estado, não publicado por outro veículo"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 2
+   },
+   "criterios": [
+    "Comida na mesa: feijão e arroz (3)",
+    "Números concretos: queda de 47% (2)",
+    "Documento primário: dados do BC (2)",
+    "Utilidade: linhas alternativas (2)",
+    "Família (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, custeio por produto em todos os estados",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-26",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado, sem mês faltante",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "efeito sobre área plantada e preço; não afirmamos"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Custeio de alimentos básicos"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito para plantar feijão e arroz",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "Pronamp"
+   ],
+   "termos": [
+    "crédito custeio feijão queda 2026",
+    "crédito rural arroz feijão safra 2026/27",
+    "financiamento lavoura feijão"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor de alimentos sem custeio pode buscar enquadramento no Pronaf ou Pronamp",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Produtores de feijão, arroz, mandioca e hortaliças"
+  }
+ },
+ "descricao_seo": "Custeio do feijão cai 47% no país de julho a novembro; arroz perde 23%, mandioca 31%, alho 60% e batata 57%, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a nota diz que o dado não prova efeito em área ou preço; nenhuma causa atribuída a governo ou banco; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/custeio-feijao-cai-47-por-cento-arroz-23-mandioca-31-alho-60-batata-57-julho-novembro-2026-alimentos-basicos-sicor.jpg",
+  "credito": "Diego Velázquez, Cena de cozinha (1618-20), The Art Institute of Chicago",
+  "alt": "Pintura de Diego Velázquez: uma mulher de lenço branco na cabeça debruçada sobre a mesa da cozinha, entre jarros, pratos e um pilão",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/68452725-eba5-06e3-46d2-50c678a5d672/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/21934"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-26T03:09:57-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-26T03:09:57-03:00"
+}
