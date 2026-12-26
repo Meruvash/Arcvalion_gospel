@@ -1,7 +1,7 @@
 {
  "titulo": "E se você alugasse a sua fazenda por um real?",
  "ficcao": true,
- "fim": 72,
+ "fim": 76,
  "falas": [
   {
    "t": 0.0,
@@ -112,22 +112,22 @@
    "t": 68.0,
    "parte": "resposta",
    "quem": "narrador",
+   "fala": "O vizinho não responde.",
+   "imagem": "O riso some; ele olha para a própria assinatura"
+  },
+  {
+   "t": 70.0,
+   "parte": "volta ao começo",
+   "quem": "narrador",
    "fala": "O cadeado abre.",
-   "imagem": "O cadeado cai na lama"
+   "imagem": "O cadeado cai na lama. Silêncio"
   },
   {
-   "t": 69.0,
+   "t": 72.0,
    "parte": "volta ao começo",
-   "quem": "vizinho",
-   "fala": "Me aluga outra vez?",
-   "imagem": "O vizinho, chapéu na mão"
-  },
-  {
-   "t": 71.0,
-   "parte": "volta ao começo",
-   "quem": "produtor",
-   "fala": "Dois reais.",
-   "imagem": "A sua mão aberta, igual à primeira cena. Corta"
+   "quem": "narrador",
+   "fala": "E, depois de quinze anos, você entra.",
+   "imagem": "Sua mão empurra a porteira; a fazenda inteira se abre, em luz dourada. O pote fica em cima do mourão. Corta"
   }
  ]
 }

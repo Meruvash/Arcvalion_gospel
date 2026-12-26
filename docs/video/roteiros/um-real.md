@@ -1,5 +1,5 @@
 # "E se você alugasse a sua fazenda por um real?" (versão IFNation, 26/12/2026: aguarda o editor, nada produzido)
-Base IFNation, com o laço de problemas do Desmontando o Mundo (`SISTEMA_NARRATIVO.md`). Cerca de 72 s. História inventada, dito na descrição.
+Base IFNation, com o laço de problemas do Desmontando o Mundo (`SISTEMA_NARRATIVO.md`). Cerca de 76 s. História inventada, dito na descrição.
 
 | s | Parte | Quem | Fala | O que aparece |
 |---|---|---|---|---|
@@ -18,15 +18,15 @@ Base IFNation, com o laço de problemas do Desmontando o Mundo (`SISTEMA_NARRATI
 | 54,5 | virada | narrador | Mas o Dr. Pelicioni, seu advogado, não olha para a moeda. Ele desamassa o papel. | Silêncio. Só o barulho do papel |
 | 60,5 | virada | narrador | Aluguel do ano um, pago. Com a assinatura do vizinho. Ano dois. Ano três. Ano quinze. | A mesma letra, a mesma assinatura, papel sobre papel |
 | 66,5 | virada | Dr. Pelicioni | Dono paga aluguel? | Ele vira o papel para o vizinho |
-| 68 | resposta | narrador | O cadeado abre. | O cadeado cai na lama |
-| 69 | volta ao começo | vizinho | Me aluga outra vez? | O vizinho, chapéu na mão |
-| 71 | volta ao começo | produtor | Dois reais. | A sua mão aberta, igual à primeira cena. Corta |
+| 68 | resposta | narrador | O vizinho não responde. | O riso some; ele olha para a própria assinatura |
+| 70 | volta ao começo | narrador | O cadeado abre. | O cadeado cai na lama. Silêncio |
+| 72 | volta ao começo | narrador | E, depois de quinze anos, você entra. | Sua mão empurra a porteira; a fazenda inteira se abre, em luz dourada. O pote fica em cima do mourão. Corta |
 
 ## Conferência
 - **Produtor protegido e esperto:** sim; o vizinho cai na própria zombaria, porque foi ele que escreveu "aluguel pago".
 - **Sem o Dr. não se resolve:** o produtor mostra as moedas e perde; só o Dr. Pelicioni olha para o papel.
 - **O Dr. não explica nem aconselha:** ele desamassa o papel e faz uma pergunta em cena. `checar_persona.py`: OK.
-- **Leitor impaciente (simulado), versão anterior:** sairia em "a terra estava vazia..." (cortado); não entendeu os quinze papéis (agora o papel vem com a moeda todo ano) e adivinhou cedo por causa de "assina sem ler" (cortado). Pontos fortes: "Nem você", "Dono paga aluguel?" e "Dois reais". **Esta versão ainda não teve leitor novo.**
+- **Leitor impaciente (simulado), versão anterior:** sairia em "a terra estava vazia..." (cortado); não entendeu os quinze papéis (agora o papel vem com a moeda todo ano) e adivinhou cedo por causa de "assina sem ler" (cortado). Pontos fortes: "Nem você" e "Dono paga aluguel?". **Final trocado a pedido do editor:** "Me aluga outra vez? Dois reais" era piada à toa. Agora "você entra" responde a "Agora ninguém entra. Nem você." **Esta versão ainda não teve leitor novo.**
 
 ## Cuidados
 - **Lei (lida em 25/12/2026):** Código Civil, arts. 1.203, 1.208 e 1.238. Papel assinado é prova forte, não garantia. Arrendamento rural tem regra própria de preço e prazo. Isso vai na descrição, não na fala.

@@ -25,6 +25,8 @@
 - O último problema o produtor não resolve sozinho. O Dr. Pelicioni enxerga o que estava à vista de todos e **age**, sem explicar nem aconselhar.
 - Quem tentou passar a perna cai pelo que ele mesmo fez.
 
+- **O fim fecha a história, não faz graça** (editor, 26/12/2026: "a piada à toa não ficou legal"). A última frase responde a algo plantado no meio.
+
 ## O que não copiamos do Desmontando
 Nomes técnicos ("essa é a..."), "Parabéns, você construiu", boneco, tema de obra e a frase de abertura "Se você...".
 
