@@ -1,0 +1,173 @@
+{
+ "slug": "credito-armazens-silos-cai-38-por-cento-brasil-programa-pca-57-trator-20-maquinas-julho-novembro-2026-sicor",
+ "data": "2026-12-26",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Crédito para armazéns e silos cai 38% no país; trator e máquinas perdem 20%",
+ "lide": "O crédito rural de investimento em armazéns, silos, galpões e depósitos caiu de R$ 3,37 bilhões para R$ 2,07 bilhões de julho a novembro de 2026, queda de 38,4% sobre o mesmo período de 2025, mostram dados do Banco Central levantados pelo portal. Tratores caíram 19,5%, e máquinas e implementos, 20,5%.",
+ "por_que_importa": "Sem armazém na fazenda, o produtor vende na colheita, quando o preço costuma estar mais baixo e o frete mais caro. Menos crédito para guardar a safra significa menos poder de negociação nos próximos anos.",
+ "numeros": [
+  [
+   "-57%",
+   "foi a queda do crédito pelo programa de construção e ampliação de armazéns (código 0163 no Sicor), de R$ 1,56 bilhão para R$ 665 milhões",
+   "Banco Central, Sicor"
+  ],
+  [
+   "-49%",
+   "foi a queda em Rondônia, de R$ 41 milhões para R$ 20,9 milhões",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma, para os 26 estados e o Distrito Federal, as operações de investimento por item registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. Em armazéns, Minas Gerais perdeu R$ 181 milhões; Paraná, R$ 187 milhões; e Mato Grosso do Sul caiu mais da metade. O Pronaf ficou estável, em R$ 716 milhões.",
+  "O investimento total recuou 14,5%, de R$ 41,1 bilhões para R$ 35,2 bilhões. Os contratos de trator caíram de 18,8 mil para 14,7 mil. Instalações para aves e suínos perderam 32,2%, e a agroindústria, 70,3%. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "Quem planeja silo ou galpão pode comparar as linhas do Plano Safra para armazenagem com o crédito sem programa e incluir no projeto o custo de frete e de venda na colheita que a obra evita. O banco exige projeto técnico e garantias.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O investimento em armazéns, silos, galpões e depósitos caiu de R$ 3,37 bilhões em julho a novembro de 2025 para R$ 2,07 bilhões no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Produtores de grãos que planejam armazenagem própria",
+  "Cooperativas e fabricantes de máquinas"
+ ],
+ "nao_e_para": [
+  "Os dados não mostram investimento feito com recurso próprio"
+ ],
+ "veredito": "Armazém é o que dá ao produtor o direito de esperar o melhor preço. Cortar mais da metade do programa de armazenagem num ano de safra grande é economizar no lugar errado, e a conta vem no frete e no preço da colheita.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 54,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito de investimento em armazenagem e máquinas na safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "R$ 1,3 bilhão a menos em armazéns e queda de um quinto em tratores e máquinas"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Crédito de investimento e armazenagem do produtor"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados de julho a novembro de 2026, consultados em 26/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Levantamento próprio por item e estado"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Bolso: preço na colheita (3)",
+    "Números concretos: -38% (2)",
+    "Documento primário: dados do BC (2)",
+    "Perto de casa: Rondônia -49% (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, investimento por item em todos os estados",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-26",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado, com o mês faltante da Paraíba baixado de novo",
+   "contradicoes": "o número de Rondônia difere em poucos milhares de reais do publicado em 25/12 por arredondamento entre consultas",
+   "sem_confirmacao": "causa da queda; não atribuímos a banco ou governo"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Investimento em armazéns e máquinas"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-25-investimento-rural-rondonia-cercas-currais-cai-41-por-cento-armazens-49-correcao-solo-60-pastagem-irrigacao-sobem-sicor"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito para armazéns e máquinas agrícolas",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Plano Safra",
+    "Pronaf"
+   ],
+   "termos": [
+    "crédito armazém silo queda 2026",
+    "financiamento armazenagem Plano Safra",
+    "crédito trator queda safra 2026/27"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor que quer construir armazém pode buscar as linhas de armazenagem do Plano Safra",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Produtores de grãos e cooperativas"
+  }
+ },
+ "descricao_seo": "Crédito para armazéns e silos cai 38% no país de julho a novembro; programa de armazenagem perde 57%, e tratores e máquinas, 20%, mostram dados do BC.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; nenhuma causa atribuída a governo ou banco; o programa citado é identificado pelo código do Sicor; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/credito-armazens-silos-cai-38-por-cento-brasil-programa-pca-57-trator-20-maquinas-julho-novembro-2026-sicor.jpg",
+  "credito": "Claude Monet, Medas de trigo (degelo, pôr do sol), 1890-91, The Art Institute of Chicago",
+  "alt": "Pintura de Claude Monet: meda de trigo colhido num campo ao pôr do sol, com tons laranja e azuis",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/8bd40b36-43ea-8b02-d76a-b325962b86db/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/100191"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-26T16:09:26-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-26T16:09:26-03:00"
+}
