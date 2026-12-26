@@ -1,0 +1,181 @@
+{
+ "slug": "pgr-gonet-pede-fachin-reassumir-relatoria-caso-master-mendonca-pet-16662-risco-nulidade-recesso",
+ "data": "2026-12-26",
+ "categoria": "politica-e-sociedade",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "PGR pede que Fachin tire de Mendonça e reassuma as investigações do caso Master no STF",
+ "lide": "O procurador-geral da República, Paulo Gonet, pediu ao presidente do STF, Edson Fachin, que reassuma desde já a supervisão das investigações do caso Master, hoje com o ministro André Mendonça, até o Plenário decidir quem fica com a relatoria. O pedido foi feito na quinta-feira (24), na Petição 16.662.",
+ "por_que_importa": "O caso Master investiga suspeitas de fraude na casa das dezenas de bilhões de reais, com presos e autoridades citadas. Uma briga sobre quem é o juiz certo pode servir, no futuro, para anular provas e livrar culpados.",
+ "numeros": [
+  [
+   "4",
+   "ministros ficariam fora de um eventual novo sorteio da relatoria, segundo a proposta da PGR relatada pela Agência Brasil: Moraes, Mendonça, Toffoli e Nunes Marques",
+   "Agência Brasil"
+  ],
+  [
+   "fevereiro",
+   "é quando o STF volta às sessões ordinárias; no recesso, decisões individuais ainda podem ser tomadas",
+   "PGR, Petição 16.662"
+  ]
+ ],
+ "corpo": [
+  "Na petição, Gonet cita decisões de Mendonça com impacto na condução das investigações, como o afastamento do diretor-geral da Polícia Federal, e diz que a volta dos autos à Presidência, já em caráter cautelar, neutraliza argumentos de riscos de parcialidade apontados em expedientes policiais. Segundo a Agência Brasil, a PGR propõe que Fachin fique com o caso em definitivo ou que haja novo sorteio.",
+  "Segundo o portal Claudio Dantas, que cita apuração da CNN, Fachin considera que Mendonça tem condições de continuar e deve conversar com ele no recesso antes de decidir. A questão de ordem sobre a relatoria ainda espera julgamento no Plenário."
+ ],
+ "no_brasil": "Nada muda de imediato para os investigados: as investigações seguem, e a decisão cabe a Fachin e, depois, ao Plenário do STF, que só volta às sessões em fevereiro. Os investigados não foram julgados.",
+ "critica": [
+  {
+   "fonte": "Paulo Gonet, procurador-geral da República, na Petição 16.662",
+   "texto": "A recondução dos autos à Presidência, já em caráter cautelar, neutraliza argumentos não negligenciáveis de riscos de parcialidade",
+   "citacao": true,
+   "url": "https://arq.migalhas.com.br/arquivos/2026/12/1016e20b_pgr-stf.pdf"
+  },
+  {
+   "fonte": "Edson Fachin, presidente do STF, segundo o portal Claudio Dantas com base na CNN",
+   "texto": "Fachin considera que Mendonça reúne condições éticas e técnicas para continuar à frente do caso.",
+   "citacao": false,
+   "url": "https://claudiodantas.com.br/fachin-resiste-a-retirar-mendonca-do-caso-banco-master/"
+  }
+ ],
+ "para_quem": [
+  "Quem acompanha o caso Master e o STF",
+  "Correntistas e investidores atingidos pelo caso"
+ ],
+ "nao_e_para": [
+  "Nenhum ministro foi acusado formalmente de nada"
+ ],
+ "veredito": "Investigação desse tamanho precisa de juiz acima de qualquer dúvida, e regra clara de quem conduz o caso. O pior desfecho seria anos de trabalho anulados por uma briga interna do Supremo. A decisão deve sair rápido e com fundamentação pública.",
+ "fontes": [
+  {
+   "nome": "Procuradoria-Geral da República: manifestação na Petição 16.662 (íntegra publicada pelo Migalhas)",
+   "url": "https://arq.migalhas.com.br/arquivos/2026/12/1016e20b_pgr-stf.pdf",
+   "data": "24/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: PGR pede que Fachin reassuma relatoria do caso Master",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master",
+   "data": "24/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Claudio Dantas: Fachin resiste a retirar Mendonça do caso Banco Master",
+   "url": "https://claudiodantas.com.br/fachin-resiste-a-retirar-mendonca-do-caso-banco-master/",
+   "data": "25/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 62,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Quem conduz no STF a maior investigação financeira em curso no país"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/pgr-pede-que-fachin-reassuma-relatoria-do-caso-master"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 17,
+    "porque": "Disputa sobre a relatoria de investigação de fraudes de dezenas de bilhões, com risco de nulidade"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Combate à corrupção e confiança na Justiça"
+   },
+   "atualidade": {
+    "pontos": 16,
+    "porque": "Pedido da PGR em 24/12 e reação do presidente do STF em 25/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 15,
+    "porque": "Íntegra da petição da PGR e reportagem da Agência Brasil"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Trecho literal da petição e as duas posições lado a lado"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 5,
+    "viral": 5,
+    "cristao": 1
+   },
+   "criterios": [
+    "Ato de quem tem poder: PGR pede (3)",
+    "Documento primário: petição (2)",
+    "Contraditório: Fachin x PGR (3)",
+    "Gatilho: risco de anulação (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "PGR pede que Fachin reassuma relatoria do caso Master",
+  "nucleo": "A - Brasil",
+  "categoria": "Política / Justiça",
+  "coleta": "2026-12-26",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "pedido lido na íntegra da petição; lista de ministros excluídos do sorteio atribuída à Agência Brasil",
+   "contradicoes": "veículos divergem se a PGR quer Fachin em definitivo; a petição pede a volta cautelar até o Plenário decidir",
+   "sem_confirmacao": "decisão de Fachin; posição de Mendonça"
+  },
+  "duplicidade": {
+   "grupo": "Caso Master",
+   "itens": [
+    "Relatoria no STF, Pet 16.662"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-22-mp-1408-brb-emprestimo-caixa-3-bilhoes-estatal-assume-depositos-judiciais-precatorios-banco-master"
+  },
+  "seo": {
+   "intencao": "saber quem vai conduzir o caso Master no STF",
+   "entidades": [
+    "Paulo Gonet",
+    "Edson Fachin",
+    "André Mendonça",
+    "STF",
+    "Banco Master"
+   ],
+   "termos": [
+    "Gonet Fachin relatoria caso Master",
+    "Mendonça caso Master relatoria",
+    "Petição 16.662 STF"
+   ],
+   "atualizacao": "atualizar com a decisão de Fachin"
+  }
+ },
+ "descricao_seo": "Gonet pede a Fachin que reassuma o caso Master, hoje com André Mendonça, e cita risco de nulidade; Fachin deve ouvir Mendonça antes de decidir.",
+ "instituicao": "Procuradoria-Geral da República",
+ "editora": "Procuradoria-Geral da República",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da petição e das reportagens, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: pedido atribuído à PGR com trecho literal lido na petição; nenhum ministro acusado de irregularidade pelo portal, e a nota diz que nenhum foi acusado formalmente; a posição de Fachin vai sem aspas, atribuída ao portal e à CNN; investigados tratados como não julgados. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pgr-gonet-pede-fachin-reassumir-relatoria-caso-master-mendonca-pet-16662-risco-nulidade-recesso.jpg",
+  "credito": "Bernardino India, A Justiça (desenho, 1550-69), The Art Institute of Chicago",
+  "alt": "Desenho de Bernardino India: figura feminina da Justiça, de pé num nicho, com a espada erguida e a balança na outra mão",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/0eba3520-00b8-84a8-19b2-7eb8fd2c4849/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/85725"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-26T02:39:40-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-26T02:39:40-03:00"
+}
