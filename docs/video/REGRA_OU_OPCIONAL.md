@@ -35,6 +35,26 @@ Briga rende 3,4 vezes a aula [1,0; 11,9], mas um vídeo gigante pesa e, dentro d
 | **3. Um público por canal** | Conselho do YouTube noticiado em 2022 e repetido em 2026. O nosso mistura agro, Bíblia, jogo e tributário. É a suspeita mais forte fora do roteiro; não está provada. Decidir **antes** do próximo lote |
 | **4. Julgar por lote, não por vídeo** | No IFNation, 1 em 5 passa de 1 milhão. Com 3 vídeos, um modelo duas vezes melhor parece pior em 23% das vezes. Lote de 8 a 10, mediana aos 7 dias |
 
+### O que falta para 5.000 (26/12/2026)
+| Quem | Vídeos | Passam de 5.000 |
+|---|---|---|
+| Nossos no YouTube, agro | 16 | 0 (melhor: 2.139) |
+| Nossos no Instagram, agro | 19 | 3 (16%) |
+| Shorts brasileiros sorteados na busca | 300 | 32% (briga 34%, aula 25%) |
+| É o TGB | 111 | 99% |
+| O Vô Avisou | 51 | 82% |
+
+**No TGB até o roteiro fraco passa.** Então 5.000 é mais do canal do que de um roteiro. O que esses canais têm em comum, pelo que está no ar hoje:
+
+| Canal | 1º vídeo no ar | Vídeos | Ritmo | Inscritos |
+|---|---|---|---|---|
+| É o TGB | 21/10/2026 | 111 | 1,7 por dia | 36 mil |
+| O Vô Avisou | 11/11/2026 | 51 | 1,2 por dia | 21 mil |
+| O Fazendeiro Raiz | 13/10/2026 | 74 | 1 por dia | 237 mil |
+| Histórias que Abraçam | 18/10/2026 | 139 | 2 por dia | 90 mil |
+
+São novos, de um assunto e um formato só, com vídeo quase todo dia. Os sete primeiros do Histórias que Abraçam fizeram de 3 a 9 mil; o oitavo, 476 mil. **Cuidado:** são os que deram certo; vídeos apagados não aparecem, e os antigos tiveram mais tempo para somar.
+
 ## OPCIONAL BOM: escolher um ou dois por vídeo
 | Recurso | O que sabemos |
 |---|---|

@@ -1,7 +1,7 @@
 {
  "titulo": "Ele alugou uma terra de um milhão por um real",
  "ficcao": true,
- "fim": 60,
+ "fim": 59,
  "falas": [
   {
    "t": 0,
@@ -118,18 +118,10 @@
   {
    "t": 53,
    "quem": "narrador",
-   "fala": "Quinze anos antes, o Dr. Pelicioni deu a ele um conselho estranho.",
+   "fala": "Quinze anos antes, Seu Bento sai do escritório do Dr. Pelicioni com um pote vazio na mão.",
    "tipo": "acontece",
    "cor": "dourado",
-   "imagem": "Os dois mais jovens; o pote vazio na mesa"
-  },
-  {
-   "t": 57,
-   "quem": "Dr. Pelicioni",
-   "fala": "Cobra um real. Mas nunca perde o recibo.",
-   "tipo": "acontece",
-   "cor": "dourado",
-   "imagem": "O Dr. Pelicioni empurra o pote vazio para ele. Corta"
+   "imagem": "Os dois mais jovens na porta; Seu Bento olha o pote vazio, e a primeira moeda cai. Corta no som da moeda"
   }
  ]
 }

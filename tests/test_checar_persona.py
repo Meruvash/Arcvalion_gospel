@@ -13,5 +13,8 @@ class T(unittest.TestCase):
         self.assertTrue(checar(r("Guarda o recibo.", "Dr. Pelicioni")))
     def test_exige_fonte_voz_e_assinatura(self):
         self.assertEqual(len(checar({"falas": [{"quem": "narrador", "fala": "Choveu."}]})), 3)
+    def test_ficcao_deixa_agir_mas_nao_aconselhar(self):
+        self.assertEqual(checar(r("Dono paga aluguel?", "Dr. Pelicioni", ficcao=True)), [])
+        self.assertTrue(checar(r("Cobra um real. Mas nunca perde o recibo.", "Dr. Pelicioni", ficcao=True)))
 
 if __name__ == "__main__": unittest.main()

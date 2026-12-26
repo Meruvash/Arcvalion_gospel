@@ -17,8 +17,7 @@ A ideia que o editor escolheu ("Essa dá R$1 parece boa"), reescrita com o que Z
 | 43,5 | azul | narrador | Quinze moedas. Quinze recibos. Todos com a assinatura do vizinho. | As moedas rolam; os recibos se abrem em leque |
 | 47,5 | azul | Dr. Pelicioni | Dono paga aluguel? | O Dr. Pelicioni vira o recibo para o vizinho |
 | 49,5 | azul | narrador | O vizinho não responde. O juiz devolve a terra. | O nome na porteira é raspado |
-| 53 | dourado | narrador | Quinze anos antes, o Dr. Pelicioni deu a ele um conselho estranho. | Os dois mais jovens; o pote vazio na mesa |
-| 57 | dourado | Dr. Pelicioni | Cobra um real. Mas nunca perde o recibo. | O Dr. Pelicioni empurra o pote vazio para ele. Corta |
+| 53 | dourado | narrador | Quinze anos antes, Seu Bento sai do escritório do Dr. Pelicioni com um pote vazio na mão. | Os dois mais jovens na porta; Seu Bento olha o pote vazio, e a primeira moeda cai. Corta no som da moeda |
 
 ## O que foi mantido
 | O que construímos | Onde está |
@@ -31,7 +30,7 @@ A ideia que o editor escolheu ("Essa dá R$1 parece boa"), reescrita com o que Z
 | IFNation | cresce aos olhos: vacas, casa, silo, nome na porteira; o pote do começo responde no fim |
 
 ## Persona de IA
-O Dr. Pelicioni **age** na história e não explica lei a quem assiste. A última fala é um conselho dele a Seu Bento, dentro da cena: é o ponto mais próximo da regra. Descrição com o nome real do editor e "história inventada, desenhos ilustrativos".
+Regra do editor (26/12/2026): o Dr. Pelicioni faz parte da história e age, **sem explicar nem aconselhar, nem dentro da cena**. Por isso a última fala ("Cobra um real. Mas nunca perde o recibo") saiu e virou imagem: ele sai do escritório com o pote vazio. Quem quiser conselho procura o editor no Instagram.
 
 ## Cuidados
 - **Lei (lida em 25/12/2026):** Código Civil, arts. 1.203, 1.208 e 1.238. Vira dono quem possui "como seu". Recibo é prova forte, não garantia; vai na legenda do post.

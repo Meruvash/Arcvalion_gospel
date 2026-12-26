@@ -2,6 +2,8 @@
 **Corrigido em 26/12/2026.** O editor apontou que o caso do Pará largava o que estava sendo construído. Vale o que diz a regra do YouTube e o cuidado com voz e assinatura. **Não vale mais** a parte que tirava o Dr. Pelicioni da história e suspendia "sem o advogado não se resolve": ele continua na história, agindo, sem explicar lei a quem assiste. Roteiro atual: `roteiros/um-real.md`.
 > Editor: "não vamos interpretar a lei, nós vamos dar informações"; "Acredito que informação histórica fique melhor"; "A gente tem que se posicionar como um especialista que resolve problemas. Mas temos que nos distanciar dessa restrição do personagem"; "é a minha voz e sou eu".
 
+**Regra do editor, 26/12/2026:** o Dr. Pelicioni age na história, sem explicar nem aconselhar, nem dentro da cena. Quem quiser conselho procura o editor no Instagram.
+
 ## O que a regra diz (lida na página do YouTube em 25/12/2026)
 Vale para canais que usam "AI-generated personas to deliver information on sensitive topics", o que inclui "any content that presents itself as a human expert providing advice" sobre saúde, assuntos jurídicos, finanças ou política. Exemplo que não monetiza: "AI personas giving legal advice or interpreting laws". Fonte: https://support.google.com/youtube/answer/1311392?hl=en
 - **Trata de monetização**, do canal inteiro. Não achamos fonte dizendo que corta a entrega.
