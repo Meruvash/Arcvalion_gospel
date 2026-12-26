@@ -26,3 +26,4 @@ Cada etapa de estudo termina com um roteiro na mão do editor. Mesma história s
 | 12 | O piso: 45 textos lidos às cegas e 90 vídeos medidos | `PADRAO_PISO.md`; roteiro do Carlos, v4, com 4 quadros de estilo | sai a explicação, entra acontecimento; a cor muda com a história; fundo simples | desviou do trabalho: largou o produtor e o especialista (26/12) |
 | 13 | Volta à ideia escolhida, com o piso aplicado | `roteiros/um-real.md` | produtor protegido, plano escondido do advogado, cobrança que piora | a preencher |
 | 14 | Como criadores de sucesso usam IA (cerca de 40, com conferência) | `ARQUITETURA_22.md`, `ANCORA_DESMONTANDO.md` e um rascunho no molde novo | parte do que já funciona em português, no nosso formato | a preencher |
+| 15 | Base IFNation com o laço do Desmontando | `SISTEMA_NARRATIVO.md` e `roteiros/um-real.md` refeito | cada solução cria o próximo problema; o bordão esconde a saída | a preencher |

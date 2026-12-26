@@ -1,39 +1,33 @@
-# "Um real" (26/12/2026: aguarda o editor, nada produzido)
-A ideia que o editor escolheu ("Essa dá R$1 parece boa"), reescrita com o que Zelva, IFNation e Jenny ensinaram. 60 s. História inventada, dito na descrição.
+# "E se você alugasse a sua fazenda por um real?" (versão IFNation, 26/12/2026: aguarda o editor, nada produzido)
+Base IFNation, com o laço de problemas do Desmontando o Mundo (`SISTEMA_NARRATIVO.md`). Cerca de 72 s. História inventada, dito na descrição.
 
-| s | Cor | Quem | Fala | O que aparece |
+| s | Parte | Quem | Fala | O que aparece |
 |---|---|---|---|---|
-| 0 | dourado | narrador | O produtor cobra um real de aluguel por uma terra de um milhão. | o produtor, sério, com a mão aberta; o vizinho gargalha e pinga uma moeda nela |
-| 4 | dourado | narrador | O vizinho paga rindo. A cidade ri junto. | Rostos rindo na janela do bar |
-| 6 | verde | narrador | Ele solta as vacas no pasto. | Porteira aberta, gado entrando |
-| 8,5 | verde | narrador | Todo ano, o produtor atravessa a estrada, cobra a moeda e guarda num pote. | A moeda cai no pote; chuva, frio, Natal. De relance, o vizinho rabisca um papel sem olhar |
-| 14,5 | ocre | narrador | No ano três, o vizinho levanta uma casa. No ano sete, um silo. | As construções sobem e a sombra cobre o produtor |
-| 19,5 | ocre | narrador | No ano doze, pinta o próprio nome na porteira. | Tinta vermelha escorrendo na madeira |
-| 23 | cinza | o produtor | Um real, vizinho. | o produtor, pequeno, diante do casarão |
-| 24,5 | cinza | narrador | Ele joga a moeda na lama. O produtor se abaixa e pega. | A mão dele na lama; botas do vizinho ao lado |
-| 29 | cinza | filha | Pai, por que o senhor se humilha por um real? | A filha segura o braço dele; ele só olha para o pote |
-| 32,5 | vermelho | narrador | No ano quinze, o vizinho entra na Justiça. Moro aqui há quinze anos. A terra é minha! | O vizinho aponta o chão; o produtor perde a cor |
-| 38,5 | azul | narrador | Na audiência, a filha chora. O advogado dele, Dr. Pelicioni, põe o pote na mesa. | Sala azul, luz só no pote |
-| 43,5 | azul | narrador | Quinze moedas. Quinze recibos. Todos com a assinatura do vizinho. | As moedas rolam; os recibos se abrem em leque |
-| 47,5 | azul | Dr. Pelicioni | Dono paga aluguel? | O Dr. Pelicioni vira o recibo para o vizinho |
-| 49,5 | azul | narrador | O vizinho não responde. O juiz devolve a terra. | O nome na porteira é raspado |
-| 53 | dourado | narrador | Quinze anos antes, o produtor sai do escritório do Dr. Pelicioni com um pote vazio na mão. | Os dois mais jovens na porta; o produtor olha o pote vazio, e a primeira moeda cai. Corta no som da moeda |
+| 0 | cena | narrador | O vizinho ri e joga uma moeda na sua mão, embrulhada num papel. | A moeda voa na nossa direção. Na tela: E se você alugasse a sua fazenda por um real? |
+| 5 | regra | narrador | Você acaba de alugar uma fazenda de um milhão por um real por ano. | A câmera sobe: a fazenda inteira atrás de vocês |
+| 10,5 | no começo é ótimo | narrador | No começo, é ótimo. Ele cuida do pasto, e você só põe a moeda no pote. | A moeda, ainda no papel, cai no pote |
+| 16,5 | laço 1 | narrador | Mas ele solta cem vacas, e a cerca cai. | A cerca deita como dominó |
+| 20 | laço 2 | narrador | Então ele faz outra, bem alta, com cadeado. Agora ninguém entra. Nem você. | O cadeado fecha na sua cara |
+| 25 | laço 3 | produtor | Então você grita da estrada: Um real, vizinho! | Você, pequeno, do lado de fora |
+| 28 | laço 3 | narrador | A moeda voa por cima da cerca, embrulhada. Mais uma no pote. | Gira no ar e cai no pote |
+| 32,5 | laço 4 | narrador | Mas lá dentro sobe uma casa. Mais uma no pote. Depois um silo. Mais uma no pote. | Cada obra sobe e a sombra cobre você; o pote enche |
+| 39 | laço 4 | narrador | Até que ele pinta o nome dele na porteira. | A tinta escorre por cima do seu nome |
+| 42,5 | laço 5 | vizinho | No ano quinze, ele vai à Justiça: Moro aqui há quinze anos. É tudo meu! | O dedo dele batendo na mesa |
+| 48,5 | tenta sozinho | narrador | Então você põe o pote na mesa do juiz. | O pote parece minúsculo na sala |
+| 52 | piora | vizinho | O vizinho gargalha: Moeda não tem nome! | A sala ri junto. O juiz pega o martelo |
+| 54,5 | virada | narrador | Mas o Dr. Pelicioni, seu advogado, não olha para a moeda. Ele desamassa o papel. | Silêncio. Só o barulho do papel |
+| 60,5 | virada | narrador | Aluguel do ano um, pago. Com a assinatura do vizinho. Ano dois. Ano três. Ano quinze. | A mesma letra, a mesma assinatura, papel sobre papel |
+| 66,5 | virada | Dr. Pelicioni | Dono paga aluguel? | Ele vira o papel para o vizinho |
+| 68 | resposta | narrador | O cadeado abre. | O cadeado cai na lama |
+| 69 | volta ao começo | vizinho | Me aluga outra vez? | O vizinho, chapéu na mão |
+| 71 | volta ao começo | produtor | Dois reais. | A sua mão aberta, igual à primeira cena. Corta |
 
-## O que foi mantido
-| O que construímos | Onde está |
-|---|---|
-| Produtor protegido e esperto | o produtor vence sem brigar |
-| O advogado é a solução | a prova e o plano de quinze anos antes são dele; sem ele, a terra se perde |
-| Tema que atrai cliente | terra ocupada, arrendamento e usucapião |
-| Zelva | plano que parece loucura e só se entende no fim; a cor muda com a história |
-| Jenny | a cobrança que volta e piora; a filha duvidando; corte seco |
-| IFNation | cresce aos olhos: vacas, casa, silo, nome na porteira; o pote do começo responde no fim |
-
-## Persona de IA
-Regra do editor (26/12/2026): o Dr. Pelicioni faz parte da história e age, **sem explicar nem aconselhar, nem dentro da cena**. Por isso a última fala ("Cobra um real. Mas nunca perde o recibo") saiu e virou imagem: ele sai do escritório com o pote vazio. Quem quiser conselho procura o editor no Instagram.
+## Conferência
+- **Produtor protegido e esperto:** sim; o vizinho cai na própria zombaria, porque foi ele que escreveu "aluguel pago".
+- **Sem o Dr. não se resolve:** o produtor mostra as moedas e perde; só o Dr. Pelicioni olha para o papel.
+- **O Dr. não explica nem aconselha:** ele desamassa o papel e faz uma pergunta em cena. `checar_persona.py`: OK.
+- **Leitor impaciente (simulado), versão anterior:** sairia em "a terra estava vazia..." (cortado); não entendeu os quinze papéis (agora o papel vem com a moeda todo ano) e adivinhou cedo por causa de "assina sem ler" (cortado). Pontos fortes: "Nem você", "Dono paga aluguel?" e "Dois reais". **Esta versão ainda não teve leitor novo.**
 
 ## Cuidados
-- **Lei (lida em 25/12/2026):** Código Civil, arts. 1.203, 1.208 e 1.238. Vira dono quem possui "como seu". Recibo é prova forte, não garantia; vai na legenda do post.
-- Arrendamento rural tem regra própria de preço e prazo. O vídeo não ensina a alugar por um real.
-- **Leitor simulado (IA), versão 1:** confundiu quem era o dono ("aluga"), não sabia de onde vinha o pote nem quem era o Dr. Pelicioni, e adivinhou o plano ao ouvir "assina o recibo". Os quatro pontos foram mudados. Da moeda na lama em diante, ficaria até o fim. **A versão 2 não passou por leitor novo.**
-- **Ponto fraco:** o trecho "ano três, ano sete, ano doze" só segura se a imagem crescer de verdade.
+- **Lei (lida em 25/12/2026):** Código Civil, arts. 1.203, 1.208 e 1.238. Papel assinado é prova forte, não garantia. Arrendamento rural tem regra própria de preço e prazo. Isso vai na descrição, não na fala.
+- "O cadeado abre" não diz o que acontece com a casa e o silo; de propósito, porque obra em terra alheia tem regra própria.

@@ -1,4 +1,5 @@
 # Canal-âncora proposto: Desmontando o Mundo (26/12/2026, aguarda o editor)
+**Decisão do editor, 26/12/2026:** serve de referência de construção narrativa (o laço), não de modelo a copiar. A base é o IFNation. Ver `SISTEMA_NARRATIVO.md`.
 **Por que ele:** português, Shorts, animação narrada, boneco fixo, feito com o Claude por uma pessoa só. 632 mil inscritos e 146 milhões de visualizações. **32 de 34 Shorts passaram de 1 milhão**; o mais fraco fez 105 mil (lido no YouTube em 26/12/2026; lista em `pesquisa-ia-criadores/desmontando-shorts.json`).
 **O que eu li:** 5 roteiros inteiros (estádio 14,3 mi; ponte 9,7 mi; casa na encosta 9,5 mi; rua 8,5 mi; muro de arrimo 8,1 mi), o vídeo em que ele conta o processo e o primeiro quadro de 8. **Ainda não assisti aos vídeos quadro a quadro nem li os fracos.**
 

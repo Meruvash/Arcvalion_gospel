@@ -1,127 +1,133 @@
 {
- "titulo": "Ele alugou uma terra de um milhão por um real",
+ "titulo": "E se você alugasse a sua fazenda por um real?",
  "ficcao": true,
- "fim": 59,
+ "fim": 72,
  "falas": [
   {
-   "t": 0,
+   "t": 0.0,
+   "parte": "cena",
    "quem": "narrador",
-   "fala": "O produtor cobra um real de aluguel por uma terra de um milhão.",
-   "tipo": "acontece",
-   "cor": "dourado",
-   "imagem": "o produtor, sério, com a mão aberta; o vizinho gargalha e pinga uma moeda nela"
+   "fala": "O vizinho ri e joga uma moeda na sua mão, embrulhada num papel.",
+   "imagem": "A moeda voa na nossa direção. Na tela: E se você alugasse a sua fazenda por um real?"
   },
   {
-   "t": 4,
+   "t": 5.0,
+   "parte": "regra",
    "quem": "narrador",
-   "fala": "O vizinho paga rindo. A cidade ri junto.",
-   "tipo": "acontece",
-   "cor": "dourado",
-   "imagem": "Rostos rindo na janela do bar"
+   "fala": "Você acaba de alugar uma fazenda de um milhão por um real por ano.",
+   "imagem": "A câmera sobe: a fazenda inteira atrás de vocês"
   },
   {
-   "t": 6,
+   "t": 10.5,
+   "parte": "no começo é ótimo",
    "quem": "narrador",
-   "fala": "Ele solta as vacas no pasto.",
-   "tipo": "acontece",
-   "cor": "verde",
-   "imagem": "Porteira aberta, gado entrando"
+   "fala": "No começo, é ótimo. Ele cuida do pasto, e você só põe a moeda no pote.",
+   "imagem": "A moeda, ainda no papel, cai no pote"
   },
   {
-   "t": 8.5,
+   "t": 16.5,
+   "parte": "laço 1",
    "quem": "narrador",
-   "fala": "Todo ano, o produtor atravessa a estrada, cobra a moeda e guarda num pote.",
-   "tipo": "acontece",
-   "cor": "verde",
-   "imagem": "A moeda cai no pote; chuva, frio, Natal. De relance, o vizinho rabisca um papel sem olhar"
+   "fala": "Mas ele solta cem vacas, e a cerca cai.",
+   "imagem": "A cerca deita como dominó"
   },
   {
-   "t": 14.5,
+   "t": 20.0,
+   "parte": "laço 2",
    "quem": "narrador",
-   "fala": "No ano três, o vizinho levanta uma casa. No ano sete, um silo.",
-   "tipo": "acontece",
-   "cor": "ocre",
-   "imagem": "As construções sobem e a sombra cobre o produtor"
+   "fala": "Então ele faz outra, bem alta, com cadeado. Agora ninguém entra. Nem você.",
+   "imagem": "O cadeado fecha na sua cara"
   },
   {
-   "t": 19.5,
+   "t": 25.0,
+   "parte": "laço 3",
+   "quem": "produtor",
+   "fala": "Então você grita da estrada: Um real, vizinho!",
+   "imagem": "Você, pequeno, do lado de fora"
+  },
+  {
+   "t": 28.0,
+   "parte": "laço 3",
    "quem": "narrador",
-   "fala": "No ano doze, pinta o próprio nome na porteira.",
-   "tipo": "acontece",
-   "cor": "ocre",
-   "imagem": "Tinta vermelha escorrendo na madeira"
-  },
-  {
-   "t": 23,
-   "quem": "o produtor",
-   "fala": "Um real, vizinho.",
-   "tipo": "acontece",
-   "cor": "cinza",
-   "imagem": "o produtor, pequeno, diante do casarão"
-  },
-  {
-   "t": 24.5,
-   "quem": "narrador",
-   "fala": "Ele joga a moeda na lama. O produtor se abaixa e pega.",
-   "tipo": "acontece",
-   "cor": "cinza",
-   "imagem": "A mão dele na lama; botas do vizinho ao lado"
-  },
-  {
-   "t": 29,
-   "quem": "filha",
-   "fala": "Pai, por que o senhor se humilha por um real?",
-   "tipo": "acontece",
-   "cor": "cinza",
-   "imagem": "A filha segura o braço dele; ele só olha para o pote"
+   "fala": "A moeda voa por cima da cerca, embrulhada. Mais uma no pote.",
+   "imagem": "Gira no ar e cai no pote"
   },
   {
    "t": 32.5,
+   "parte": "laço 4",
    "quem": "narrador",
-   "fala": "No ano quinze, o vizinho entra na Justiça. Moro aqui há quinze anos. A terra é minha!",
-   "tipo": "acontece",
-   "cor": "vermelho",
-   "imagem": "O vizinho aponta o chão; o produtor perde a cor"
+   "fala": "Mas lá dentro sobe uma casa. Mais uma no pote. Depois um silo. Mais uma no pote.",
+   "imagem": "Cada obra sobe e a sombra cobre você; o pote enche"
   },
   {
-   "t": 38.5,
+   "t": 39.0,
+   "parte": "laço 4",
    "quem": "narrador",
-   "fala": "Na audiência, a filha chora. O advogado dele, Dr. Pelicioni, põe o pote na mesa.",
-   "tipo": "acontece",
-   "cor": "azul",
-   "imagem": "Sala azul, luz só no pote"
+   "fala": "Até que ele pinta o nome dele na porteira.",
+   "imagem": "A tinta escorre por cima do seu nome"
   },
   {
-   "t": 43.5,
-   "quem": "narrador",
-   "fala": "Quinze moedas. Quinze recibos. Todos com a assinatura do vizinho.",
-   "tipo": "situacao",
-   "cor": "azul",
-   "imagem": "As moedas rolam; os recibos se abrem em leque"
+   "t": 42.5,
+   "parte": "laço 5",
+   "quem": "vizinho",
+   "fala": "No ano quinze, ele vai à Justiça: Moro aqui há quinze anos. É tudo meu!",
+   "imagem": "O dedo dele batendo na mesa"
   },
   {
-   "t": 47.5,
+   "t": 48.5,
+   "parte": "tenta sozinho",
+   "quem": "narrador",
+   "fala": "Então você põe o pote na mesa do juiz.",
+   "imagem": "O pote parece minúsculo na sala"
+  },
+  {
+   "t": 52.0,
+   "parte": "piora",
+   "quem": "vizinho",
+   "fala": "O vizinho gargalha: Moeda não tem nome!",
+   "imagem": "A sala ri junto. O juiz pega o martelo"
+  },
+  {
+   "t": 54.5,
+   "parte": "virada",
+   "quem": "narrador",
+   "fala": "Mas o Dr. Pelicioni, seu advogado, não olha para a moeda. Ele desamassa o papel.",
+   "imagem": "Silêncio. Só o barulho do papel"
+  },
+  {
+   "t": 60.5,
+   "parte": "virada",
+   "quem": "narrador",
+   "fala": "Aluguel do ano um, pago. Com a assinatura do vizinho. Ano dois. Ano três. Ano quinze.",
+   "imagem": "A mesma letra, a mesma assinatura, papel sobre papel"
+  },
+  {
+   "t": 66.5,
+   "parte": "virada",
    "quem": "Dr. Pelicioni",
    "fala": "Dono paga aluguel?",
-   "tipo": "acontece",
-   "cor": "azul",
-   "imagem": "O Dr. Pelicioni vira o recibo para o vizinho"
+   "imagem": "Ele vira o papel para o vizinho"
   },
   {
-   "t": 49.5,
+   "t": 68.0,
+   "parte": "resposta",
    "quem": "narrador",
-   "fala": "O vizinho não responde. O juiz devolve a terra.",
-   "tipo": "acontece",
-   "cor": "azul",
-   "imagem": "O nome na porteira é raspado"
+   "fala": "O cadeado abre.",
+   "imagem": "O cadeado cai na lama"
   },
   {
-   "t": 53,
-   "quem": "narrador",
-   "fala": "Quinze anos antes, o produtor sai do escritório do Dr. Pelicioni com um pote vazio na mão.",
-   "tipo": "acontece",
-   "cor": "dourado",
-   "imagem": "Os dois mais jovens na porta; o produtor olha o pote vazio, e a primeira moeda cai. Corta no som da moeda"
+   "t": 69.0,
+   "parte": "volta ao começo",
+   "quem": "vizinho",
+   "fala": "Me aluga outra vez?",
+   "imagem": "O vizinho, chapéu na mão"
+  },
+  {
+   "t": 71.0,
+   "parte": "volta ao começo",
+   "quem": "produtor",
+   "fala": "Dois reais.",
+   "imagem": "A sua mão aberta, igual à primeira cena. Corta"
   }
  ]
 }
