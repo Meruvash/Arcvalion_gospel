@@ -30,7 +30,7 @@
   "Segundo o Rondoniagora, o investimento em saúde caiu de 15,66% em 2023 para 13,28%, e a equipe mostrou fotos de pacientes em colchões na área externa do Hospital João Paulo II. Na educação, o Estado precisaria contratar 2.320 técnicos, e 400 escolas correm risco de desabastecimento. O relatório também cita o contrato emergencial nº 55/2026, de R$ 14,8 milhões, na Seduc.",
   "O Observador informa déficit orçamentário de R$ 335 milhões, R$ 276 milhões em obrigações a reconhecer e cerca de R$ 2 bilhões em precatórios. A transição foi coordenada pelo deputado federal Lúcio Mosquini (PL-RO). Segundo o levantamento, 511 policiais militares estão cedidos a outros órgãos."
  ],
- "no_brasil": "Marcos Rogério toma posse em 1º de janeiro de 2027. O relatório é da equipe do governo eleito e ainda não foi contestado publicamente pelo atual governo nas reportagens consultadas.",
+ "no_brasil": "Marcos Rogério toma posse em 6 de janeiro de 2027, data fixada pela Emenda Constitucional 111. O relatório é da equipe do governo eleito e ainda não foi contestado publicamente pelo atual governo nas reportagens consultadas.",
  "critica": [
   {
    "fonte": "O outro lado",
@@ -65,6 +65,12 @@
    "url": "https://www.oobservador.com/2026/12/governador-eleito-marcos-rogerio-revela.html",
    "data": "15/12/2026",
    "tipo": "reportagem_local"
+  },
+  {
+   "nome": "Rádio Senado: Posse presidencial em 2027 será em 5 de janeiro e governadores tomam posse no dia 6",
+   "url": "https://www12.senado.leg.br/radio/1/noticia/2026/01/05/posse-presidencial-em-2027-sera-em-5-de-janeiro-e-governadores-tomam-posse-no-dia-6",
+   "data": "05/01/2026",
+   "tipo": "reportagem"
   }
  ],
  "crivo": {
@@ -176,8 +182,15 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-16T02:29:48-03:00",
+  "data": "2026-12-26T02:24:59-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-16T02:29:48-03:00"
+ "publicado_em": "2026-12-16T02:29:48-03:00",
+ "correcoes": [
+  {
+   "data": "2026-12-26",
+   "texto": "A data da posse do governador foi corrigida: é 6 de janeiro de 2027, pela Emenda Constitucional 111, e não 1º de janeiro."
+  }
+ ],
+ "atualizado_em": "2026-12-26T02:24:59-03:00"
 }

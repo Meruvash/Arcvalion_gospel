@@ -25,7 +25,7 @@
   "Segundo a polícia, os grupos de mensagens citavam o Congresso, o Senado, o Palácio do Planalto, aeroportos e o metrô de Brasília. A investigação aponta mobilização, recrutamento, financiamento, treinamento e compra de armas. O preso, cujo nome não foi divulgado, se apresentava como instrutor de tiro sem registro na PF.",
   "A Polícia Federal informou que deu apoio com sua inteligência e com dados do laboratório cibernético do Ministério da Justiça e da Abin. Os demais 14 investigados foram alvo de buscas autorizadas pela Justiça; o material apreendido ainda será periciado."
  ],
- "no_brasil": "A investigação continua e ninguém foi julgado. A posse está marcada para 1º de janeiro, e as forças de segurança dizem estar mobilizadas. Quem vir ameaça ou convite para violência nas redes deve denunciar à polícia, sem compartilhar o conteúdo.",
+ "no_brasil": "A investigação continua e ninguém foi julgado. A posse está marcada para 5 de janeiro, data fixada pela Emenda Constitucional 111, e as forças de segurança dizem estar mobilizadas. Quem vir ameaça ou convite para violência nas redes deve denunciar à polícia, sem compartilhar o conteúdo.",
  "critica": [
   {
    "fonte": "Polícia Federal",
@@ -66,6 +66,12 @@
    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo",
    "data": "23/12/2026",
    "tipo": "reportagem"
+  },
+  {
+   "nome": "Rádio Senado: Posse presidencial em 2027 será em 5 de janeiro e governadores tomam posse no dia 6",
+   "url": "https://www12.senado.leg.br/radio/1/noticia/2026/01/05/posse-presidencial-em-2027-sera-em-5-de-janeiro-e-governadores-tomam-posse-no-dia-6",
+   "data": "05/01/2026",
+   "tipo": "reportagem"
   }
  ],
  "crivo": {
@@ -92,7 +98,7 @@
    },
    "atualidade": {
     "pontos": 18,
-    "porque": "Operação deflagrada em 23/12/2026, a nove dias da posse"
+    "porque": "Operação deflagrada em 23/12/2026, 13 dias antes da posse"
    },
    "comprovacao": {
     "pontos": 12,
@@ -175,8 +181,15 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-24T02:27:11-03:00",
+  "data": "2026-12-26T02:24:59-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-24T02:27:11-03:00"
+ "publicado_em": "2026-12-24T02:27:11-03:00",
+ "correcoes": [
+  {
+   "data": "2026-12-26",
+   "texto": "A data da posse presidencial foi corrigida: é 5 de janeiro de 2027, pela Emenda Constitucional 111, e não 1º de janeiro."
+  }
+ ],
+ "atualizado_em": "2026-12-26T02:24:59-03:00"
 }

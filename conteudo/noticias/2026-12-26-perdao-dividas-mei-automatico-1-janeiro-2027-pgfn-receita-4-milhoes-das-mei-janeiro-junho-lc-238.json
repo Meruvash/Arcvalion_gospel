@@ -1,0 +1,170 @@
+{
+ "slug": "perdao-dividas-mei-automatico-1-janeiro-2027-pgfn-receita-4-milhoes-das-mei-janeiro-junho-lc-238",
+ "data": "2026-12-26",
+ "categoria": "economia-e-negocios",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Dívida previdenciária do MEI será perdoada automaticamente em 1º de janeiro; veja como não perder",
+ "lide": "A partir de 1º de janeiro de 2027, as dívidas de contribuição previdenciária dos microempreendedores individuais vencidas até 13 de outubro de 2026 serão canceladas de forma automática e gratuita, informou a Procuradoria-Geral da Fazenda Nacional. Cerca de 4 milhões de contribuintes serão beneficiados, segundo a PGFN.",
+ "por_que_importa": "Muito pequeno empreendedor ficou com o DAS atrasado e com o nome na dívida ativa. O perdão zera juros e multa, mas tem condição: quem seguir com o MEI aberto precisa pagar em dia os boletos do primeiro semestre de 2027.",
+ "numeros": [
+  [
+   "4 milhões",
+   "de microempreendedores terão as dívidas previdenciárias perdoadas, segundo estimativa da PGFN",
+   "PGFN"
+  ],
+  [
+   "R$ 12,57 bilhões",
+   "é o estoque de dívidas dos MEIs na Procuradoria-Geral da Fazenda Nacional",
+   "PGFN"
+  ]
+ ],
+ "corpo": [
+  "O perdão está na Lei Complementar 238, de 21 de outubro de 2026, que criou o Prospera MEI, e foi regulamentado pela Portaria Conjunta PGFN/RFB 740/2026. Vale para débitos inscritos em dívida ativa, que aparecem no portal Regularize com o código de receita 1573, e para os não inscritos, administrados pela Receita Federal.",
+  "Quem discute a dívida na Justiça precisa desistir da ação, sem pagar honorários. Valores já pagos não serão devolvidos. Para quem mantiver o MEI ativo, as parcelas do DAS-MEI de janeiro a junho de 2027, com vencimentos de 20 de fevereiro a 20 de julho, precisam ser pagas em dia, ou o perdão é cancelado e a cobrança volta."
+ ],
+ "no_brasil": "Não é preciso fazer pedido nem pagar nada. A PGFN orienta esperar até 10 de janeiro para conferir o extrato zerado no Regularize e alerta para golpes: ninguém precisa pagar taxa nem contratar intermediário para receber o benefício.",
+ "critica": [
+  {
+   "fonte": "Theo Lucas Borges, procurador-geral adjunto da Dívida Ativa da União e do FGTS, à PGFN",
+   "texto": "Para ter acesso ao benefício, não é preciso pagar nenhuma taxa, nem contratar advogado ou contador. Será tudo automático e totalmente gratuito",
+   "citacao": true,
+   "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico"
+  }
+ ],
+ "para_quem": [
+  "Microempreendedores individuais com DAS atrasado",
+  "Ex-MEIs com dívida previdenciária"
+ ],
+ "nao_e_para": [
+  "Dívidas vencidas depois de 13 de outubro de 2026"
+ ],
+ "veredito": "Para quem caiu no atraso, é uma chance real de recomeçar com o nome limpo. Mas perdão sem disciplina vira dívida de novo: o boleto do primeiro semestre de 2027 é o que segura o benefício, e o golpe de quem cobra para \"liberar\" o perdão já está na praça.",
+ "fontes": [
+  {
+   "nome": "PGFN: Perdão de dívidas do MEI pela PGFN será automático",
+   "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/perdao-de-dividas-do-mei-pela-pgfn-sera-automatico",
+   "data": "22/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Perdão de dívidas do MEI, entenda quais débitos serão zerados em 2027",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027",
+   "data": "25/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 63,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Renda e dívida das famílias de pequenos empreendedores"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 18,
+    "porque": "Cerca de 4 milhões de microempreendedores e R$ 12,57 bilhões em dívidas"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Orçamento da família que vive do próprio negócio"
+   },
+   "atualidade": {
+    "pontos": 15,
+    "porque": "Regras divulgadas pela PGFN em 22/12; benefício começa em 1º/1/2027"
+   },
+   "comprovacao": {
+    "pontos": 15,
+    "porque": "Nota oficial da PGFN com a lei e a portaria citadas"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Destacamos a condição de pagar o DAS do primeiro semestre e o alerta de golpe"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 5,
+    "viral": 5,
+    "cristao": 2
+   },
+   "criterios": [
+    "Bolso: dívida zerada (3)",
+    "Utilidade: como conferir e não perder (3)",
+    "Documento primário: PGFN (2)",
+    "Alerta de golpe (2)",
+    "Família (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Perdão de dívidas do MEI: entenda quais débitos serão zerados em 2027",
+  "nucleo": "A - Brasil",
+  "categoria": "Economia",
+  "coleta": "2026-12-26",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "regras lidas na nota da PGFN",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data exata em que cada extrato será zerado"
+  },
+  "duplicidade": {
+   "grupo": "Prospera MEI",
+   "itens": [
+    "Remissão das dívidas do MEI"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se a dívida do MEI será perdoada e o que fazer",
+   "entidades": [
+    "PGFN",
+    "Receita Federal",
+    "Lei Complementar 238/2026",
+    "Prospera MEI",
+    "Regularize"
+   ],
+   "termos": [
+    "perdão dívida MEI 2027",
+    "MEI dívida zerada automática",
+    "código 1573 Regularize MEI"
+   ],
+   "atualizacao": "atualizar quando a PGFN confirmar a baixa no sistema"
+  }
+ },
+ "descricao_seo": "Dívida previdenciária do MEI vencida até 13/10/2026 será perdoada automaticamente em 1º de janeiro, diz a PGFN. Veja como conferir e não perder.",
+ "instituicao": "Procuradoria-Geral da Fazenda Nacional",
+ "editora": "Procuradoria-Geral da Fazenda Nacional",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota da PGFN e da reportagem, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: regras atribuídas à PGFN, com lei e portaria citadas; nenhuma promessa além do que a nota afirma; a citação literal, lida na nota da PGFN, diz que não é preciso contratar advogado ou contador, e a nota não oferece serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/perdao-dividas-mei-automatico-1-janeiro-2027-pgfn-receita-4-milhoes-das-mei-janeiro-junho-lc-238.jpg",
+  "credito": "Foto: Agência Brasil (arquivo)",
+  "alt": "Cabeleireira atende uma cliente num salão, com produtos sobre a bancada (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/dScLhhebyhqZIGFct58IhSF9y4c=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/10/17/_raf2066-21_1.jpg?itok=T0ab_ihW",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/perdao-de-dividas-do-mei-entenda-quais-debitos-serao-zerados-em-2027"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-26T02:26:35-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-26T02:26:35-03:00"
+}
