@@ -1,0 +1,174 @@
+{
+ "slug": "pf-ficco-mg-prende-advogado-incitacao-atentado-presidente-video-redes-sociais-uberlandia-servidor-df-afastado",
+ "data": "2026-12-27",
+ "categoria": "politica-e-sociedade",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Motivo de alerta",
+ "titulo": "PF prende advogado investigado por vídeo que incitava atentado contra o presidente",
+ "lide": "A força integrada coordenada pela Polícia Federal em Minas Gerais prendeu no sábado (26), em Uberlândia, um advogado investigado por incitar um atentado contra o presidente da República em vídeo nas redes sociais, informou a PF. O inquérito foi aberto depois da divulgação do vídeo, com ameaças e incentivo a atos violentos.",
+ "por_que_importa": "A nove dias da posse, as autoridades tratam ameaça nas redes como caso de polícia. Discordar do presidente é direito de todos; pregar violência contra ele é crime e põe em risco pessoas e a ordem pública.",
+ "numeros": [
+  [
+   "26/12",
+   "foi a data da prisão, feita pela Polícia Rodoviária Federal com apoio das polícias de Minas Gerais",
+   "Polícia Federal"
+  ],
+  [
+   "5 de janeiro",
+   "é a data da posse presidencial, fixada pela Emenda Constitucional 111",
+   "Rádio Senado"
+  ]
+ ],
+ "corpo": [
+  "Segundo a PF, as diligências da Força Integrada de Combate ao Crime Organizado de Minas Gerais localizaram o investigado, abordado pela PRF e levado à Delegacia da PF em Uberlândia. A PF não divulgou o nome. Segundo a Jovem Pan, o advogado é servidor concursado da Secretaria de Educação do Distrito Federal e foi afastado preventivamente; o governo do DF abriu procedimento administrativo.",
+  "Na gravação, segundo a Jovem Pan, o investigado defendia que o presidente fosse impedido de tomar posse e falava em armas. O caso é diferente da Operação Ante Impetum, deflagrada em 23 de dezembro contra outro grupo suspeito de planejar ataques em Brasília. As investigações continuam, e ninguém foi julgado."
+ ],
+ "no_brasil": "Quem vir vídeo ou mensagem com ameaça ou convite à violência contra autoridades deve denunciar à Polícia Federal, sem compartilhar o conteúdo. Repassar ameaça também pode configurar crime.",
+ "critica": [
+  {
+   "fonte": "Polícia Federal, em nota",
+   "texto": "As investigações prosseguem para o completo esclarecimento dos fatos.",
+   "citacao": true,
+   "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/ficco-mg-prende-advogado-investigado-por-incitacao-a-atentado-contra-o-presidente-da-republica"
+  }
+ ],
+ "para_quem": [
+  "Quem acompanha a segurança da posse presidencial",
+  "Usuários de redes sociais"
+ ],
+ "nao_e_para": [
+  "O investigado não foi julgado"
+ ],
+ "veredito": "O cristão ora pelas autoridades, concorde ou não com elas, e repudia qualquer chamado à violência. A lei vale para todos: quem prega atentado responde por isso, de qualquer lado que venha.",
+ "fontes": [
+  {
+   "nome": "Polícia Federal: FICCO/MG prende advogado investigado por incitação a atentado contra o presidente da República",
+   "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/ficco-mg-prende-advogado-investigado-por-incitacao-a-atentado-contra-o-presidente-da-republica",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Jovem Pan: PF prende advogado investigado por incitar assassinato de Lula nas redes sociais",
+   "url": "https://jovempan.com.br/politica/pf-prende-advogado-investigado-por-incitar-assassinato-de-lula-nas-redes-sociais/",
+   "data": "26/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Rádio Senado: Posse presidencial em 2027 será em 5 de janeiro e governadores tomam posse no dia 6",
+   "url": "https://www12.senado.leg.br/radio/1/noticia/2026/01/05/posse-presidencial-em-2027-sera-em-5-de-janeiro-e-governadores-tomam-posse-no-dia-6",
+   "data": "05/01/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 60,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Segurança da posse presidencial e limite entre opinião e incitação à violência"
+  },
+  "origem": {
+   "nome": "Jovem Pan",
+   "url": "https://jovempan.com.br/politica/pf-prende-advogado-investigado-por-incitar-assassinato-de-lula-nas-redes-sociais/"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Prisão por incitação a atentado contra o presidente a poucos dias da posse"
+   },
+   "afinidade": {
+    "pontos": 11,
+    "porque": "Ordem pública, oração pelas autoridades e repúdio à violência"
+   },
+   "atualidade": {
+    "pontos": 18,
+    "porque": "Prisão em 26/12/2026, nove dias antes da posse de 5 de janeiro"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Nota oficial da Polícia Federal e reportagem da Jovem Pan"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Distinção entre este caso e a Operação Ante Impetum e orientação sobre denúncia"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 5,
+    "viral": 5,
+    "cristao": 1
+   },
+   "criterios": [
+    "Ato de quem tem poder: PF prende (3)",
+    "Gatilho: ameaça ao presidente (3)",
+    "Documento primário: nota da PF (2)",
+    "Utilidade: como denunciar (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "FICCO/MG prende advogado investigado por incitação a atentado contra o presidente da República",
+  "nucleo": "A - Brasil",
+  "categoria": "Política / Segurança",
+  "coleta": "2026-12-27",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "prisão confirmada na nota da PF; vínculo com o governo do DF pela Jovem Pan",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "crime pelo qual será denunciado"
+  },
+  "duplicidade": {
+   "grupo": "Posse presidencial 2027",
+   "itens": [
+    "Prisão em Uberlândia por incitação"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-24-operacao-ante-impetum-pcdf-pf-abin-grupo-planejava-ataques-brasilia-posse-presidencial-fuzil-explosivo-diadema"
+  },
+  "seo": {
+   "intencao": "saber quem foi preso por incitar atentado contra o presidente",
+   "entidades": [
+    "Polícia Federal",
+    "FICCO/MG",
+    "Uberlândia",
+    "posse presidencial"
+   ],
+   "termos": [
+    "advogado preso incitação atentado presidente",
+    "PF prende Uberlândia vídeo ameaça Lula",
+    "ameaça presidente redes sociais crime"
+   ],
+   "atualizacao": "atualizar com denúncia do Ministério Público"
+  }
+ },
+ "descricao_seo": "PF prende em Uberlândia advogado investigado por vídeo nas redes que incitava atentado contra o presidente da República, a dias da posse. Veja o caso.",
+ "instituicao": "Polícia Federal",
+ "editora": "Polícia Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota da PF e da reportagem, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: investigado não nomeado, como na nota oficial; tratado como investigado; frases do vídeo não reproduzidas; vínculo funcional atribuído à Jovem Pan; frase literal lida na nota da PF. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/pf-ficco-mg-prende-advogado-incitacao-atentado-presidente-video-redes-sociais-uberlandia-servidor-df-afastado.jpg",
+  "credito": "Foto: Antonio Cruz/Agência Brasil (arquivo)",
+  "alt": "Fachada do Palácio do Planalto, em Brasília (foto de arquivo)",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://imagens.ebc.com.br/X-3sB8rDIgo3-FrLqdST09u8B3Q=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/fachada_do_palacio_do_planalto_antcrz_abr_2709221136.jpg?itok=NVaW4Guh",
+  "pagina": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/planalto-afirma-que-seguranca-para-a-posse-de-lula-esta-garantida"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-27T02:31:22-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-27T02:31:22-03:00"
+}
