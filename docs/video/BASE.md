@@ -265,6 +265,7 @@ As porcentagens de 75% a 90% vêm do que os três criadores fazem, não de exper
 **Confirmado em vídeos novos, com a previsão escrita antes:** quem segura deixa uma pergunta concreta no primeiro quinto mais vezes: 27% contra 9% (0,5% de ser acaso, 136 vídeos). Juntando as duas rodadas: 45% contra 21% em 239 vídeos.
 - **A pergunta não é o "?".** Frase com interrogação no começo não separou nada (22% contra 19%). Separa ficar **algo concreto por saber**: vai conseguir? quem foi? quanto vale?
 - **Limites:** 73% dos que seguraram não tinham a pergunta: ajuda, mas não basta. É comparação, não experimento; Snapchat, quase tudo em inglês.
+- **Nós não temos essa peça:** 1 dos nossos 19 vídeos (5%) deixa a pergunta no ar no começo; Jenny, Zelva e Fazendeiro Raiz, 78%. "Você sabia que..." entrega a resposta dentro da pergunta, e "A explicação está numa palavra: ..." fecha o resto. **As duas fórmulas ficam fora da abertura.** No lugar: aposta com prazo, desastre anunciado, perigo sem saída à vista ou segredo que alguém ainda não sabe (trechos em `TESTES.md`, 7). Contra: "O irmão" e "O caseiro" respondiam cedo e foram os nossos melhores.
 - **Pista, ainda sem confirmação:** quem segura fala mais por minuto (177 contra 147 palavras).
 - **Não confirmado:** mais viradas e demorar para dar a resposta. As diferenças da primeira rodada podiam ser acaso.
 - Vídeo com gente falando: 66% contra 39% (achado não procurado). Detalhe: `pesquisa-retencao/TESTES.md`, 5 e 6.

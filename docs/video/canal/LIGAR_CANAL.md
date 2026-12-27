@@ -17,7 +17,7 @@ O programa próprio (abaixo) pede computador para instalar. O Claude em Chrome t
 
 "YouTube Insights" são duas coisas: o nome novo da aba Analytics do Studio (segundo o ppc.land, desde 13/11/2026) e uma ferramenta para anunciantes (03/12/2026). Não existe API oficial do YouTube Studio; as oficiais são Data, Analytics e Reporting. Cliques na capa só na Reporting. "Escolheu ver x deslizou" não está em nenhuma página lida.
 
-**No celular:** (1) claude.ai/customize/connectors, Windsor.ai, Conectar, entrar com o Google; (2) no Windsor, ligar o YouTube e escolher o canal; (3) no Windsor, Settings, API Access, ligar "Enable write actions".
+**No celular:** (1) https://onboard.windsor.ai/app/youtube: entrar, autorizar o YouTube, escolher o canal; (2) https://onboard.windsor.ai/app/settings/account, parte "API Access": ligar "Enable write actions for Claude, ChatGPT & API"; (3) https://claude.ai/customize/connectors: Windsor.ai, Conectar, com a mesma conta.
 **Limites do Windsor:** vídeo até 100 MB e capa até 2 MB, por endereço público; não tem campo de aviso de IA (marcar no app do Studio, quando precisar); o Windsor, uma empresa de fora, passa a ter acesso ao canal.
 **Ordem de publicação:** subir privado, pôr a capa, conferir, só então abrir ou agendar. A ficha e o "pode postar" continuam obrigatórios.
 Fontes, 27/12/2026: windsor.ai/data-field/youtube, /pricing, /documentation/actions/youtube/upload-video; vidiq.com/mcp; help.metricool.com/youtube-metrics-k8haa; developers.google.com/google-ads/api/docs/insights/creator-insights; ppc.land; support.claude.com/en/articles/12012173.

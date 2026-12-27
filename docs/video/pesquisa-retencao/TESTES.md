@@ -112,3 +112,15 @@ A duração média é igual (38 s e 40 s).
 - Lidas as aberturas: as que seguraram põem um resultado perto de aparecer ("3 dólares ou o presente misterioso?", "raspa minha
   cabeça por 5 dólares?", "um milhão na conta: vão adivinhar?"). Nas que não seguraram também há pergunta boa ("mortal no
   pogo stick"), o que mostra que só abrir a pergunta não garante.
+
+## 7. Os nossos vídeos têm a peça confirmada? Não (27/12/2026)
+Mesma pergunta da ficha do teste 6, nos 37 textos do teste 4 (19 nossos, 18 da Jenny, do Zelva e do Fazendeiro Raiz), misturados e sem dono à vista. Dois leitores novos; concordaram em 95%.
+| | Nossos 19 | Eles 18 |
+|---|---|---|
+| **Pergunta concreta no ar no primeiro quinto** | **5%** (1 vídeo) | **78%** |
+| Parte em que a resposta chega (de 1 a 5; 6 é nunca) | **1,1** | **4,2** |
+
+A diferença seria acaso em menos de 0,1% das vezes.
+**Por que falhamos:** a abertura "Você sabia que..." já entrega a resposta dentro da própria pergunta, e a frase seguinte fecha o resto ("A explicação está numa palavra: posse").
+**Como eles deixam no ar, trechos lidos:** aposta com prazo ("E até sábado eu provo", Fazendeiro Raiz 71; "antes do sol se pôr, é o senhor que vai vim pedir milho aqui", 33); desastre anunciado ("is about to lose a fortune over one dumb decision", Zelva 2); perigo sem saída à vista ("Go get help", Zelva 77); segredo que alguém ainda não sabe ("what she doesn't know is...", Jenny 15).
+**O que contradiz e limita:** "O irmão vendeu" e "O caseiro", os nossos melhores, também respondem na abertura: o tema sozinho já levou gente. São canais, idiomas e tamanhos diferentes; é comparação, não prova de causa. Os textos já tinham sido usados no teste 4, então este não é uma confirmação independente.
