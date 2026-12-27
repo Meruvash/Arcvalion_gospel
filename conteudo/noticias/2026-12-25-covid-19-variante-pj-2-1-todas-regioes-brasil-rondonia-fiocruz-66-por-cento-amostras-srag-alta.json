@@ -25,7 +25,7 @@
   "Identificada no Canadá em maio, a PJ.2.1 foi classificada em novembro pela Organização Mundial da Saúde como variante sob monitoramento. O Boletim InfoGripe da Fiocruz de 24 de dezembro mostrou alta de síndrome respiratória aguda grave por covid no Sudeste, no Sul, no Centro-Oeste e em parte do Nordeste. No Norte, onde a variante apareceu pontualmente em Rondônia, essa alta não foi observada.",
   "A virologista Paola Cristina Resende, do Instituto Oswaldo Cruz, disse que a coincidência não basta para culpar a variante pelo aumento de casos. Segundo ela, não há evidência de que a PJ.2.1 cause doença mais grave, e testes e vacinas atuais seguem eficazes."
  ],
- "no_brasil": "Quem vai reunir a família deve manter a vacina em dia, principalmente idosos, gestantes e pessoas com doenças crônicas, e evitar visitar parentes frágeis com sintomas de gripe. Lavar as mãos e usar máscara em caso de sintomas continuam recomendados pela Fiocruz.",
+ "no_brasil": "Atualização (27/12): o InfoGripe da Fiocruz colocou Porto Velho entre as oito capitais com síndrome respiratória grave em alerta, risco ou alto risco e tendência de alta, informou a Agência Brasil. Vacina em dia e cuidado com idosos e gestantes seguem recomendados.",
  "critica": [
   {
    "fonte": "Paola Cristina Resende, virologista do IOC/Fiocruz, à Agência Fiocruz",
@@ -52,6 +52,12 @@
   {
    "nome": "Agência Brasil: Covid-19, nova variante já se espalhou para todas as regiões do Brasil",
    "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/covid-19-nova-variante-ja-se-espalhou-para-todas-regioes-do-brasil",
+   "data": "25/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Agência Brasil: Síndrome Respiratória Aguda Grave mantém aumento no país",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sindrome-respiratoria-aguda-grave-mantem-aumento-no-pais",
    "data": "25/12/2026",
    "tipo": "reportagem"
   }
@@ -162,8 +168,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-25T14:59:17-03:00",
+  "data": "2026-12-27T14:51:10-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-25T14:59:17-03:00"
+ "publicado_em": "2026-12-25T14:59:17-03:00",
+ "atualizado_em": "2026-12-27T14:51:10-03:00"
 }
