@@ -1,0 +1,174 @@
+{
+ "slug": "credito-avicultura-cai-custeio-galinaceos-54-por-cento-santa-catarina-86-granjas-40-instalacoes-aves-suinos-32-sicor",
+ "data": "2026-12-27",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Motivo de alerta",
+ "titulo": "Crédito para criação de frango cai pela metade; Santa Catarina perde mais de 80%",
+ "lide": "O crédito rural de custeio para galináceos caiu de R$ 1,53 bilhão para R$ 698 milhões de julho a novembro de 2026, queda de 54,3% sobre o mesmo período de 2025, mostram dados do Banco Central levantados pelo portal. Em Santa Catarina, o custeio despencou 86,3%, de R$ 669 milhões para R$ 91,7 milhões.",
+ "por_que_importa": "Santa Catarina, Paraná e Rio Grande do Sul lideram o crédito para aviários. Menos dinheiro para custeio e para granjas pode atrasar ampliações e reformas de aviários nos próximos anos, e a conta chega às famílias que criam frango em parceria com as integradoras.",
+ "numeros": [
+  [
+   "-40,1%",
+   "foi a queda do investimento em granjas avícolas, de R$ 526 milhões para R$ 315 milhões",
+   "Banco Central, Sicor"
+  ],
+  [
+   "-32,2%",
+   "foi a queda do investimento em instalações para aves, suínos e coelhos, de R$ 1,40 bilhão para R$ 947 milhões",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma, para os 26 estados e o Distrito Federal, as operações de custeio e de investimento por produto registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. No custeio de galináceos, o crédito sem programa específico caiu de R$ 1,27 bilhão para R$ 432 milhões; o Pronaf subiu de R$ 77 milhões para R$ 109 milhões. O Rio Grande do Sul cresceu 32,3%.",
+  "No investimento, o Inovagro respondeu pela maior parte da queda: em instalações para aves e suínos, passou de R$ 628 milhões para R$ 315 milhões. Os contratos de instalações caíram de 17,4 mil para 9,9 mil. No custeio de suínos, a queda foi menor, de 13%. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "O integrado que precisa reformar ou ampliar o aviário pode comparar o Pronaf, que cresceu, com o Inovagro e o crédito livre, e conferir com a integradora o que o contrato de integração exige antes de tomar o empréstimo.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O custeio de galináceos caiu de R$ 1,53 bilhão em julho a novembro de 2025 para R$ 698 milhões no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Avicultores e suinocultores integrados",
+  "Cooperativas e integradoras do Sul"
+ ],
+ "nao_e_para": [
+  "Os dados não mostram o financiamento feito pelas próprias integradoras"
+ ],
+ "veredito": "Quando o crédito do aviário some, quem sente primeiro é a família integrada, que carrega a dívida da granja. A queda em Santa Catarina é grande demais para passar sem explicação de bancos e governo.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural da avicultura na safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "R$ 830 milhões a menos no custeio de galináceos e queda nas granjas"
+   },
+   "afinidade": {
+    "pontos": 11,
+    "porque": "Crédito de custeio e de aviários para famílias integradas do Sul"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados de julho a novembro de 2026, consultados em 26/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 9,
+    "porque": "Levantamento próprio por produto, estado e programa"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Números concretos: -54% (3)",
+    "Documento primário: dados do BC (2)",
+    "Família no campo (2)",
+    "Utilidade: linhas alternativas (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, custeio e investimento da avicultura",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-27",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda em Santa Catarina; não atribuímos a banco, governo ou sanidade"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Crédito da avicultura"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito rural para avicultura",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Inovagro",
+    "Pronaf",
+    "Santa Catarina"
+   ],
+   "termos": [
+    "crédito avicultura queda 2026",
+    "financiamento aviário Santa Catarina",
+    "Inovagro aviário crédito"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Avicultor integrado endividado com a granja pode precisar renegociar com banco e integradora",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Avicultores e suinocultores integrados"
+  }
+ },
+ "descricao_seo": "Custeio de galináceos cai 54% no país e 86% em Santa Catarina de julho a novembro; granjas e aviários também perdem crédito, mostram dados do BC.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; nenhuma causa atribuída a banco, governo ou sanidade; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/credito-avicultura-cai-custeio-galinaceos-54-por-cento-santa-catarina-86-granjas-40-instalacoes-aves-suinos-32-sicor.jpg",
+  "credito": "Jean-François Millet, Mulher alimentando galinhas (1846-48), The Art Institute of Chicago",
+  "alt": "Pintura de Jean-François Millet: camponesa de lenço branco joga milho às galinhas, com uma criança agarrada à sua saia",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/82224b5e-42bd-cb6e-67c6-ff42e858cac9/full/843,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/111646"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-27T02:25:03-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-27T02:25:03-03:00"
+}

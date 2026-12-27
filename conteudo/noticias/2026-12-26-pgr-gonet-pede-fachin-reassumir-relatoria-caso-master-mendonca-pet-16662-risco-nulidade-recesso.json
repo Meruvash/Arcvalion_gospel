@@ -25,7 +25,7 @@
   "Na petição, Gonet cita decisões de Mendonça com impacto na condução das investigações, como o afastamento do diretor-geral da Polícia Federal, e diz que a volta dos autos à Presidência, já em caráter cautelar, neutraliza argumentos de riscos de parcialidade apontados em expedientes policiais. Segundo a Agência Brasil, a PGR propõe que Fachin fique com o caso em definitivo ou que haja novo sorteio.",
   "Segundo o portal Claudio Dantas, que cita apuração da CNN, Fachin considera que Mendonça tem condições de continuar e deve conversar com ele no recesso antes de decidir. A questão de ordem sobre a relatoria ainda espera julgamento no Plenário."
  ],
- "no_brasil": "Nada muda de imediato para os investigados: as investigações seguem, e a decisão cabe a Fachin e, depois, ao Plenário do STF, que só volta às sessões em fevereiro. Os investigados não foram julgados.",
+ "no_brasil": "Atualização (27/12): Fachin deu a Mendonça cinco dias corridos, contados de 7 de janeiro, para se manifestar sobre o pedido, em atenção à garantia do juiz natural, e disse que isso não significa aceitar o requerimento, informou a Agência Brasil. Os investigados não foram julgados.",
  "critica": [
   {
    "fonte": "Paulo Gonet, procurador-geral da República, na Petição 16.662",
@@ -65,6 +65,12 @@
    "nome": "Claudio Dantas: Fachin resiste a retirar Mendonça do caso Banco Master",
    "url": "https://claudiodantas.com.br/fachin-resiste-a-retirar-mendonca-do-caso-banco-master/",
    "data": "25/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Agência Brasil: Caso Master, Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+   "data": "26/12/2026",
    "tipo": "reportagem"
   }
  ],
@@ -174,8 +180,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-26T02:39:40-03:00",
+  "data": "2026-12-27T02:24:03-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-26T02:39:40-03:00"
+ "publicado_em": "2026-12-26T02:39:40-03:00",
+ "atualizado_em": "2026-12-27T02:24:03-03:00"
 }
