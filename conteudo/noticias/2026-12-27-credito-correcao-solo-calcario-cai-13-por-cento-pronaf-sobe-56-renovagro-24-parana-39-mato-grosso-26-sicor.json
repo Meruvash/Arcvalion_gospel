@@ -2,13 +2,13 @@
  "slug": "credito-correcao-solo-calcario-cai-13-por-cento-pronaf-sobe-56-renovagro-24-parana-39-mato-grosso-26-sicor",
  "data": "2026-12-27",
  "categoria": "chamada-agro",
- "status": "rascunho",
+ "status": "publicado",
  "manchete": false,
  "opiniao_forte": false,
  "selo": "Vale acompanhar",
  "titulo": "Crédito para corrigir o solo cai 13%, mas o Pronaf da agricultura familiar sobe 56%",
  "lide": "O crédito rural de investimento em correção intensiva do solo somou R$ 2,65 bilhões de julho a novembro de 2026, contra R$ 3,05 bilhões no mesmo período de 2025, queda de 12,9%, mostram dados do Banco Central levantados pelo portal. Pelo Pronaf, porém, o valor subiu 55,9%, de R$ 474 milhões para R$ 740 milhões.",
- "por_que_importa": "Calcário e correção do solo são investimento de vários anos: elevam a produtividade nas safras seguintes. O agricultor familiar aumentou esse investimento, enquanto as linhas dos produtores maiores encolheram.",
+ "por_que_importa": "Calcário e correção do solo são investimento de vários anos: elevam a produtividade nas safras seguintes. Nesta safra, o agricultor familiar aumentou esse investimento, enquanto as linhas dos produtores maiores encolheram.",
  "numeros": [
   [
    "+16%",
@@ -164,5 +164,10 @@
   "origem": "https://www.artic.edu/iiif/2/fa5aaa98-8095-07d6-3b7d-3dfccc518191/full/1686,/0/default.jpg",
   "pagina": "https://www.artic.edu/artworks/14586"
  },
- "publicado_em": "2026-12-27T05:34:58+00:00"
+ "publicado_em": "2026-12-27T02:36:02-03:00",
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-27T02:36:02-03:00",
+  "modo": "automatica"
+ }
 }
