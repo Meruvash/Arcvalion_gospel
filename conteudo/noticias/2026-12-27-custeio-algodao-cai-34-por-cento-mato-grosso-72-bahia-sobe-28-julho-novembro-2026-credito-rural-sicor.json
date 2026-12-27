@@ -1,0 +1,172 @@
+{
+ "slug": "custeio-algodao-cai-34-por-cento-mato-grosso-72-bahia-sobe-28-julho-novembro-2026-credito-rural-sicor",
+ "data": "2026-12-27",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Custeio do algodão cai 34% no país; em Mato Grosso, queda chega a 72%",
+ "lide": "O crédito rural de custeio para o algodão somou R$ 1,16 bilhão de julho a novembro de 2026, contra R$ 1,75 bilhão no mesmo período de 2025, queda de 34,1%, mostram dados do Banco Central levantados pelo portal. Em Mato Grosso, maior tomador em 2025, o valor caiu 72,1%, de R$ 1,24 bilhão para R$ 345 milhões.",
+ "por_que_importa": "Algodão é lavoura cara, que depende de crédito alto por hectare. Com o custeio de Mato Grosso reduzido a menos de um terço, a Bahia passou a ser o estado com mais crédito para a cultura nesta safra.",
+ "numeros": [
+  [
+   "+28%",
+   "foi a alta do custeio do algodão na Bahia, de R$ 426 milhões para R$ 545 milhões",
+   "Banco Central, Sicor"
+  ],
+  [
+   "267 para 211",
+   "foi a queda no número de contratos de custeio de algodão no país",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma, para os 26 estados e o Distrito Federal, as operações de custeio no produto algodão registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. Quase todo o crédito do algodão é sem programa específico, que caiu de R$ 1,74 bilhão para R$ 1,14 bilhão.",
+  "Em Minas Gerais, a queda foi de 70,8%, e em Goiás, de 82,6%, com poucos contratos. O valor médio por contrato no país passou de R$ 6,6 milhões para R$ 5,5 milhões; são contratos de valor muito acima da média do crédito rural. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "O produtor de algodão que não conseguiu custeio bancário e financiou a lavoura com trading ou revenda deve conferir preço, prazo e garantias da CPR antes de assinar. Em Rondônia, o custeio do algodão é pequeno: um contrato de R$ 2,8 milhões nesta safra.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O custeio do algodão no país caiu de R$ 1,75 bilhão em julho a novembro de 2025 para R$ 1,16 bilhão no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Produtores de algodão de Mato Grosso, Bahia e Goiás",
+  "Tradings e revendas"
+ ],
+ "nao_e_para": [
+  "Os dados não incluem financiamento fora do crédito rural oficial"
+ ],
+ "veredito": "Quando o custeio do algodão some em Mato Grosso, a lavoura pode passar a ser financiada por fora, a juros que o produtor nem sempre controla. Vale acompanhar se a área plantada se mantém na próxima estimativa da Conab.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito de custeio do algodão na safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 10,
+    "porque": "R$ 600 milhões a menos no custeio do algodão, concentrados em Mato Grosso"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Crédito rural de uma lavoura de alto custo"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados de julho a novembro de 2026, consultados em 26/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 9,
+    "porque": "Levantamento próprio por estado e programa"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 1,
+    "cristao": 1
+   },
+   "criterios": [
+    "Números concretos: -72% em MT (3)",
+    "Documento primário: dados do BC (2)",
+    "Utilidade: cuidado com CPR (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, custeio do algodão por estado",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-27",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "área plantada e causa da queda; não atribuímos a banco ou governo"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Custeio do algodão"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito rural para o algodão",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Mato Grosso",
+    "Bahia"
+   ],
+   "termos": [
+    "crédito custeio algodão 2026",
+    "custeio algodão Mato Grosso queda",
+    "financiamento algodão safra 2026/27"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor que financiou o algodão com CPR e não consegue pagar pode renegociar a dívida com o fornecedor",
+   "prazo": "Vencimento das CPRs, em geral na colheita de 2027",
+   "quem": "Produtores de algodão"
+  }
+ },
+ "descricao_seo": "Custeio do algodão cai 34% no país de julho a novembro; Mato Grosso perde 72%, e a Bahia sobe 28%, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; nenhuma causa atribuída a banco ou governo; orientação genérica sobre CPR, sem oferecer serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/custeio-algodao-cai-34-por-cento-mato-grosso-72-bahia-sobe-28-julho-novembro-2026-credito-rural-sicor.jpg",
+  "credito": "Horace Pippin, Cabana no algodoal (c. 1931-37), The Art Institute of Chicago",
+  "alt": "Pintura de Horace Pippin: cabana de madeira à noite diante de um algodoal branco, com uma mulher sentada no terreiro",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/18dd28cc-ae57-b852-cbc4-d184c6f0555d/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/111617"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-27T02:37:49-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-27T02:37:49-03:00"
+}
