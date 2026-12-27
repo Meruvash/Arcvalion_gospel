@@ -1,0 +1,168 @@
+{
+ "slug": "credito-correcao-solo-calcario-cai-13-por-cento-pronaf-sobe-56-renovagro-24-parana-39-mato-grosso-26-sicor",
+ "data": "2026-12-27",
+ "categoria": "chamada-agro",
+ "status": "rascunho",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Crédito para corrigir o solo cai 13%, mas o Pronaf da agricultura familiar sobe 56%",
+ "lide": "O crédito rural de investimento em correção intensiva do solo somou R$ 2,65 bilhões de julho a novembro de 2026, contra R$ 3,05 bilhões no mesmo período de 2025, queda de 12,9%, mostram dados do Banco Central levantados pelo portal. Pelo Pronaf, porém, o valor subiu 55,9%, de R$ 474 milhões para R$ 740 milhões.",
+ "por_que_importa": "Calcário e correção do solo são investimento de vários anos: elevam a produtividade nas safras seguintes. O agricultor familiar aumentou esse investimento, enquanto as linhas dos produtores maiores encolheram.",
+ "numeros": [
+  [
+   "+16%",
+   "foi o aumento do número de contratos, de 7,6 mil para 8,8 mil, mesmo com o valor total menor",
+   "Banco Central, Sicor"
+  ],
+  [
+   "-35%",
+   "foi a queda do crédito sem programa específico, de R$ 1,33 bilhão para R$ 862 milhões",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma, para os 26 estados e o Distrito Federal, as operações de investimento no item correção intensiva do solo registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. O RenovAgro, linha de práticas sustentáveis, caiu de R$ 720 milhões para R$ 549 milhões, e o Pronamp, de R$ 263 milhões para R$ 218 milhões.",
+  "Entre os estados, Mato Grosso perdeu 25,6%, de R$ 735 milhões para R$ 546 milhões, e Goiás, 20%. O Paraná subiu 38,7%, para R$ 482 milhões, e o Rio Grande do Sul ficou estável. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "Antes de pedir o crédito, faça a análise de solo: a recomendação de calcário do técnico é a base do projeto exigido pelo banco. O agricultor familiar pode usar o Pronaf, que cresceu nesta safra.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O investimento em correção intensiva do solo pelo Pronaf passou de R$ 474 milhões em julho a novembro de 2025 para R$ 740 milhões no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Agricultores familiares e médios produtores",
+  "Técnicos de assistência e laboratórios de solo"
+ ],
+ "nao_e_para": [
+  "Os dados não medem toneladas de calcário aplicadas"
+ ],
+ "veredito": "É raro ver o pequeno produtor investindo mais que o grande, e esse é o retrato do solo nesta safra. Bom sinal para a agricultura familiar; para o restante, corte em calcário hoje costuma aparecer na produtividade de amanhã.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 51,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito de investimento em correção do solo na safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 10,
+    "porque": "R$ 2,65 bilhões em correção de solo, com R$ 266 milhões a mais no Pronaf"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Crédito rural e produtividade da lavoura"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados de julho a novembro de 2026, consultados em 26/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Levantamento próprio por programa e estado"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 1
+   },
+   "criterios": [
+    "Números concretos: Pronaf +56% (2)",
+    "Documento primário: dados do BC (2)",
+    "Utilidade: análise de solo (3)",
+    "Agricultura familiar (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, investimento em correção de solo por estado",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-27",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa do aumento no Pronaf; não atribuímos a programa ou governo"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Investimento em correção de solo"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-credito-armazens-silos-cai-38-por-cento-brasil-programa-pca-57-trator-20-maquinas-julho-novembro-2026-sicor"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito para correção de solo e calcário",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "RenovAgro"
+   ],
+   "termos": [
+    "crédito correção de solo 2026",
+    "financiamento calcário Pronaf",
+    "crédito rural calcário queda"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor que quer corrigir o solo precisa de análise e projeto técnico para o crédito",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Agricultores familiares e médios produtores"
+  }
+ },
+ "descricao_seo": "Crédito para correção de solo cai 13% no país de julho a novembro, mas o Pronaf sobe 56%, para R$ 740 mi, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; nenhuma causa atribuída a banco ou governo; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/credito-correcao-solo-calcario-cai-13-por-cento-pronaf-sobe-56-renovagro-24-parana-39-mato-grosso-26-sicor.jpg",
+  "credito": "Vincent van Gogh, O jardim do poeta (1888), The Art Institute of Chicago",
+  "alt": "Pintura de Vincent van Gogh: gramado verde com árvores e arbustos sob céu amarelado",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/fa5aaa98-8095-07d6-3b7d-3dfccc518191/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/14586"
+ },
+ "publicado_em": "2026-12-27T05:34:58+00:00"
+}
