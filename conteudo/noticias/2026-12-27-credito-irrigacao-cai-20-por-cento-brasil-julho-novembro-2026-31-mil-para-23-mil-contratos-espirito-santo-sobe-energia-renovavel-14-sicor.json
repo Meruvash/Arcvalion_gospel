@@ -1,0 +1,173 @@
+{
+ "slug": "credito-irrigacao-cai-20-por-cento-brasil-julho-novembro-2026-31-mil-para-23-mil-contratos-espirito-santo-sobe-energia-renovavel-14-sicor",
+ "data": "2026-12-27",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Crédito para irrigação cai 20% no país; contratos passam de 31 mil para 23 mil",
+ "lide": "O crédito rural de investimento em irrigação somou R$ 779 milhões de julho a novembro de 2026, contra R$ 974 milhões no mesmo período de 2025, queda de 20%, mostram dados do Banco Central levantados pelo portal. Os contratos caíram de 31,7 mil para 23,2 mil. O Espírito Santo foi na contramão e subiu 21,5%.",
+ "por_que_importa": "Irrigação é o seguro que o produtor constrói contra a seca. Menos crédito para irrigar significa mais lavoura dependendo só da chuva, num período em que a Conab já cita o El Niño entre os riscos para as próximas safras.",
+ "numeros": [
+  [
+   "-33%",
+   "foi a queda da linha de programa específico de irrigação (código 0152 no Sicor), de R$ 309 milhões para R$ 206 milhões",
+   "Banco Central, Sicor"
+  ],
+  [
+   "-14%",
+   "foi a queda do crédito para energia renovável e pequenas hidrelétricas na propriedade, de R$ 480 milhões para R$ 413 milhões",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma, para os 26 estados e o Distrito Federal, as operações de investimento nos itens de irrigação registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. Minas Gerais caiu de R$ 229 milhões para R$ 161 milhões; o Rio Grande do Sul, de R$ 122 milhões para R$ 77 milhões; e Mato Grosso do Sul perdeu mais da metade.",
+  "O Espírito Santo subiu de R$ 154 milhões para R$ 187 milhões, e a Bahia, de R$ 103 milhões para R$ 120 milhões. O Pronaf ficou estável, em R$ 384 milhões, e se tornou a maior fonte do crédito para irrigar. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "O agricultor familiar que quer irrigar pode usar o Pronaf, que manteve o volume, e deve conferir antes a outorga de uso da água no órgão estadual, exigida em muitos projetos.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O investimento em irrigação caiu de R$ 974 milhões em julho a novembro de 2025 para R$ 779 milhões no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Produtores que planejam irrigar",
+  "Técnicos de assistência e projetistas"
+ ],
+ "nao_e_para": [
+  "Os dados não medem área irrigada"
+ ],
+ "veredito": "Cortar crédito de irrigação é poupar hoje para pagar na próxima seca. O Pronaf segurou a linha para o pequeno, o que é bom; o médio e o grande ficaram mais expostos ao tempo.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Conab: Alta demanda por caminhões pressiona fretes rodoviários (cita o El Niño nas decisões dos produtores de café)",
+   "url": "https://www.gov.br/conab/pt-br/assuntos/noticias/alta-demanda-por-caminhoes-pressiona-fretes-rodoviarios-em-importantes-estados-produtores-em-novembro",
+   "data": "23/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 51,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito de investimento em irrigação na safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 10,
+    "porque": "R$ 195 milhões e 8,5 mil contratos a menos para irrigação no país"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Crédito rural e proteção da lavoura contra a seca"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados de julho a novembro de 2026, consultados em 26/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Levantamento próprio por item, estado e programa"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 1
+   },
+   "criterios": [
+    "Números concretos: -20% (2)",
+    "Documento primário: dados do BC (2)",
+    "Utilidade: outorga e Pronaf (3)",
+    "Risco de seca (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, investimento em irrigação por estado",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-27",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado, com os dois itens de irrigação somados",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; não atribuímos a banco ou governo"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Investimento em irrigação"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-credito-armazens-silos-cai-38-por-cento-brasil-programa-pca-57-trator-20-maquinas-julho-novembro-2026-sicor"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito rural para irrigação",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "irrigação"
+   ],
+   "termos": [
+    "crédito irrigação queda 2026",
+    "financiamento irrigação Pronaf",
+    "crédito rural irrigação safra 2026/27"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor que quer irrigar precisa de projeto, outorga de água e linha de crédito adequada",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Produtores de todo o país"
+  }
+ },
+ "descricao_seo": "Crédito para irrigação cai 20% no país de julho a novembro, de R$ 974 mi para R$ 779 mi; Espírito Santo e Bahia sobem, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; referência ao El Niño atribuída à Conab; nenhuma causa atribuída a banco ou governo; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/credito-irrigacao-cai-20-por-cento-brasil-julho-novembro-2026-31-mil-para-23-mil-contratos-espirito-santo-sobe-energia-renovavel-14-sicor.jpg",
+  "credito": "Eugène Fromentin, No Nilo (1871), The Art Institute of Chicago",
+  "alt": "Pintura de Eugène Fromentin: barcos de vela ancorados à margem de um rio largo, com pessoas na areia ao entardecer",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/0eb5b4c2-517a-cd17-bca8-ff290e90059c/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/57191"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-27T02:33:35-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-27T02:33:35-03:00"
+}
