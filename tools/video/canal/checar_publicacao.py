@@ -1,4 +1,4 @@
-"""Confere a ficha de publicação antes de agendar (docs/video/canal/ESTEIRA.md).
+"""Confere a ficha de publicação antes de publicar (docs/video/canal/ESTEIRA.md).
 Uso: python3 tools/video/canal/checar_publicacao.py publicacao.json"""
 import json, re, sys
 from datetime import datetime, timedelta, timezone
@@ -20,14 +20,16 @@ def checar(p, agora=None):
     if "conteudo_ia" not in p: e.append("dizer se leva aviso de conteúdo de IA")
     for c in ("video", "capa", "instagram"):
         if not p.get(c): e.append(f"falta {c}")
-    try:
-        q = datetime.fromisoformat(p.get("quando", ""))
+    if p.get("quando"): # sem data, sai assim que o YouTube processar
+      try:
+        q = datetime.fromisoformat(p["quando"])
         if q.utcoffset() is None: e.append("horário sem fuso (use -03:00)")
         elif q < agora + timedelta(minutes=15): e.append("horário já passou ou está perto demais")
-    except ValueError: e.append("quando: data inválida")
+      except ValueError: e.append("quando: data inválida")
     if p.get("aprovado_por_editor") is not True: e.append("falta o OK do editor")
+    elif not p.get("aprovacao"): e.append("aprovacao: copiar a frase do editor e a data")
     return e
 
 if __name__ == "__main__":
     if len(sys.argv) < 2: raise SystemExit(__doc__)
-    e = checar(json.load(open(sys.argv[1], encoding="utf-8"))); print("\n".join(e) or "OK: pode agendar"); raise SystemExit(bool(e))
+    e = checar(json.load(open(sys.argv[1], encoding="utf-8"))); print("\n".join(e) or "OK: pode publicar"); raise SystemExit(bool(e))

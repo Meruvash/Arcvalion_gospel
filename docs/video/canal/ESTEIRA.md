@@ -2,6 +2,8 @@
 **Marca:** a definir pelo editor. O kit "Causos do Seu Jovino" foi inventado pelo agente sem perguntar, reprovado e retirado.
 > Editor: "Você vai subir thumbnail, vai escrever descrição, tudo que der para fazer de gestão de social media para colocar um vídeo no ar, você vai fazer."
 
+> **27/12/2026: caminho trocado.** YouTube sai pelo programa próprio, na conta do editor, de graça: `LIGAR_CANAL.md`. O Metricool fica como reserva e para o Instagram. O que segue vale no que não contrariar isso.
+
 ## Como o pessoal faz (lido em 26/12/2026)
 | Caminho | Como funciona | Custo | Para nós |
 |---|---|---|---|
@@ -21,17 +23,18 @@ Fontes: metricool.com/pricing; help.metricool.com (MCP limits and plan requireme
 | Roteiro, desenho, voz, vídeo | faz | aprova |
 | Título, descrição, etiquetas, legenda do Instagram, capa | faz | |
 | Guardar o vídeo num endereço público | ramo `entregas-videos` | |
-| Agendar no YouTube e no Instagram | faz pelo Metricool | |
-| Comentário fixado e respostas | escreve o texto | **posta**: o conector não mexe em comentários |
-| Números em 24 h, 48 h e 7 dias | lê pelo Metricool e põe no `PLACAR.md` | |
+| Publicar ou agendar no YouTube | faz pelo programa do canal | |
+| Publicar no Instagram | só com o Metricool ligado | hoje, posta |
+| Comentário fixado e respostas | escreve; o programa posta o primeiro | **fixa** o comentário e responde |
+| Números em 24 h, 48 h e 7 dias | lê em `dados.json` e põe no `PLACAR.md` | |
 | "Escolheu ver x deslizou" | tenta ler | olha no Studio, se o Metricool não mostrar |
 
 ## Ficha de cada vídeo
 `publicacao.json`, conferida por `python3 tools/video/canal/checar_publicacao.py`:
-título (até 100 letras), descrição com "história inventada" e o nome do editor, 1 a 3 hashtags, capa, "não é para crianças", aviso de IA, data e hora de Brasília, legenda do Instagram.
+título (até 100 letras), descrição com "história inventada" e o nome do editor, 1 a 3 hashtags, capa, "não é para crianças", aviso de IA, data e hora de Brasília (vazio: sai logo), legenda do Instagram e `aprovacao` com a frase do editor.
 
 ## Regras
-- **Nada vai ao ar sem o "pode postar" do editor no lote.** Aprovado o lote, o resto é automático.
+- **Nada vai ao ar sem o "pode postar" do editor no vídeo ou no lote.** Dado o OK, o Claude publica sozinho.
 - Teste antes do lote: um vídeo agendado como **privado**, para ver se capa, 9:16 e legenda chegam certos.
 - Um post por rede e por vídeo. Nada de apagar e postar de novo.
 
