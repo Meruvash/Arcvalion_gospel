@@ -1,0 +1,174 @@
+{
+ "slug": "custeio-credito-rural-por-regiao-norte-cai-37-por-cento-centro-oeste-36-sul-7-rondonia-38-goias-mato-grosso-sicor",
+ "data": "2026-12-27",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Norte e Centro-Oeste perdem um terço do custeio rural; no Sul, queda é de 7,5%",
+ "lide": "O crédito rural de custeio caiu 37,1% no Norte e 35,5% no Centro-Oeste de julho a novembro de 2026, na comparação com o mesmo período de 2025, enquanto o Sul perdeu 7,5%, mostram dados do Banco Central levantados pelo portal. Rondônia caiu 37,6%; Goiás, 38,2%; e Mato Grosso, 37%.",
+ "por_que_importa": "O aperto do crédito não foi igual para todos. Em proporção, Norte e Centro-Oeste perderam quase cinco vezes mais custeio que o Sul, e Rondônia está entre os estados mais atingidos.",
+ "numeros": [
+  [
+   "R$ 4,43 bilhões",
+   "foi o custeio no Norte, ante R$ 7,05 bilhões em 2025; em Rondônia, de R$ 1,89 bilhão para R$ 1,18 bilhão",
+   "Banco Central, Sicor"
+  ],
+  [
+   "+22,1%",
+   "foi a alta no Piauí, um dos dois únicos estados com crescimento, ao lado de Alagoas (+6,4%)",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma as operações de custeio registradas no Sicor, o sistema do crédito rural do Banco Central, em cada um dos 26 estados e no Distrito Federal, de julho a novembro de cada ano, em valores nominais. No Norte, o Pará perdeu 44,6%, o Acre, 47,6%, e o Tocantins, 28,6%. O Sudeste caiu 24,2%, puxado por Minas Gerais (-28%) e São Paulo (-24%), e o Nordeste, 14,8%.",
+  "No Sul, o Rio Grande do Sul perdeu 4,3%, o Paraná, 8,9%, e Santa Catarina, 11,7%. O Espírito Santo, com -2,5%, teve a menor queda fora do Sul. No país, o custeio caiu 21,4%, para R$ 75,6 bilhões. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "Para o produtor de Rondônia, a queda de 37,6% confirma o aperto no balcão do banco. Vale procurar também cooperativas de crédito e conferir o enquadramento no Pronaf ou no Pronamp, que têm juros controlados.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O custeio no Norte caiu de R$ 7,05 bilhões em julho a novembro de 2025 para R$ 4,43 bilhões no mesmo período de 2026; no Sul, de R$ 31,86 bilhões para R$ 29,48 bilhões.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Produtores do Norte e do Centro-Oeste, inclusive de Rondônia",
+  "Bancos e cooperativas de crédito rural"
+ ],
+ "nao_e_para": [
+  "Os dados não mostram crédito tomado fora do sistema oficial"
+ ],
+ "veredito": "Crédito rural que encolhe cinco vezes mais na fronteira agrícola do que no Sul aprofunda a distância entre as regiões. O Plano Safra precisa olhar para onde o produtor tem menos alternativa, e Rondônia está nessa conta.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 55,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Diferença regional na queda do crédito de custeio da safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Queda de mais de um terço do custeio em duas regiões inteiras do país"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Crédito rural do Norte, com Rondônia entre os mais atingidos"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados de julho a novembro de 2026, consultados em 26/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Comparação própria entre regiões e estados"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Perto de casa: Rondônia -37,6% (3)",
+    "Números concretos: Norte -37% (2)",
+    "Documento primário: dados do BC (2)",
+    "Utilidade: cooperativas e linhas (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, custeio por estado e região",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-27",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causas da diferença regional; não atribuímos a banco, cooperativa ou governo"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Custeio por região"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber quanto caiu o crédito rural em cada região e em Rondônia",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Rondônia",
+    "Norte",
+    "Centro-Oeste"
+   ],
+   "termos": [
+    "crédito rural por estado 2026",
+    "custeio Norte queda Rondônia",
+    "crédito rural Centro-Oeste queda"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor do Norte sem custeio pode buscar cooperativa de crédito ou enquadramento no Pronaf ou Pronamp",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Produtores do Norte e do Centro-Oeste"
+  }
+ },
+ "descricao_seo": "Custeio rural cai 37% no Norte e 36% no Centro-Oeste de julho a novembro, contra 7,5% no Sul; Rondônia perde 37,6%, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; nenhuma causa atribuída a banco ou governo; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/custeio-credito-rural-por-regiao-norte-cai-37-por-cento-centro-oeste-36-sul-7-rondonia-38-goias-mato-grosso-sicor.jpg",
+  "credito": "Thomas Cole, Paisagem da Nova Inglaterra (1839), The Art Institute of Chicago",
+  "alt": "Pintura de Thomas Cole: vale com campos, uma pequena igreja branca e montanhas ao fundo sob o pôr do sol, com uma árvore grande à esquerda",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/99e276fd-f076-f396-b5c1-b22c3ce62b45/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/57163"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-27T02:27:17-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-27T02:27:17-03:00"
+}
