@@ -1,0 +1,174 @@
+{
+ "slug": "india-bengala-ocidental-ataques-cristaos-natal-igrejas-assembleia-de-deus-dhaniakhali-pastor-ferido-60-ataques-desde-maio",
+ "data": "2026-12-27",
+ "categoria": "noticias-gospel",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Grupos atacam igrejas no Natal na Índia; culto da Assembleia de Deus é interrompido",
+ "lide": "Grupos armados com barras de ferro e paus invadiram igrejas e cultos de Natal no estado indiano de Bengala Ocidental em 24 e 25 de dezembro, feriram um pastor e forçaram o cancelamento de celebrações, informou a EWTN News, com base na imprensa indiana. Numa Assembleia de Deus em Dhaniakhali, o culto foi interrompido com ameaças.",
+ "por_que_importa": "A perseguição a cristãos na Índia chegou ao culto de Natal, inclusive numa igreja pentecostal. Um grupo cristão local conta mais de 50 ataques desde maio no estado, e os fiéis dizem que a polícia nem sempre registra as queixas.",
+ "numeros": [
+  [
+   "3",
+   "igrejas atacadas no dia de Natal, segundo grupos cristãos citados pela EWTN News",
+   "EWTN News"
+  ],
+  [
+   "60",
+   "incidentes contra cristãos documentados em Bengala Ocidental desde maio, segundo a UCA News",
+   "UCA News"
+  ]
+ ],
+ "corpo": [
+  "Segundo a EWTN News, homens mascarados invadiram a igreja doméstica New Hope Ministry, em Dainhat, com cerca de 25 cristãos em oração; o pastor Nitai Pandit teve ferimento na cabeça e foi hospitalizado. Ele disse que o policial de plantão não registrou formalmente a queixa. Na véspera, em Dhaniakhali, um grupo entrou na Assembleia de Deus durante a oração, com mais de cem pessoas, e mandou parar a celebração.",
+  "A UCA News relatou que, em 20 de dezembro, cerca de 40 a 50 pessoas atacaram uma igreja doméstica em Bilayatpur, no distrito de Hooghly, e feriram fiéis, inclusive mulheres e uma criança. O conselho cristão de Bengala pediu ao governo estadual que intervenha. Ninguém havia sido preso nesse caso até a publicação."
+ ],
+ "no_brasil": "A igreja brasileira pode orar pelos irmãos da Índia, especialmente pelas congregações pentecostais pequenas e domésticas, e apoiar apenas organizações conhecidas de ajuda à igreja perseguida.",
+ "critica": [
+  {
+   "fonte": "Pastor Sanatan Pakhira, da Assembleia de Deus em Dhaniakhali, citado pela EWTN News",
+   "texto": "They asked us to stop the celebrations and prayers",
+   "citacao": true,
+   "url": "https://www.ncregister.com/cna/ewtn-news-west-bengal-christmas-mob-attack-xxvi"
+  },
+  {
+   "fonte": "Herod Mallick, secretário do Conselho Cristão de Bengala, à UCA News",
+   "texto": "It is alarming that the number of attacks is steadily increasing",
+   "citacao": true,
+   "url": "https://www.ucanews.com/news/more-anti-christian-attacks-in-indias-west-bengal/116808"
+  }
+ ],
+ "para_quem": [
+  "Igrejas e intercessores pela igreja perseguida",
+  "Missões com obreiros na Ásia"
+ ],
+ "nao_e_para": [
+  "Os autores dos ataques de Natal não foram identificados nem presos"
+ ],
+ "veredito": "Atacar quem ora no Natal é perseguição religiosa, e o mundo cristão precisa chamar pelo nome. A Índia, que se orgulha de ser a maior democracia do mundo, deve garantir que a polícia registre as queixas e proteja os cultos.",
+ "fontes": [
+  {
+   "nome": "UCA News: More anti-Christian attacks in India's West Bengal",
+   "url": "https://www.ucanews.com/news/more-anti-christian-attacks-in-indias-west-bengal/116808",
+   "data": "21/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "National Catholic Register (EWTN News): Mobs Attack Christians Celebrating Christmas in India's West Bengal",
+   "url": "https://www.ncregister.com/cna/ewtn-news-west-bengal-christmas-mob-attack-xxvi",
+   "data": "26/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 60,
+  "trilha": "quente",
+  "abrangencia": "internacional",
+  "tema": {
+   "eixo": "liberdade",
+   "porque": "Ataques a cultos de Natal e perseguição a cristãos em Bengala Ocidental"
+  },
+  "origem": {
+   "nome": "National Catholic Register",
+   "url": "https://www.ncregister.com/cna/ewtn-news-west-bengal-christmas-mob-attack-xxvi"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Igrejas atacadas no Natal e dezenas de incidentes desde maio no estado"
+   },
+   "afinidade": {
+    "pontos": 15,
+    "porque": "Igreja perseguida, com culto de uma Assembleia de Deus interrompido"
+   },
+   "atualidade": {
+    "pontos": 18,
+    "porque": "Ataques em 24 e 25/12/2026, relatados em 26/12"
+   },
+   "comprovacao": {
+    "pontos": 10,
+    "porque": "Relatos com nomes e locais de duas agências católicas, que citam a imprensa indiana"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Destaque para a igreja pentecostal atingida, pouco citada no Brasil"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 3,
+    "viral": 3,
+    "cristao": 5
+   },
+   "criterios": [
+    "Igreja perseguida (3)",
+    "Assembleia de Deus atingida (3)",
+    "Gatilho: ataque no Natal (3)",
+    "Contraditório: queixa não registrada (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Mobs Attack Christians Celebrating Christmas in India's West Bengal",
+  "nucleo": "D - Mundo cristão",
+  "categoria": "Igreja perseguida",
+  "coleta": "2026-12-27",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "relatos com nomes, locais e falas em duas agências; sem nota oficial da polícia indiana",
+   "contradicoes": "a EWTN cita mais de 50 ataques desde maio, segundo o conselho cristão; a UCA News, ao menos 60",
+   "sem_confirmacao": "autoria, prisões e versão da polícia"
+  },
+  "duplicidade": {
+   "grupo": "Perseguição a cristãos na Índia",
+   "itens": [
+    "Ataques de Natal em Bengala Ocidental"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber dos ataques a cristãos no Natal na Índia",
+   "entidades": [
+    "Bengala Ocidental",
+    "Assembleia de Deus",
+    "Dhaniakhali",
+    "Índia"
+   ],
+   "termos": [
+    "ataque cristãos Natal Índia",
+    "perseguição igreja Bengala Ocidental",
+    "Assembleia de Deus Índia ataque"
+   ],
+   "atualizacao": "atualizar com prisões ou resposta do governo estadual"
+  }
+ },
+ "descricao_seo": "Grupos armados atacam igrejas e cultos de Natal em Bengala Ocidental, na Índia; pastor ferido e culto da Assembleia de Deus interrompido. Veja o caso.",
+ "instituicao": "Conselho Cristão de Bengala",
+ "editora": "Conselho Cristão de Bengala",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura e tradução das reportagens, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: fatos atribuídos às agências e às fontes citadas por elas; autores não identificados, sem atribuição a partido ou grupo além do que as fontes dizem; citações literais mantidas no original em inglês, como lidas. Sem oferta de serviço nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/india-bengala-ocidental-ataques-cristaos-natal-igrejas-assembleia-de-deus-dhaniakhali-pastor-ferido-60-ataques-desde-maio.jpg",
+  "credito": "Gaston La Touche, Romaria na Bretanha (1896), The Art Institute of Chicago",
+  "alt": "Pintura de Gaston La Touche: multidão de fiéis com velas acesas reunida ao entardecer numa celebração religiosa",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/3fa3855e-d7e7-d2a4-0f95-a38268026bad/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/111656"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-27T02:29:35-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-27T02:29:35-03:00"
+}
