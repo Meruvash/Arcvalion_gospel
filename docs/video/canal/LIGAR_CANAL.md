@@ -1,6 +1,29 @@
 # Ligar o canal do YouTube ao Claude (27/12/2026)
 Pedido do editor: "integração completa do YouTube... observar em que segundo que as pessoas estão saindo... terminar o vídeo aqui e você já entrar lá e publicar".
 
+## Caminho escolhido: Windsor.ai, porque o editor só usa celular (27/12/2026)
+> Editor: "eu não vou atrás de computador... Eu só tenho um celular aqui e muita esperança."
+
+O programa próprio (abaixo) pede computador para instalar. O Claude em Chrome também: a página de ajuda diz que não funciona em celular. **O Windsor.ai liga por login.**
+
+| Caminho | Curva de retenção | Publica | Liga pelo celular | Custo |
+|---|---|---|---|---|
+| **Windsor.ai** (conector) | sim, com o ponto em que saíram | sim, com capa e horário | sim, por login (a tela ainda não foi testada) | grátis: 1 canal, últimos 30 dias; US$ 19 por mês para mais |
+| Programa próprio | sim, desde o 1º dia, com a frase | sim | não | grátis |
+| vidIQ (conector) | fala em retenção, sem prometer a curva | sim | sim | grátis para ligar; gasta créditos |
+| Metricool (conector) | não: só duração média | sim | sim | grátis até 20 posts por mês |
+| "YouTube Insights" com API | não; é de anunciante, lista fechada | não | não | não informado |
+| Programas não oficiais do Studio | alguns | alguns | não | pedem o cookie da conta: **não usar** |
+
+"YouTube Insights" são duas coisas: o nome novo da aba Analytics do Studio (segundo o ppc.land, desde 13/11/2026) e uma ferramenta para anunciantes (03/12/2026). Não existe API oficial do YouTube Studio; as oficiais são Data, Analytics e Reporting. Cliques na capa só na Reporting. "Escolheu ver x deslizou" não está em nenhuma página lida.
+
+**No celular:** (1) claude.ai/customize/connectors, Windsor.ai, Conectar, entrar com o Google; (2) no Windsor, ligar o YouTube e escolher o canal; (3) no Windsor, Settings, API Access, ligar "Enable write actions".
+**Limites do Windsor:** vídeo até 100 MB e capa até 2 MB, por endereço público; não tem campo de aviso de IA (marcar no app do Studio, quando precisar); o Windsor, uma empresa de fora, passa a ter acesso ao canal.
+**Ordem de publicação:** subir privado, pôr a capa, conferir, só então abrir ou agendar. A ficha e o "pode postar" continuam obrigatórios.
+Fontes, 27/12/2026: windsor.ai/data-field/youtube, /pricing, /documentation/actions/youtube/upload-video; vidiq.com/mcp; help.metricool.com/youtube-metrics-k8haa; developers.google.com/google-ads/api/docs/insights/creator-insights; ppc.land; support.claude.com/en/articles/12012173.
+
+---
+# Reserva: programa próprio (precisa de computador uma vez)
 **Como funciona:** um programa roda na conta Google do dono do canal, a cada 10 minutos, com o computador desligado. Ele conversa com o Claude pela pasta "YouTube do canal", no Drive.
 
 | Quem | Faz |

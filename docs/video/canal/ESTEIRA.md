@@ -2,7 +2,7 @@
 **Marca:** a definir pelo editor. O kit "Causos do Seu Jovino" foi inventado pelo agente sem perguntar, reprovado e retirado.
 > Editor: "Você vai subir thumbnail, vai escrever descrição, tudo que der para fazer de gestão de social media para colocar um vídeo no ar, você vai fazer."
 
-> **27/12/2026: caminho trocado.** YouTube sai pelo programa próprio, na conta do editor, de graça: `LIGAR_CANAL.md`. O Metricool fica como reserva e para o Instagram. O que segue vale no que não contrariar isso.
+> **27/12/2026: caminho trocado.** YouTube sai pelo Windsor.ai, que o editor liga pelo celular; o programa próprio fica de reserva: `LIGAR_CANAL.md`. O Metricool fica como reserva e para o Instagram. O que segue vale no que não contrariar isso.
 
 ## Como o pessoal faz (lido em 26/12/2026)
 | Caminho | Como funciona | Custo | Para nós |
