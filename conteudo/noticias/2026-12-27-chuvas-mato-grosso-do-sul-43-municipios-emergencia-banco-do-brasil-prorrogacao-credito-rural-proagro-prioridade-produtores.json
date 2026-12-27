@@ -1,0 +1,174 @@
+{
+ "slug": "chuvas-mato-grosso-do-sul-43-municipios-emergencia-banco-do-brasil-prorrogacao-credito-rural-proagro-prioridade-produtores",
+ "data": "2026-12-27",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Chuvas em MS: BB anuncia prorrogação simplificada do crédito rural e prioridade no Proagro",
+ "lide": "O Banco do Brasil anunciou medidas para produtores atingidos pelas chuvas em Mato Grosso do Sul, com prorrogação simplificada de operações de crédito rural prejudicadas pela calamidade e prioridade nos comunicados de perdas do Proagro, informou a Agência Brasil. O estado tem 43 municípios com decreto de emergência ou calamidade.",
+ "por_que_importa": "Quem perdeu lavoura ou estrutura na enchente precisa adiar parcelas antes de entrar em atraso. Decreto de emergência, comunicação rápida da perda e registro técnico do sinistro são o que sustenta o pedido de prorrogação e a cobertura do Proagro.",
+ "numeros": [
+  [
+   "43",
+   "dos 79 municípios de MS têm decretos vigentes: 42 em situação de emergência e Miranda em estado de calamidade pública",
+   "Governo de Mato Grosso do Sul"
+  ],
+  [
+   "180 dias",
+   "é a carência possível no consignado de pessoas físicas, segundo o pacote do banco",
+   "Agência Brasil"
+  ]
+ ],
+ "corpo": [
+  "Segundo a Agência Brasil, o banco prevê recursos emergenciais de crédito rural para custeio e investimento, inclusive para construção e reforma de moradias rurais pelo Pronaf. Assessores técnicos vão registrar alertas de safra para identificar perdas e agilizar a análise, e o banco vai acionar peritos regionais do Proagro e priorizar os comunicados de perdas das localidades afetadas.",
+  "O governo estadual informou que mais de 1.063 famílias foram atingidas, cerca de 676 pessoas ficaram desalojadas, e há mais de dez comunidades rurais e 16 comunidades indígenas acompanhadas. O estado pediu R$ 11 milhões de apoio ao governo federal, além dos R$ 20 milhões que já havia anunciado para os municípios."
+ ],
+ "no_brasil": "O produtor atingido deve comunicar a perda ao banco o quanto antes, guardar fotos datadas e com localização e pedir cópia do decreto municipal. A Lei 15.574, de 2026, também permite contar como utilizada, no ITR, a área atingida por calamidade.",
+ "critica": [
+  {
+   "fonte": "Agência Brasil, sobre o pacote do Banco do Brasil",
+   "texto": "Também está prevista a prorrogação simplificada de operações de crédito rural prejudicadas pela calamidade.",
+   "citacao": true,
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms"
+  }
+ ],
+ "para_quem": [
+  "Produtores rurais de Mato Grosso do Sul atingidos pelas chuvas",
+  "Cooperativas e sindicatos rurais do estado"
+ ],
+ "nao_e_para": [
+  "As condições detalhadas ainda serão disponibilizadas pelo banco"
+ ],
+ "veredito": "Prorrogar sem burocracia é o mínimo quando a água leva a lavoura. O teste é o balcão: a promessa precisa chegar rápido à agência do interior, antes que a parcela vença e o produtor vire inadimplente por causa da enchente.",
+ "fontes": [
+  {
+   "nome": "Governo de Mato Grosso do Sul: Ações emergenciais, governo segue com apoio a cidades afetadas pelas chuvas",
+   "url": "https://agenciadenoticias.ms.gov.br/governo-de-ms-mantem-acoes-de-assistencia-em-43-municipios-afetados-pelas-chuvas/",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
+   "data": "27/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 57,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Prorrogação de crédito rural e Proagro para produtores atingidos por calamidade"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Produtores de 43 municípios sob decreto em Mato Grosso do Sul"
+   },
+   "afinidade": {
+    "pontos": 14,
+    "porque": "Prorrogação de dívida rural e Proagro após desastre climático"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Pacote divulgado em 27/12/2026, com decretos vigentes desde o Natal"
+   },
+   "comprovacao": {
+    "pontos": 10,
+    "porque": "Nota do governo estadual e reportagem da Agência Brasil; nota do banco não acessível"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Orientação prática ao produtor sobre prova da perda e ITR"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 2
+   },
+   "criterios": [
+    "Utilidade: o que fazer após a perda (3)",
+    "Prazo: parcela a vencer (3)",
+    "Documento primário: governo estadual (2)",
+    "Solidariedade com atingidos (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Banco do Brasil anuncia pacote de apoio a vítimas das chuvas em MS",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Dívida rural",
+  "coleta": "2026-12-27",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "medidas do banco lidas na Agência Brasil; números de municípios e atingidos no governo de MS; site do banco bloqueia leitura automática",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "prazos e taxas da prorrogação e do crédito emergencial"
+  },
+  "duplicidade": {
+   "grupo": "Chuvas em MS dezembro 2026",
+   "itens": [
+    "Pacote do BB"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-21-lei-15574-itr-area-calamidade-publica-safra-frustrada-pastagem-destruida-grau-utilizacao-imovel-rural"
+  },
+  "seo": {
+   "intencao": "saber como prorrogar o crédito rural após as chuvas em MS",
+   "entidades": [
+    "Banco do Brasil",
+    "Mato Grosso do Sul",
+    "Proagro",
+    "Pronaf",
+    "Miranda"
+   ],
+   "termos": [
+    "prorrogação crédito rural chuvas MS",
+    "Proagro enchente Mato Grosso do Sul",
+    "Banco do Brasil produtor rural calamidade"
+   ],
+   "atualizacao": "atualizar quando o banco detalhar prazos"
+  },
+  "agro": {
+   "demanda": "Produtor atingido pela enchente precisa pedir prorrogação das parcelas e acionar o Proagro ou o seguro com prova da perda",
+   "prazo": "Antes do vencimento da próxima parcela e no prazo de comunicação de perdas do Proagro",
+   "quem": "Produtores rurais de municípios de MS com decreto de emergência ou calamidade"
+  }
+ },
+ "descricao_seo": "Chuvas deixam 43 municípios de MS em emergência; Banco do Brasil anuncia prorrogação simplificada do crédito rural e prioridade no Proagro.",
+ "instituicao": "Banco do Brasil",
+ "editora": "Banco do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota do governo estadual e da reportagem, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: medidas atribuídas ao banco via Agência Brasil; números atribuídos ao governo estadual; nenhuma promessa além do anunciado; orientação genérica, sem oferecer serviço; citação literal lida na Agência Brasil. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/chuvas-mato-grosso-do-sul-43-municipios-emergencia-banco-do-brasil-prorrogacao-credito-rural-proagro-prioridade-produtores.jpg",
+  "credito": "George Inness, A tempestade (1876), The Art Institute of Chicago",
+  "alt": "Pintura de George Inness: nuvens carregadas de tempestade sobre um campo aberto, com um pastor sentado e ovelhas pastando",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/05dcffe0-97a9-cd59-df71-73731a5dbd9f/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/65353"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-27T14:48:21-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-27T14:48:21-03:00"
+}
