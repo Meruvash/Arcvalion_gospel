@@ -1,0 +1,196 @@
+{
+ "slug": "fachin-propoe-emenda-regimento-stf-ministro-nao-derruba-decisao-de-colega-liminar-referendo-cinco-dias",
+ "data": "2026-12-28",
+ "categoria": "politica-e-sociedade",
+ "status": "publicado",
+ "manchete": true,
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Fachin propõe regra que impede ministro do STF de derrubar sozinho decisão de colega",
+ "lide": "O presidente do Supremo Tribunal Federal, Edson Fachin, enviou aos demais ministros nesta segunda-feira (28) uma proposta de emenda ao Regimento Interno que proíbe decisão individual de suspender ou neutralizar ordem de outro ministro e obriga o julgamento colegiado de liminares a começar em até cinco dias.",
+ "por_que_importa": "Quando um ministro desfaz sozinho a ordem de outro, o cidadão fica sem saber qual decisão vale. A proposta devolve ao colegiado a palavra final e põe prazo nas liminares. Custou um ano de decisões trombando umas nas outras para o Supremo admitir que onze cabeças decidem melhor do que uma.",
+ "numeros": [
+  [
+   "5 dias",
+   "é o prazo proposto para começar o julgamento do referendo de liminar dada por um ministro só",
+   "Proposta da Presidência do STF"
+  ],
+  [
+   "10 dias",
+   "depois do fim da vista, sem conclusão do julgamento, a liminar perderia a eficácia",
+   "Proposta da Presidência do STF"
+  ],
+  [
+   "6 ministros",
+   "é a maioria absoluta exigida para aprovar a emenda regimental",
+   "Agência Brasil"
+  ]
+ ],
+ "corpo": [
+  "O texto cria o artigo 168-A: a decisão individual dada em outro processo não poderá suspender, cassar, reformar ou neutralizar os efeitos de pronunciamento de outro ministro ou de órgão colegiado. Quem enxergar incompatibilidade concreta terá de levar o caso ao colegiado antes de decidir. Mera divergência de interpretação não conta como conflito. Os conflitos de competência entre relatores e turmas passam a ser sorteados, com exclusão dos relatores envolvidos.",
+  "Segundo a Agência Brasil, a proposta foi enviada aos ministros para colher sugestões e se sobrepõe à questão de ordem do ministro Gilmar Mendes sobre o mesmo tema, em julgamento virtual suspenso por pedido de vista do ministro André Mendonça. O placar ali está em 2 a 1. A emenda pode ser votada em sessão administrativa convocada pelo presidente."
+ ],
+ "no_brasil": "A regra vale para todos os processos do Supremo, inclusive os que tratam de eleições, investigações e políticas públicas. Para quem é parte num processo, a mudança encurta o tempo em que uma liminar individual fica de pé sem passar pelo plenário ou pela turma.",
+ "critica": [
+  {
+   "fonte": "Supremo Tribunal Federal, em nota citada pela Agência Brasil",
+   "texto": "O objetivo das mudanças é fortalecer a colegialidade na Corte.",
+   "citacao": false,
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf"
+  },
+  {
+   "fonte": "Ministro Luiz Fux, segundo a Agência Brasil",
+   "texto": "Votou contra a questão de ordem de Gilmar Mendes por entender que o tema deve ser tratado por emenda regimental, e não em questão de ordem.",
+   "citacao": false,
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf"
+  },
+  {
+   "fonte": "Proposta da Presidência do STF",
+   "texto": "A disciplina observará a autonomia jurisdicional dos ministros e das turmas, respeitadas as competências regimentais e a autoridade dos pronunciamentos colegiados.",
+   "citacao": false,
+   "url": "https://arq.migalhas.com.br/arquivos/2026/12/b7169264_proposta.pdf"
+  }
+ ],
+ "para_quem": [
+  "Quem acompanha o Supremo e as decisões que afetam eleições e investigações",
+  "Partes e advogados com processos no STF"
+ ],
+ "nao_e_para": [
+  "A proposta é preliminar: o texto pode mudar com as sugestões dos ministros",
+  "Ainda não há data para a sessão administrativa que votaria a emenda"
+ ],
+ "veredito": "A gente apoia a proposta e cobra que vire regra logo. Decisão de um ministro contra outro não é independência, é desordem. O Supremo que pede respeito às suas decisões precisa primeiro respeitar as próprias. Colegiado não é detalhe de regimento: é a garantia de quem está do outro lado do processo.",
+ "fontes": [
+  {
+   "nome": "Presidência do STF: proposta de emenda regimental para debate (íntegra publicada pelo Migalhas)",
+   "url": "https://arq.migalhas.com.br/arquivos/2026/12/b7169264_proposta.pdf",
+   "data": "28/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Fachin propõe mudar regimento para conter guerra de liminares no STF",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf",
+   "data": "28/12/2026",
+   "tipo": "secundaria"
+  },
+  {
+   "nome": "Migalhas: Fachin propõe novas regras para evitar decisões conflitantes entre ministros do STF",
+   "url": "https://www.migalhas.com.br/quentes/471229/fachin-propoe-regras-para-evitar-decisoes-conflitantes-entre-ministros",
+   "data": "28/12/2026",
+   "tipo": "secundaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 76,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Regras de funcionamento do Supremo e limites das decisões individuais de ministros"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 22,
+    "porque": "A emenda alcançaria todas as liminares individuais do STF, em qualquer processo do país"
+   },
+   "afinidade": {
+    "pontos": 19,
+    "porque": "Decisões monocráticas do STF em casos políticos, como a diplomação de Deltan Dallagnol, mobilizam o público"
+   },
+   "atualidade": {
+    "pontos": 19,
+    "porque": "Proposta enviada aos ministros em 28/12/2026, com julgamento correlato aberto até 8/1/2027"
+   },
+   "comprovacao": {
+    "pontos": 11,
+    "porque": "Íntegra da proposta lida no PDF e relato da Agência Brasil e do Migalhas; site do STF bloqueia robôs"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Explica o prazo de 5 dias e a perda de eficácia da liminar após a vista"
+   }
+  },
+  "publico": {
+   "pontos": 14,
+   "eixos": {
+    "valor": 7,
+    "viral": 5,
+    "cristao": 2
+   },
+   "criterios": [
+    "Ato de quem tem poder: presidente do STF (2)",
+    "Documento primário: texto da emenda (2)",
+    "Liberdade e equilíbrio entre Poderes (3)",
+    "Tema que o público acompanha: decisões monocráticas (3)",
+    "Utilidade: o que muda nos processos (2)",
+    "Alcance nacional (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Fachin propõe mudar regimento para conter guerra de liminares no STF",
+  "nucleo": "A - Nacional",
+  "categoria": "Política / Judiciário",
+  "coleta": "2026-12-28",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "íntegra da proposta lida; contexto pela Agência Brasil",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "data da sessão administrativa; posição dos demais ministros"
+  },
+  "duplicidade": {
+   "grupo": "STF e decisões monocráticas",
+   "itens": [
+    "Proposta de emenda regimental de Fachin",
+    "Questão de ordem de Gilmar Mendes"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-pgr-gonet-pede-fachin-reassumir-relatoria-caso-master-mendonca-pet-16662-risco-nulidade-recesso"
+  },
+  "seo": {
+   "intencao": "entender a proposta de Fachin contra a guerra de liminares",
+   "entidades": [
+    "STF",
+    "Edson Fachin",
+    "Gilmar Mendes",
+    "André Mendonça",
+    "Luiz Fux"
+   ],
+   "termos": [
+    "Fachin emenda regimental",
+    "guerra de liminares STF",
+    "decisão monocrática STF regra"
+   ],
+   "atualizacao": "atualizar com a votação da emenda ou a devolução da vista"
+  }
+ },
+ "descricao_seo": "Fachin enviou aos ministros do STF proposta que impede decisão individual de derrubar ordem de colega e dá 5 dias para o referendo de liminares.",
+ "instituicao": "Supremo Tribunal Federal",
+ "editora": "Supremo Tribunal Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da proposta, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: a opinião critica atos e regras do tribunal, não pessoas; nenhum ministro acusado de má-fé; 'desordem' qualifica a prática de decisões conflitantes, não a conduta de alguém; o texto da emenda foi lido na íntegra; posições atribuídas à Agência Brasil e ao próprio texto; sem citação literal não conferida. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/fachin-propoe-emenda-regimento-stf-ministro-nao-derruba-decisao-de-colega-liminar-referendo-cinco-dias.jpg",
+  "credito": "Fabio Rodrigues-Pozzebom/Agência Brasil",
+  "alt": "O presidente do STF, Edson Fachin, de terno e gravata, lê um papel à mesa na sessão de reabertura do Congresso em fevereiro de 2026",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/02/02/pzzb8472.jpg",
+  "pagina": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-propoe-mudar-regimento-para-conter-guerra-de-liminares-no-stf"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-28T14:49:01-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-28T14:49:01-03:00"
+}
