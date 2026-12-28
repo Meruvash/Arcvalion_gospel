@@ -23,7 +23,7 @@
  ],
  "corpo": [
   "Segundo o Vatican News, homens armados invadiram uma capela durante a celebração. Dom Inácio Saúre disse que a violência ligada ao terrorismo, antes concentrada em Cabo Delgado, está chegando a outras regiões do norte. Ele falou do caso ao governador de Nampula, Eduardo Mariamo Abdula, que prometeu ajuda humanitária às famílias que fugiram para o distrito de Lalaua.",
-  "O porta-voz da polícia no Niassa, Nelson de Sousa, disse em 21 de dezembro que os atacantes mantiveram os fiéis como reféns e levaram comida, sem registro de mortes nem de sequestros até aquele momento, segundo o Rio Times. Foi o segundo ataque no posto de Muipite neste mês. Nenhum grupo assumiu a autoria, segundo o mesmo jornal."
+  "O porta-voz da polícia no Niassa, Nelson de Sousa, disse em 21 de dezembro que os atacantes mantiveram os fiéis como reféns e levaram comida, sem registro de mortes nem de sequestros até aquele momento, segundo o Rio Times. Foi o segundo ataque no posto de Muipite neste mês. Nenhum grupo assumiu a autoria, segundo o mesmo jornal. Atualização (28/12): segundo o Christian Post, o bispo de Pemba, dom António Juliasse, disse à RFI que 34 homens levados da capela foram achados decapitados no dia seguinte; o bispo de Lichinga, dom Atanásio Canira, disse à ACN que o total final ainda não está claro."
  ],
  "no_brasil": "Moçambique fala português e tem igrejas irmãs de denominações brasileiras. Quem quiser ajudar pode orar pela Igreja do norte do país e apoiar apenas organizações de ajuda conhecidas, desconfiando de pedidos de dinheiro em nome das vítimas que circulem pelas redes.",
  "critica": [
@@ -66,6 +66,12 @@
    "url": "https://www.zitamar.com/insurgents-abduct-dozens-of-worshippers-from-niassa-church/",
    "data": "21/12/2026",
    "tipo": "reportagem"
+  },
+  {
+   "nome": "The Christian Post: Islamists behead 34 Christians in Mozambique as attacks mount: bishop",
+   "url": "https://www.christianpost.com/news/islamists-behead-34-christians-in-mozambique-as-attacks-mount.html",
+   "data": "28/12/2026",
+   "tipo": "secundaria"
   }
  ],
  "crivo": {
@@ -173,8 +179,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-25T14:48:31-03:00",
+  "data": "2026-12-28T14:52:23-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-25T14:48:31-03:00"
+ "publicado_em": "2026-12-25T14:48:31-03:00",
+ "atualizado_em": "2026-12-28T14:52:23-03:00"
 }
