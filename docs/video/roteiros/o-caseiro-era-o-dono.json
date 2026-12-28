@@ -1,0 +1,270 @@
+{
+ "titulo": "E se quem veio tomar a sua fazenda achasse que você é o caseiro?",
+ "ficcao": true,
+ "voz": "clonada",
+ "assinatura": "Wan Anderson Pelicioni, advogado, na descrição",
+ "falas": [
+  {
+   "quem": "VILÃO",
+   "fala": "Ô, caseiro! Anda! Abre essa porteira!",
+   "imagem": "Quarta-feira. Caminhonete branca com o para-choque quase na porteira. Um homem de linho branco grita da janela. Você, de chapéu e barro até o joelho. Em cima dos dois, a placa da fazenda, com o seu retrato pintado: a mesma cara, o mesmo chapéu.",
+   "muda": "ele te confunde e te humilha",
+   "origem": "LVyMlwlAc9A: desprezo na primeira fala"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Só que você não é o caseiro. Você é o dono.",
+   "imagem": "Aproximação rápida: a sua cara, e a cara da placa.",
+   "muda": "nós sabemos o que ele não sabe",
+   "origem": "Jenny 15: \"what she doesn't know is...\""
+  },
+  {
+   "quem": "VILÃO",
+   "fala": "Sexta-feira essa fazenda vai a leilão. E o bobo do dono nem sabe!",
+   "imagem": "Ele ri, com o cotovelo encostado na própria placa.",
+   "muda": "você perde a fazenda em dois dias",
+   "origem": "curva do canal: entre 4 e 8 s, algo novo; Zelva 2: o desastre anunciado"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Você fecha a boca. E abre a porteira.",
+   "imagem": "A sua mão, que ia apontar para a placa, desce e puxa o ferrolho.",
+   "muda": "você deixa ele se enganar",
+   "origem": "\"Surdo\", o que mais segurou no canal: deixar o golpista se enganar"
+  },
+  {
+   "quem": "VILÃO",
+   "fala": "Ele me deve uma parcela do trator. Veio pagar três vezes. Mandei dizer que eu não estava!",
+   "imagem": "Corte: você no portão dele, de costas, com o envelope na mão; ele, agachado atrás do sofá, comendo churrasco.",
+   "muda": "era armação",
+   "origem": "D86pooxD49U: o vilão se entrega sem saber"
+  },
+  {
+   "quem": "VILÃO",
+   "fala": "Essa caminhonete? Peguei fiado. Só pago quando a fazenda for minha.",
+   "imagem": "Ele beija o volante. A etiqueta da loja ainda está pendurada no espelho.",
+   "muda": "ele já conta com o que não é dele",
+   "origem": "Z02 e Z03: a pista que volta contra ele, à vista"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Ele entra na sua casa de bota suja. E aponta pra sua mãe.",
+   "imagem": "A sua mãe, miúda, na cadeira. As pegadas de barro no chão encerado.",
+   "muda": "chega em quem você ama",
+   "origem": "L5KZZldiF8Q: o poderoso invade e zomba"
+  },
+  {
+   "quem": "VILÃO",
+   "fala": "E essa velha? Sai junto com os móveis.",
+   "imagem": "Ele conta com o dedo: mesa, armário, velha. O seu punho fecha.",
+   "muda": "ele passa do limite",
+   "origem": "LVyMlwlAc9A: a humilhação na frente dele"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Sua mãe não responde. Só serve um café pra ele. Com sal.",
+   "imagem": "Ela põe a terceira colher, olhando para você.",
+   "muda": "a primeira vitória",
+   "origem": "0dXq7qnlXyE: pequena vitória antes da metade"
+  },
+  {
+   "quem": "VILÃO",
+   "fala": "Que café horrível! Você, caseiro, pode ficar. Pela metade do salário.",
+   "imagem": "Ele cospe o café no próprio linho branco e te dá um cartão com o telefone.",
+   "muda": "ele te oferece emprego na sua terra",
+   "origem": "Chuck: coisa enorme em tom pequeno"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Você corre pro leiloeiro.",
+   "imagem": "Você atravessa a vila, segurando o chapéu.",
+   "muda": "você tenta sozinho",
+   "origem": "R5 da base: primeiro ele tenta sozinho"
+  },
+  {
+   "quem": "VOCÊ",
+   "fala": "Eu sou o dono! Ninguém me avisou!",
+   "imagem": "Do outro lado do balcão, o leiloeiro nem levanta os olhos.",
+   "muda": "agora vai",
+   "origem": "Desmontando: o conserto"
+  },
+  {
+   "quem": "LEILOEIRO",
+   "fala": "Avisaram, sim. Olha a sua assinatura.",
+   "imagem": "Uma assinatura enfeitada. Você olha a sua mão, que só sabe fazer letra de forma.",
+   "muda": "dizem que você sabia",
+   "origem": "Desmontando: \"mas\", e o conserto cai"
+  },
+  {
+   "quem": "VOCÊ",
+   "fala": "Essa letra não é minha!",
+   "imagem": "Você escreve o seu nome ao lado, em letra de forma, tremendo de raiva.",
+   "muda": "é falsa",
+   "origem": "Desmontando: a segunda tentativa"
+  },
+  {
+   "quem": "LEILOEIRO",
+   "fala": "Então prova.",
+   "imagem": "Ele carimba outra folha. Fecha o guichê.",
+   "muda": "não tem como provar",
+   "origem": "Desmontando: \"mas\", e cai de novo"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Aí o Dr. Pelicioni faz uma pergunta estranha.",
+   "imagem": "Ele e a sua mãe, na mesa da cozinha. Ele prova o café, para, e continua bebendo por educação.",
+   "muda": "alguém acredita em você",
+   "origem": "Z03: a pergunta que ninguém fez"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "O emprego de caseiro ainda está de pé?",
+   "imagem": "Você e a sua mãe se olham.",
+   "muda": "ninguém entende",
+   "origem": "Z02: o plano que parece loucura"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Quinta. Você escreve pra ele: \"Aceito. Mas o que eu falo pro dono?\" E ele responde com um áudio.",
+   "imagem": "O Dr. Pelicioni ao seu lado. Vocês escutam. A gente não ouve: só vê a sua cara mudar, e o Dr. Pelicioni pegar o paletó.",
+   "muda": "a isca, e um áudio que ninguém ouviu",
+   "origem": "Z03: \"what's in the bottle?\""
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Sexta. O martelo já está no alto.",
+   "imagem": "Salão cheio. Ele na primeira fila, de linho novo. O martelo sobe.",
+   "muda": "acabou o tempo",
+   "origem": "PTbdOEKymKM: a hora marcada chega"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "O dono foi avisado?",
+   "imagem": "Ele se levanta no fundo do salão. Todas as cabeças viram.",
+   "muda": "uma brecha",
+   "origem": "D86pooxD49U: a pergunta calma antes da queda"
+  },
+  {
+   "quem": "VILÃO",
+   "fala": "Foi! Ele até assinou!",
+   "imagem": "Peito estufado.",
+   "muda": "a mentira que custa caro",
+   "origem": "Chuck: a última mentira é a maior"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "O Dr. Pelicioni encosta o celular no microfone.",
+   "imagem": "O dedo dele no botão.",
+   "muda": "o áudio vai tocar",
+   "origem": "Z03: abre-se a garrafa"
+  },
+  {
+   "quem": "ÁUDIO DO VILÃO",
+   "fala": "Não conta nada pro dono, caseiro! Se ele souber desse leilão, eu tô perdido!",
+   "imagem": "A voz dele enche o salão. O leiloeiro olha para a assinatura, e depois para ele.",
+   "muda": "a mentira aparece na voz dele",
+   "origem": "Kx_05f3a3z8: a prova feita pelo próprio vilão"
+  },
+  {
+   "quem": "VILÃO",
+   "fala": "Isso aí eu mandei pro caseiro!",
+   "imagem": "Ele se levanta, vermelho.",
+   "muda": "ele mesmo confirma",
+   "origem": "Chuck: a desculpa piora a mentira"
+  },
+  {
+   "quem": "VOCÊ",
+   "fala": "Não. Mandou pro dono.",
+   "imagem": "Você tira o chapéu. Agora ele reconhece o retrato da placa: o mesmo rosto.",
+   "muda": "ele cai",
+   "origem": "Jenny 15: o segredo que só ele não sabia"
+  },
+  {
+   "quem": "LEILOEIRO",
+   "fala": "Escondido do dono, e com assinatura falsa? Eu não vendo.",
+   "imagem": "O martelo desce devagar e para em cima da assinatura falsa.",
+   "muda": "o leilão acabou",
+   "origem": "Z02: a virada se vê"
+  },
+  {
+   "quem": "VILÃO",
+   "fala": "E por que você não falou?!",
+   "imagem": "Fininho.",
+   "muda": "ele procura culpado",
+   "origem": "Chuck: a última desculpa"
+  },
+  {
+   "quem": "VOCÊ",
+   "fala": "O senhor não perguntou.",
+   "imagem": "Silêncio. Alguém ri no fundo.",
+   "muda": "a resposta",
+   "origem": "\"Surdo\": \"Quem?\", a resposta curta que derruba"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Você paga a sua parcela. E a loja vem buscar a caminhonete dele.",
+   "imagem": "O dinheiro, enfim, na mão dele. Atrás, a caminhonete sobe no guincho.",
+   "muda": "a fazenda fica; ele perde",
+   "origem": "TqW4NM-5Zbg: a conta chega; R4 da base"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "No fim da tarde, ele volta. A pé.",
+   "imagem": "A mesma porteira do começo. O linho branco agora está marrom até o joelho.",
+   "muda": "ele precisa de quem humilhou",
+   "origem": "BASE 6B, passo 6: bate na porta e pede"
+  },
+  {
+   "quem": "VILÃO",
+   "fala": "Aquela vaga de caseiro... ainda tem?",
+   "imagem": "Chapéu na mão. O seu retrato olhando para ele.",
+   "muda": "a oferta voltou",
+   "origem": "_2OirWK1Mb0: quem fechou fica preso"
+  },
+  {
+   "quem": "MÃE",
+   "fala": "Tem. Ô, caseiro! Fecha a porteira!",
+   "imagem": "Ela, na varanda, com um café na mão, estendido para ele. Corte.",
+   "muda": "a primeira fala, ao contrário",
+   "origem": "Jenny N01 e IFNation I03: a frase do começo volta mudada"
+  }
+ ],
+ "consulta": {
+  "R1": {
+   "prova": "Sexta-feira essa fazenda vai a leilão."
+  },
+  "R2": {
+   "prova": "Abre essa porteira!"
+  },
+  "R3": {
+   "prova": "Você fecha a boca. E abre a porteira."
+  },
+  "R4": {
+   "prova": "Isso aí eu mandei pro caseiro!"
+  },
+  "R5": {
+   "prova": "Então prova."
+  },
+  "R6": {
+   "prova": "O emprego de caseiro ainda está de pé?"
+  },
+  "R7": {
+   "prova": "Avisaram, sim. Olha a sua assinatura."
+  },
+  "R8": {
+   "prova": "O martelo já está no alto."
+  },
+  "R9": {
+   "prova": "E ele responde com um áudio."
+  },
+  "R10": {
+   "prova": "Tem. Ô, caseiro! Fecha a porteira!"
+  },
+  "R11": {
+   "prova": "O Dr. Pelicioni encosta o celular no microfone."
+  },
+  "R12": {
+   "prova": "Só pago quando a fazenda for minha."
+  }
+ }
+}

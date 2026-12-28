@@ -35,3 +35,4 @@ Cada etapa de estudo termina com um roteiro na mão do editor. Mesma história s
 | 21 | Primeiro roteiro no formato das novelinhas | `roteiros/fusquinha-rosa.md` | todo em diálogo; o Dr. Pelicioni resolve com quatro falas; o vilão cai pela própria mentira | a preencher |
 | 22 | Releitura lado a lado de Desmontando, IFNation, Zelva e Jenny | `roteiros/cerca-que-anda.md` | volta o narrador; cada referência com uma função; a avó que ninguém escuta é o coração | a preencher |
 | 23 | Escrita suspensa; pesquisa de retenção com ciência, dados e quatro testes nossos | `BASE.md`, seção 6C; `pesquisa-retencao/` | não há roteiro: há uma tese, com o que a apoia e o que falhou | a preencher |
+| 24 | Curva de retenção do próprio canal e três rodadas de leitura | `roteiros/o-caseiro-era-o-dono.md` | as quatro correções da curva; a ideia mudou pelos furos antes das falas; o motor é o do vídeo que mais segurou | a preencher |

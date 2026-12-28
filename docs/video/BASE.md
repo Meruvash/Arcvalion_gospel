@@ -7,7 +7,7 @@
 | Vou fazer | Leio |
 |---|---|
 | Escolher ideia | 1, 2, 4 e 14 |
-| Escrever ou mudar roteiro (suspenso até o editor liberar) | 2, 3, 5, 6, 6B, 6C, 7 e 14 |
+| Escrever ou mudar roteiro (liberado em 28/12/2026) | 2, 3, 5, 6, 6B, 6C, 7 e 14 |
 | **Auditar** (todo agente auditor) | o documento inteiro; a prova vem em 14B |
 | Desenhar ou animar | 1 e 8 |
 | Gravar voz e som | 9 |
@@ -39,7 +39,7 @@
 | **Só estudar quem deu certo.** Comparar cada criador com ele mesmo | |
 | **Primeiro ler e assistir inteiro, depois tirar o padrão; número por último** | na pesquisa da Jenny comecei pelos números e saíram quatro roteiros ruins |
 | **Desde 26/12/2026 a meta é retenção**: "fazer as pessoas continuarem querer assistir o vídeo até o final". Antes a medida era só distribuição | sem retenção não há como saber se o roteiro segura |
-| **Nenhum roteiro até ele liberar.** Primeiro aprender, com prova | ele reprovou "Um real", "O fusquinha rosa" e "A cerca que anda" no mesmo dia |
+| **Escrita liberada em 28/12/2026**, com as quatro correções da curva do canal (6C). Continua valendo: aprender primeiro, com prova | em 26/12 ele reprovou "Um real", "O fusquinha rosa" e "A cerca que anda" no mesmo dia |
 | Copia-se o **mecanismo**, nunca a fala, o personagem ou a cena | |
 
 **Meta:** 10 mil visualizações. O nosso melhor vídeo do agro no YouTube tem 2.139; no Instagram, 38.430.
@@ -508,7 +508,7 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 - Se IFNation com o laço do Desmontando funciona junto. Ninguém mediu.
 - Se o nosso problema maior é o canal ou o roteiro.
 - Se voz gravada rende mais que voz clonada.
-- **Onde as pessoas saem dos nossos vídeos.** É a prova que falta à tese da seção 6C.
+- Se a queda acelera logo depois da resposta. Onde as pessoas saem, já sabemos (6C); faltam vídeos para esse teste.
 - Se o formato da novelinha funciona sem gente realista de IA e em canal pequeno.
 - Se o que vale em inglês, em canal grande, vale para 296 inscritos.
 - Os canais estudados deram certo. Quem fez igual e fracassou não aparece.
