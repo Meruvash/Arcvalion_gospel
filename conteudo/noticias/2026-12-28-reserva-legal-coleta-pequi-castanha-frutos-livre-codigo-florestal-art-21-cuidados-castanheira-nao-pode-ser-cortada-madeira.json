@@ -1,0 +1,180 @@
+{
+ "slug": "reserva-legal-coleta-pequi-castanha-frutos-livre-codigo-florestal-art-21-cuidados-castanheira-nao-pode-ser-cortada-madeira",
+ "data": "2026-12-28",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Colher castanha e pequi na reserva legal é livre, mas a lei impõe três cuidados",
+ "lide": "O Código Florestal permite ao dono do sítio colher frutos, sementes, folhas e cipós dentro da reserva legal sem pedir autorização, desde que respeite a época de maturação, os volumes fixados em regulamento e técnicas que não ponham a planta em risco, diz o artigo 21 da Lei 12.651/2012. Já a castanheira não pode ser derrubada para madeira.",
+ "por_que_importa": "Em Rondônia e em toda a Amazônia, castanha, açaí, pequi e outros frutos da mata são renda de muitas famílias. Saber o que é livre e o que exige autorização evita multa e protege a fonte de renda para os próximos anos.",
+ "numeros": [
+  [
+   "20 m³",
+   "é o limite anual de madeira que o dono pode tirar da reserva legal para uso na própria propriedade, só declarando ao órgão ambiental",
+   "Lei 12.651/2012, art. 23"
+  ],
+  [
+   "3",
+   "cuidados exigidos na coleta livre: época de maturação, períodos e volumes de regulamento e técnica que não mate a planta",
+   "Lei 12.651/2012, art. 21"
+  ]
+ ],
+ "corpo": [
+  "A coleta livre vale para produtos não madeireiros. Para flores, folhas, cascas, óleos, resinas, cipós, bulbos, bambus e raízes, a lei exige técnicas que não coloquem em risco a sobrevivência da planta e da espécie. Se o produtor quiser explorar a reserva legal com fim comercial, o manejo depende de autorização do órgão ambiental e não pode descaracterizar a vegetação nativa.",
+  "O uso de madeira sem fim comercial, para consumo no próprio imóvel, não precisa de autorização, mas deve ser declarado antes ao órgão ambiental, com o motivo e o volume, até 20 metros cúbicos por ano. O artigo 29 do Decreto 5.975/2006 diz que a castanheira e a seringueira não podem ser exploradas para madeira em florestas naturais."
+ ],
+ "no_brasil": "Antes de vender em volume a produção da reserva legal, confira com o órgão ambiental do estado, em Rondônia a Sedam, se há regulamento de período ou volume para a espécie. A coleta de frutos segue livre, desde que observados os três cuidados da lei.",
+ "critica": [
+  {
+   "fonte": "Lei 12.651/2012 (Código Florestal), artigo 21",
+   "texto": "É livre a coleta de produtos florestais não madeireiros, tais como frutos, cipós, folhas e sementes",
+   "citacao": true,
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2012/lei-12651-25-maio-2012-613076-normaatualizada-pl.html"
+  }
+ ],
+ "para_quem": [
+  "Agricultores familiares e extrativistas da Amazônia",
+  "Donos de sítio com reserva legal"
+ ],
+ "nao_e_para": [
+  "Não vale para unidades de conservação, que têm regras próprias"
+ ],
+ "veredito": "A lei acerta ao deixar livre o que a mata dá sem ser destruída: o fruto, a semente, a castanha. É renda honesta que mantém a floresta em pé. O cuidado é não transformar coleta em derrubada.",
+ "fontes": [
+  {
+   "nome": "Lei 12.651/2012 (Código Florestal), texto atualizado no portal da Câmara dos Deputados",
+   "url": "https://www2.camara.leg.br/legin/fed/lei/2012/lei-12651-25-maio-2012-613076-normaatualizada-pl.html",
+   "data": "25/05/2012",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Decreto 5.975/2006, texto atualizado no portal da Câmara dos Deputados",
+   "url": "https://www2.camara.leg.br/legin/fed/decret/2006/decreto-5975-30-novembro-2006-547239-normaatualizada-pe.html",
+   "data": "30/11/2006",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "O Antagonista: Família colhe pequi e castanha dentro da reserva legal do sítio",
+   "url": "https://oantagonista.com.br/ladooa/entretenimento/familia-colhe-pequi-e-castanha-dentro-da-reserva-legal-do-sitio-e-descobre-que-a-coleta-de-frutos-e-livre-mas-a-lei-impoe-tres-cuidados/",
+   "data": "28/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "atemporal",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "O que o produtor pode colher e explorar na reserva legal sem autorização"
+  },
+  "origem": {
+   "nome": "O Antagonista",
+   "url": "https://oantagonista.com.br/ladooa/entretenimento/familia-colhe-pequi-e-castanha-dentro-da-reserva-legal-do-sitio-e-descobre-que-a-coleta-de-frutos-e-livre-mas-a-lei-impoe-tres-cuidados/"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Vale para todo imóvel rural com reserva legal no país"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Renda extrativista e Código Florestal, temas de Rondônia"
+   },
+   "atualidade": {
+    "pontos": 5,
+    "porque": "Tema levantado em reportagem de 28/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 15,
+    "porque": "Texto da lei e do decreto lidos na fonte oficial"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Acrescentamos a regra da castanheira e o limite de madeira para uso próprio"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Utilidade: o que é livre e o que não é (3)",
+    "Perto de casa: castanha de Rondônia (3)",
+    "Documento primário: lei (2)",
+    "Família no campo (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Família colhe pequi e castanha dentro da reserva legal do sítio e descobre que a coleta de frutos é livre",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Ambiental",
+  "coleta": "2026-12-28",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "artigos 21, 22 e 23 da Lei 12.651/2012 e artigo 29 do Decreto 5.975/2006 lidos no portal da Câmara",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "regulamentos estaduais de período e volume para cada espécie"
+  },
+  "duplicidade": {
+   "grupo": "Código Florestal e reserva legal",
+   "itens": [
+    "Coleta na reserva legal"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-22-reserva-legal-amazonia-codigo-florestal-art-67-imovel-ate-4-modulos-fiscais-vegetacao-22-julho-2008"
+  },
+  "seo": {
+   "intencao": "saber se pode colher castanha e frutos na reserva legal",
+   "entidades": [
+    "Código Florestal",
+    "Lei 12.651/2012",
+    "Decreto 5.975/2006",
+    "reserva legal",
+    "castanheira"
+   ],
+   "termos": [
+    "pode colher castanha na reserva legal",
+    "coleta de frutos reserva legal é livre",
+    "cortar castanheira é proibido"
+   ],
+   "atualizacao": "revisar se a lei mudar"
+  },
+  "agro": {
+   "demanda": "Produtor multado por coleta ou manejo na reserva legal pode se defender com base no art. 21 do Código Florestal",
+   "prazo": "Prazo de defesa do auto de infração ambiental",
+   "quem": "Agricultores familiares e extrativistas com reserva legal"
+  }
+ },
+ "descricao_seo": "Código Florestal libera colher frutos, sementes e castanha na reserva legal, com três cuidados; castanheira não pode virar madeira. Veja as regras.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da lei e do decreto, organização das regras e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: regras citadas conforme o texto da lei e do decreto; citação literal lida na lei; a nota avisa que unidades de conservação e regulamentos estaduais têm regras próprias; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/reserva-legal-coleta-pequi-castanha-frutos-livre-codigo-florestal-art-21-cuidados-castanheira-nao-pode-ser-cortada-madeira.jpg",
+  "credito": "Paul Cézanne, O cesto de maçãs (c. 1893), The Art Institute of Chicago",
+  "alt": "Pintura de Paul Cézanne: mesa com um cesto inclinado de maçãs, uma garrafa e biscoitos sobre uma toalha branca",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/52ac8996-3460-cf71-cb42-5c4d0aa29b74/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/111436"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-28T02:27:18-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-28T02:27:18-03:00"
+}

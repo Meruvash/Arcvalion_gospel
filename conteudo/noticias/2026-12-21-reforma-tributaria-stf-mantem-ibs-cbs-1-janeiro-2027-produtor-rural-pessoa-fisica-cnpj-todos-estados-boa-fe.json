@@ -30,7 +30,7 @@
   "Até o fim de fevereiro seguem PIS, Cofins, IPI, ICMS e ISS. Flávio Dino pediu destaque, e o caso irá ao plenário físico, mas o adiamento continua valendo. A Receita afirma que a inscrição do produtor no CNPJ tem finalidade só cadastral e fiscal e não transforma a pessoa física em empresa.",
   "Pelo Programa Nacional de Conformidade Tributária, regulamentado em 2 de dezembro pela Receita e pelo Comitê Gestor do IBS, quem agir de boa-fé diante de dúvida real sobre as regras não será multado nas obrigações acessórias. A adesão é automática, e aviso do Fisco não significa fiscalização."
  ],
- "no_brasil": "Atualização (21/12): o adiamento para março vale desde já, mas o plenário ainda pode rever a decisão, e o mérito das ações não foi julgado. O produtor deve conversar com o contador, conferir a inscrição no CNPJ e responder no prazo a qualquer aviso do Fisco.",
+ "no_brasil": "Atualização (28/12): o Comitê Gestor do IBS adiou para 1º de março de 2027 a obrigação de inscrição no CNPJ técnico para pessoas físicas com atividade econômica, informou a Agência Brasil. O cadastro segue aberto no Gov.br, e o produtor deve conferir com o contador se está obrigado.",
  "critica": [
   {
    "fonte": "Receita Federal",
@@ -76,6 +76,12 @@
    "nome": "Agência Brasil: Dino pede destaque, e STF levará reforma tributária ao plenário físico",
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico",
    "data": "21/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Agência Brasil: Prazo para autônomos de alta renda emitirem CNPJ técnico vai até março",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prazo-para-autonomos-de-alta-renda-emitirem-cnpj-tecnico-vai-ate-marco",
+   "data": "27/12/2026",
    "tipo": "reportagem"
   }
  ],
@@ -193,9 +199,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-22T02:27:04-03:00",
+  "data": "2026-12-28T02:24:34-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-12-21T02:33:25-03:00",
- "atualizado_em": "2026-12-22T02:27:04-03:00"
+ "atualizado_em": "2026-12-28T02:24:34-03:00"
 }

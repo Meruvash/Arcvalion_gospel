@@ -25,7 +25,7 @@
   "Segundo o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, o fogo se espalhou muito rápido: a casa era de alvenaria, mas tinha forro de PVC, telhado de madeira e cilindros de oxigênio usados no tratamento dos idosos. Um vizinho entrou várias vezes e ajudou a tirar cerca de cinco pessoas; ele teve queimaduras e está bem, segundo os bombeiros.",
   "O prefeito Joel Lucinda disse que a casa funcionava havia 13 anos, para até 30 pessoas, sem registro de denúncias, e passou por vistoria com o Ministério Público em fevereiro e pela Vigilância Sanitária em setembro. A causa será apurada por bombeiros e Polícia Científica, com prazo de 30 dias. O presidente Lula prometeu fiscalizar casas de repouso em todo o país."
  ],
- "no_brasil": "Quem tem parente em casa de repouso pode pedir para ver o alvará sanitário e o dos bombeiros, perguntar pelo plano de saída de emergência e pelo treinamento da equipe à noite. As regras de funcionamento estão na RDC 502/2021 da Anvisa; denúncias vão à Vigilância Sanitária e ao Ministério Público.",
+ "no_brasil": "Atualização (28/12): no domingo (27), uma idosa morreu e quatro ficaram feridas em incêndio numa casa de repouso da zona leste de São Paulo que não tinha o Auto de Vistoria dos Bombeiros, segundo a Secretaria da Segurança Pública. Peça para ver o alvará sanitário, o auto dos bombeiros e o plano de saída de emergência.",
  "critica": [
   {
    "fonte": "Tenente-coronel Silva Martins, do Corpo de Bombeiros de SC, à Agência Brasil",
@@ -77,6 +77,12 @@
    "nome": "Agência Brasil: Lula lamenta incêndio em lar de idosos de SC e promete fiscalização",
    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/lula-lamenta-incendio-em-lar-de-idosos-de-sc-e-promete-fiscalizacao",
    "data": "26/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Agência Brasil: Idosa morre e quatro se ferem em incêndio em casa de repouso em SP",
+   "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/idosa-morre-e-quatro-se-ferem-em-incendio-em-casa-de-repouso-em-sp",
+   "data": "27/12/2026",
    "tipo": "reportagem"
   }
  ],
@@ -187,8 +193,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-26T14:49:23-03:00",
+  "data": "2026-12-28T02:24:34-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-26T14:49:23-03:00"
+ "publicado_em": "2026-12-26T14:49:23-03:00",
+ "atualizado_em": "2026-12-28T02:24:34-03:00"
 }
