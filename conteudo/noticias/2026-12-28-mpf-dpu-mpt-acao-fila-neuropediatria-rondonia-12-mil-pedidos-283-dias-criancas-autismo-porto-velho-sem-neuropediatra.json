@@ -1,0 +1,176 @@
+{
+ "slug": "mpf-dpu-mpt-acao-fila-neuropediatria-rondonia-12-mil-pedidos-283-dias-criancas-autismo-porto-velho-sem-neuropediatra",
+ "data": "2026-12-28",
+ "categoria": "familia-e-valores",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Crianças de Rondônia esperam 283 dias por neuropediatra; MPF vai à Justiça contra a fila",
+ "lide": "O Ministério Público Federal, a Defensoria Pública da União e o Ministério Público do Trabalho entraram com ação civil pública contra a União, o governo de Rondônia e a Prefeitura de Porto Velho para reduzir a fila de consultas com neuropediatras no SUS, que passava de 12 mil pedidos em 2 de dezembro, informou o MPF.",
+ "por_que_importa": "Sem a consulta com o neuropediatra, crianças com suspeita de autismo e outros atrasos no desenvolvimento ficam sem diagnóstico, terapia e acesso a direitos. Quase um ano de espera, na infância, é tempo que não volta.",
+ "numeros": [
+  [
+   "283 dias",
+   "era o tempo médio na fila para a primeira consulta; para o retorno, 217 dias",
+   "MPF, com dados da Sesau"
+  ],
+  [
+   "mais de 2 anos",
+   "era a espera de um dos pedidos ainda sem atendimento",
+   "MPF, com dados da Sesau"
+  ]
+ ],
+ "corpo": [
+  "Segundo o MPF, Porto Velho não tem neuropediatras para atendimento presencial e depende de consultas por telemedicina, em parceria com o Hospital Israelita Albert Einstein. A Sesau informou ter contrato com previsão de 708 atendimentos por mês em neurologia pediátrica, mas reconheceu demanda reprimida expressiva. A ação começou com relatos de mães de crianças indígenas e migrantes.",
+  "Os órgãos pedem, em caráter de urgência, diagnóstico atualizado das filas em 30 dias, revisão de pedidos duplicados ou desatualizados e um plano integrado em até 90 dias, com metas de redução e possibilidade de encaminhar pacientes a outros estados. Também propõem como referência o prazo de 100 dias para consultas eletivas. A Justiça ainda não decidiu."
+ ],
+ "no_brasil": "Pais com filho na fila podem procurar a unidade de saúde para confirmar se o pedido continua ativo e atualizar o quadro clínico, porque a ação pede revisão de pedidos desatualizados. A Defensoria Pública atende quem precisa de orientação gratuita.",
+ "critica": [
+  {
+   "fonte": "Ministério Público Federal em Rondônia",
+   "texto": "O tempo médio de permanência na fila era de 283 dias para a consulta inicial e 217 para o retorno.",
+   "citacao": true,
+   "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ro/noticias/mpf-dpu-e-mpt-acionam-justica-para-reduzir-fila-de-consultas-em-neuropediatria-em-rondonia"
+  },
+  {
+   "fonte": "Secretaria de Estado da Saúde de Rondônia, segundo o MPF",
+   "texto": "A Sesau informou contrato com previsão de 708 atendimentos mensais em neurologia pediátrica e reconheceu que permanece demanda reprimida expressiva.",
+   "citacao": false,
+   "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ro/noticias/mpf-dpu-e-mpt-acionam-justica-para-reduzir-fila-de-consultas-em-neuropediatria-em-rondonia"
+  }
+ ],
+ "para_quem": [
+  "Pais de crianças com suspeita de autismo ou atraso no desenvolvimento",
+  "Igrejas com ministérios de inclusão"
+ ],
+ "nao_e_para": [
+  "A Justiça ainda não decidiu o pedido de urgência"
+ ],
+ "veredito": "Criança não pode esperar quase um ano por diagnóstico. A ação é justa e o plano pedido é o mínimo: o que falta é médico perto de casa. Estado, município e União precisam resolver juntos antes que a Justiça mande.",
+ "fontes": [
+  {
+   "nome": "Ministério Público Federal: MPF, DPU e MPT acionam Justiça para reduzir fila de consultas em neuropediatria em Rondônia",
+   "url": "https://www.mpf.mp.br/o-mpf/unidades/pr-ro/noticias/mpf-dpu-e-mpt-acionam-justica-para-reduzir-fila-de-consultas-em-neuropediatria-em-rondonia",
+   "data": "23/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "g1 Rondônia: MPF aciona Justiça após fila de consultas com neuropediatras passar de 12 mil solicitações em RO",
+   "url": "https://g1.globo.com/ro/rondonia/noticia/2026/12/27/mpf-aciona-justica-apos-fila-de-consultas-com-neuropediatras-passar-de-12-mil-solicitacoes-em-ro.ghtml",
+   "data": "27/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 62,
+  "trilha": "quente",
+  "abrangencia": "rondonia",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Espera de crianças por diagnóstico neurológico no SUS de Rondônia"
+  },
+  "origem": {
+   "nome": "g1 Rondônia",
+   "url": "https://g1.globo.com/ro/rondonia/noticia/2026/12/27/mpf-aciona-justica-apos-fila-de-consultas-com-neuropediatras-passar-de-12-mil-solicitacoes-em-ro.ghtml"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "Mais de 12 mil pedidos de consulta parados na rede estadual"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Cuidado com crianças, inclusive com autismo, e suas famílias"
+   },
+   "atualidade": {
+    "pontos": 14,
+    "porque": "Ação ajuizada e divulgada pelo MPF em 23/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 15,
+    "porque": "Nota oficial do MPF com dados da Sesau e reportagem do g1"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Orientação prática para pais com filhos na fila"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 5,
+    "viral": 4,
+    "cristao": 3
+   },
+   "criterios": [
+    "Perto de casa: Porto Velho e Rondônia (3)",
+    "Família e criança (3)",
+    "Documento primário: MPF (2)",
+    "Utilidade: o que os pais podem fazer (2)",
+    "Ato de quem tem poder: ação na Justiça (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "MPF aciona Justiça após fila de consultas com neuropediatras passar de 12 mil solicitações em RO",
+  "nucleo": "B - Rondônia",
+  "categoria": "Saúde / Família",
+  "coleta": "2026-12-28",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "dados e pedidos lidos na nota do MPF",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "resposta da União e da prefeitura; decisão judicial"
+  },
+  "duplicidade": {
+   "grupo": "Saúde em Rondônia",
+   "itens": [
+    "Fila de neuropediatria"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-16-rondonia-transicao-marcos-rogerio-relatorio-fila-saude-501-mil-escolas-71-por-cento-reforma-deficit-policiais"
+  },
+  "seo": {
+   "intencao": "saber da fila de neuropediatria em Rondônia e o que fazer",
+   "entidades": [
+    "MPF",
+    "DPU",
+    "MPT",
+    "Sesau",
+    "Porto Velho"
+   ],
+   "termos": [
+    "fila neuropediatra Rondônia",
+    "consulta neuropediatra SUS Porto Velho",
+    "autismo diagnóstico fila Rondônia"
+   ],
+   "atualizacao": "atualizar com a decisão da Justiça Federal"
+  }
+ },
+ "descricao_seo": "MPF, DPU e MPT vão à Justiça contra a fila de neuropediatria em Rondônia: mais de 12 mil pedidos e espera média de 283 dias. Veja o que pedem.",
+ "instituicao": "Ministério Público Federal",
+ "editora": "Ministério Público Federal",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota do MPF, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: dados atribuídos ao MPF e à Sesau; a nota diz que não há decisão judicial; nenhum gestor acusado pessoalmente; citação literal lida na nota do MPF; orientação aponta a Defensoria, sem oferecer serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/mpf-dpu-mpt-acao-fila-neuropediatria-rondonia-12-mil-pedidos-283-dias-criancas-autismo-porto-velho-sem-neuropediatra.jpg",
+  "credito": "Jozef Israëls, Mãe e filho à beira-mar (c. 1890), The Art Institute of Chicago",
+  "alt": "Pintura de Jozef Israëls: uma mãe sentada na areia e o filho de pé ao lado dela olham o mar",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/8f60ebd1-f959-01a6-78b8-58aa1fadcf4b/full/843,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/47153"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-28T02:30:57-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-28T02:30:57-03:00"
+}
