@@ -20,9 +20,9 @@ A pergunta que fica no ar, do começo ao fim: **quando é que ele vai descobrir 
 ## Roteiro
 | Nº | Tempo | O que se vê | Fala | O que muda | De onde vem |
 |---|---|---|---|---|---|
-| 1 | 0:00 | Quarta-feira. Caminhonete branca com o para-choque quase na porteira. Um homem de linho branco grita da janela. Você, de chapéu e barro até o joelho. Em cima dos dois, a placa da fazenda, com o seu retrato pintado: a mesma cara, o mesmo chapéu. | **VILÃO:** Ô, caseiro! Anda! Abre essa porteira! | ele te confunde e te humilha | LVyMlwlAc9A: desprezo na primeira fala |
-| 2 | 0:02 | Aproximação rápida: a sua cara, e a cara da placa. | **NARRADOR:** Só que você não é o caseiro. Você é o dono. | nós sabemos o que ele não sabe | Jenny 15: "what she doesn't know is..." |
-| 3 | 0:06 | Ele ri, com o cotovelo encostado na própria placa. | **VILÃO:** Sexta-feira essa fazenda vai a leilão. E o bobo do dono nem sabe! | você perde a fazenda em dois dias | curva do canal: entre 4 e 8 s, algo novo; Zelva 2: o desastre anunciado |
+| 1 | 0:00 | Quarta-feira. Caminhonete branca com o para-choque quase na porteira. Um homem de linho branco grita da janela. Você, de chapéu e barro até o joelho. Em cima dos dois, a placa: FAZENDA SANTA RITA. | **VILÃO:** Ô, caseiro! Anda! Abre essa porteira! | ele te confunde e te humilha | LVyMlwlAc9A: desprezo na primeira fala |
+| 2 | 0:02 | Aproximação rápida: a cara do produtor. Depois ele inteiro, embaixo da placa da fazenda. | **NARRADOR:** Só que você não é o caseiro. Você é o dono. | nós sabemos o que ele não sabe | Jenny 15: "what she doesn't know is..." |
+| 3 | 0:06 | Ele ri, embaixo da placa da fazenda. | **VILÃO:** Sexta-feira essa fazenda vai a leilão. E o bobo do dono nem sabe! | você perde a fazenda em dois dias | curva do canal: entre 4 e 8 s, algo novo; Zelva 2: o desastre anunciado |
 | 4 | 0:11 | A sua mão, que ia apontar para a placa, desce e puxa o ferrolho. | **NARRADOR:** Você fecha a boca. E abre a porteira. | você deixa ele se enganar | "Surdo", o que mais segurou no canal: deixar o golpista se enganar |
 | 5 | 0:14 | Corte: você no portão dele, de costas, com o envelope na mão; ele, agachado atrás do sofá, comendo churrasco. | **VILÃO:** Ele me deve uma parcela do trator. Veio pagar três vezes. Mandei dizer que eu não estava! | era armação | D86pooxD49U: o vilão se entrega sem saber |
 | 6 | 0:20 | Ele beija o volante. A etiqueta da loja ainda está pendurada no espelho. | **VILÃO:** Essa caminhonete? Peguei fiado. Só pago quando a fazenda for minha. | ele já conta com o que não é dele | Z02 e Z03: a pista que volta contra ele, à vista |
@@ -44,13 +44,13 @@ A pergunta que fica no ar, do começo ao fim: **quando é que ele vai descobrir 
 | 22 | 1:09 | O dedo dele no botão. | **NARRADOR:** Aí ele encosta o celular no microfone. | o áudio vai tocar | Z03: abre-se a garrafa |
 | 23 | 1:12 | A voz dele enche o salão. O leiloeiro olha para a assinatura, e depois para ele. | **ÁUDIO DO VILÃO:** Não conta nada pro dono, caseiro! Se ele souber desse leilão, eu tô perdido! | a mentira aparece na voz dele | Kx_05f3a3z8: a prova feita pelo próprio vilão |
 | 24 | 1:17 | Ele se levanta, vermelho. | **VILÃO:** Isso aí eu mandei pro caseiro! | ele mesmo confirma | Chuck: a desculpa piora a mentira |
-| 25 | 1:19 | Você tira o chapéu. Agora ele reconhece o retrato da placa: o mesmo rosto. | **PRODUTOR:** Não. Mandou pro dono. | ele cai | Jenny 15: o segredo que só ele não sabia |
+| 25 | 1:19 | Você tira o chapéu. O vilão empalidece. | **PRODUTOR:** Não. Mandou pro dono. | ele cai | Jenny 15: o segredo que só ele não sabia |
 | 26 | 1:21 | O martelo desce devagar e para em cima da assinatura falsa. | **LEILOEIRO:** Escondido do dono, e com assinatura falsa? Eu não vendo. | o leilão acabou | Z02: a virada se vê |
 | 27 | 1:24 | Fininho. | **VILÃO:** E por que você não falou?! | ele procura culpado | Chuck: a última desculpa |
 | 28 | 1:27 | Silêncio. Alguém ri no fundo. | **PRODUTOR:** O senhor não perguntou. | a resposta | "Surdo": "Quem?", a resposta curta que derruba |
 | 29 | 1:28 | O dinheiro, enfim, na mão dele. Atrás, a caminhonete sobe no guincho. | **NARRADOR:** Você paga a sua parcela. E a loja vem buscar a caminhonete dele. | a fazenda fica; ele perde | TqW4NM-5Zbg: a conta chega; R4 da base |
 | 30 | 1:33 | A mesma porteira do começo. O linho branco agora está marrom até o joelho. | **NARRADOR:** No fim da tarde, ele volta. A pé. | ele precisa de quem humilhou | BASE 6B, passo 6: bate na porta e pede |
-| 31 | 1:36 | Chapéu na mão. O seu retrato olhando para ele. | **VILÃO:** Aquela vaga de caseiro... ainda tem? | a oferta voltou | _2OirWK1Mb0: quem fechou fica preso |
+| 31 | 1:36 | Chapéu na mão. A placa da fazenda em cima dele. | **VILÃO:** Aquela vaga de caseiro... ainda tem? | a oferta voltou | _2OirWK1Mb0: quem fechou fica preso |
 | 32 | 1:38 | Ela, na varanda, com um café na mão, estendido para ele. Corte. | **MÃE:** Tem. Ô, caseiro! Fecha a porteira! | a primeira fala, ao contrário | Jenny N01 e IFNation I03: a frase do começo volta mudada |
 
 ## Lei (só para a descrição)
@@ -64,7 +64,7 @@ A versão 3 tirou o resultado abaixo; depois dela só mudou a fala do leiloeiro 
 
 | O que os leitores ainda apontam | Situação |
 |---|---|
-| Credor que não conhece a cara do dono, com o retrato na placa | é a piada do vídeo; quem não aceitar, sai |
+| Credor que não conhece a cara do dono | o retrato saiu da placa por ordem do editor (28/12): "torna completamente imbecil a história inteira". Agora é a placa FAZENDA SANTA RITA |
 | O vilão se entrega em áudio | ficou: ele acha que fala com o caseiro |
 | "Você corre pro leiloeiro" esfria | ficou curto; é o ponto mais fraco |
 | Um amigo esperto faria o papel do Dr. Pelicioni | em parte: a pergunta e o áudio são dele, mas não exigem ser advogado |

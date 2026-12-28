@@ -14,7 +14,7 @@ def seta(q,p0,p1,p2,cor=(40,40,235),l=34):
     q.q[:]=im
 def salva(q,n): im=np.clip((q.q-128)*1.10+132,0,255); cv2.imwrite(f"capas/{n}.jpg",im,[1,92])
 # 1. ele chama o dono de caseiro, embaixo do retrato dele
-q=Q("manha",1.1,.5,.4); raios(q,(120,220,255),(60,170,250),.5,.35,k=.45); arco(q,.5,1.11,1.10,1.); q.c(contorno("vi_aponta"),.76,1.05,.66); q.c(contorno("do_calado"),.25,.93,.44); txt(q,"DONO",.462,130,(255,255,255),(36,86,170),2,.5); txt(q,"CASEIRO?",.91,250,(255,226,40),(200,28,28),-3); salva(q,"capa-1-caseiro")
+q=Q("manha",1.1,.5,.4); raios(q,(120,220,255),(60,170,250),.5,.35,k=.45); arco(q,.5,.68,.64,1.); q.c(contorno("vi_aponta"),.755,1.05,.66); q.c(contorno("do_calado"),.27,.97,.52); txt(q,"DONO",.415,140,(255,255,255),(36,86,170),-3,.29); txt(q,"CASEIRO?",.91,250,(255,226,40),(200,28,28),-3); salva(q,"capa-1-caseiro")
 # 2. a velha sai com os moveis
 q=Q("coz",1.1,.5,.4); raios(q,(60,60,210),(40,34,120),.4,.40,k=.62); q.c(contorno("mae_senta"),.29,.86,.68); q.c(contorno("vi_aponta"),.79,1.04,.76); txt(q,"E ESSA",.805,200,(255,255,255),None,-3,.42); txt(q,"VELHA?",.91,310,(255,226,40),None,-3); salva(q,"capa-2-velha")
 # 3. o audio

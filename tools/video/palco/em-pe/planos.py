@@ -10,11 +10,6 @@ def port(q,x,y,h,abre=0.,d=.9,luz=None):          # porteira: de frente e, abert
     else: k=(abre-.45)/.55; q.c("n_porta2",x-L*.5+L*.02,y+.030,h*1.22,d,sx=lerp(1.15,1.,k),ax=.06,luz=luz)
 def _zoom(q,z,fx,fy): q.q=cv2.warpAffine(q.q,np.array([[z,0,W*fx*(1-z)],[0,z,H*fy*(1-z)]]),(W,H),flags=cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
 def passo(t,v=3.2): return ("vi_a0","vi_a1","vi_a2","vi_a1")[int(t*v)%4],.010*abs(s_(math.pi*t*v/2))
-def retrato(q,x,y,h,d=1.):               # so o oval da placa
-    if "n_ret" not in _rt:
-        im=tex("n_arco"); hh,ww=im.shape[:2]; cx,cy,r=int(ww*.505),int(hh*.195),int(ww*.195); c=cv2.resize(im[cy-r:cy+r,cx-r:cx+r],None,fx=2.4,fy=2.4,interpolation=cv2.INTER_CUBIC); R=c.shape[0]/2; Y,X=np.mgrid[0:c.shape[0],0:c.shape[1]]; c=c.copy(); c[...,3]=(255*np.clip(R*.985-np.hypot(X-R,Y-R),0,1)).astype(np.uint8); cv2.imwrite("tx/n_ret.png",c); _rt["n_ret"]=1
-    return q.c("n_ret",x,y,h,d)
-_rt={}
 def nome(q,t,t0):                        # nome na tela, sem fala
     k=out((t-t0)/.35)
     if k>0: poe(q.q,letra("DR. PELICIONI",62,(255,255,255),.05,(92,46,24,235),800,0,(255,214,140)),W/2-(1-k)*700,H*.15)
@@ -33,16 +28,16 @@ def f(t,u,a):
 def f(t,u,a): q=Q("manha",E(1.12,1.32,u),.5,.36,bz=1.5); q.c("do_calado",.5,1.04,.80,1.,t=t,vida=2); return q
 @pl(2,fim(2,"caseiro",.12),9)
 def f(t,u,a):
-    k=mola(a/.28); q=Q("manha",1.+.05*u,.5,.3,bz=1.3,by=.2); arco(q,.5,1.40,1.30,1.,rol=.02*(1-min(1,k))); q.c("do_pa",.5,1.10+.30*(1-out(a/.3)),.55,1.15,t=t,vida=2)
-    if t>w(2,"dono")-.05: q.tag("O DONO",.5,.485,96,mola((t-w(2,"dono")+.05)/.2)); 
+    k=mola(a/.28); q=Q("manha",E(1.0,1.10,u),.5,.36); arco(q,.5,.80,.62,.85); q.c("do_pa",.5,1.02+.10*(1-out(a/.3)),.62,1.10,t=t,vida=2,somb=.6)
+    if t>w(2,"dono")-.05: q.tag("O DONO",.5,.105,130,mola((t-w(2,"dono")+.05)/.2)); 
     return q
 # ============ 3. leilão na sexta ============
 @pl(3,0,ini(3,"e",.02))
 def f(t,u,a):
-    q=Q("manha",E(1.0,1.08,u),.6,.35); arco(q,.33,1.02,.90,.85); q.c("vi_ri",.60,1.03,.64,1.05,fala=3,t=t,vida=1)
+    q=Q("manha",E(1.0,1.08,u),.6,.35); arco(q,.5,.80,.62,.8); q.c("vi_ri",.60,1.03,.64,1.05,fala=3,t=t,vida=1)
     s=w(3,"sexta-feira")
-    if t>s: q.tag("SEXTA-FEIRA",.5,.085,92,mola((t-s)/.2))
-    if t>w(3,"leilão")-.05: q.tag("LEILÃO",.76,.235,92,mola((t-w(3,"leilão")+.05)/.2),AZ,2)
+    if t>s: q.tag("SEXTA-FEIRA",.5,.060,84,mola((t-s)/.2))
+    if t>w(3,"leilão")-.05: q.tag("LEILÃO",.5,.132,100,mola((t-w(3,"leilão")+.05)/.2),AZ,2)
     return q
 @pl(3,ini(3,"e",.02),9)
 def f(t,u,a): q=Q("manha",E(1.0,1.10,u),.66,.35,bx=.8,bz=1.3); q.c("do_pa",.20,1.0,.60,.8,t=t,vida=3,luz=(.86,.86,.90)); q.c("vi_ri",.68,1.22,.92,1.05,fala=3,t=t,cab=0,rol=.02*golpe(t,(w(3,"bobo"),w(3,"dono")),1,.25)); return q
@@ -189,7 +184,7 @@ def f(t,u,a): q=Q("leilao",E(1.0,1.06,u),.5,.33,bx=.2,bz=1.4,by=.3); q.c("do_fir
 @pl(25,ini(25,"mandou",.03),lambda:T[25]["fala_s"]+.06)
 def f(t,u,a): q=Q("leilao",E(1.0,1.10,u),.45,.30,bx=.2,bz=1.6,by=.3); q.c("do_firme",.60,1.44,1.18,1.,fala=25,t=t,vida=1); return q
 @pl(25,lambda:T[25]["fala_s"]+.06,9)
-def f(t,u,a): q=Q("leilaox",E(1.0,1.08,u),.5,.5,bx=.9,bz=1.5); retrato(q,.5,.50,.42*mola(a/.25)+1e-3); q.c("vi_palido",.5,1.12,.56,1.1,t=t,rol=.008*s_(t*47)); return q
+def f(t,u,a): q=Q("leilaox",E(1.0,1.22,ez(a/.5)),.5,.34,bx=.9,bz=1.5,treme=.8); q.c("vi_palido",.5,1.24,1.04,1.,t=t,sx=1-.03*u,rol=.006*s_(t*47)); return q
 @pl(26,0,fim(26,"dono",.08))
 def f(t,u,a): q=Q("leilao",E(1.0,1.07,u),.5,.33,bz=1.3,by=.3); q.c("le_olha",.52,1.05,.76,1.,fala=26,t=t,vida=2); return q
 @pl(26,fim(26,"dono",.08),ini(26,"eu",.12))
@@ -215,7 +210,7 @@ def f(t,u,a): q=Q("tarde",E(1.0,1.05,u),.5,.5); arco(q,.5,.79,.62,.8,luz=(.86,.7
 @pl(30,ini(30,"a",.10),9)
 def f(t,u,a): q=Q("tarde",1.05,.5,.7,by=1.,bz=1.35); n,j=passo(t); q.c(n,lerp(.62,.42,u),.97-2*j,1.30,1.,somb=.5); return q
 @pl(31,0,9)
-def f(t,u,a): q=Q("tarde",E(1.0,1.08,u),.55,.4); arco(q,.44,1.02,.90,.85,luz=(.90,.80,.88)); q.c("n_porta2",.03,.90,.42,.85,ax=.06,luz=(.88,.78,.86)); q.c("vi_humilde",.56,1.04,.60,1.05,fala=31,t=t,vida=1); return q
+def f(t,u,a): q=Q("tarde",E(1.0,1.08,u),.55,.4); arco(q,.5,.80,.62,.8,luz=(.90,.80,.88)); q.c("n_porta2",.03,.90,.42,.85,ax=.06,luz=(.88,.78,.86)); q.c("vi_humilde",.56,1.04,.60,1.05,fala=31,t=t,vida=1); return q
 @pl(32,0,fim(32,"tem",.32))
 def f(t,u,a): q=Q("varanda",E(1.0,1.06,u),.5,.3,bx=.7); q.c("mae_cafe",.48,1.06,.74,1.,fala=32,t=t,vida=1); return q
 @pl(32,fim(32,"tem",.32),lambda:T[32]["fala_s"]+.02)

@@ -25,7 +25,7 @@ def rpc(metodo, params, ident=1):
     if _s.get("id"):
         h["Mcp-Session-Id"] = _s["id"]
     corpo = {"jsonrpc": "2.0", "method": metodo, "params": params, **({"id": ident} if ident else {})}
-    with urllib.request.urlopen(urllib.request.Request(URL, json.dumps(corpo).encode(), h), timeout=170) as r:
+    with urllib.request.urlopen(urllib.request.Request(URL, json.dumps(corpo).encode(), h), timeout=560) as r:
         t = r.read().decode()
         _s["id"] = r.headers.get("Mcp-Session-Id") or _s.get("id")
     linhas = [x[5:] for x in t.splitlines() if x.startswith("data:")]

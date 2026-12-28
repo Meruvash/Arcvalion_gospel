@@ -7,21 +7,21 @@
   {
    "quem": "VILÃO",
    "fala": "Ô, caseiro! Anda! Abre essa porteira!",
-   "imagem": "Quarta-feira. Caminhonete branca com o para-choque quase na porteira. Um homem de linho branco grita da janela. Você, de chapéu e barro até o joelho. Em cima dos dois, a placa da fazenda, com o seu retrato pintado: a mesma cara, o mesmo chapéu.",
+   "imagem": "Quarta-feira. Caminhonete branca com o para-choque quase na porteira. Um homem de linho branco grita da janela. Você, de chapéu e barro até o joelho. Em cima dos dois, a placa: FAZENDA SANTA RITA.",
    "muda": "ele te confunde e te humilha",
    "origem": "LVyMlwlAc9A: desprezo na primeira fala"
   },
   {
    "quem": "NARRADOR",
    "fala": "Só que você não é o caseiro. Você é o dono.",
-   "imagem": "Aproximação rápida: a sua cara, e a cara da placa.",
+   "imagem": "Aproximação rápida: a cara do produtor. Depois ele inteiro, embaixo da placa da fazenda.",
    "muda": "nós sabemos o que ele não sabe",
    "origem": "Jenny 15: \"what she doesn't know is...\""
   },
   {
    "quem": "VILÃO",
    "fala": "Sexta-feira essa fazenda vai a leilão. E o bobo do dono nem sabe!",
-   "imagem": "Ele ri, com o cotovelo encostado na própria placa.",
+   "imagem": "Ele ri, embaixo da placa da fazenda.",
    "muda": "você perde a fazenda em dois dias",
    "origem": "curva do canal: entre 4 e 8 s, algo novo; Zelva 2: o desastre anunciado"
   },
@@ -175,7 +175,7 @@
   {
    "quem": "PRODUTOR",
    "fala": "Não. Mandou pro dono.",
-   "imagem": "Você tira o chapéu. Agora ele reconhece o retrato da placa: o mesmo rosto.",
+   "imagem": "Você tira o chapéu. O vilão empalidece.",
    "muda": "ele cai",
    "origem": "Jenny 15: o segredo que só ele não sabia"
   },
@@ -217,7 +217,7 @@
   {
    "quem": "VILÃO",
    "fala": "Aquela vaga de caseiro... ainda tem?",
-   "imagem": "Chapéu na mão. O seu retrato olhando para ele.",
+   "imagem": "Chapéu na mão. A placa da fazenda em cima dele.",
    "muda": "a oferta voltou",
    "origem": "_2OirWK1Mb0: quem fechou fica preso"
   },
