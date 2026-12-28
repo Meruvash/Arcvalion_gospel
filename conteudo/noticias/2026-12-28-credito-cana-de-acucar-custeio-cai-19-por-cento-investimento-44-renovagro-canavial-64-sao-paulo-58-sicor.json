@@ -1,0 +1,172 @@
+{
+ "slug": "credito-cana-de-acucar-custeio-cai-19-por-cento-investimento-44-renovagro-canavial-64-sao-paulo-58-sicor",
+ "data": "2026-12-28",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Crédito para a cana cai: custeio perde 19% e investimento em canavial, 44%",
+ "lide": "O crédito rural de custeio para a cana-de-açúcar caiu de R$ 2,18 bilhões para R$ 1,76 bilhão de julho a novembro de 2026, queda de 19,4% sobre o mesmo período de 2025, e o de investimento no canavial, de R$ 513 milhões para R$ 287 milhões, queda de 44,1%, mostram dados do Banco Central levantados pelo portal.",
+ "por_que_importa": "Investimento em canavial é renovação e plantio de cana nova, que só dá retorno nas safras seguintes. Com menos crédito para renovar, o fornecedor de cana pode ter de manter por mais tempo a lavoura velha, que costuma render menos por hectare.",
+ "numeros": [
+  [
+   "-64%",
+   "foi a queda do investimento em cana pelo RenovAgro, de R$ 247 milhões para R$ 90 milhões",
+   "Banco Central, Sicor"
+  ],
+  [
+   "-58%",
+   "foi a queda do investimento em cana em São Paulo, maior tomador, de R$ 281 milhões para R$ 117 milhões",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma, para os 26 estados e o Distrito Federal, as operações de custeio e de investimento no produto cana-de-açúcar registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. No custeio, São Paulo caiu de R$ 1,37 bilhão para R$ 875 milhões, e os contratos no país passaram de 3,6 mil para 2,3 mil.",
+  "O Pronamp, dos médios produtores, perdeu 39,8% no custeio da cana, enquanto o crédito sem programa específico ficou quase estável, em R$ 1,21 bilhão. Alagoas foi exceção e subiu 30% no custeio. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "O fornecedor de cana que planeja renovar o canavial pode comparar o RenovAgro com o crédito livre e discutir com a usina contratos de fornecimento que ajudem a garantir o financiamento da renovação.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O investimento em cana-de-açúcar caiu de R$ 513 milhões em julho a novembro de 2025 para R$ 287 milhões no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Fornecedores de cana e usinas",
+  "Cooperativas do setor sucroenergético"
+ ],
+ "nao_e_para": [
+  "Os dados não incluem financiamento das próprias usinas aos fornecedores"
+ ],
+ "veredito": "Canavial que não se renova hoje vira quebra de produtividade amanhã. A queda do crédito de renovação, sobretudo em São Paulo, merece atenção do setor e dos bancos.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito de custeio e renovação de canaviais na safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 10,
+    "porque": "R$ 650 milhões a menos em custeio e renovação de cana"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Crédito rural de fornecedores de cana"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados de julho a novembro de 2026, consultados em 26/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 9,
+    "porque": "Levantamento próprio por estado e programa"
+   }
+  },
+  "publico": {
+   "pontos": 8,
+   "eixos": {
+    "valor": 6,
+    "viral": 1,
+    "cristao": 1
+   },
+   "criterios": [
+    "Números concretos: -44% (3)",
+    "Documento primário: dados do BC (2)",
+    "Utilidade: renovação do canavial (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, crédito da cana por estado",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-28",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; não atribuímos a banco, usina ou governo"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Crédito da cana"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito rural para cana-de-açúcar",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "RenovAgro",
+    "São Paulo"
+   ],
+   "termos": [
+    "crédito cana-de-açúcar 2026",
+    "renovação canavial crédito RenovAgro",
+    "custeio cana queda"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Fornecedor de cana que precisa renovar o canavial pode buscar RenovAgro ou crédito com garantia de contrato com a usina",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Fornecedores de cana"
+  }
+ },
+ "descricao_seo": "Custeio da cana cai 19% e investimento no canavial 44% de julho a novembro; RenovAgro perde 64% e São Paulo 58%, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; nenhuma causa atribuída a banco, usina ou governo; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/credito-cana-de-acucar-custeio-cai-19-por-cento-investimento-44-renovagro-canavial-64-sao-paulo-58-sicor.jpg",
+  "credito": "George Inness, O velho moinho (1849), The Art Institute of Chicago",
+  "alt": "Pintura de George Inness: velho moinho à beira de um riacho, entre árvores grandes, com pessoas descansando na margem",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/9c2e39ad-fc3f-356e-cd98-db0038cfe8da/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/30701"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-28T02:33:44-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-28T02:33:44-03:00"
+}
