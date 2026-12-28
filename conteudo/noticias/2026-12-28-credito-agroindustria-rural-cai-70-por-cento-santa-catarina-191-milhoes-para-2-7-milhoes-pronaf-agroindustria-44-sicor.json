@@ -1,0 +1,173 @@
+{
+ "slug": "credito-agroindustria-rural-cai-70-por-cento-santa-catarina-191-milhoes-para-2-7-milhoes-pronaf-agroindustria-44-sicor",
+ "data": "2026-12-28",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Motivo de alerta",
+ "titulo": "Crédito rural para agroindústria cai 70%; em Santa Catarina, quase desaparece",
+ "lide": "O crédito rural de investimento em agroindústria caiu de R$ 337 milhões para R$ 100 milhões de julho a novembro de 2026, queda de 70,3% sobre o mesmo período de 2025, mostram dados do Banco Central levantados pelo portal. Em Santa Catarina, o valor passou de R$ 191 milhões para R$ 2,7 milhões.",
+ "por_que_importa": "A agroindústria na propriedade, como queijaria, fábrica de embutidos, polpa ou farinha, é o que agrega valor ao que a família produz. Menos crédito para montá-la significa vender mais matéria-prima barata e menos produto pronto.",
+ "numeros": [
+  [
+   "-44%",
+   "foi a queda do Pronaf para agroindústria, de R$ 136 milhões para R$ 76 milhões",
+   "Banco Central, Sicor"
+  ],
+  [
+   "1.563 para 1.035",
+   "foi a queda no número de contratos de investimento em agroindústria",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma, para os 26 estados e o Distrito Federal, as operações de investimento no item agroindústria registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. O crédito sem programa específico caiu de R$ 187 milhões para R$ 7,4 milhões, o que explica a maior parte da queda.",
+  "No Rio Grande do Sul, o investimento em agroindústria caiu de R$ 125 milhões para R$ 70 milhões. Os demais estados têm valores pequenos nesse item. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "O agricultor familiar que quer montar uma pequena agroindústria pode procurar a linha de agroindustrialização do Pronaf e a assistência técnica do estado, em Rondônia a Emater, para o projeto e a regularização sanitária.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O investimento em agroindústria caiu de R$ 337 milhões em julho a novembro de 2025 para R$ 100 milhões no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Agricultores familiares que querem agregar valor à produção",
+  "Cooperativas e técnicos de assistência"
+ ],
+ "nao_e_para": [
+  "Os dados não mostram quais tipos de agroindústria deixaram de ser financiados"
+ ],
+ "veredito": "Agroindústria familiar é o caminho para a família do campo ganhar mais com o que já produz. Um corte desse tamanho pede explicação e retomada, a começar pelo Pronaf.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito de investimento em agroindústria rural na safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 9,
+    "porque": "R$ 237 milhões a menos e 528 contratos a menos para agroindústria"
+   },
+   "afinidade": {
+    "pontos": 11,
+    "porque": "Agregação de valor na agricultura familiar"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados de julho a novembro de 2026, consultados em 26/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 9,
+    "porque": "Levantamento próprio por estado e programa"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Números concretos: -70% (3)",
+    "Documento primário: dados do BC (2)",
+    "Família no campo (2)",
+    "Utilidade: linha do Pronaf (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, investimento em agroindústria",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-28",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda em Santa Catarina; pode haver mudança de classificação dos itens no Sicor"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Investimento em agroindústria"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-credito-armazens-silos-cai-38-por-cento-brasil-programa-pca-57-trator-20-maquinas-julho-novembro-2026-sicor"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito para agroindústria rural",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "Santa Catarina"
+   ],
+   "termos": [
+    "crédito agroindústria familiar 2026",
+    "Pronaf agroindústria queda",
+    "financiamento agroindústria rural"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Agricultor familiar que quer montar agroindústria precisa de projeto, licença sanitária e linha de crédito adequada",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Agricultores familiares"
+  }
+ },
+ "descricao_seo": "Crédito rural para agroindústria cai 70% no país de julho a novembro; em Santa Catarina, de R$ 191 mi para R$ 2,7 mi, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a nota admite possível mudança de classificação; nenhuma causa atribuída a banco ou governo; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/credito-agroindustria-rural-cai-70-por-cento-santa-catarina-191-milhoes-para-2-7-milhoes-pronaf-agroindustria-44-sicor.jpg",
+  "credito": "Henri Rousseau, Serraria nos arredores de Paris (c. 1893-95), The Art Institute of Chicago",
+  "alt": "Pintura de Henri Rousseau: galpões brancos de uma pequena serraria entre árvores, com um caminho de terra em primeiro plano",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/3826e366-e82a-e853-12e4-b303a1618103/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/68433"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-28T02:35:16-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-28T02:35:16-03:00"
+}
