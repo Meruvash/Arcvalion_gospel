@@ -124,3 +124,26 @@ A diferença seria acaso em menos de 0,1% das vezes.
 **Por que falhamos:** a abertura "Você sabia que..." já entrega a resposta dentro da própria pergunta, e a frase seguinte fecha o resto ("A explicação está numa palavra: posse").
 **Como eles deixam no ar, trechos lidos:** aposta com prazo ("E até sábado eu provo", Fazendeiro Raiz 71; "antes do sol se pôr, é o senhor que vai vim pedir milho aqui", 33); desastre anunciado ("is about to lose a fortune over one dumb decision", Zelva 2); perigo sem saída à vista ("Go get help", Zelva 77); segredo que alguém ainda não sabe ("what she doesn't know is...", Jenny 15).
 **O que contradiz e limita:** "O irmão vendeu" e "O caseiro", os nossos melhores, também respondem na abertura: o tema sozinho já levou gente. São canais, idiomas e tamanhos diferentes; é comparação, não prova de causa. Os textos já tinham sido usados no teste 4, então este não é uma confirmação independente.
+
+## 8. A curva do nosso próprio canal (28/12/2026): primeira leitura
+13 vídeos com 60 ou mais visualizações, de 29/11 a 27/12 (11 com fala e menos de 90 s). Porcentagem sobre quem começou a assistir. Olhado sem previsão escrita: são pistas, a confirmar nos próximos.
+
+**A. O buraco fica entre 4 e 8 segundos.** Em 9 dos 11, a maior queda do vídeo está aí. É quando a primeira frase acaba. O lugar se repete em todos, então parte disso pode ser do próprio feed; o que muda é o tamanho:
+| O que vem depois da primeira frase | Pontos perdidos em 3 s |
+|---|---|
+| a história continua andando ("Um golpista fez você assinar um papel"; "seu boi foge e você pula a cerca") | 8 a 9 |
+| explicação ("A explicação está numa palavra: boa-fé"; "A explicação está...") | 18 e 23 |
+| cena de diálogo sem dizer quem é quem (três vídeos bíblicos de 01/12) | 40 a 42 |
+
+**B. Depois dos 10 s, a história segura e a explicação vaza.** De 10 a 50 s: "surdo", de 71% para 56% (15 pontos); "vizinho construiu na sua terra", de 71% para 25% (46 pontos). Os dois tinham os mesmos 71% aos 10 s. O "surdo" é o melhor contra vídeos do mesmo tamanho (0,76; o meio é 0,50).
+
+**C. "Eu sou o Dr. Pelicioni, advogado" espanta.** Nos três vídeos em que deu para medir, a saída dispara nessa hora:
+| | Perda por segundo antes | Durante a assinatura |
+|---|---|---|
+| toda terra que pisasse | 0,1 | 4,3 |
+| vizinho construiu | 0,9 | 3,2 |
+| surdo | 0,5 | 2,8 |
+
+**O que limita:** poucos vídeos, um canal, temas diferentes. O fim de qualquer vídeo perde gente. B compara só dois vídeos. "Surdo" segura mais e nem por isso teve mais visualização que "toda terra".
+
+**Não deu para testar ainda** a previsão da resposta (seção "A prova que falta"): ela pede 20 vídeos com curva. O plano grátis do Windsor só vê 30 dias, e os vídeos de novembro têm uma ou duas visualizações no período.

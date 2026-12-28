@@ -270,6 +270,15 @@ As porcentagens de 75% a 90% vêm do que os três criadores fazem, não de exper
 - **Não confirmado:** mais viradas e demorar para dar a resposta. As diferenças da primeira rodada podiam ser acaso.
 - Vídeo com gente falando: 66% contra 39% (achado não procurado). Detalhe: `pesquisa-retencao/TESTES.md`, 5 e 6.
 
+### O que a curva do nosso canal mostrou (28/12/2026, primeira leitura, 11 vídeos)
+Pistas nossas, ainda sem confirmação. Números em `pesquisa-retencao/TESTES.md`, 8.
+| O que fazer | Por quê |
+|---|---|
+| **Entre 4 e 8 s, algo novo acontece na história.** Nunca "a explicação está numa palavra" | é onde mais gente sai em 9 de 11 vídeos; explicação perde 18 a 23 pontos, ação perde 8 a 9 |
+| **Dizer logo quem é a pessoa e o que ela pode perder** | diálogo solto, sem saber quem fala, perdeu 40 pontos |
+| **História até o fim, no lugar de explicação** | de 10 a 50 s, "surdo" perdeu 15 pontos e "vizinho construiu", 46 |
+| **Sem "Eu sou o Dr. Pelicioni, advogado" falado no fim** | a saída acelera nessa hora nos 3 vídeos medidos; nome e contato ficam no perfil, na descrição e na tela |
+
 ### Mitos que não entram
 "Atenção de 8 segundos do peixinho" (ninguém achou a pesquisa); efeito Zeigarnik (metanálise de 2025 não o confirmou); "quanto mais mistério, melhor"; "corte a cada 3 segundos segura"; barra de progresso na tela; gancho no fim para a pessoa voltar (experimento sem efeito); molde de três atos (sem relação com nota).
 
@@ -277,7 +286,7 @@ As porcentagens de 75% a 90% vêm do que os três criadores fazem, não de exper
 Prometer e não entregar. O YouTube mede satisfação, e o Dr. Pelicioni vende confiança.
 
 ### Como provar
-**A retenção vem por API, não por foto** (editor, 26/12/2026): `canal/LIGAR_CANAL.md`. O programa roda na conta dele, grava `dados.json` no Drive e eu leio de lá, com a frase dita em cada saída. A medida mais útil é `stoppedWatching`, o ponto em que as pessoas foram embora.
+**A retenção vem por API, não por foto** (editor, 26/12/2026). **Ligada desde 28/12/2026 pelo Windsor.ai:** `python3 tools/video/canal/windsor.py`. A reserva é o programa de `canal/LIGAR_CANAL.md`. O programa roda na conta dele, grava `dados.json` no Drive e eu leio de lá, com a frase dita em cada saída. A medida mais útil é `stoppedWatching`, o ponto em que as pessoas foram embora.
 
 A previsão está escrita em `pesquisa-retencao/TESTES.md`: a curva deve cair mais rápido logo depois da resposta. Dá para conferir nos vídeos que já postamos, sem produzir nada.
 
