@@ -1,0 +1,2 @@
+Use your built-in image generation tool exactly ONCE to create ONE LANDSCAPE image (3:2, 1536x1024), then copy it to the given file name in the current directory. Do not call any API with a key, do not write drawing scripts.
+STYLE: rich hand-painted gouache animation background, no black outlines, vivid warm colours, soft light from the left, painterly texture, clear depth, open ground in the lower part where characters will stand. No people, no animals in the foreground, no text, no letters.

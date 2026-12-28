@@ -1,0 +1,181 @@
+[
+ {
+  "id": 1,
+  "quem": "vilao",
+  "texto": "Ô, caseiro! Anda! Abre essa porteira!",
+  "tom": "[shouting, impatient]"
+ },
+ {
+  "id": 2,
+  "quem": "narrador",
+  "texto": "Só que você não é o caseiro. Você é o dono."
+ },
+ {
+  "id": 3,
+  "quem": "vilao",
+  "texto": "Sexta-feira essa fazenda vai a leilão. E o bobo do dono nem sabe!",
+  "tom": "[gloating, laughing]"
+ },
+ {
+  "id": 4,
+  "quem": "narrador",
+  "texto": "Você fecha a boca. E abre a porteira."
+ },
+ {
+  "id": 5,
+  "quem": "vilao",
+  "texto": "Ele me deve uma parcela do trator. Veio pagar três vezes. Mandei dizer que eu não estava!",
+  "tom": "[bragging, amused]"
+ },
+ {
+  "id": 6,
+  "quem": "vilao",
+  "texto": "Essa caminhonete? Peguei fiado. Só pago quando a fazenda for minha.",
+  "tom": "[smug]"
+ },
+ {
+  "id": 7,
+  "quem": "narrador",
+  "texto": "Ele entra na sua casa de bota suja. E aponta pra sua mãe."
+ },
+ {
+  "id": 8,
+  "quem": "vilao",
+  "texto": "E essa velha? Sai junto com os móveis.",
+  "tom": "[contemptuous]"
+ },
+ {
+  "id": 9,
+  "quem": "narrador",
+  "texto": "Sua mãe não responde. Só serve um café pra ele. Com sal."
+ },
+ {
+  "id": 10,
+  "quem": "vilao",
+  "texto": "Que café horrível! Você, caseiro, pode ficar. Pela metade do salário.",
+  "tom": "[disgusted, then condescending]"
+ },
+ {
+  "id": 11,
+  "quem": "narrador",
+  "texto": "Você corre pro leiloeiro."
+ },
+ {
+  "id": 12,
+  "quem": "voce",
+  "texto": "Eu sou o dono! Ninguém me avisou!",
+  "tom": "[desperate, indignant]"
+ },
+ {
+  "id": 13,
+  "quem": "leiloeiro",
+  "texto": "Avisaram, sim. Olha a sua assinatura.",
+  "tom": "[bored]"
+ },
+ {
+  "id": 14,
+  "quem": "voce",
+  "texto": "Essa letra não é minha!",
+  "tom": "[indignant]"
+ },
+ {
+  "id": 15,
+  "quem": "leiloeiro",
+  "texto": "Então prova.",
+  "tom": "[dry, bored]"
+ },
+ {
+  "id": 16,
+  "quem": "narrador",
+  "texto": "Aí o Dr. Pelicioni faz uma pergunta estranha."
+ },
+ {
+  "id": 17,
+  "quem": "editor",
+  "texto": "O emprego de caseiro ainda está de pé?"
+ },
+ {
+  "id": 18,
+  "quem": "narrador",
+  "texto": "Quinta. Você escreve pra ele: Aceito. Mas o que eu falo pro dono? E ele responde com um áudio."
+ },
+ {
+  "id": 19,
+  "quem": "narrador",
+  "texto": "Sexta. O martelo já está no alto."
+ },
+ {
+  "id": 20,
+  "quem": "editor",
+  "texto": "O dono foi avisado?"
+ },
+ {
+  "id": 21,
+  "quem": "vilao",
+  "texto": "Foi! Ele até assinou!",
+  "tom": "[loud, confident]"
+ },
+ {
+  "id": 22,
+  "quem": "narrador",
+  "texto": "Aí ele encosta o celular no microfone."
+ },
+ {
+  "id": 23,
+  "quem": "vilao",
+  "texto": "Não conta nada pro dono, caseiro! Se ele souber desse leilão, eu tô perdido!",
+  "tom": "[whispering urgently, nervous]"
+ },
+ {
+  "id": 24,
+  "quem": "vilao",
+  "texto": "Isso aí eu mandei pro caseiro!",
+  "tom": "[panicked]"
+ },
+ {
+  "id": 25,
+  "quem": "voce",
+  "texto": "Não. Mandou pro dono.",
+  "tom": "[calm, firm]"
+ },
+ {
+  "id": 26,
+  "quem": "leiloeiro",
+  "texto": "Escondido do dono, e com assinatura falsa? Eu não vendo.",
+  "tom": "[outraged, serious]"
+ },
+ {
+  "id": 27,
+  "quem": "vilao",
+  "texto": "E por que você não falou?!",
+  "tom": "[whiny, desperate]"
+ },
+ {
+  "id": 28,
+  "quem": "voce",
+  "texto": "O senhor não perguntou.",
+  "tom": "[calm, dry]"
+ },
+ {
+  "id": 29,
+  "quem": "narrador",
+  "texto": "Você paga a sua parcela. E a loja vem buscar a caminhonete dele."
+ },
+ {
+  "id": 30,
+  "quem": "narrador",
+  "texto": "No fim da tarde, ele volta. A pé."
+ },
+ {
+  "id": 31,
+  "quem": "vilao",
+  "texto": "Aquela vaga de caseiro... ainda tem?",
+  "tom": "[humble, embarrassed]"
+ },
+ {
+  "id": 32,
+  "quem": "mae",
+  "texto": "Tem. Ô, caseiro! Fecha a porteira!",
+  "tom": "[amused, then shouting]"
+ }
+]

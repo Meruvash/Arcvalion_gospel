@@ -82,7 +82,7 @@
    "origem": "R5 da base: primeiro ele tenta sozinho"
   },
   {
-   "quem": "VOCÊ",
+   "quem": "PRODUTOR",
    "fala": "Eu sou o dono! Ninguém me avisou!",
    "imagem": "Do outro lado do balcão, o leiloeiro nem levanta os olhos.",
    "muda": "agora vai",
@@ -96,7 +96,7 @@
    "origem": "Desmontando: \"mas\", e o conserto cai"
   },
   {
-   "quem": "VOCÊ",
+   "quem": "PRODUTOR",
    "fala": "Essa letra não é minha!",
    "imagem": "Você escreve o seu nome ao lado, em letra de forma, tremendo de raiva.",
    "muda": "é falsa",
@@ -153,7 +153,7 @@
   },
   {
    "quem": "NARRADOR",
-   "fala": "O Dr. Pelicioni encosta o celular no microfone.",
+   "fala": "Aí ele encosta o celular no microfone.",
    "imagem": "O dedo dele no botão.",
    "muda": "o áudio vai tocar",
    "origem": "Z03: abre-se a garrafa"
@@ -173,7 +173,7 @@
    "origem": "Chuck: a desculpa piora a mentira"
   },
   {
-   "quem": "VOCÊ",
+   "quem": "PRODUTOR",
    "fala": "Não. Mandou pro dono.",
    "imagem": "Você tira o chapéu. Agora ele reconhece o retrato da placa: o mesmo rosto.",
    "muda": "ele cai",
@@ -194,7 +194,7 @@
    "origem": "Chuck: a última desculpa"
   },
   {
-   "quem": "VOCÊ",
+   "quem": "PRODUTOR",
    "fala": "O senhor não perguntou.",
    "imagem": "Silêncio. Alguém ri no fundo.",
    "muda": "a resposta",
@@ -261,7 +261,7 @@
    "prova": "Tem. Ô, caseiro! Fecha a porteira!"
   },
   "R11": {
-   "prova": "O Dr. Pelicioni encosta o celular no microfone."
+   "prova": "Aí ele encosta o celular no microfone."
   },
   "R12": {
    "prova": "Só pago quando a fazenda for minha."

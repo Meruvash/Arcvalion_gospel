@@ -513,6 +513,10 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 - Se o que vale em inglês, em canal grande, vale para 296 inscritos.
 - Os canais estudados deram certo. Quem fez igual e fracassou não aparece.
 
+**Roteiro aprovado pelo editor (28/12/2026):** "O caseiro era o dono", "a melhor coisa que você me entregou até agora". O que ele tem que os reprovados não tinham: um segredo que só o público sabe, do começo ao fim; vilão que se entrega falando; a mãe, de quem se gosta; e a primeira fala voltando ao contrário no fim. Gosto dele, ainda não retenção.
+**Mais canais para testar** (ideia do editor, 28/12): ajuda a ter mais testes, mas canal novo começa do zero e o mesmo vídeo já variou quase 4 vezes ao ser repostado (Jenny). O mesmo vídeo em vários canais corre o risco de ser tratado como repetido. Proposta: começar por um canal só de agro, com vídeos diferentes. Nome e marca são decisão dele.
+**Personagens:** o Dr. Pelicioni é o editor. O dono da fazenda se chama PRODUTOR nos roteiros e nas mensagens; "você" é só o público, na narração (bronca dele, 28/12).
+
 **Decisões em aberto, do editor:** "Um real": refazer a ideia ou guardar; cenário rico ou simples; canal novo ou o atual; voz gravada ou clonada; conta no Metricool; os 22 agentes; adotar ou não o formato das novelinhas (seção 6B).
 
 ---

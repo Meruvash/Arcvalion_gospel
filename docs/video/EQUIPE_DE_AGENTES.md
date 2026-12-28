@@ -70,6 +70,14 @@ Conclusão: a equipe não encurtou a produção. O gargalo é o render, que usa 
 | Render final, 1.542 quadros, 4 falas em paralelo (1,9 s por quadro) | 49 min |
 | **Liberação até o vídeo final** | **88 min** (surdo: 107 min, mais 78 de correção) |
 
+### O caseiro era o dono (28/12/2026), sem equipe na produção e com 6 leitores na auditoria
+| Etapa | Tempo |
+|---|---|
+| Aprovação até a primeira versão inteira | cerca de 45 min |
+| Auditoria e consertos, duas voltas | cerca de 15 min |
+
+O palco em camadas (`tools/video/palco/em-pe/`) tirou o render do caminho: o gargalo virou o desenho e a voz.
+
 **O que funcionou e fica:** 2 desenhistas, 2 animadores e 2 auditores; cenário e tempos prontos antes de soltar os animadores; auditoria na prévia pequena; render das cenas aprovadas enquanto as outras são consertadas.
 
 ## Auditoria de coerência entre quadros (pedido do editor, 24/12/2026)
