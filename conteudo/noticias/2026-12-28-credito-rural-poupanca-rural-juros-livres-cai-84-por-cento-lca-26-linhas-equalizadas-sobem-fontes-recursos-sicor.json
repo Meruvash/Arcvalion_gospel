@@ -1,0 +1,173 @@
+{
+ "slug": "credito-rural-poupanca-rural-juros-livres-cai-84-por-cento-lca-26-linhas-equalizadas-sobem-fontes-recursos-sicor",
+ "data": "2026-12-28",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Motivo de alerta",
+ "titulo": "Crédito rural com poupança a juro livre despenca 84%; linhas com juro subsidiado crescem",
+ "lide": "O crédito rural feito com recursos da poupança rural a juros livres caiu de R$ 23,2 bilhões para R$ 3,7 bilhões de julho a novembro de 2026, queda de 84,1%, e o da LCA a juros livres, 25,7%, mostram dados do Banco Central levantados pelo portal. As mesmas fontes, nas linhas com juro equalizado pelo Tesouro, cresceram.",
+ "por_que_importa": "A maior parte da queda do crédito rural nesta safra veio do dinheiro a juro de mercado, que os bancos emprestam sem subsídio: cerca de R$ 28 bilhões dos R$ 35 bilhões a menos. Quem dependia desse dinheiro ficou mais exposto.",
+ "numeros": [
+  [
+   "+10,1%",
+   "foi a alta da poupança rural com juro equalizado, de R$ 10 bilhões para R$ 11 bilhões",
+   "Banco Central, Sicor"
+  ],
+  [
+   "14,4 mil para 3 mil",
+   "foi a queda no número de contratos com poupança rural a juros livres",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma as operações de crédito rural por fonte de recursos registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais, incluindo custeio, investimento, comercialização e industrialização. Na poupança rural a juros livres, o custeio caiu de R$ 12,8 bilhões para R$ 1,9 bilhão, e a comercialização, de R$ 9,8 bilhões para R$ 1,3 bilhão.",
+  "A LCA com juro equalizado subiu de R$ 25,4 bilhões para R$ 27 bilhões. Os recursos obrigatórios, que os bancos são obrigados a destinar ao crédito rural, caíram 26,2%, para R$ 32,2 bilhões. No total, o crédito rural passou de R$ 168,9 bilhões para R$ 133,4 bilhões. Os números do Sicor podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "Com menos dinheiro a juro de mercado, o produtor deve verificar primeiro se se enquadra nas linhas com juro controlado, como Pronaf, Pronamp e as equalizadas do Plano Safra, e comparar o custo efetivo antes de aceitar crédito livre ou de revenda.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O crédito rural com poupança rural a juros livres caiu de R$ 23,2 bilhões em julho a novembro de 2025 para R$ 3,7 bilhões no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/FonteRecursos"
+  }
+ ],
+ "para_quem": [
+  "Médios e grandes produtores",
+  "Bancos e cooperativas do crédito rural"
+ ],
+ "nao_e_para": [
+  "Os dados não mostram o crédito fora do sistema oficial, como CPR com revendas"
+ ],
+ "veredito": "Quando o dinheiro de mercado seca, o subsídio vira a única porta, e ela é estreita. O dado mostra que o aperto desta safra se concentrou no crédito sem subsídio, e é aí que bancos e governo precisam buscar saída.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural por fonte de recursos",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/FonteRecursos",
+   "data": "28/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "28/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 56,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Queda do crédito rural a juro de mercado na safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/FonteRecursos"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "R$ 19,5 bilhões a menos de poupança rural a juros livres"
+   },
+   "afinidade": {
+    "pontos": 12,
+    "porque": "Custo e acesso ao crédito rural"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados de julho a novembro de 2026, consultados em 28/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Levantamento próprio por fonte de recursos"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 1
+   },
+   "criterios": [
+    "Números concretos: -84% (3)",
+    "Documento primário: dados do BC (2)",
+    "Utilidade: onde buscar crédito (2)",
+    "Bolso: custo do dinheiro (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, crédito rural por fonte de recursos",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-28",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 na base de fontes de recursos do Sicor",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; não atribuímos a juros, banco ou governo"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Fontes de recursos"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-28-fno-fundo-constitucional-norte-credito-rural-cai-37-por-cento-investimento-metade-fne-nordeste-sobe-22-sicor"
+  },
+  "seo": {
+   "intencao": "saber por que caiu o crédito rural na safra 2026/27",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "poupança rural",
+    "LCA"
+   ],
+   "termos": [
+    "poupança rural crédito queda 2026",
+    "LCA crédito rural queda",
+    "crédito rural juro livre safra 2026/27"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor sem crédito a juro controlado que tomou crédito livre caro pode precisar renegociar",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Médios e grandes produtores"
+  }
+ },
+ "descricao_seo": "Crédito rural com poupança a juros livres cai 84% de julho a novembro, e o com LCA livre 26%; linhas equalizadas crescem, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; nenhuma causa atribuída a banco ou governo; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/credito-rural-poupanca-rural-juros-livres-cai-84-por-cento-lca-26-linhas-equalizadas-sobem-fontes-recursos-sicor.jpg",
+  "credito": "Paulus Potter, Duas vacas e um touro jovem junto a uma cerca no pasto (1647), The Art Institute of Chicago",
+  "alt": "Pintura de Paulus Potter: duas vacas e um touro jovem deitado num pasto, junto a uma cerca, sob céu com nuvens",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/5de78980-17d7-8fb5-83de-7b2ae4e997f2/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/146953"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-28T02:41:41-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-28T02:41:41-03:00"
+}
