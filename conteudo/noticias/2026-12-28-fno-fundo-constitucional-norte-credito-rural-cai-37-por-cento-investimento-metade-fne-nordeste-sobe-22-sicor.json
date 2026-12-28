@@ -1,0 +1,175 @@
+{
+ "slug": "fno-fundo-constitucional-norte-credito-rural-cai-37-por-cento-investimento-metade-fne-nordeste-sobe-22-sicor",
+ "data": "2026-12-28",
+ "categoria": "chamada-agro",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Motivo de alerta",
+ "titulo": "Crédito rural do Fundo do Norte cai 37%; investimento pelo FNO cai pela metade",
+ "lide": "O crédito rural com recursos do Fundo Constitucional de Financiamento do Norte (FNO), fundo de juros subsidiados para a produção na região, que inclui Rondônia, caiu de R$ 3,88 bilhões para R$ 2,46 bilhões de julho a novembro de 2026, queda de 36,6%, mostram dados do Banco Central levantados pelo portal. O fundo do Nordeste cresceu 22%.",
+ "por_que_importa": "O FNO é o dinheiro de longo prazo e juro baixo pensado para o Norte. Quando ele encolhe, o produtor da região perde a principal alternativa ao crédito caro, justamente onde o custeio já caiu mais que no resto do país.",
+ "numeros": [
+  [
+   "-50%",
+   "foi a queda do investimento rural com recursos do FNO, de R$ 1,72 bilhão para R$ 860 milhões",
+   "Banco Central, Sicor"
+  ],
+  [
+   "+22%",
+   "foi a alta do FNE, o fundo do Nordeste, de R$ 8,37 bilhões para R$ 10,21 bilhões",
+   "Banco Central, Sicor"
+  ]
+ ],
+ "corpo": [
+  "O levantamento soma as operações de crédito rural por fonte de recursos registradas no Sicor, o sistema do crédito rural do Banco Central, de julho a novembro de cada ano, em valores nominais. No FNO, o custeio caiu de R$ 2,15 bilhões para R$ 1,59 bilhão, e os contratos, de 31,8 mil para 27,3 mil. O FCO, do Centro-Oeste, recuou 6,1%.",
+  "No país, o crédito rural somado de custeio, investimento, comercialização e industrialização caiu de R$ 168,9 bilhões para R$ 133,4 bilhões. A base de fontes de recursos do Sicor é nacional e não separa os valores por estado. Os números podem ser revistos pelo Banco Central."
+ ],
+ "no_brasil": "O produtor de Rondônia que procura crédito do FNO deve buscar o Banco da Amazônia, operador do fundo, e outros bancos que repassam seus recursos, com projeto técnico e documentação em dia. Vale comparar a taxa com as linhas do Plano Safra.",
+ "critica": [
+  {
+   "fonte": "Banco Central, dados do Sicor",
+   "texto": "O crédito rural com recursos do FNO caiu de R$ 3,88 bilhões em julho a novembro de 2025 para R$ 2,46 bilhões no mesmo período de 2026.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/FonteRecursos"
+  }
+ ],
+ "para_quem": [
+  "Produtores rurais do Norte, inclusive de Rondônia",
+  "Banco da Amazônia e cooperativas de crédito da região"
+ ],
+ "nao_e_para": [
+  "Os dados não mostram a causa da queda nem a fatia de Rondônia"
+ ],
+ "veredito": "Um fundo criado para reduzir a desigualdade regional não pode encolher justamente no Norte enquanto cresce em outra região. O FNO precisa chegar ao produtor da Amazônia, e a explicação para essa queda tem de vir a público.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural por fonte de recursos",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/FonteRecursos",
+   "data": "28/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "26/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 58,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Queda do crédito rural do fundo constitucional do Norte na safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/FonteRecursos"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "R$ 1,4 bilhão a menos do fundo do Norte para produtores da região"
+   },
+   "afinidade": {
+    "pontos": 15,
+    "porque": "FNO, fundo de crédito subsidiado para o Norte, onde está Rondônia"
+   },
+   "atualidade": {
+    "pontos": 9,
+    "porque": "Dados de julho a novembro de 2026, consultados em 28/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos oficiais do Banco Central, agregados pelo portal"
+   },
+   "originalidade": {
+    "pontos": 9,
+    "porque": "Levantamento próprio por fonte de recursos"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 3
+   },
+   "criterios": [
+    "Perto de casa: fundo do Norte (3)",
+    "Números concretos: -37% (2)",
+    "Documento primário: dados do BC (2)",
+    "Justiça regional (2)",
+    "Utilidade: onde buscar o FNO (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, crédito rural por fonte de recursos",
+  "nucleo": "B - Rondônia",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-28",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 na base de fontes de recursos do Sicor",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "valores do FNO por estado e causa da queda"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "FNO"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-27-custeio-credito-rural-por-regiao-norte-cai-37-por-cento-centro-oeste-36-sul-7-rondonia-38-goias-mato-grosso-sicor"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito do FNO para o produtor do Norte",
+   "entidades": [
+    "FNO",
+    "FNE",
+    "Banco da Amazônia",
+    "Banco Central",
+    "Sicor"
+   ],
+   "termos": [
+    "FNO crédito rural queda 2026",
+    "Fundo Constitucional do Norte Rondônia",
+    "crédito Banco da Amazônia produtor"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor do Norte que teve crédito do FNO negado pode buscar outra linha ou contestar a análise com o projeto em mãos",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Produtores rurais do Norte"
+  }
+ },
+ "descricao_seo": "Crédito rural do FNO, fundo do Norte, cai 37% de julho a novembro, e o investimento pela metade; FNE, do Nordeste, sobe 22%, mostram dados do BC.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "soma dos dados abertos do Sicor, organização dos números e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; nenhuma causa atribuída ao Banco da Amazônia ou ao governo; o Banco da Amazônia aparece só como operador do fundo; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/fno-fundo-constitucional-norte-credito-rural-cai-37-por-cento-investimento-metade-fne-nordeste-sobe-22-sicor.jpg",
+  "credito": "Claude Monet, O rio Petite Creuse (1889), The Art Institute of Chicago",
+  "alt": "Pintura de Claude Monet: rio estreito correndo entre morros cobertos de vegetação, com uma árvore pequena na margem",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/ec1f6262-09c2-8f7e-baa9-9c0b267337ff/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/81546"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-28T02:39:51-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-28T02:39:51-03:00"
+}
