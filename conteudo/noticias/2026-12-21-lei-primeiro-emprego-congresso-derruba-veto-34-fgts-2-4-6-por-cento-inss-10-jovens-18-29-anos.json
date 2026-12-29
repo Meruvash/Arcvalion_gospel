@@ -6,7 +6,7 @@
  "manchete": false,
  "opiniao_forte": false,
  "selo": "Boa notícia",
- "titulo": "Congresso derruba veto e cria Lei do Primeiro Emprego com FGTS e INSS menores para jovens",
+ "titulo": "Lei do Primeiro Emprego entra em vigor com FGTS e INSS menores para jovens",
  "lide": "O Congresso derrubou na quinta-feira (17) o veto total ao PL 5.228/2019, que vira a Lei do Primeiro Emprego. Quem contratar jovem de 18 a 29 anos no primeiro emprego vai recolher FGTS de 2% a 6%, em vez de 8%, e contribuição previdenciária de 10%, em vez de 20%, informou a Agência Câmara.",
  "por_que_importa": "Sem experiência, o jovem não é contratado; sem contrato, não ganha experiência. A lei barateia essa primeira vaga e exige que o jovem esteja estudando ou volte para a escola, o que liga trabalho e formação.",
  "numeros": [
@@ -30,7 +30,7 @@
   "Para ser contratado nessas regras, o jovem precisa ter concluído ou estar matriculado em curso superior, de educação profissional ou de educação de jovens e adultos. Quem estiver fora da escola terá dois meses para apresentar a matrícula ao empregador. A indenização na demissão sem justa causa segue a legislação.",
   "O texto retoma as regras da Carteira Verde e Amarela, da MP 905/2019, que perdeu a vigência. O texto prevê 44 horas semanais, mas terá de se adaptar à PEC da escala 5x2, informou a Agência Câmara. A lei vai à promulgação."
  ],
- "no_brasil": "A regra só vale depois da promulgação e da publicação no Diário Oficial. Até lá, as contratações seguem a CLT comum. O empregador interessado deve acompanhar a publicação e conferir a matrícula escolar do jovem antes de assinar o contrato.",
+ "no_brasil": "Atualização (29/12): a Lei 15.601/2026 foi promulgada pelo presidente do Senado, Davi Alcolumbre, e entrou em vigor nesta terça-feira (29), com a publicação no Diário Oficial, informou a Agência Senado. O empregador deve conferir a matrícula escolar do jovem antes de assinar o contrato.",
  "critica": [
   {
    "fonte": "Adriana Ventura (Novo-SP), relatora, à Agência Câmara",
@@ -65,6 +65,12 @@
    "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=VET&numero=34&ano=2026",
    "data": "18/12/2026",
    "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Senado: Promulgada lei que institui contrato de primeiro emprego",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/promulgada-lei-que-institui-contrato-de-primeiro-emprego",
+   "data": "29/12/2026",
+   "tipo": "oficial"
   }
  ],
  "crivo": {
@@ -176,8 +182,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-21T02:28:11-03:00",
+  "data": "2026-12-29T14:47:18-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-21T02:28:11-03:00"
+ "publicado_em": "2026-12-21T02:28:11-03:00",
+ "atualizado_em": "2026-12-29T14:47:18-03:00"
 }
