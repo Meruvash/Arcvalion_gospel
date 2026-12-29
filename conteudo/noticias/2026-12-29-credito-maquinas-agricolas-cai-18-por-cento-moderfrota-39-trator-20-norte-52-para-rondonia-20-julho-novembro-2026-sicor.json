@@ -1,0 +1,180 @@
+{
+ "slug": "credito-maquinas-agricolas-cai-18-por-cento-moderfrota-39-trator-20-norte-52-para-rondonia-20-julho-novembro-2026-sicor",
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Crédito para tratores e colheitadeiras cai 18% no país; Moderfrota recua 39%",
+ "lide": "O crédito rural de investimento em tratores, colheitadeiras, máquinas e implementos somou R$ 8,7 bilhões de julho a novembro de 2026, ante R$ 10,6 bilhões no mesmo período de 2025, queda de 18%, segundo somas do portal nos dados abertos do Banco Central. No Moderfrota, a queda foi de 39%.",
+ "por_que_importa": "Máquina financiada hoje é a produtividade das próximas safras. Quando o crédito para trator e colheitadeira encolhe, o produtor adia a troca da frota e segue com equipamento mais velho. A maior queda foi no Norte, que perdeu mais da metade do valor.",
+ "numeros": [
+  [
+   "R$ 3,5 bi",
+   "financiados em tratores de julho a novembro de 2026, ante R$ 4,3 bi em 2025 (−20%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "R$ 1,5 bi",
+   "no Moderfrota, ante R$ 2,4 bi em 2025 (−39%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "−52%",
+   "foi a queda no Norte: de R$ 655 mi para R$ 316 mi",
+   "Banco Central (Sicor)"
+  ]
+ ],
+ "corpo": [
+  "Os contratos caíram de 54.831 para 42.957. Por item, máquinas e implementos foram de R$ 4,1 bilhões para R$ 3,3 bilhões (−21%) e colheitadeiras, de R$ 2,1 bilhões para R$ 1,9 bilhão (−10%). No Pronaf, o valor para máquinas caiu 23%, de R$ 3,7 bilhões para R$ 2,8 bilhões. Nas operações fora de programa, a queda foi de só 1,5%.",
+  "Entre os estados, o Rio Grande do Sul caiu 20% e o Paraná, 13%; Mato Grosso ficou estável (−2%). No Norte, o Pará recuou 62% e o Tocantins, 54%. Em Rondônia, o crédito para máquinas foi de R$ 106 milhões para R$ 85 milhões (−20%), mas o número de contratos subiu de 346 para 379. Os dados não dizem por que o volume caiu."
+ ],
+ "no_brasil": "O levantamento soma, estado por estado, os registros mensais de emissão de julho a novembro de 2025 e de 2026 nas linhas de investimento em trator, máquinas e implementos e colheitadeiras do Sicor. Os valores são nominais, sem correção pela inflação.",
+ "critica": [
+  {
+   "fonte": "Banco Central do Brasil (Sicor)",
+   "texto": "Os dados abertos registram valor e quantidade de contratos de investimento por produto financiado, estado e programa, mês a mês.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Produtores que planejam trocar trator ou colheitadeira no Plano Safra 2026/27, que vai até 30 de junho de 2027",
+  "Cooperativas e revendas de máquinas"
+ ],
+ "nao_e_para": [
+  "Os dados de dezembro ainda não foram somados",
+  "O levantamento não mostra a causa da queda nem a situação de cada banco"
+ ],
+ "veredito": "Os números pedem atenção do governo e dos bancos: frota envelhecida custa safra. Para o produtor, o conselho é levar o orçamento da máquina ao banco cedo e comparar Moderfrota, Pronaf e linhas livres antes de fechar, olhando o custo total de cada uma.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "29/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "29/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 53,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para máquinas agrícolas no Plano Safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil (Sicor)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "R$ 1,9 bilhão a menos em crédito para máquinas em cinco meses, em todas as regiões"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Produtores do Norte e de Rondônia acompanham o crédito para mecanização"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados de emissão até novembro de 2026 no Sicor"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados estado por estado"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Levantamento próprio por programa e por estado, sem cobertura equivalente"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: Banco Central (2)",
+    "Agro e crédito rural (3)",
+    "Perto de casa: Rondônia e Norte (2)",
+    "Utilidade: o que levar ao banco (2)",
+    "Levantamento próprio (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, investimento em máquinas agrícolas",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-29",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; pode haver mudança de classificação dos itens no Sicor"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Investimento em máquinas"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-credito-armazens-silos-cai-38-por-cento-brasil-programa-pca-57-trator-20-maquinas-julho-novembro-2026-sicor"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito para trator e máquinas agrícolas",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Moderfrota",
+    "Pronaf"
+   ],
+   "termos": [
+    "crédito trator 2026",
+    "Moderfrota queda",
+    "financiamento máquinas agrícolas Plano Safra"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor que precisa renovar a frota busca linha com juros controlados e esbarra em recursos menores",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Produtores e cooperativas que financiam máquinas"
+  }
+ },
+ "descricao_seo": "Crédito rural para tratores, colheitadeiras e máquinas cai 18% de julho a novembro de 2026; Moderfrota recua 39% e o Norte, 52%, mostram dados do BC.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a nota diz que os dados não mostram a causa; nenhum banco ou gestor acusado; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "status": "publicado",
+ "manchete": false,
+ "data": "2026-12-29",
+ "categoria": "chamada-agro",
+ "estudos": [],
+ "jogos": [],
+ "imagem": {
+  "arquivo": "capas/credito-maquinas-agricolas-cai-18-por-cento-moderfrota-39-trator-20-norte-52-para-rondonia-20-julho-novembro-2026-sicor.jpg",
+  "credito": "Paul Sérusier, A colheita do trigo-sarraceno (1899), The Art Institute of Chicago",
+  "alt": "Pintura de Paul Sérusier: camponesa de preto colhe trigo-sarraceno de folhas vermelhas num campo em encosta, com ciprestes e colinas ao fundo",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/47634d3f-1ac9-4631-b9ea-5c40fda489be/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/235046"
+ },
+ "ia": {
+  "usada": true,
+  "uso": "somas dos dados abertos do Banco Central, organização dos fatos e primeira versão do texto"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-29T02:31:00-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-29T02:31:00-03:00"
+}
