@@ -1,0 +1,179 @@
+{
+ "slug": "credito-florestas-plantadas-eucalipto-cai-47-por-cento-pinus-91-minas-50-renovagro-28-julho-novembro-2026-sicor",
+ "opiniao_forte": false,
+ "selo": "Informativo",
+ "titulo": "Crédito rural para plantar eucalipto cai 47% e o de pinus, 91%, mostram dados do BC",
+ "lide": "O crédito rural de investimento para florestas plantadas de eucalipto e pinus somou R$ 140 milhões de julho a novembro de 2026, ante R$ 488 milhões no mesmo período de 2025, segundo somas do portal nos dados abertos do Banco Central. Sem uma única operação de R$ 250 milhões no Rio de Janeiro em 2025, a queda é de 43%.",
+ "por_que_importa": "Floresta plantada é renda de longo prazo para a propriedade: madeira, lenha para secador e reserva de valor. O crédito para esse investimento encolheu em Minas e no Mato Grosso do Sul, enquanto Paraná e Santa Catarina mantiveram o ritmo.",
+ "numeros": [
+  [
+   "R$ 118 mi",
+   "financiados para eucalipto de julho a novembro de 2026, ante R$ 223 mi em 2025 (−47%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "R$ 23 mi",
+   "para pinus, ante R$ 265 mi em 2025 (−91%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "R$ 87 mi",
+   "pelo RenovAgro, ante R$ 121 mi em 2025 (−28%)",
+   "Banco Central (Sicor)"
+  ]
+ ],
+ "corpo": [
+  "Os contratos caíram de 405 para 294. A maior parte da queda veio das operações fora de programa, de R$ 341 milhões para R$ 31 milhões; em 2025, uma única operação de R$ 250 milhões no Rio de Janeiro respondeu por boa parte desse valor. No Pronaf, o valor ficou estável, perto de R$ 17 milhões.",
+  "Minas Gerais, o estado com mais contratos, foi de R$ 119 milhões para R$ 59 milhões (−50%), e o Mato Grosso do Sul, de R$ 69 milhões para R$ 10 milhões (−86%). O Paraná subiu 9%, para R$ 20 milhões, e Santa Catarina também 9%, para R$ 11 milhões. Os dados não dizem por que o volume caiu."
+ ],
+ "no_brasil": "O levantamento soma, estado por estado, os registros mensais de emissão de julho a novembro de 2025 e de 2026 nas linhas de investimento em eucalipto e pinus do Sicor. Os valores são nominais, sem correção pela inflação, e uma operação grande pode mudar o total de um ano.",
+ "critica": [
+  {
+   "fonte": "Banco Central do Brasil (Sicor)",
+   "texto": "Os dados abertos registram valor e quantidade de contratos de investimento por produto financiado, estado e programa, mês a mês.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Produtores que pensam em plantar eucalipto ou pinus no Plano Safra 2026/27, que vai até 30 de junho de 2027",
+  "Técnicos de assistência e cooperativas florestais"
+ ],
+ "nao_e_para": [
+  "Os dados de dezembro ainda não foram somados",
+  "O levantamento não mostra a causa da queda nem a situação de cada banco"
+ ],
+ "veredito": "Plantar árvore é decisão de anos, e crédito é o que torna esse prazo possível para o pequeno e o médio produtor. Quem planeja o plantio deve levar o projeto ao banco com antecedência e perguntar pelo RenovAgro e pelo Pronaf, que aparecem nos dados como as linhas usadas para florestas.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "29/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "29/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para florestas plantadas no Plano Safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil (Sicor)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Crédito para eucalipto e pinus caiu de R$ 488 milhões para R$ 140 milhões em cinco meses"
+   },
+   "afinidade": {
+    "pontos": 9,
+    "porque": "Produtores que usam madeira e lenha na propriedade acompanham o crédito florestal"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados de emissão até novembro de 2026 no Sicor"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados estado por estado, com a operação atípica identificada"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Soma própria por estado e programa que separa a operação de R$ 250 milhões no Rio de Janeiro, que distorce o total"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: Banco Central (2)",
+    "Agro e crédito rural (3)",
+    "Utilidade: linhas para plantio (2)",
+    "Levantamento próprio (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, investimento em florestas plantadas",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-29",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; identidade da operação de R$ 250 milhões no RJ"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Investimento em florestas plantadas"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-29-credito-maquinas-agricolas-cai-18-por-cento-moderfrota-39-trator-20-norte-52-para-rondonia-20-julho-novembro-2026-sicor"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito para plantar eucalipto e pinus",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "RenovAgro",
+    "Pronaf"
+   ],
+   "termos": [
+    "crédito eucalipto 2026",
+    "financiamento florestas plantadas",
+    "RenovAgro eucalipto"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor que quer plantar floresta comercial precisa de projeto técnico e linha de longo prazo",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Produtores rurais com projetos de silvicultura"
+  }
+ },
+ "descricao_seo": "Crédito rural para eucalipto e pinus cai de R$ 488 mi para R$ 140 mi de julho a novembro de 2026; Minas recua 50%, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a operação atípica é apontada sem identificar o tomador; a nota diz que os dados não mostram a causa; nenhum banco ou gestor acusado; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "status": "publicado",
+ "manchete": false,
+ "data": "2026-12-29",
+ "categoria": "chamada-agro",
+ "estudos": [],
+ "jogos": [],
+ "imagem": {
+  "arquivo": "capas/credito-florestas-plantadas-eucalipto-cai-47-por-cento-pinus-91-minas-50-renovagro-28-julho-novembro-2026-sicor.jpg",
+  "credito": "Gustave Doré, Cena alpina (1865), The Art Institute of Chicago",
+  "alt": "Pintura de Gustave Doré: interior de uma floresta de pinheiros altos e retos, com uma clareira iluminada ao fundo",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/07bdc94a-7d44-fde8-c0e1-f19fefce359d/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/28146"
+ },
+ "ia": {
+  "usada": true,
+  "uso": "somas dos dados abertos do Banco Central, organização dos fatos e primeira versão do texto"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-29T02:32:49-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-29T02:32:49-03:00"
+}
