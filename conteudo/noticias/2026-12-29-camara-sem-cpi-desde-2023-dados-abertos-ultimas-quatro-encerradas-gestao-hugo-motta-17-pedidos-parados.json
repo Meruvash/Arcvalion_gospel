@@ -1,0 +1,181 @@
+{
+ "slug": "camara-sem-cpi-desde-2023-dados-abertos-ultimas-quatro-encerradas-gestao-hugo-motta-17-pedidos-parados",
+ "data": "2026-12-29",
+ "categoria": "politica-e-sociedade",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Câmara não instala uma CPI desde 2023; gestão de Hugo Motta termina o ano sem nenhuma",
+ "lide": "A Câmara dos Deputados não instalou nenhuma Comissão Parlamentar de Inquérito desde junho de 2023, mostram os dados abertos da Casa: as últimas quatro, sobre pirâmides financeiras, o MST, manipulação de resultados no futebol e o rombo contábil de uma rede varejista, terminaram entre setembro e outubro daquele ano. Hugo Motta preside a Câmara desde fevereiro de 2025.",
+ "por_que_importa": "A CPI é a ferramenta que a Constituição dá ao Parlamento para investigar, inclusive contra a vontade da maioria. Três anos sem nenhuma, com pedidos parados sobre o caso Master, crime organizado e planos de saúde, deixam a Câmara sem um dos seus principais instrumentos de fiscalização.",
+ "numeros": [
+  [
+   "4",
+   "CPIs funcionaram na Câmara desde 2023, todas instaladas em maio e junho de 2023 e encerradas no mesmo ano",
+   "Câmara dos Deputados, dados abertos"
+  ],
+  [
+   "17",
+   "pedidos de CPI aguardam decisão da presidência, alguns desde 2023",
+   "Revista Oeste"
+  ]
+ ],
+ "corpo": [
+  "Segundo os dados abertos, a CPI das pirâmides financeiras foi instalada em 13 de junho de 2023 e encerrada em 9 de outubro; as do MST, da manipulação de resultados no futebol e a do rombo contábil da rede varejista foram instaladas em 17 de maio e terminaram em 26 de setembro de 2023. Não há outro órgão do tipo CPI registrado na Câmara depois disso.",
+  "Segundo a Revista Oeste, os pedidos parados tratam, entre outros temas, do caso Master e do Banco de Brasília, da conduta de ministros do STF, de planos de saúde, do crime organizado e da venda de milhas aéreas. A revista relata que Motta argumenta que as CPIs poderiam interferir no cronograma da Casa e tirar o foco da pauta legislativa."
+ ],
+ "no_brasil": "A Constituição prevê a criação de CPI a requerimento de um terço dos deputados, com fato determinado e prazo certo, mas a instalação depende da presidência da Câmara. A eleição para a presidência da Casa no próximo biênio acontece em fevereiro de 2027.",
+ "critica": [
+  {
+   "fonte": "Hugo Motta, segundo a Revista Oeste",
+   "texto": "Defende que as CPIs poderiam interferir no cronograma da Câmara e tirar o foco da pauta do Legislativo.",
+   "citacao": false,
+   "url": "https://revistaoeste.com/politica/nenhuma-cpi-foi-instalada-na-camara-durante-a-gestao-de-hugo-motta/"
+  },
+  {
+   "fonte": "Câmara dos Deputados, dados abertos",
+   "texto": "A lista de órgãos do tipo Comissão Parlamentar de Inquérito criados desde 2023 traz apenas as quatro comissões de 2023.",
+   "citacao": false,
+   "url": "https://dadosabertos.camara.leg.br/api/v2/orgaos?codTipoOrgao=4&dataInicio=2023-01-01"
+  }
+ ],
+ "para_quem": [
+  "Eleitores que acompanham a fiscalização do Congresso",
+  "Deputados e partidos que cobram a instalação de pedidos já protocolados"
+ ],
+ "nao_e_para": [
+  "Os dados da Câmara não incluem as CPMIs, que são do Congresso Nacional",
+  "A lista dos 17 pedidos foi divulgada pela Revista Oeste e não foi conferida um a um"
+ ],
+ "veredito": "A gente discorda da gaveta. Pauta cheia não é motivo para o Parlamento abrir mão de investigar: investigar também é trabalho legislativo. Quem disputa a presidência da Câmara em fevereiro deveria dizer, com todas as letras, o que fará com os pedidos parados.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados, dados abertos: órgãos do tipo Comissão Parlamentar de Inquérito desde 2023",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/orgaos?codTipoOrgao=4&dataInicio=2023-01-01",
+   "data": "29/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Câmara dos Deputados, dados abertos: CPI das pirâmides financeiras (datas de instalação e fim)",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/orgaos/539461",
+   "data": "29/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Revista Oeste: Nenhuma CPI foi instalada na Câmara durante a gestão de Hugo Motta",
+   "url": "https://revistaoeste.com/politica/nenhuma-cpi-foi-instalada-na-camara-durante-a-gestao-de-hugo-motta/",
+   "data": "29/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 62,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "politica",
+   "porque": "Fiscalização do Congresso e uso das CPIs pela Câmara"
+  },
+  "origem": {
+   "nome": "Revista Oeste",
+   "url": "https://revistaoeste.com/politica/nenhuma-cpi-foi-instalada-na-camara-durante-a-gestao-de-hugo-motta/"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 17,
+    "porque": "Câmara sem CPI desde junho de 2023, com pedidos sobre caso Master e crime organizado parados"
+   },
+   "afinidade": {
+    "pontos": 16,
+    "porque": "Oposição e público conservador cobram CPIs sobre o caso Master e o STF"
+   },
+   "atualidade": {
+    "pontos": 12,
+    "porque": "Balanço do fim do ano legislativo de 2026, antes da eleição da Mesa em fevereiro"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Datas das CPIs conferidas nos dados abertos da Câmara; lista de pedidos atribuída à Revista Oeste"
+   },
+   "originalidade": {
+    "pontos": 5,
+    "porque": "Mostra que a última CPI da Câmara terminou em 2023, antes mesmo da gestão Motta"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 6,
+    "viral": 4,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: dados abertos da Câmara (2)",
+    "Ato de quem tem poder: presidência da Câmara (2)",
+    "Tema que o público acompanha: caso Master e STF (3)",
+    "Fiscalização e equilíbrio entre Poderes (3)",
+    "Alcance nacional (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Nenhuma CPI foi instalada na Câmara durante a gestão de Hugo Motta",
+  "nucleo": "A - Nacional",
+  "categoria": "Política / Congresso",
+  "coleta": "2026-12-29",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "datas das CPIs lidas nos dados abertos da Câmara",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "lista completa dos 17 pedidos; resposta da presidência da Câmara"
+  },
+  "duplicidade": {
+   "grupo": "Congresso e fiscalização",
+   "itens": [
+    "CPIs na Câmara"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber por que a Câmara não instala CPI",
+   "entidades": [
+    "Câmara dos Deputados",
+    "Hugo Motta",
+    "CPI"
+   ],
+   "termos": [
+    "Câmara sem CPI",
+    "Hugo Motta CPI",
+    "última CPI da Câmara"
+   ],
+   "atualizacao": "atualizar se algum pedido for instalado ou com a eleição da Mesa"
+  }
+ },
+ "descricao_seo": "Dados abertos da Câmara mostram que a última CPI da Casa terminou em outubro de 2023; a gestão de Hugo Motta fecha 2026 sem instalar nenhuma.",
+ "instituicao": "Câmara dos Deputados",
+ "editora": "Câmara dos Deputados",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "consulta aos dados abertos da Câmara, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: datas conferidas nos dados abertos; a posição de Motta é relatada como a Oeste a descreve, sem aspas; a crítica mira a decisão de não instalar CPIs, não a pessoa; nenhuma imputação de crime ou má-fé; o caso Master é citado só como tema de pedido de CPI. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/camara-sem-cpi-desde-2023-dados-abertos-ultimas-quatro-encerradas-gestao-hugo-motta-17-pedidos-parados.jpg",
+  "credito": "Lula Marques/Agência Brasil",
+  "alt": "O presidente da Câmara, Hugo Motta, de terno e gravata, fala ao microfone diante de um painel de azulejos azuis e brancos",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/10/reuniao_de_lideres-4.jpg",
+  "pagina": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-29T02:46:19-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-29T02:46:19-03:00"
+}
