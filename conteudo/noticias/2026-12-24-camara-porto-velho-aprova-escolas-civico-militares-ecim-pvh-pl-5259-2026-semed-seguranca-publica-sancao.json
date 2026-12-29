@@ -6,7 +6,7 @@
  "manchete": false,
  "opiniao_forte": false,
  "selo": "Vale acompanhar",
- "titulo": "Câmara de Porto Velho aprova escolas cívico-militares na rede municipal; lei vai à sanção",
+ "titulo": "Porto Velho sanciona lei das escolas cívico-militares; primeira unidade fica no Cristal da Calama",
  "lide": "A Câmara Municipal de Porto Velho aprovou em segunda votação, na sessão extraordinária de 18 de dezembro, o projeto de lei 5259/2026, do prefeito Léo Moraes, que cria o Programa Municipal de Escolas Cívico-Militares (ECIM-PVH). O texto segue agora para a sanção, segundo o registro de tramitação da Câmara.",
  "por_que_importa": "O programa leva profissionais das forças de segurança para dentro de escolas municipais, em parceria com a Semed. A lei diz o que eles podem e o que não podem fazer, e os pais das escolas escolhidas precisam conhecer essas regras.",
  "numeros": [
@@ -25,7 +25,7 @@
   "Pelo texto, o diretor continua sendo do magistério municipal, e currículo, avaliação e projeto pedagógico ficam com os profissionais da educação. A coordenação cívico-militar, com policiais ou militares da ativa ou da reserva cedidos por convênio, cuida das rotinas de civismo, disciplina e segurança. A lei proíbe a esses profissionais dar aulas, fazer policiamento ostensivo e usar ou exibir armas como instrumento de disciplina.",
   "O projeto veda práticas físicas, vexatórias ou humilhantes e exige respeito à inclusão e ao atendimento de alunos com deficiência. A implantação será gradual, com metas e avaliação periódica pela Semed, e a escola pode deixar o programa se descumprir as regras. Quais escolas entram e quando ainda depende de decreto e de convênio com as corporações."
  ],
- "no_brasil": "No STF, o julgamento da lei paulista de escolas cívico-militares (ADI 7662) foi suspenso no dia 5 por pedido de vista de Alexandre de Moraes, com o relator a favor da validade. Em Porto Velho, a lei prevê que pais e comunidade acompanhem o programa pelos conselhos escolares.",
+ "no_brasil": "No STF, o julgamento da lei paulista de escolas cívico-militares (ADI 7662) foi suspenso no dia 5 por pedido de vista de Alexandre de Moraes, com o relator a favor da validade. Em Porto Velho, a lei prevê que pais e comunidade acompanhem o programa pelos conselhos escolares. Atualização (29/12): o prefeito Léo Moraes sancionou a Lei 3.556 e anunciou a primeira escola, no Cristal da Calama, com 400 vagas em tempo integral, informou o g1.",
  "critica": [
   {
    "fonte": "Mensagem 223/2026 do prefeito Léo Moraes à Câmara",
@@ -59,6 +59,12 @@
    "nome": "O Observador: Câmara aprova programa municipal de escolas cívico-militares",
    "url": "https://www.oobservador.com/2026/12/camara-aprova-programa-municipal-de.html",
    "data": "23/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "g1 Rondônia: Prefeitura de Porto Velho anuncia primeira escola municipal cívico-militar",
+   "url": "https://g1.globo.com/ro/rondonia/noticia/2026/12/28/prefeitura-de-porto-velho-anuncia-escola-municipal-civico-militar.ghtml",
+   "data": "28/12/2026",
    "tipo": "reportagem"
   }
  ],
@@ -168,8 +174,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-24T02:31:47-03:00",
+  "data": "2026-12-29T02:42:13-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-24T02:31:47-03:00"
+ "publicado_em": "2026-12-24T02:31:47-03:00",
+ "atualizado_em": "2026-12-29T02:42:13-03:00"
 }
