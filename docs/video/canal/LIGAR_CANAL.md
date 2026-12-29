@@ -23,6 +23,20 @@ O programa próprio (abaixo) pede computador para instalar. O Claude em Chrome t
 
 **No celular:** (1) https://onboard.windsor.ai/app/youtube: entrar, autorizar o YouTube, escolher o canal; (2) https://onboard.windsor.ai/app/settings/account, parte "API Access": ligar "Enable write actions for Claude, ChatGPT & API"; (3) https://claude.ai/customize/connectors: Windsor.ai, Conectar, com a mesma conta.
 **Limites do Windsor:** vídeo até 100 MB e capa até 2 MB, por endereço público; não tem campo de aviso de IA (marcar no app do Studio, quando precisar); o Windsor, uma empresa de fora, passa a ter acesso ao canal.
+## Mais de um vídeo por dia (pesquisa de 28/12/2026)
+> Editor: "postando uma vez só por dia não vai resolver meu problema".
+
+| Caminho | Envios por dia | Custo | O que falta provar |
+|---|---|---|---|
+| **vidIQ (escolhido para testar)** | **3 no grátis**; sem teto do vidIQ no pago | grátis: envio custa 0 crédito, capa custa 5, e são 150 por mês; Boost, 1 canal: US$ 19 por mês | capa em Short e mais de um canal no mesmo plano |
+| Windsor.ai | 1 no grátis; até 100 no pago | US$ 23 por mês, ou US$ 19 no anual | nada: já funciona |
+| Metricool | 10 no grátis, com teto de 20 posts por mês; 20 no pago | a partir de US$ 20 por mês, até 10 marcas | se o conector aceita vídeo por link |
+| Zapier | sem número publicado | grátis até 100 tarefas por mês | arquivo acima de 100 MB pode falhar |
+| Buffer | sem número publicado | grátis até 3 canais, 10 agendados em cada | vídeo por link e capa no YouTube |
+
+vidIQ aceita vídeo por link direto de até 299 MB. Para enviar vídeo novo, a ajuda manda usar o conector próprio, `https://mcp.vidiq.com/mcp`, com login. **Windsor continua para a retenção,** que os outros não mostram com certeza.
+Fontes, 28/12/2026: support.vidiq.com/en/articles/15082430-vidiq-mcp, vidiq.com/pricing; windsor.ai/pricing e a mensagem de erro do próprio Windsor; help.metricool.com (daily-posting-limits, mcp-limits); zapier.com/pricing; buffer.com/pricing.
+
 **Ordem de publicação:** subir privado, pôr a capa, conferir, só então abrir ou agendar. A ficha e o "pode postar" continuam obrigatórios.
 Fontes, 27/12/2026: windsor.ai/data-field/youtube, /pricing, /documentation/actions/youtube/upload-video; vidiq.com/mcp; help.metricool.com/youtube-metrics-k8haa; developers.google.com/google-ads/api/docs/insights/creator-insights; ppc.land; support.claude.com/en/articles/12012173.
 
