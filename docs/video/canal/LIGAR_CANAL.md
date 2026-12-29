@@ -37,6 +37,14 @@ O programa próprio (abaixo) pede computador para instalar. O Claude em Chrome t
 vidIQ aceita vídeo por link direto de até 299 MB. Para enviar vídeo novo, a ajuda manda usar o conector próprio, `https://mcp.vidiq.com/mcp`, com login. **Windsor continua para a retenção,** que os outros não mostram com certeza.
 Fontes, 28/12/2026: support.vidiq.com/en/articles/15082430-vidiq-mcp, vidiq.com/pricing; windsor.ai/pricing e a mensagem de erro do próprio Windsor; help.metricool.com (daily-posting-limits, mcp-limits); zapier.com/pricing; buffer.com/pricing.
 
+### vidIQ testado e funcionando (28/12/2026)
+Publicou "O caseiro era o dono" (2 min, 84 MB) no canal certo, público, com a capa junto. A capa entrou no Short e o envio custou 0 crédito. Sobraram 2 envios no dia; a conta zera à meia-noite do Pacífico (5h de Brasília).
+- Passos: `vidiq_video_upload` e `vidiq_upload_image` (links públicos), `vidiq_social_post_draft_create` (com `thumbnailImageId`), mostrar o rascunho ao editor, `vidiq_social_post_publish`, `vidiq_social_post_status`.
+- O primeiro envio pede uma autorização do Google, feita pelo editor no celular por um link.
+- A capa vai até 2 MB. O rascunho **não tem** o campo "conteúdo para crianças": conferir depois de publicar.
+- Falta provar: mais de um canal no mesmo plano.
+- **Publicar pelo vidIQ; Windsor fica para a retenção e de reserva.** Antes de enviar por um, conferir se o outro já não enviou.
+
 **Ordem de publicação:** subir privado, pôr a capa, conferir, só então abrir ou agendar. A ficha e o "pode postar" continuam obrigatórios.
 Fontes, 27/12/2026: windsor.ai/data-field/youtube, /pricing, /documentation/actions/youtube/upload-video; vidiq.com/mcp; help.metricool.com/youtube-metrics-k8haa; developers.google.com/google-ads/api/docs/insights/creator-insights; ppc.land; support.claude.com/en/articles/12012173.
 

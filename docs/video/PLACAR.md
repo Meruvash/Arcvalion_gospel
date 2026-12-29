@@ -44,6 +44,12 @@ Mediana: 1.114. Idades de 3 a 6 semanas, então não é comparação na mesma id
 **No Instagram os quatro estão juntos (2,1 a 2,8 mil); quem separa é o YouTube.** O espantalho está à frente do surdo na mesma idade: cedo para chamar de fraco. Horário pode pesar: o surdo saiu na noite de Natal e o espantalho na tarde do dia 25.
 No YouTube, a ordem do agro é: terra pisada 2.139, caseiro 1.601, gado na roça 1.272, vizinho 1.144, novela 905, surdo 776, irmão 616. O campeão do Instagram (irmão) não foi campeão ali.
 
+## No ar em 28/12/2026, 22h44 de Brasília
+**"E se quem veio tomar a sua fazenda achasse que você é o caseiro?"** https://www.youtube.com/watch?v=30168whBO6U
+- Modelo: história do "Surdo" (o golpista fala demais sem saber com quem) com as quatro correções da retenção. 2 minutos, capa 1. Publicado pelo vidIQ.
+- Previsão escrita antes: 75% ou mais aos 10 s e 56% ou mais aos 50 s. Abaixo de 65% e 45%, as correções não funcionaram.
+- Comparar com 24 h, 48 h e 7 dias. Saiu às 22h44, horário diferente dos outros: o horário também pode pesar.
+
 ## Antes de declarar vencedor
 - Mesma idade, e pelo menos 3 vídeos por modelo: com um só, tema, horário e sorte pesam tanto quanto o roteiro.
 - Mudar **uma coisa por vez** quando der (modelo, tema, duração ou capa).
