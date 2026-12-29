@@ -1,0 +1,178 @@
+{
+ "slug": "inovagro-credito-inovacao-rural-cai-43-por-cento-contratos-61-granjas-aves-suinos-50-rondonia-74-julho-novembro-2026-sicor",
+ "opiniao_forte": false,
+ "selo": "Motivo de alerta",
+ "titulo": "Inovagro, crédito para modernizar a propriedade, cai 43%; contratos recuam 61%",
+ "lide": "O Inovagro, programa de crédito rural para inovação tecnológica na propriedade, financiou R$ 1,15 bilhão de julho a novembro de 2026, ante R$ 2,03 bilhões no mesmo período de 2025, queda de 43%, segundo somas do portal nos dados abertos do Banco Central. Os contratos caíram de 3.007 para 1.177.",
+ "por_que_importa": "O Inovagro paga a modernização que faz a granja e a lavoura produzirem mais com o mesmo espaço: galpão para aves e suínos, correção de solo, energia renovável. Com menos da metade dos contratos, menos produtores conseguem dar esse passo nesta safra.",
+ "numeros": [
+  [
+   "R$ 315 mi",
+   "para instalações de aves, suínos e coelhos, ante R$ 628 mi em 2025 (−50%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "+11%",
+   "foi a alta da correção intensiva do solo pelo programa, para R$ 283 mi, o único item grande a crescer",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "R$ 10,7 mi",
+   "em Rondônia, ante R$ 40,7 mi em 2025 (−74%), com 33 contratos",
+   "Banco Central (Sicor)"
+  ]
+ ],
+ "corpo": [
+  "Granjas avícolas caíram 65%, de R$ 286 milhões para R$ 101 milhões, e cercas, currais e cochos, 71%. Armazéns e galpões recuaram 31%, e energia renovável, 62%. O Sul, que concentra o programa, foi de R$ 1,1 bilhão para R$ 558 milhões (−49%); Santa Catarina caiu 54% e o Rio Grande do Sul, 53%.",
+  "O Centro-Oeste foi na direção contrária e subiu 41%, puxado por Mato Grosso (+69%, para R$ 111 milhões). No Norte, a queda foi de 66%: o Pará recuou 81% e Rondônia, 74%. Os dados não dizem por que o volume caiu."
+ ],
+ "no_brasil": "O levantamento soma, estado por estado, os registros mensais de emissão de julho a novembro de 2025 e de 2026 das operações de investimento classificadas no Sicor sob o programa Inovagro. Os valores são nominais, sem correção pela inflação.",
+ "critica": [
+  {
+   "fonte": "Banco Central do Brasil (Sicor)",
+   "texto": "Os dados abertos registram valor e quantidade de contratos de investimento por programa, produto financiado e estado, mês a mês.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF"
+  }
+ ],
+ "para_quem": [
+  "Produtores que planejam modernizar granja, galpão ou solo no Plano Safra 2026/27, que vai até 30 de junho de 2027",
+  "Integradoras, cooperativas e técnicos que montam projetos"
+ ],
+ "nao_e_para": [
+  "Os dados de dezembro ainda não foram somados",
+  "O levantamento não mostra a causa da queda nem a situação de cada banco"
+ ],
+ "veredito": "Inovação no campo não pode ser luxo de ano bom. Os números pedem explicação de quem define o Plano Safra. Ao produtor, o conselho é ter o projeto técnico pronto e pedir ao banco a simulação no Inovagro e em outras linhas, para comparar o custo total.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "29/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (operações por programa e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF",
+   "data": "29/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 51,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para inovação tecnológica no Plano Safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil (Sicor)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/RegiaoUF"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Programa perdeu R$ 875 milhões e 1.830 contratos em cinco meses"
+   },
+   "afinidade": {
+    "pontos": 9,
+    "porque": "Granjas de aves e suínos do Sul e produtores de Rondônia usam o programa"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados de emissão até novembro de 2026 no Sicor"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados estado por estado"
+   },
+   "originalidade": {
+    "pontos": 6,
+    "porque": "Abre o Inovagro por item financiado e mostra a alta isolada da correção de solo"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: Banco Central (2)",
+    "Agro e crédito rural (3)",
+    "Perto de casa: Rondônia (2)",
+    "Levantamento próprio (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, programa Inovagro",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-29",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; pode haver mudança de classificação de programa no Sicor"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Programa Inovagro"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-27-credito-avicultura-cai-custeio-galinaceos-54-por-cento-santa-catarina-86-granjas-40-instalacoes-aves-suinos-32-sicor"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito do Inovagro",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Inovagro"
+   ],
+   "termos": [
+    "Inovagro 2026",
+    "crédito inovação rural queda",
+    "Inovagro granja aves suínos"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor com projeto de modernização busca linha de juros controlados e encontra menos recursos",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Produtores e integrados que investem em tecnologia"
+  }
+ },
+ "descricao_seo": "Inovagro, crédito rural para inovação, cai 43% de julho a novembro de 2026; contratos recuam 61% e Rondônia, 74%, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a cobrança mira a política do Plano Safra, não pessoas; a nota diz que os dados não mostram a causa; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "status": "publicado",
+ "manchete": false,
+ "data": "2026-12-29",
+ "categoria": "chamada-agro",
+ "estudos": [],
+ "jogos": [],
+ "imagem": {
+  "arquivo": "capas/inovagro-credito-inovacao-rural-cai-43-por-cento-contratos-61-granjas-aves-suinos-50-rondonia-74-julho-novembro-2026-sicor.jpg",
+  "credito": "Alexandre-Gabriel Decamps, Estudo de porcos (c. 1855), The Art Institute of Chicago",
+  "alt": "Pintura de Alexandre-Gabriel Decamps: dois porcos num chiqueiro escuro forrado de palha, um de pé fuçando o chão e outro deitado",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/a77f410d-fb47-e103-485b-19a7de1d432e/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/882"
+ },
+ "ia": {
+  "usada": true,
+  "uso": "somas dos dados abertos do Banco Central, organização dos fatos e primeira versão do texto"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-29T02:40:42-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-29T02:40:42-03:00"
+}
