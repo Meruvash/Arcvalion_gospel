@@ -50,6 +50,17 @@ No YouTube, a ordem do agro é: terra pisada 2.139, caseiro 1.601, gado na roça
 - Previsão escrita antes: 75% ou mais aos 10 s e 56% ou mais aos 50 s. Abaixo de 65% e 45%, as correções não funcionaram.
 - Comparar com 24 h, 48 h e 7 dias. Saiu às 22h44, horário diferente dos outros: o horário também pode pesar.
 
+### Leitura com 16 h (29/12, 14h55): a entrega destravou
+| Vídeo | YouTube por volta de 16 h | Curtidas por 100 visualizações, hoje |
+|---|---|---|
+| Terra pisada | 1.600 (14 h) | 4,3 |
+| **O caseiro era o dono** | **863** | **7,3** |
+| Surdo | 596 | 6,5 |
+| Espantalho | 840 em quatro dias | 6,2 |
+
+- Com 9 h no ar tinha 15 visualizações; seis horas e meia depois, 863. **Caiu a suspeita de que o vidIQ ou os 2 minutos travavam a entrega.** De novo julguei cedo: nada antes de 24 h.
+- Retenção e origem do público: o YouTube ainda não liberou (nem pelo vidIQ, nem pelo Windsor).
+
 ## Antes de declarar vencedor
 - Mesma idade, e pelo menos 3 vídeos por modelo: com um só, tema, horário e sorte pesam tanto quanto o roteiro.
 - Mudar **uma coisa por vez** quando der (modelo, tema, duração ou capa).
