@@ -43,6 +43,7 @@ Publicou "O caseiro era o dono" (2 min, 84 MB) no canal certo, público, com a c
 - O primeiro envio pede uma autorização do Google, feita pelo editor no celular por um link.
 - A capa vai até 2 MB. O rascunho **não tem** o campo "conteúdo para crianças": conferir depois de publicar.
 - Falta provar: mais de um canal no mesmo plano.
+- **Também lê a retenção**, desde novembro (o Windsor só vê 30 dias): `vidiq_channel_analytics`, `report: audience_retention`, 5 créditos por vídeo dos 150 do mês; sem dado, não cobra.
 - **Publicar pelo vidIQ; Windsor fica para a retenção e de reserva.** Antes de enviar por um, conferir se o outro já não enviou.
 
 **Ordem de publicação:** subir privado, pôr a capa, conferir, só então abrir ou agendar. A ficha e o "pode postar" continuam obrigatórios.

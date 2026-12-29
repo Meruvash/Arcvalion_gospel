@@ -147,3 +147,23 @@ A diferença seria acaso em menos de 0,1% das vezes.
 **O que limita:** poucos vídeos, um canal, temas diferentes. O fim de qualquer vídeo perde gente. B compara só dois vídeos. "Surdo" segura mais e nem por isso teve mais visualização que "toda terra".
 
 **Não deu para testar ainda** a previsão da resposta (seção "A prova que falta"): ela pede 20 vídeos com curva. O plano grátis do Windsor só vê 30 dias, e os vídeos de novembro têm uma ou duas visualizações no período.
+
+## 9. Segunda leitura, com os vídeos de novembro (29/12/2026)
+O vidIQ lê a retenção desde novembro (o Windsor só via 30 dias). Entraram três curvas que não estavam na seção 8: o caseiro antigo, o irmão e a novela. Porcentagens sobre quem começou.
+
+**A. "A explicação está em..." confirmada nos quatro vídeos que a usam.** É a frase dita quando o gancho acaba, e a queda vem nela:
+| Vídeo | Frase | Pontos perdidos em 3 s |
+|---|---|---|
+| irmão vendeu | "A explicação está em três palavras: tanto por tanto" | 24 |
+| caseiro (novembro) | "A explicação está numa palavra: posse" | 12 |
+| os dois da seção 8 | "A explicação está..." | 18 e 23 |
+| quando a história continua (seção 8) | | 8 a 9 |
+
+**B. Aos 50 s, a história segura mais, com uma exceção.** Surdo 56%, novela 56%, toda terra 47%, espantalho 39%; os que explicam a lei: irmão 40%, caseiro 34%, vizinho construiu 25%. O espantalho é história e ficou no nível do irmão: história sozinha não basta.
+
+**C. A assinatura falada, confirmada em mais dois:** caseiro e irmão perdem cerca de 5 pontos por segundo em "Eu sou o Dr. Pelicioni, advogado". São 5 de 5.
+
+**D. O que mais acompanha a entrega é o primeiro instante.** Em 22 vídeos do canal, a parcela que passa do primeiro quadro (visualizações engajadas ÷ visualizações) acompanha o total de visualizações (0,64; chance de ser acaso, 0,1%). A porcentagem média assistida acompanha menos (0,41; 6%). Surdo e novela, os que mais seguram, não foram os mais entregues: só 52% e 43% passaram do primeiro quadro; em "toda terra", 64%.
+**Limite de D:** análise feita sem previsão escrita; idades e temas diferentes; acompanhar não é causar.
+
+**O caseiro novo ainda não tem curva:** o YouTube não devolve retenção com tão pouca gente. Nada aqui explica por que ele quase não foi entregue.

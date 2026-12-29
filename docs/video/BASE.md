@@ -220,6 +220,11 @@ Pedido do editor: descobrir o que há nas novelinhas que o brasileiro consome. L
 
 ---
 ## 6C. A tese de retenção (26/12/2026)
+> **Atualização de 29/12/2026** (`pesquisa-retencao/TESTES.md`, seção 9). Prova: dado de retenção do nosso canal, poucos vídeos.
+> - **Nunca dizer "A explicação está em..." depois do gancho:** 12 a 24 de cada 100 saem em 3 s, nos quatro vídeos que usam; com a história andando, 8 a 9.
+> - **Sem "Eu sou o Dr. Pelicioni, advogado" falado:** a saída dispara em 5 de 5.
+> - **O primeiro quadro acompanha a entrega mais que a retenção média** (22 vídeos). Contradiz a ideia de que basta segurar: surdo e novela seguram mais e foram menos entregues. Acompanhar não é causar.
+
 Pedido do editor: "Eu quero uma tese que me faça ser capaz de ter um modelo de roteiro que vai fazer as pessoas continuarem". Fontes, números e limites: `pesquisa-retencao/`.
 
 > **A pessoa fica enquanto espera uma resposta que importa, que ainda pode dar errado, e sente que está chegando perto. Sai quando a resposta chega, fica óbvia, para de andar ou dá trabalho entender.**
