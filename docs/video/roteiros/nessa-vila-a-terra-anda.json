@@ -1,0 +1,235 @@
+{
+ "titulo": "Nessa vila, a terra anda",
+ "ficcao": true,
+ "voz": "clonada",
+ "assinatura": "Wan Anderson Pelicioni, na descrição",
+ "falas": [
+  {
+   "quem": "PRODUTOR (narrando)",
+   "fala": "Nessa vila, a terra anda.",
+   "imagem": "Uma casinha inteira, em cima de um pedaço de chão, desce o rio como um barco. Na janela, uma senhora dorme.",
+   "muda": "a regra aparece acontecendo",
+   "origem": "Tinta Rupestre o02OYBQ1_pM: a regra em uma frase, vista na hora"
+  },
+  {
+   "quem": "PRODUTOR (narrando)",
+   "fala": "A comadre Dita dormiu em casa e acordou vizinha da banda.",
+   "imagem": "O pedaço bate na margem. FÓM! Na janela em frente, um homem gordo sopra uma tuba na cara dela.",
+   "muda": "a regra já deu azar para alguém",
+   "origem": "IvyXjTlF24U: a sogra do Beto; a piada prova a regra"
+  },
+  {
+   "quem": "PRODUTOR (narrando)",
+   "fala": "Ontem o rio levou o pasto do meu pai. Com a vaca em cima.",
+   "imagem": "Agora é um pasto que desce o rio, com uma vaca em cima. O produtor corre pela beira, perde o chapéu, estica a mão.",
+   "muda": "agora é com ele: perdeu o pasto do pai",
+   "origem": "curva do canal: entre 4 e 8 s, algo novo; Zelva 2: a perda anunciada"
+  },
+  {
+   "quem": "PRODUTOR (narrando)",
+   "fala": "E encostou na fazenda de quem já tinha terra demais.",
+   "imagem": "O pasto encosta na outra margem, aos pés de um homem de terno branco. Fica uma fresta entre os dois chãos.",
+   "muda": "o pasto está com quem quer ficar com ele",
+   "origem": "74OGHwBjIag: o Barão, dono do único brejo"
+  },
+  {
+   "quem": "RICO",
+   "fala": "Nessa vila é um ano! Não tirou, gruda! E é minha!",
+   "imagem": "",
+   "muda": "começa a contar um prazo",
+   "origem": "PADROES_DE_ATENCAO: perigo com data, IFNation I04"
+  },
+  {
+   "quem": "PRODUTOR (narrando)",
+   "fala": "Joguei a corda e puxei. Andou um palmo! Aí o capim arrebentou.",
+   "imagem": "Ele laça o pasto e puxa. O pasto sai do lugar, um palmo. A vaca olha. O capim arrebenta. Ele cai sentado na lama, com um tufo na corda.",
+   "muda": "o pasto anda, e escapa",
+   "origem": "o02OYBQ1_pM: 'Peguei a pá, cavei três vezes'"
+  },
+  {
+   "quem": "RICO",
+   "fala": "Hoje não deu? Volta amanhã!",
+   "imagem": "",
+   "muda": "é humilhado; nasce o 'volta amanhã'",
+   "origem": "IvyXjTlF24U: 'Compra vergonha na cara'"
+  },
+  {
+   "quem": "PRODUTOR (narrando)",
+   "fala": "No outro dia, puxei com o trator. O pasto ficou. O trator foi.",
+   "imagem": "A corda esticada entre o trator e o pasto. O capim arrebenta. O trator dá um tranco e cai no rio.",
+   "muda": "falha pior: perde o trator",
+   "origem": "Jenny: problema que piora; Desmontando: a saída cria outro problema"
+  },
+  {
+   "quem": "RICO",
+   "fala": "Volta amanhã!",
+   "imagem": "",
+   "muda": "a humilhação se repete",
+   "origem": "I06: a frase que volta"
+  },
+  {
+   "quem": "RICO",
+   "fala": "Chega! Daqui você não passa!",
+   "imagem": "Terceiro dia. O rico fincou uma porteira bem em cima do pasto e fecha na cara dele.",
+   "muda": "é barrado; não pode mais nem tentar",
+   "origem": "Desmontando: a porta fecha"
+  },
+  {
+   "quem": "PRODUTOR (narrando)",
+   "fala": "Aí eu chamei um advogado. Ele veio com uma muda de árvore.",
+   "imagem": "O Dr. Pelicioni chega, de paletó, com uma mudinha de árvore na mão.",
+   "muda": "chama ajuda, e a ajuda parece doida",
+   "origem": "Zelva: plano que parece loucura"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "O pasto é de quem?",
+   "imagem": "",
+   "muda": "uma pergunta que ninguém fez",
+   "origem": "_T2iX7hiQXg: 'E quem é o dono da louça hoje?'"
+  },
+  {
+   "quem": "RICO",
+   "fala": "Dele! ... Por enquanto!",
+   "imagem": "",
+   "muda": "o rico confessa na frente de todos",
+   "origem": "JMitnnEW4ps: 'o senhor promete que faz o muro?'"
+  },
+  {
+   "quem": "RICO",
+   "fala": "Quero ver puxar!",
+   "imagem": "O produtor olha pro doutor, arranca a porteira do chão e põe no colo do rico. A vila cai na risada.",
+   "muda": "o rico, envergonhado, desafia",
+   "origem": "74OGHwBjIag: quem ri paga"
+  },
+  {
+   "quem": "PRODUTOR",
+   "fala": "Doutor... eu precisava era de força.",
+   "imagem": "O doutor põe a muda na mão do produtor.",
+   "muda": "dúvida: a muda não serve para nada",
+   "origem": "Zelva Z02: riem do plano"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "Planta. E volta amanhã.",
+   "imagem": "",
+   "muda": "aceita sem entender",
+   "origem": "Zelva Z03: 'what's in the bottle?', pergunta aberta"
+  },
+  {
+   "quem": "RICO",
+   "fala": "Boa! Eu gosto de sombra!",
+   "imagem": "O produtor planta no pasto dele. O rico acha graça.",
+   "muda": "o rico gosta do plano que vai derrubá-lo",
+   "origem": "74OGHwBjIag: quem ri paga"
+  },
+  {
+   "quem": "PRODUTOR (narrando)",
+   "fala": "Voltei todo dia. Uma árvore por dia. Ele até regava.",
+   "imagem": "Tempo passando: uma árvore, vinte, cem. O rico, de roupão, rega.",
+   "muda": "o plano cresce, com a ajuda do inimigo",
+   "origem": "IvyXjTlF24U: 'A cada nota, o chão levantava um pouco'"
+  },
+  {
+   "quem": "PRODUTOR (narrando)",
+   "fala": "Aí ele armou uma rede nas minhas árvores. Depois, fez uma mansão.",
+   "imagem": "O rico numa rede, armada em duas árvores do produtor. Atrás, sobe uma mansão.",
+   "muda": "o rico se instala em cima da terra dele",
+   "origem": "Desmontando: a volta custa mais caro"
+  },
+  {
+   "quem": "RICO",
+   "fala": "Volta amanhã!",
+   "imagem": "",
+   "muda": "a humilhação vira hábito",
+   "origem": "I06: a frase que volta"
+  },
+  {
+   "quem": "RICO",
+   "fala": "Amanhã faz um ano. Amanhã gruda!",
+   "imagem": "Noite. O produtor planta a última muda. O rico ergue a taça na sacada, põe a máscara de dormir e apaga a luz.",
+   "muda": "falta uma noite para perder tudo",
+   "origem": "I04: perigo com data"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "Capim vem sozinho. Raiz traz o pasto junto.",
+   "imagem": "Silêncio. Na beira do rio acende um lampião. Depois dez. Depois a vila inteira, cada um com uma corda. Corte por baixo da terra: as raízes costuram o pasto inteiro e param na fresta. Em cima, o Dr. Pelicioni dá um nó no tronco de uma árvore e aperta.",
+   "muda": "o plano se revela",
+   "origem": "VPLwt5w-fXI: a saída estava à vista"
+  },
+  {
+   "quem": "PRODUTOR (narrando)",
+   "fala": "Em cada árvore, uma corda. Em cada corda, um vizinho.",
+   "imagem": "Centenas de cordas esticadas sobre o rio. Na outra ponta, a vila inteira.",
+   "muda": "a força de um ano aparece junta",
+   "origem": "IvyXjTlF24U: 'Me empresta 20?', muitos pequenos"
+  },
+  {
+   "quem": "PRODUTOR",
+   "fala": "Puxa!",
+   "imagem": "",
+   "muda": "a hora da verdade",
+   "origem": "IFNation: clímax com todos olhando"
+  },
+  {
+   "quem": "PRODUTOR (narrando)",
+   "fala": "A terra estalou. Soltou. E voltou pra casa, com a vaca, a rede e a mansão.",
+   "imagem": "Um palmo. Outro palmo. A fresta entre os dois chãos abre.",
+   "muda": "a terra volta, com a mansão em cima",
+   "origem": "IvyXjTlF24U: 'E o chão virou'"
+  },
+  {
+   "quem": "RICO",
+   "fala": "Bota a minha casa no lugar!",
+   "imagem": "Manhã. O rico, de pijama, abre a janela da mansão. FÓM! A tuba, na cara dele.",
+   "muda": "o rico está no lugar errado do rio",
+   "origem": "74OGHwBjIag: papéis trocados"
+  },
+  {
+   "quem": "PRODUTOR",
+   "fala": "Hoje não deu? Volta amanhã.",
+   "imagem": "O produtor joga uma corda pra ele. O rico laça a mansão, puxa e cai sentado, com um tufo de capim na mão.",
+   "muda": "a frase da humilhação volta para o dono",
+   "origem": "IvyXjTlF24U: 'Toma um real'; Jenny: a frase que volta mudada"
+  }
+ ],
+ "consulta": {
+  "R1": {
+   "prova": "Ontem o rio levou o pasto do meu pai."
+  },
+  "R2": {
+   "prova": "Nessa vila, a terra anda."
+  },
+  "R3": {
+   "prova": "Planta. E volta amanhã."
+  },
+  "R4": {
+   "prova": "Hoje não deu? Volta amanhã."
+  },
+  "R5": {
+   "prova": "Capim vem sozinho. Raiz traz o pasto junto."
+  },
+  "R6": {
+   "prova": "O pasto é de quem?"
+  },
+  "R7": {
+   "prova": "No outro dia, puxei com o trator. O pasto ficou. O trator foi."
+  },
+  "R8": {
+   "prova": "Não tirou, gruda! E é minha!"
+  },
+  "R9": {
+   "prova": "Doutor... eu precisava era de força."
+  },
+  "R10": {
+   "prova": "Hoje não deu? Volta amanhã."
+  },
+  "R11": {
+   "prova": "Uma árvore por dia. Ele até regava."
+  },
+  "R12": {
+   "prova": "Boa! Eu gosto de sombra!"
+  }
+ }
+}

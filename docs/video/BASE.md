@@ -296,6 +296,36 @@ Prometer e não entregar. O YouTube mede satisfação, e o Dr. Pelicioni vende c
 A previsão está escrita em `pesquisa-retencao/TESTES.md`: a curva deve cair mais rápido logo depois da resposta. Dá para conferir nos vídeos que já postamos, sem produzir nada.
 
 ---
+## 6D. Canal pequeno que é mostrado: a regra absurda (estudo de 29/12/2026)
+Pedido do editor depois do vídeo do caseiro parar em 11 visualizações: "Passe a noite inteira estudando e traga para mim um roteiro e um formato de vídeo novo". Pela primeira vez o estudo olhou **canais do nosso tamanho**, com acertos e fracassos. Detalhe: `pesquisa-nessa-vila/ESTUDO.md`.
+
+> **Uma regra impossível, dita em uma frase e vista no primeiro quadro. O pequeno vence com a coisa de que riram, e a frase da humilhação volta para quem disse.**
+
+| O que se sabe | A prova | Força |
+|---|---|---|
+| **O resultado comum é modesto; o que cresce é a chance de estourar.** Mediana do canal: 1.900. Em 46% dos canais, pelo menos um vídeo passou de 10 mil. Dos nossos 22 vídeos com mais de 80 visualizações no YouTube, nenhum passou | 120 canais com menos de 5 mil inscritos, sorteados sem olhar visualização, 1.154 vídeos | **Forte** para a taxa |
+| **30% dos canais nunca passaram de 2 mil** com o formato | mesma amostra | Forte |
+| Trocar para ele ajuda um pouco: mediana de 1.275 para 1.850; metade dobrou, 13% caíram | 38 canais, antes e depois; sem trocar, 21% já dobravam | Média |
+| Tinta Rupestre (1.750 para 20 mil) e Navarrograna (1.400 para 20 mil) são **exceção**: salto de 10 vezes só em 15% | mesma amostra | Forte |
+| Boneco 3D de bloco vai melhor que desenho 2D: 25% contra 13% dos canais com mediana de 10 mil ou mais | 60 e 53 canais; pode ser o público, não o visual | Pista |
+| **O assunto da regra não separa:** dinheiro, casa ou terra; perda ou castigo; título curto. Dentro do mesmo canal, tudo coube no acaso | 107 canais, 1.529 vídeos, previsão escrita antes | Média. Terra não atrapalha: usar o nosso assunto |
+| Regra de comportamento ("quem...", "cada vez que...") pode render um pouco menos que regra do mundo | mesma conta; 5% de acaso, acima do corte de 1,25% | Pista |
+| **Leitor de IA não adivinha qual vai estourar:** acertou como cara ou coroa (0,03 e 0,06) em 21 textos | dois leitores às cegas | **Forte.** Nunca escolher roteiro por nota de IA |
+| Briga de família por terra faz a pessoa contar o próprio caso; a "cidade" diverte e quase não gera caso | 180 comentários lidos | Pista |
+
+**Como escrever** (pistas; cumprir a lista não garante nada)
+1. Regra de um fato só, até umas 11 palavras, que cabe em um quadro.
+2. O nosso lado conta em primeira pessoa. "Você" confundiu quatro leitores de quatro.
+3. O jeito ou a coisa de que riem é a peça da saída, mostrada cedo.
+4. A virada é um acontecimento que se vê, perto de dois terços.
+5. A última fala é a ofensa do começo, na boca de quem foi ofendido. Acabou a história, acabou o vídeo.
+6. O Dr. Pelicioni é **chamado** e resolve com uma pergunta ou um gesto. Pôr um especialista nesse formato é regra da marca, sem prova.
+7. Um jeito diferente por vídeo: outra regra, outro castigo, outro gesto do doutor. O YouTube não monetiza "mesma situação com o mesmo resultado", e a política de spam cita IA com mudanças mínimas.
+
+**Imagem:** mundo em 3D feito em código, personagens desenhados, ação já acontecendo no primeiro quadro. Motor: `tools/video/palco/mundo3d/`.
+**Primeiro roteiro:** `roteiros/nessa-vila-a-terra-anda.md`. **Julgar por cinco vídeos, não por um:** três ou mais acima de 4 mil em 7 dias, adotar; nenhum ou um, largar. **O esperado para o primeiro é de 1.300 a 2.450.**
+
+---
 ## 7. Verdade, lei e ética (obrigatório, não é por visualização)
 - Lei e fato lidos na fonte, com link e data. A exceção vai na descrição.
 - História inventada é identificada como ficção na descrição.
