@@ -6,7 +6,7 @@
  "manchete": false,
  "opiniao_forte": true,
  "selo": "Vale acompanhar",
- "titulo": "Senado aprova projeto que proíbe alterar o texto da Bíblia; texto vai à sanção",
+ "titulo": "Governo veta projeto que proíbe alterar o texto da Bíblia; decisão final fica com o Congresso",
  "lide": "O Plenário do Senado aprovou na quarta-feira (2) o PL 4.606/2019, que proíbe alterar, adaptar, editar, cortar ou acrescentar trechos ao texto de publicações apresentadas como Bíblia Sagrada. O projeto, do deputado Pastor Sargento Isidório (Avante-BA), segue para sanção presidencial, informou a Agência Senado.",
  "por_que_importa": "Para o cristão, a Bíblia é a Palavra de Deus, não um texto para ser reescrito ao gosto de cada editora. O projeto protege o leitor de comprar como Bíblia algo que foi mutilado, sem impedir tradução, estudo ou interpretação.",
  "numeros": [
@@ -30,7 +30,7 @@
   "Segundo a Agência Senado, a tradução continua livre, desde que feita a partir de manuscritos reconhecidos pelas igrejas cristãs. O relator, Otto Alencar (PSD-BA), incluiu na CCJ uma emenda de redação para deixar claro que qualquer pessoa pode interpretar livremente a Bíblia e publicar versões comentadas, infantis, acadêmicas ou artísticas.",
   "O tema dividiu o meio evangélico: em audiência na Comissão de Educação, em outubro de 2025, teólogos se opuseram por temer interferência do Estado na religião; em outro debate, em dezembro de 2025, pastores apoiaram o texto como proteção ao livro sagrado."
  ],
- "no_brasil": "O presidente tem 15 dias úteis para sancionar ou vetar. Se virar lei, editoras não poderão vender como Bíblia Sagrada uma edição com capítulos ou versículos alterados; bíblias comentadas, infantis e de estudo continuam permitidas.",
+ "no_brasil": "Se virar lei, editoras não poderão vender como Bíblia Sagrada uma edição com capítulos ou versículos alterados; bíblias comentadas, infantis e de estudo continuam permitidas. Atualização (29/12): o projeto foi vetado por inteiro (VET 63/2026, de 15 de dezembro), sob o argumento de interferência estatal em questões religiosas; o Congresso ainda vai analisar o veto, informou a Agência Câmara.",
  "critica": [
   {
    "fonte": "Senador Otto Alencar (PSD-BA), relator, segundo a Agência Senado",
@@ -72,6 +72,18 @@
    "nome": "Senado Federal, Dados Abertos: PL 4.606/2019",
    "url": "https://legis.senado.leg.br/dadosabertos/processo?codigoMateria=155307",
    "data": "02/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Câmara: Governo veta projeto que proíbe alterações no texto da Bíblia",
+   "url": "https://www.camara.leg.br/noticias/1333035-governo-veta-projeto-que-proibe-alteracoes-no-texto-da-biblia",
+   "data": "29/12/2026",
+   "tipo": "oficial"
+  },
+  {
+   "nome": "Congresso Nacional, Dados Abertos: VET 63/2026",
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=VET&numero=63&ano=2026",
+   "data": "15/12/2026",
    "tipo": "primaria"
   }
  ],
@@ -185,7 +197,8 @@
  "publicado_em": "2026-12-03T02:25:48-03:00",
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-03T02:25:48-03:00",
+  "data": "2026-12-29T14:45:53-03:00",
   "modo": "automatica"
- }
+ },
+ "atualizado_em": "2026-12-29T14:45:53-03:00"
 }
