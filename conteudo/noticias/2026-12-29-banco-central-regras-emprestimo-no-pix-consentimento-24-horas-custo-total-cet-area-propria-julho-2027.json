@@ -1,0 +1,182 @@
+{
+ "slug": "banco-central-regras-emprestimo-no-pix-consentimento-24-horas-custo-total-cet-area-propria-julho-2027",
+ "data": "2026-12-29",
+ "categoria": "familia-e-valores",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Empréstimo no meio do Pix só com autorização prévia e espera de 24 horas, decide BC",
+ "lide": "O Banco Central publicou nesta segunda-feira (28) novas regras para a oferta de empréstimo durante pagamentos por Pix: o banco só poderá oferecer crédito a quem autorizar antes, a primeira oferta virá depois de 24 horas e o custo total terá de aparecer em reais. As instituições têm até 1º de julho de 2027 para se adaptar.",
+ "por_que_importa": "O crédito oferecido no meio de um pagamento é dívida contratada no impulso, muitas vezes sem o cliente perceber que está pegando empréstimo. A regra protege principalmente as famílias já apertadas, que usam o Pix para tudo e podem acumular parcelas sem ver o custo.",
+ "numeros": [
+  [
+   "24 horas",
+   "é o intervalo mínimo entre a autorização do cliente e a primeira oferta de crédito no Pix",
+   "Banco Central"
+  ],
+  [
+   "1º/7/2027",
+   "é a data a partir da qual as instituições devem cumprir os novos requisitos",
+   "Banco Central"
+  ]
+ ],
+ "corpo": [
+  "Segundo a nota do BC, a oferta terá de deixar claro que o cliente está contratando um empréstimo, e não escolhendo outra forma de pagar. Antes da contratação, o aplicativo deve mostrar valor do crédito, parcelas, condições, custo total em reais e Custo Efetivo Total. A oferta não pode induzir o crédito nem favorecê-lo em relação ao dinheiro disponível na conta.",
+  "Os aplicativos terão uma área chamada Empréstimo no Pix, para simular, consultar e acompanhar as operações, com alertas sobre endividamento e atraso. As regras de segurança e devolução do Pix continuam valendo quando o pagamento é feito com dinheiro emprestado. A atualização do manual também trata da cobrança híbrida, com Pix ou boleto, e do Pix Automático em contas-salário, que dependerá de autorização do titular."
+ ],
+ "no_brasil": "Até julho de 2027, as regras novas ainda não são obrigatórias. Quem recebe oferta de crédito ao fazer um Pix deve conferir o valor das parcelas e o custo efetivo total antes de aceitar, e comparar com pagar usando o saldo da conta.",
+ "critica": [
+  {
+   "fonte": "Banco Central",
+   "texto": "A primeira oferta somente poderá ser apresentada após um intervalo mínimo de 24 horas da habilitação, evitando estímulos à contratação impulsiva.",
+   "citacao": true,
+   "url": "https://www.bcb.gov.br/detalhenoticia/21377/nota"
+  },
+  {
+   "fonte": "Agência Brasil",
+   "texto": "Algumas instituições já permitem contratar empréstimo no momento do Pix; quem recebe tem o valor integral na hora, enquanto o cliente assume a dívida com a instituição.",
+   "citacao": false,
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix"
+  }
+ ],
+ "para_quem": [
+  "Famílias que usam o Pix no dia a dia e recebem ofertas de crédito no aplicativo",
+  "Ministérios de igreja que orientam famílias endividadas"
+ ],
+ "nao_e_para": [
+  "As regras só passam a valer em 1º de julho de 2027",
+  "A nota não fixa limite de juros para o empréstimo no Pix"
+ ],
+ "veredito": "A gente apoia a regra. Crédito oferecido no susto, na fila do caixa, é armadilha para quem já está apertado. Autorização prévia e espera de um dia são o mínimo. Até julho, o conselho vale do mesmo jeito: antes de aceitar crédito no Pix, olhe o custo total em reais.",
+ "fontes": [
+  {
+   "nome": "Banco Central: BC estabelece novas regras para ampliar a transparência e a proteção dos usuários do Pix",
+   "url": "https://www.bcb.gov.br/detalhenoticia/21377/nota",
+   "data": "28/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central: Requisitos Mínimos para a Experiência do Usuário do Pix (manual)",
+   "url": "https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/IV_RequisitosMinimosparaExperienciadoUsuario.pdf",
+   "data": "28/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+   "data": "28/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 66,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "familia",
+   "porque": "Proteção das famílias contra endividamento por impulso em empréstimo oferecido no Pix"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 19,
+    "porque": "Regra vale para todas as instituições que oferecem crédito durante pagamentos por Pix no país"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Endividamento das famílias é tema recorrente de orientação nas igrejas"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Regras divulgadas pelo Banco Central em 28/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 13,
+    "porque": "Nota oficial do Banco Central com link ao manual e reportagem da Agência Brasil"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Orientação prática para conferir o custo total antes de julho de 2027"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 3
+   },
+   "criterios": [
+    "Documento primário: Banco Central (2)",
+    "Família e orçamento doméstico (3)",
+    "Utilidade: o que conferir no aplicativo (2)",
+    "Ato de quem tem poder: regra do BC (2)",
+    "Alcance nacional (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+  "nucleo": "A - Nacional",
+  "categoria": "Família / Finanças",
+  "coleta": "2026-12-29",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "regras lidas na nota do BC",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "lista de instituições que já oferecem o crédito"
+  },
+  "duplicidade": {
+   "grupo": "Regras do Pix",
+   "itens": [
+    "Crédito no Pix",
+    "Cobrança híbrida",
+    "Pix Automático em conta-salário"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-23-resolucao-bcb-639-limite-7-mil-pix-transferencia-noite-fim-de-semana-feriado-golpes-marco-2027"
+  },
+  "seo": {
+   "intencao": "entender as novas regras do empréstimo no Pix",
+   "entidades": [
+    "Banco Central",
+    "Pix"
+   ],
+   "termos": [
+    "empréstimo no Pix regras",
+    "crédito no Pix Banco Central",
+    "Pix parcelado novas regras 2027"
+   ],
+   "atualizacao": "atualizar quando as regras entrarem em vigor"
+  }
+ },
+ "descricao_seo": "Banco Central muda regras do empréstimo oferecido no Pix: autorização prévia, espera de 24 horas e custo total em reais a partir de julho de 2027.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota do Banco Central, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: nenhuma instituição citada nominalmente; regras atribuídas ao Banco Central; citação literal lida na nota do BC; 'armadilha' qualifica a prática de oferta no impulso, não empresa alguma. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/banco-central-regras-emprestimo-no-pix-consentimento-24-horas-custo-total-cet-area-propria-julho-2027.jpg",
+  "credito": "Bruno Peres/Agência Brasil",
+  "alt": "Dedo se aproxima da tela de um celular aberta na Central Pix, com as opções Fazer um Pix, Ler QR Code e Pix Copia e Cola",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8269.jpg",
+  "pagina": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-29T02:26:08-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-29T02:26:08-03:00"
+}
