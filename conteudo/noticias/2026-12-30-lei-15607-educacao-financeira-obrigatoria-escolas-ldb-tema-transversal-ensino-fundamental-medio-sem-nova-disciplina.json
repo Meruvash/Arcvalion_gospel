@@ -1,0 +1,169 @@
+{
+ "slug": "lei-15607-educacao-financeira-obrigatoria-escolas-ldb-tema-transversal-ensino-fundamental-medio-sem-nova-disciplina",
+ "data": "2026-12-30",
+ "categoria": "familia-e-valores",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": true,
+ "selo": "Boa notícia",
+ "titulo": "Educação financeira vira tema obrigatório nas escolas do ensino fundamental e médio",
+ "lide": "A Lei 15.607/2026, publicada no Diário Oficial de terça-feira (29), inclui a educação financeira na Lei de Diretrizes e Bases da Educação como tema transversal e integrador obrigatório nos currículos do ensino fundamental e médio, informou a Agência Senado. Não haverá disciplina nova nem carga horária mínima.",
+ "por_que_importa": "Num país em que a família se endivida no cartão e no empréstimo pelo celular, aprender cedo a conta dos juros é proteção. A lei acerta no princípio. Mas tema transversal sem hora marcada corre o risco de virar tema de ninguém, e a casa continua sendo a primeira escola do dinheiro.",
+ "numeros": [
+  [
+   "15.607",
+   "é o número da lei, publicada em 29 de dezembro de 2026",
+   "Agência Senado"
+  ],
+  [
+   "2023",
+   "é o ano do projeto original, o PL 2.979/2023, da deputada Any Ortiz (PP-RS)",
+   "Senado Federal, dados abertos"
+  ]
+ ],
+ "corpo": [
+  "A educação financeira será abordada dentro das matérias que já existem, como ocorre com a educação alimentar e nutricional, incluída na LDB em 2018. A Base Nacional Comum Curricular já orientava as escolas a tratar de educação financeira e para o consumo; com a lei, o tema passa a ser obrigatório.",
+  "O Senado aprovou o texto em julho de 2026, com mudanças da relatora, senadora Teresa Leitão (PT-PE). No começo de dezembro, a Câmara aprovou a versão sem as alterações dos senadores, e o projeto foi à sanção."
+ ],
+ "no_brasil": "As redes estaduais e municipais e as escolas particulares terão de incluir o tema nos currículos. A lei não fixa prazo nem carga horária; pais podem perguntar à escola como o assunto entrará nas aulas a partir de 2027.",
+ "critica": [
+  {
+   "fonte": "Agência Senado",
+   "texto": "A educação financeira será tema transversal e integrador, abordado dentro das matérias já existentes, sem a criação de uma nova disciplina e sem uma carga horária mínima definida.",
+   "citacao": false,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas"
+  }
+ ],
+ "para_quem": [
+  "Pais e mães que querem ensinar os filhos a lidar com dinheiro",
+  "Professores e igrejas com ministérios de família e de jovens"
+ ],
+ "nao_e_para": [
+  "A lei não define carga horária nem prazo de implantação",
+  "O conteúdo de cada série depende dos currículos das redes"
+ ],
+ "veredito": "A gente apoia a lei e recomenda que ela não pare no papel. Escola que fala de juros forma adulto que não cai em parcela que não cabe no bolso. Mas o primeiro professor de finanças é o pai: mesada, poupança e dízimo ensinados em casa valem mais que qualquer apostila.",
+ "fontes": [
+  {
+   "nome": "Senado Federal, Dados Abertos: PL 2.979/2023",
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=PL&numero=2979&ano=2023",
+   "data": "29/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Senado: Educação financeira passa a ser tema obrigatório nas escolas",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas",
+   "data": "29/12/2026",
+   "tipo": "oficial"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 63,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "educacao",
+   "porque": "Lei inclui educação financeira obrigatória nos currículos da educação básica"
+  },
+  "origem": {
+   "nome": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/educacao-financeira-passa-a-ser-tema-obrigatorio-nas-escolas"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 18,
+    "porque": "Vale para todas as escolas de ensino fundamental e médio do país"
+   },
+   "afinidade": {
+    "pontos": 14,
+    "porque": "Endividamento e educação dos filhos são temas constantes das famílias cristãs"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Lei publicada no Diário Oficial em 29/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 10,
+    "porque": "Tramitação nos dados abertos do Senado e nota da Agência Senado; DOU bloqueia robôs"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Mostra que o tema não terá disciplina nem carga horária próprias"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 6,
+    "viral": 3,
+    "cristao": 3
+   },
+   "criterios": [
+    "Documento primário: dados abertos do Senado (2)",
+    "Família e educação dos filhos (3)",
+    "Utilidade: o que perguntar à escola (2)",
+    "Ato de quem tem poder: lei federal (2)",
+    "Alcance nacional (3)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Educação financeira passa a ser tema obrigatório nas escolas",
+  "nucleo": "A - Nacional",
+  "categoria": "Educação / Família",
+  "coleta": "2026-12-30",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "lei e tramitação conferidas na Agência Senado e nos dados abertos",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "regulamentação pelo MEC"
+  },
+  "duplicidade": {
+   "grupo": "Educação básica",
+   "itens": [
+    "Educação financeira na LDB"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-29-banco-central-regras-emprestimo-no-pix-consentimento-24-horas-custo-total-cet-area-propria-julho-2027"
+  },
+  "seo": {
+   "intencao": "saber se educação financeira é obrigatória nas escolas",
+   "entidades": [
+    "Senado Federal",
+    "LDB",
+    "Lei 15.607"
+   ],
+   "termos": [
+    "educação financeira obrigatória escolas",
+    "Lei 15.607/2026",
+    "educação financeira LDB"
+   ],
+   "atualizacao": "atualizar com orientação do MEC"
+  }
+ },
+ "descricao_seo": "Lei 15.607/2026 torna a educação financeira tema obrigatório nos currículos do ensino fundamental e médio, sem nova disciplina nem carga horária.",
+ "instituicao": "Congresso Nacional",
+ "editora": "Congresso Nacional",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota da Agência Senado, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: fatos atribuídos à Agência Senado e aos dados abertos; a crítica mira a forma da política pública (tema sem carga horária), não pessoas; sem citação literal. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/lei-15607-educacao-financeira-obrigatoria-escolas-ldb-tema-transversal-ensino-fundamental-medio-sem-nova-disciplina.jpg",
+  "credito": "Jean-Baptiste Camille Corot, Leitura interrompida (c. 1870), The Art Institute of Chicago",
+  "alt": "Pintura de Corot: jovem sentada segura um livro aberto no colo e olha para o lado, com a mão apoiada no rosto",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/1c2d32a7-790c-501a-e124-00f28cf5052d/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/81512"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-30T02:28:01-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-30T02:28:01-03:00"
+}
