@@ -1,0 +1,181 @@
+{
+ "slug": "onda-de-calor-alerta-vermelho-inmet-1964-municipios-ate-2-de-janeiro-saude-nota-tecnica-idosos-visitas-agentes",
+ "data": "2026-12-30",
+ "categoria": "familia-e-valores",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Motivo de alerta",
+ "titulo": "Onda de calor vai até 2 de janeiro; Saúde pede atenção redobrada aos idosos",
+ "lide": "O Inmet mantém até 2 de janeiro alerta vermelho de onda de calor para 1.964 municípios de 13 estados e do Distrito Federal, no Centro-Oeste, no Sudeste e no Nordeste, informou a Agência Brasil. O Ministério da Saúde publicou na terça-feira (29) nota técnica para que as equipes identifiquem e acompanhem idosos mais vulneráveis.",
+ "por_que_importa": "O calor extremo é risco sério à saúde, e os mais expostos são os idosos que moram sozinhos, sentem menos sede e tomam vários remédios. Na virada do ano, com famílias viajando, é fácil o vizinho idoso ficar dias sem ninguém bater à porta.",
+ "numeros": [
+  [
+   "5 °C",
+   "acima da média por mais de cinco dias é o critério do alerta vermelho de onda de calor",
+   "Inmet, via Agência Brasil"
+  ],
+  [
+   "953",
+   "municípios devem estar em alerta de calor no painel do Ministério da Saúde até 31 de dezembro, alta de 97% em relação a 28/12",
+   "Ministério da Saúde"
+  ]
+ ],
+ "corpo": [
+  "Segundo o Ministério da Saúde, a nota técnica orienta as equipes a identificar antes os idosos com doenças crônicas, dificuldade de locomoção, comprometimento cognitivo, uso de vários medicamentos ou sem rede de apoio. Os agentes comunitários devem verificar nas visitas se há água potável e se a casa protege do calor, e avisar a unidade básica de saúde quando houver risco.",
+  "O ministério explica que o envelhecimento reduz a capacidade de controlar a temperatura do corpo e a percepção da sede, e que o calor agrava doenças do coração, dos pulmões e dos rins. O ministro Alexandre Padilha determinou intensificar a busca ativa e as visitas domiciliares das equipes de Saúde da Família."
+ ],
+ "no_brasil": "O ministério recomenda que familiares, cuidadores e vizinhos mantenham contato de preferência diário com idosos que vivem sozinhos, por visita ou telefone, e confiram se têm água, comida e remédios. Sinais graves pedem atendimento imediato na rede de saúde.",
+ "critica": [
+  {
+   "fonte": "Ministério da Saúde",
+   "texto": "Idosos que vivem sozinhos ou não contam com uma rede de apoio também devem ser acompanhados de perto.",
+   "citacao": true,
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-reforca-orientacoes-para-proteger-pessoas-idosas-do-calor-extremo"
+  },
+  {
+   "fonte": "Alexandre Padilha, ministro da Saúde",
+   "texto": "O calor extremo não é apenas desconforto, é um problema de saúde pública.",
+   "citacao": true,
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-alerta-para-aumento-do-calor-e-reforca-medidas-de-protecao-para-o-ano-novo"
+  }
+ ],
+ "para_quem": [
+  "Filhos e netos de idosos que moram sozinhos, até o fim do alerta em 2 de janeiro",
+  "Igrejas com ministérios de visitação e de terceira idade"
+ ],
+ "nao_e_para": [
+  "O alerta do Inmet e o painel do Ministério da Saúde usam critérios diferentes e não mostram o mesmo número de municípios",
+  "A lista de municípios muda a cada atualização do Inmet"
+ ],
+ "veredito": "A nota técnica é bem-vinda, mas nenhum posto de saúde substitui a família e a vizinhança. A gente recomenda que cada igreja organize nesta semana uma lista de idosos da congregação e do bairro e garanta uma visita ou um telefonema por dia até o calor passar.",
+ "fontes": [
+  {
+   "nome": "Ministério da Saúde: Ministério da Saúde reforça orientações para proteger pessoas idosas do calor extremo",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-reforca-orientacoes-para-proteger-pessoas-idosas-do-calor-extremo",
+   "data": "30/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Ministério da Saúde: alerta para aumento do calor e medidas de proteção para o Ano Novo",
+   "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-alerta-para-aumento-do-calor-e-reforca-medidas-de-protecao-para-o-ano-novo",
+   "data": "28/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Brasil: Inmet, alerta de grande perigo para onda de calor vai até 2 de janeiro",
+   "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/inmet-alerta-de-grande-perigo-para-onda-de-calor-vai-ate-2-de-janeiro",
+   "data": "30/12/2026",
+   "tipo": "reportagem"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 64,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "vida",
+   "porque": "Proteção da vida de idosos durante onda de calor extremo"
+  },
+  "origem": {
+   "nome": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 19,
+    "porque": "Alerta vermelho em 1.964 municípios de 13 estados e do DF até 2 de janeiro"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Cuidado com os idosos da família e da igreja na virada do ano"
+   },
+   "atualidade": {
+    "pontos": 18,
+    "porque": "Nota técnica publicada em 29/12 e alerta em vigor até 2/1/2027"
+   },
+   "comprovacao": {
+    "pontos": 10,
+    "porque": "Notas do Ministério da Saúde e alerta do Inmet relatado pela Agência Brasil"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Traduz a nota técnica em ação para famílias e igrejas"
+   }
+  },
+  "publico": {
+   "pontos": 12,
+   "eixos": {
+    "valor": 5,
+    "viral": 3,
+    "cristao": 4
+   },
+   "criterios": [
+    "Documento primário: Ministério da Saúde (2)",
+    "Família e cuidado dos idosos (3)",
+    "Utilidade: o que fazer nesta semana (3)",
+    "Alcance nacional (2)",
+    "Ato de quem tem poder: nota técnica (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Calor extremo: Saúde publica orientações para proteger idosos",
+  "nucleo": "A - Nacional",
+  "categoria": "Saúde / Família",
+  "coleta": "2026-12-30",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "orientações lidas nas notas do Ministério da Saúde; alerta do Inmet pela Agência Brasil",
+   "contradicoes": "painel do Ministério e alerta do Inmet usam critérios e números diferentes",
+   "sem_confirmacao": "se Rondônia está entre as áreas em alerta"
+  },
+  "duplicidade": {
+   "grupo": "Idosos",
+   "itens": [
+    "Onda de calor e idosos"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-incendio-lar-idosos-porto-belo-sc-14-mortos-lirio-do-campo-alvara-regular-fiscalizacao-ilpi-como-escolher"
+  },
+  "seo": {
+   "intencao": "saber como proteger idosos na onda de calor",
+   "entidades": [
+    "Ministério da Saúde",
+    "Inmet",
+    "Alexandre Padilha"
+   ],
+   "termos": [
+    "onda de calor idosos cuidados",
+    "alerta vermelho Inmet calor janeiro 2027",
+    "calor extremo nota técnica idosos"
+   ],
+   "atualizacao": "atualizar com o fim do alerta"
+  }
+ },
+ "descricao_seo": "Inmet mantém alerta vermelho de calor em 1.964 municípios até 2 de janeiro, e o Ministério da Saúde orienta equipes e famílias a acompanhar idosos.",
+ "instituicao": "Ministério da Saúde",
+ "editora": "Ministério da Saúde",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura das notas do Ministério da Saúde, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: orientações atribuídas ao Ministério da Saúde; citações literais lidas nas páginas do ministério; números de critérios diferentes separados; nenhuma acusação. Sem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/onda-de-calor-alerta-vermelho-inmet-1964-municipios-ate-2-de-janeiro-saude-nota-tecnica-idosos-visitas-agentes.jpg",
+  "credito": "Tomaz Silva/Agência Brasil",
+  "alt": "Homem idoso de camisa clara protege a cabeça do sol com um papel ao atravessar uma rua no Rio de Janeiro, com um ônibus ao fundo",
+  "licenca": "Reprodução autorizada para fins jornalísticos, com indicação da fonte",
+  "origem": "https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc4326.jpg",
+  "pagina": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-30T14:47:02-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-30T14:47:02-03:00"
+}
