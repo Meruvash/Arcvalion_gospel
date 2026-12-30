@@ -326,6 +326,22 @@ Pedido do editor depois do vídeo do caseiro parar em 11 visualizações: "Passe
 **Primeiro roteiro:** `roteiros/nessa-vila-a-terra-anda.md`. **Julgar por cinco vídeos, não por um:** três ou mais acima de 4 mil em 7 dias, adotar; nenhum ou um, largar. **O esperado para o primeiro é de 1.300 a 2.450.**
 
 ---
+## 6E. O modelo validado pelo editor: "O caseiro era o dono" (30/12/2026)
+**O que aconteceu:** cerca de 1.500 no YouTube e quase 7.000 no Instagram, ditos pelo editor em 30/12: "funcionou, tá validado". **Força da prova: um vídeo só**, comparado com os outros do canal; a curva de retenção ainda não saiu. É o melhor ponto de partida que temos, não uma lei.
+
+**O que se repete (mecanismo):** o vilão abre a história se entregando, sem saber com quem fala; o produtor é humilhado e reage; ninguém acredita nele; o Dr. Pelicioni observa e faz uma pergunta simples; o vilão se desmonta sozinho, na frente de todos; a frase dele volta contra ele no fim.
+**O que muda sempre (pedido do editor: "não pode ser repetitivo"):** tema, vilão, lugar, prova, a pessoa que dá a última fala e todas as falas.
+**O que se corrigiu do caseiro para o seguinte:** vilão fala menos e faz mais; nada de papel, assinatura ou tela de celular; abertura já em movimento; fim logo depois da vitória.
+
+| | O caseiro era o dono | A onça de uma pata só |
+|---|---|---|
+| Tema | leilão de fazenda | furto de gado |
+| O que ele não sabe | fala com o dono | vende a vaca ao dono dela |
+| Prova | o áudio dele | a vaca atende pelo nome; cai o carimbo de pata |
+| Pergunta do Dr. | faz o vilão se identificar | "Então chama uma pelo nome." |
+| Quem fecha | a mãe dele devolve a frase ao vilão | a sogra do ladrão, roubada também |
+| Duração | 2 min | cerca de 1 min 15 s |
+
 ## 7. Verdade, lei e ética (obrigatório, não é por visualização)
 - Lei e fato lidos na fonte, com link e data. A exceção vai na descrição.
 - História inventada é identificada como ficção na descrição.

@@ -1,0 +1,221 @@
+{
+ "titulo": "E se o ladrão tentasse te vender a sua própria vaca?",
+ "ficcao": true,
+ "voz": "clonada",
+ "assinatura": "Wan Anderson Pelicioni, na descrição",
+ "falas": [
+  {
+   "quem": "LADRÃO",
+   "fala": "Vaca boa, tio! Vendo barato!",
+   "imagem": "Curral na porteira. A vaca lambe a orelha do produtor enquanto o ladrão oferece a própria vaca dele.",
+   "muda": "a contradição, sem precisar de som",
+   "origem": "caseiro: o vilão abre a história se entregando, sem saber com quem fala"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Você conhece essa vaca. Ontem, ela dormiu no seu curral.",
+   "imagem": "A vaca e o bezerro dormindo no curral dele, ontem.",
+   "muda": "quem é ele e o que perde",
+   "origem": "correção da curva: algo novo entre 4 e 8 s"
+  },
+  {
+   "quem": "PRODUTOR",
+   "fala": "Por que tão barato?",
+   "imagem": "O produtor desconfia, de braço aberto.",
+   "muda": "a dúvida do público vira fala",
+   "origem": "caseiro: o dono pergunta pouco e deixa o vilão falar"
+  },
+  {
+   "quem": "LADRÃO",
+   "fala": "Tem onça solta! Comeu até a vaca da minha sogra!",
+   "imagem": "Ele imita a onça. No balão, a vaca da sogra, de lenço vermelho: NHAC!",
+   "muda": "a mentira nasce, e a volta do fim é plantada",
+   "origem": "fórmula: plantar e colher"
+  },
+  {
+   "quem": "PRODUTOR",
+   "fala": "Essa vaca é minha!",
+   "imagem": "Bem perto, bravo.",
+   "muda": "ele reage: não é bobo",
+   "origem": "correção do leitor sem contexto: o dono precisa reagir"
+  },
+  {
+   "quem": "LADRÃO",
+   "fala": "Sua? A sua, a onça comeu!",
+   "imagem": "O ladrão ri e aponta para ele.",
+   "muda": "a mentira cresce",
+   "origem": "caseiro: o vilão que humilha"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Ele arranca o caminhão. Você corre. E ela vai olhando pra trás.",
+   "imagem": "O caminhão foge. O produtor corre. A vaca chora olhando para trás.",
+   "muda": "ele tenta e não consegue",
+   "origem": "sem o advogado, não se resolve"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "De noite, some o bezerro dela. No chão, só pata de onça.",
+   "imagem": "O bezerro some no escuro. Pegadas surgem no chão, todas idênticas.",
+   "muda": "piorou",
+   "origem": "IFNation: cada passo piora"
+  },
+  {
+   "quem": "VIZINHO",
+   "fala": "Foi a onça! Já levou vinte vacas daqui!",
+   "imagem": "O vizinho em pânico, apontando o chão.",
+   "muda": "a vila acredita no ladrão",
+   "origem": "surdo: o golpe contagia quem está perto"
+  },
+  {
+   "quem": "PRODUTOR",
+   "fala": "Não foi onça! Eu vi a minha vaca viva!",
+   "imagem": "O produtor, sozinho.",
+   "muda": "a verdade não convence",
+   "origem": "SISTEMA_NARRATIVO: a solução causa o próximo problema"
+  },
+  {
+   "quem": "VIZINHO",
+   "fala": "Você viu foi a alma dela!",
+   "imagem": "A vila ri dele.",
+   "muda": "ninguém acredita",
+   "origem": "caseiro: humilhação antes da virada"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Só o Dr. Pelicioni não ri.",
+   "imagem": "O Dr. Pelicioni agachado, dedo na pegada; os outros rindo atrás.",
+   "muda": "contraste",
+   "origem": "caseiro: ele observa antes de falar"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "As pegadas são todas iguais. Essa onça só tem uma pata.",
+   "imagem": "As pegadas deslizam e encaixam umas nas outras: são a mesma. Ele ergue o olhar.",
+   "muda": "a virada, por algo que só ele enxergou",
+   "origem": "Dr. Pelicioni age, não explica"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "Onde alguém vende vinte vacas de uma vez?",
+   "imagem": "Ele estende a mão e pergunta.",
+   "muda": "da pista para o plano",
+   "origem": "caseiro: o Dr. resolve perguntando"
+  },
+  {
+   "quem": "VIZINHA",
+   "fala": "Na feira! É sábado!",
+   "imagem": "A vizinha se dá conta.",
+   "muda": "a vila entra no plano",
+   "origem": "SISTEMA_NARRATIVO: a resposta abre o próximo passo"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Sábado, ele chega na feira. Só que a vila inteira já está lá, esperando.",
+   "imagem": "O ladrão chega na feira. A vila inteira espera de braços cruzados.",
+   "muda": "o jogo inverteu",
+   "origem": "caseiro: o vilão entra sozinho no fim"
+  },
+  {
+   "quem": "LADRÃO",
+   "fala": "Tudo meu! Criei desde pequeno!",
+   "imagem": "O ladrão de braços abertos, na frente do gado roubado.",
+   "muda": "ele se entrega",
+   "origem": "caseiro: o vilão se gaba do que não é dele"
+  },
+  {
+   "quem": "DR. PELICIONI",
+   "fala": "Então chama uma pelo nome.",
+   "imagem": "O Dr. Pelicioni pede uma coisa simples.",
+   "muda": "a armadilha é uma pergunta",
+   "origem": "caseiro: a pergunta que desmonta o vilão"
+  },
+  {
+   "quem": "LADRÃO",
+   "fala": "Mimosa?",
+   "imagem": "Ele chuta um nome. As vacas nem piscam. Grilo.",
+   "muda": "a graça cai nele",
+   "origem": "modelo Chuck"
+  },
+  {
+   "quem": "VIZINHO",
+   "fala": "Estrela!",
+   "imagem": "O vizinho chama. A vaca corre.",
+   "muda": "1ª prova",
+   "origem": "escada de três, FORMULA_ROTEIRO"
+  },
+  {
+   "quem": "VIZINHA",
+   "fala": "Pretinha!",
+   "imagem": "A vizinha chama. Outra vaca corre.",
+   "muda": "2ª prova",
+   "origem": "escada de três, FORMULA_ROTEIRO"
+  },
+  {
+   "quem": "PRODUTOR",
+   "fala": "Boneca!",
+   "imagem": "A vaca corre para o dono. Abraço com o bezerro. Cai o carimbo de pata. A polícia chega.",
+   "muda": "recompensa e prova, sem fala",
+   "origem": "lição do caseiro: vilão fala menos e faz mais"
+  },
+  {
+   "quem": "NARRADOR",
+   "fala": "Sobra uma. Ninguém chama. Ela atravessa a feira sozinha.",
+   "imagem": "A vaca de lenço vermelho atravessa a feira e para ao lado de um vestido roxo. A câmera sobe.",
+   "muda": "última surpresa",
+   "origem": "Jenny: final curto e inesperado"
+  },
+  {
+   "quem": "LADRÃO",
+   "fala": "Sogra?",
+   "imagem": "O ladrão encolhido diante dela.",
+   "muda": "o último a saber é ele",
+   "origem": "Jenny: final curto"
+  },
+  {
+   "quem": "SOGRA",
+   "fala": "Onça, né, meu genro?",
+   "imagem": "Close na sogra. Depois ela o leva pela orelha até os guardas.",
+   "muda": "a mentira dele volta na boca de quem ele roubou",
+   "origem": "caseiro: a frase do vilão volta no fim"
+  }
+ ],
+ "consulta": {
+  "R1": {
+   "prova": "Você conhece essa vaca. Ontem, ela dormiu no seu curral."
+  },
+  "R2": {
+   "prova": "Vaca boa, tio! Vendo barato!"
+  },
+  "R3": {
+   "prova": "Então chama uma pelo nome."
+  },
+  "R4": {
+   "prova": "Tem onça solta! Comeu até a vaca da minha sogra!"
+  },
+  "R5": {
+   "prova": "De noite, some o bezerro dela. No chão, só pata de onça."
+  },
+  "R6": {
+   "prova": "Por que tão barato?"
+  },
+  "R7": {
+   "prova": "Ele arranca o caminhão. Você corre. E ela vai olhando pra trás."
+  },
+  "R8": {
+   "prova": "Sua? A sua, a onça comeu!"
+  },
+  "R9": {
+   "prova": "As pegadas são todas iguais. Essa onça só tem uma pata."
+  },
+  "R10": {
+   "prova": "Onça, né, meu genro?"
+  },
+  "R11": {
+   "prova": "Você viu foi a alma dela!"
+  },
+  "R12": {
+   "prova": "Onça, né, meu genro?"
+  }
+ }
+}

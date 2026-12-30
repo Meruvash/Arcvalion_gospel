@@ -1,0 +1,5 @@
+w_porta||early bright morning on a small Brazilian farm: an open wooden farm gate at the right third, dirt road coming from the left, turquoise sky with round pink clouds, green hills, a big yellow ipe tree in bloom, flat wide ground in front
+w_curn||deep blue moonlit night, small wooden cattle pen with straw on the ground, a wooden trough, a gap in the wooden fence at the right, big full moon, fireflies, flat open ground in front
+w_curm||misty cold morning, the same kind of small wooden cattle pen now empty, broken fence plank at the right, wide smooth pale mud ground filling the lower half, light teal and cream colours
+w_feira||festive small-town Brazilian cattle fair in full sun: big sandy arena in front, white wooden rails, colourful bunting flags across the sky, striped red and white tents, small church tower far away, intense blue sky, wide open sandy ground filling the lower half
+w_estr||long straight dirt road crossing dry golden pasture, seen from the side with the road horizontal in the lower part, purple hills in the distance, hot orange late-morning sky, a few fence posts

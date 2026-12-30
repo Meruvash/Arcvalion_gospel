@@ -1,0 +1,143 @@
+[
+{
+"id": 1,
+"quem": "vilao",
+"texto": "Vaca boa, tio! Vendo barato!",
+"tom": "[fast-talking salesman, cheerful]"
+},
+{
+"id": 2,
+"quem": "narrador",
+"texto": "Você conhece essa vaca. Ontem, ela dormiu no seu curral."
+},
+{
+"id": 3,
+"quem": "voce",
+"texto": "Por que tão barato?",
+"tom": "[suspicious]"
+},
+{
+"id": 4,
+"quem": "vilao",
+"texto": "Tem onça solta! Comeu até a vaca da minha sogra!",
+"tom": "[dramatic, scaring]"
+},
+{
+"id": 5,
+"quem": "voce",
+"texto": "Essa vaca é minha!",
+"tom": "[angry]"
+},
+{
+"id": 6,
+"quem": "vilao",
+"texto": "Sua? A sua, a onça comeu!",
+"tom": "[mocking, laughing]"
+},
+{
+"id": 7,
+"quem": "narrador",
+"texto": "Ele arranca o caminhão. Você corre. E ela vai olhando pra trás."
+},
+{
+"id": 8,
+"quem": "narrador",
+"texto": "De noite, some o bezerro dela. No chão, só pata de onça."
+},
+{
+"id": 9,
+"quem": "vizinho",
+"texto": "Foi a onça! Já levou vinte vacas daqui!",
+"tom": "[scared, shouting]"
+},
+{
+"id": 10,
+"quem": "voce",
+"texto": "Não foi onça! Eu vi a minha vaca viva!",
+"tom": "[desperate]"
+},
+{
+"id": 11,
+"quem": "vizinho",
+"texto": "Você viu foi a alma dela!",
+"tom": "[mocking]"
+},
+{
+"id": 12,
+"quem": "narrador",
+"texto": "Só o Dr. Pelicioni não ri."
+},
+{
+"id": 13,
+"quem": "editor",
+"texto": "As pegadas são todas iguais. Essa onça só tem uma pata."
+},
+{
+"id": 14,
+"quem": "editor",
+"texto": "Onde alguém vende vinte vacas de uma vez?"
+},
+{
+"id": 15,
+"quem": "vizinha",
+"texto": "Na feira! É sábado!",
+"tom": "[realizing, excited]"
+},
+{
+"id": 16,
+"quem": "narrador",
+"texto": "Sábado, ele chega na feira. Só que a vila inteira já está lá, esperando."
+},
+{
+"id": 17,
+"quem": "vilao",
+"texto": "Tudo meu! Criei desde pequeno!",
+"tom": "[boasting, loud]"
+},
+{
+"id": 18,
+"quem": "editor",
+"texto": "Então chama uma pelo nome."
+},
+{
+"id": 19,
+"quem": "vilao",
+"texto": "Mimosa?",
+"tom": "[nervous, unsure, quiet]"
+},
+{
+"id": 20,
+"quem": "vizinho",
+"texto": "Estrela!",
+"tom": "[calling loudly from afar]"
+},
+{
+"id": 21,
+"quem": "vizinha",
+"texto": "Pretinha!",
+"tom": "[calling loudly from afar]"
+},
+{
+"id": 22,
+"quem": "voce",
+"texto": "Boneca!",
+"tom": "[calling loudly, moved]"
+},
+{
+"id": 23,
+"quem": "narrador",
+"texto": "Sobra uma. Ninguém chama. Ela atravessa a feira sozinha."
+},
+{
+"id": 24,
+"quem": "vilao",
+"texto": "Sogra?",
+"tom": "[terrified, small voice]"
+},
+{
+"id": 25,
+"quem": "sogra",
+"texto": "Onça, né, meu genro?",
+"tom": "[slow, menacing, dry]"
+}
+]
