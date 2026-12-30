@@ -342,6 +342,13 @@ Pedido do editor depois do vídeo do caseiro parar em 11 visualizações: "Passe
 | Quem fecha | a mãe dele devolve a frase ao vilão | a sogra do ladrão, roubada também |
 | Duração | 2 min | cerca de 1 min 15 s |
 
+### Reprovado pelo editor: "A onça de uma pata só" (30/12/2026)
+"Ficou muito idiota... você tem que fazer uns roteiro mais inteligente... completamente sem noção." Vale mais do que qualquer número que o vídeo fizer.
+- **Copiei a casca do caseiro e perdi a inteligência.** No caseiro, o perigo é de verdade (leilão da fazenda) e o vilão se enforca com a própria palavra. Aqui o perigo era uma onça de carimbo.
+- **O Dr. Pelicioni não fazia falta.** Qualquer vizinho chamaria a vaca pelo nome. Reprova no teste "tire o Dr. Pelicioni da história", que já era regra.
+- **Etapas que pulei:** a auditoria da ideia (`auditar_historia.py`) e contar ao editor o que o leitor sem contexto apontou como falso (o dono deixar o ladrão ir embora; o ladrão oferecer a vaca justo ao dono).
+- **Regra:** pedido de "já publica" libera a publicação, não dispensa a auditoria. O golpe tem de ser um em que gente esperta cairia, e a saída, uma que o público não veria sozinho. Graça é tempero; o motor é a inteligência.
+
 ## 7. Verdade, lei e ética (obrigatório, não é por visualização)
 - Lei e fato lidos na fonte, com link e data. A exceção vai na descrição.
 - História inventada é identificada como ficção na descrição.
