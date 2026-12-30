@@ -1,0 +1,179 @@
+{
+ "slug": "credito-suinos-custeio-cai-13-por-cento-pronaf-sobe-38-compra-de-porcos-contratos-caem-44-nordeste-julho-novembro-2026-sicor",
+ "data": "2026-12-30",
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Crédito para suínos cai 13% no custeio; contratos para comprar porcos recuam 44%",
+ "lide": "O crédito rural de custeio para suínos somou R$ 943 milhões de julho a novembro de 2026, ante R$ 1,08 bilhão no mesmo período de 2025, queda de 13%, segundo somas do portal nos dados abertos do Banco Central. No investimento para comprar animais, os contratos caíram de 8.400 para 4.745.",
+ "por_que_importa": "Os dados mostram dois movimentos: no Sul, onde ficam as granjas maiores, o custeio cresceu; no Nordeste, onde predominam contratos pequenos do Pronaf para comprar animais, quase metade dos contratos sumiu. É o pequeno criador quem mais perdeu.",
+ "numeros": [
+  [
+   "+38%",
+   "foi a alta do custeio de suínos pelo Pronaf, para R$ 119 mi",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "R$ 44 mi",
+   "financiados para comprar suínos, ante R$ 66 mi em 2025 (−34%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "−34%",
+   "foi a queda do custeio em Minas Gerais, para R$ 161 mi",
+   "Banco Central (Sicor)"
+  ]
+ ],
+ "corpo": [
+  "No custeio, os contratos subiram de 3.261 para 3.593, mas o valor caiu. Santa Catarina cresceu 9%, para R$ 266 milhões, o Paraná 7% e o Rio Grande do Sul 4%. Minas Gerais recuou 34% e Mato Grosso do Sul foi de R$ 79 milhões para R$ 4 milhões. Nas operações fora de programa, a queda foi de 23%.",
+  "No investimento, o total foi de R$ 191 milhões para R$ 155 milhões (−19%). Granjas de suínos caíram 11%. Na compra de animais, o Piauí foi de 3.574 para 2.090 contratos, a Bahia de 1.887 para 811 e o Ceará de 667 para 325. Os dados não dizem por que o volume caiu."
+ ],
+ "no_brasil": "O levantamento soma, estado por estado, os registros mensais de emissão de julho a novembro de 2025 e de 2026 das linhas de custeio e de investimento desses produtos no Sicor. Os valores são nominais, sem correção pela inflação.",
+ "critica": [
+  {
+   "fonte": "Banco Central do Brasil (Sicor)",
+   "texto": "Os dados abertos registram valor e quantidade de contratos de custeio e de investimento por produto, estado e programa, mês a mês.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Criadores de suínos que vão pedir custeio ou investimento no Plano Safra 2026/27, que vai até 30 de junho de 2027",
+  "Técnicos de assistência e cooperativas"
+ ],
+ "nao_e_para": [
+  "Os dados de dezembro ainda não foram somados",
+  "O levantamento não mostra a causa da queda nem a situação de cada banco"
+ ],
+ "veredito": "O Pronaf cresceu no custeio, mas encolheu justamente no investimento do pequeno criador. É ali que o crédito faz mais diferença na renda da família rural. Ao produtor, o conselho é procurar a assistência técnica para montar o projeto e levá-lo ao banco no começo do ano.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "30/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "30/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para suínos no Plano Safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil (Sicor)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Contratos para compra de suínos caíram quase pela metade, sobretudo no Nordeste"
+   },
+   "afinidade": {
+    "pontos": 9,
+    "porque": "Pequenos criadores e granjas integradas dependem do crédito rural"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados de emissão até novembro de 2026 no Sicor"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados estado por estado"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Separa a granja integrada do Sul do pequeno criador do Nordeste"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: Banco Central (2)",
+    "Agro e crédito rural (3)",
+    "Utilidade: o que levar ao banco (2)",
+    "Levantamento próprio (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, crédito para suínos",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-30",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; pode haver mudança de classificação dos itens no Sicor"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Crédito para suínos"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito rural para suínos",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "Pronamp"
+   ],
+   "termos": [
+    "crédito suínos 2026",
+    "Pronaf compra de porcos",
+    "custeio suinocultura queda"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Pequeno criador que quer comprar animais para engorda precisa de projeto e linha do Pronaf",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Suinocultores, sobretudo agricultores familiares"
+  }
+ },
+ "descricao_seo": "Custeio rural de suínos cai 13% de julho a novembro de 2026, e os contratos para comprar porcos recuam 44%, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a nota diz que os dados não mostram a causa; nenhum banco ou gestor acusado; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "status": "publicado",
+ "manchete": false,
+ "categoria": "chamada-agro",
+ "estudos": [],
+ "jogos": [],
+ "imagem": {
+  "arquivo": "capas/credito-suinos-custeio-cai-13-por-cento-pronaf-sobe-38-compra-de-porcos-contratos-caem-44-nordeste-julho-novembro-2026-sicor.jpg",
+  "credito": "Charles Émile Jacque, Mulher alimentando seis porcos (1850), The Art Institute of Chicago",
+  "alt": "Gravura de Charles Jacque: uma mulher despeja comida para porcos diante de uma casa de telhado de palha, com galinhas no chão",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/744e032e-d741-b44c-d124-81110b478843/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/124218"
+ },
+ "ia": {
+  "usada": true,
+  "uso": "somas dos dados abertos do Banco Central, organização dos fatos e primeira versão do texto"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-30T02:38:06-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-30T02:38:06-03:00"
+}
