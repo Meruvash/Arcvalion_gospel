@@ -5,6 +5,14 @@ from datetime import datetime, timedelta, timezone
 
 OFERTA = r"(?i)\b(consulta gr[áa]tis|contrate|entre em contato|agende|fale (com|comigo)|chama? no (direct|zap|whats\w*)|garant\w+ (o|seu) (resultado|direito))\b"
 
+from pathlib import Path
+
+def crivo(p):
+    """História só sai com o roteiro aprovado no crivo da vergonha, sem fala mudada depois (editor, 30/12/2026)."""
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1])); from crivo_vergonha import valido
+    f = Path(__file__).resolve().parents[3] / str(p.get("roteiro") or "falta")
+    return f.is_file() and valido(json.loads(f.read_text(encoding="utf-8")))
+
 def checar(p, agora=None):
     e = []; t = p.get("titulo", ""); d = p.get("descricao", ""); h = re.findall(r"#\w+", d); agora = agora or datetime.now(timezone.utc)
     if not 10 <= len(t) <= 100: e.append(f"título com {len(t)} letras (10 a 100)")
@@ -12,6 +20,7 @@ def checar(p, agora=None):
     if re.search(r"[<>]", t + d): e.append("o YouTube recusa < e >")
     if len(d) > 5000: e.append("descrição acima de 5.000 letras")
     if p.get("ficcao") and "inventada" not in d: e.append("falta dizer que a história é inventada")
+    if p.get("ficcao") and not crivo(p): e.append("roteiro sem o crivo da vergonha aprovado (tools/video/crivo_vergonha.py)")
     if "Pelicioni" not in d: e.append("falta o nome do editor na descrição")
     if "__" in d + p.get("instagram", ""): e.append("ficou campo em branco (__)")
     if not 1 <= len(h) <= 3: e.append(f"{len(h)} hashtags na descrição (1 a 3)")

@@ -217,5 +217,24 @@
   "R12": {
    "prova": "Onça, né, meu genro?"
   }
+ },
+ "crivo_vergonha": {
+  "aprovado": false,
+  "leitores": 2,
+  "texto": "7d57f25d78b6fed9",
+  "motivos": [
+   "V1: Furto de gado é real, mas nenhum ladrão vai à porteira da vítima oferecer a vaca que tirou dela na véspera.",
+   "V3: Pegada toda igual qualquer homem do campo nota, e quem responde que é na feira é a vizinha.",
+   "V4: A vila perde vinte vacas sem achar uma carcaça, culpa a onça e ri de quem viu o ladrão; e o dono, que o viu, não chama a polícia.",
+   "V5: Conta com a sorte de o ladrão levar tudo à feira do lugar no sábado, e a prova é vaca atendendo pelo nome, sem marca, brinco nem guia de trânsito.",
+   "V6: A pegada de uma pata só tem graça de situação, mas o resto vive de imitação de onça, vaca que chora, grilo e piada de sogra.",
+   "V7: Com vaca chorando, alma de vaca e genro puxado pela orelha, eu teria vergonha diante de juiz, colega e cliente.",
+   "V1: Furto de gado é real, mas ladrão que oferece a vaca ao próprio dono, na porteira dele, e engana a vila com carimbo de pata não é golpe em que produtor experiente caia.",
+   "V3: Pegada toda igual qualquer vizinho acostumado a ver rastro notaria, e a feira quem lembra é a vizinha; nada depende de um advogado.",
+   "V4: Os vizinhos entram em pânico, riem de quem viu a vaca viva e falam em alma; parecem bobos.",
+   "V5: O plano conta com o ladrão ir justo àquela feira com o gado todo e a prova é vaca correr quando chamam o nome; ninguém fala de marca, GTA ou nota.",
+   "V6: A ideia da onça de uma pata só tem graça, mas o resto vive de imitação de onça, NHAC, vaca de lenço, grilo e piada de sogra.",
+   "V7: Diante de juízes e clientes, eu apareceria como personagem de desenho infantil resolvendo furto de gado com chamada de vaca pelo nome."
+  ]
  }
 }

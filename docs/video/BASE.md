@@ -502,6 +502,15 @@ No arquivo `.json` do roteiro, o campo `consulta` responde às 12 regras. Cada u
 - **Falta uma pergunta que a nota não cobre: tire o Dr. Pelicioni; a história ainda se resolve?** (R5). O auditor responde à parte. Das cinco, só "O fusquinha rosa" passou nisso com os dois auditores.
 - **Os oito passos cansam em série.** O leitor ingênuo viu cinco seguidas e disse que o perdão no fim "cansa e parece mentira". Variar o castigo e o fim de um vídeo para o outro.
 
+### O crivo da vergonha (30/12/2026), antes de qualquer desenho
+O editor: "Você precisa evitar roteiros vergonhosos e vídeos imbecilizantes. Quando tu vê que tá idiota, tu muda o roteiro e a animação. Não dá pra passar vergonha sendo advogado na internet."
+- `python3 tools/video/crivo_vergonha.py pedido roteiro.json`: o texto vai igual a dois leitores, no papel de um advogado respeitado que teria de postar com o próprio nome.
+- **Trava:** golpe em que gente esperta não cairia, risco de brincadeira ou graça infantil reprova na hora. Sem o crivo, `checar_publicacao.py` não deixa publicar história.
+- **O teste:** a vaca foi reprovada (6 perguntas com "não"); o caseiro passou com 4 furos. **São só dois casos, e as regras foram escritas depois deles.** Vale como trava, não como prova de qualidade.
+- **O que o caseiro também não cumpre, e o próximo deve cumprir:** a saída depende de algo que só o advogado enxerga; a prova convence um desconfiado (nada de confissão de graça); ninguém do nosso lado faz pirraça; o advogado postaria sem vergonha.
+- **Vale para a animação:** antes do render final, a folha de quadros passa pela mesma pergunta. Careta, bicho chorando e piada visual que só serve de enfeite saem.
+- **Se eu achar idiota no meio do caminho, paro e refaço,** mesmo com desenho pronto e com ordem de publicar.
+
 ### Como se audita
 1. **A ideia primeiro**, em oito linhas, uma por passo da seção 6B. Reprovou: outra ideia, sem remendo.
 2. `python3 tools/video/auditar_historia.py pedido roteiro.json` gera o pedido. Ele vai **igual** a dois auditores que não escreveram nada.

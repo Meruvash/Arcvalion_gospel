@@ -266,5 +266,20 @@
   "R12": {
    "prova": "Só pago quando a fazenda for minha."
   }
+ },
+ "crivo_vergonha": {
+  "aprovado": true,
+  "leitores": 2,
+  "texto": "97c010456b861765",
+  "motivos": [
+   "V3: Usar o engano do vilão para arrancar um áudio é esperteza que um vizinho também teria, e nada ali depende de olhar de advogado.",
+   "V4: A mãe responde à ameaça de despejo com café salgado, que é pirraça de criança, e depois o advogado também recebe o café ruim.",
+   "V5: O vilão confessa tudo por áudio a um desconhecido, e o leiloeiro, que tinha recusado ouvir o dono, cancela na hora só com isso.",
+   "V7: Tocar áudio de celular no microfone do leilão e vencer por confissão de vilão caricato me deixaria constrangido diante de juízes e colegas.",
+   "V3: O advogado só sugere fingir ser o caseiro para arrancar uma confissão, e um vizinho esperto pensaria nisso sem saber direito.",
+   "V4: A mãe responde à ameaça com café salgado e o advogado continua bebendo o café ruim por educação, o que é travessura e não reação de adulto.",
+   "V5: Tudo depende de o vilão mandar por áudio uma confissão completa a um desconhecido e de o leiloeiro parar o leilão na hora por causa dela.",
+   "V7: Eu não gostaria que juízes e colegas me vissem parar um leilão com um áudio de celular no microfone, sem nenhuma medida jurídica séria."
+  ]
  }
 }
