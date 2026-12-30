@@ -1,0 +1,174 @@
+{
+ "slug": "credito-trigo-sorgo-amendoim-custeio-cai-49-por-cento-amendoim-59-trigo-51-sao-paulo-61-julho-novembro-2026-sicor",
+ "data": "2026-12-30",
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Custeio de trigo, sorgo e amendoim cai quase à metade; amendoim recua 59%",
+ "lide": "O crédito rural de custeio para trigo, sorgo e amendoim somou R$ 307 milhões de julho a novembro de 2026, ante R$ 599 milhões no mesmo período de 2025, queda de 49%, segundo somas do portal nos dados abertos do Banco Central. Os contratos caíram de 1.694 para 819.",
+ "por_que_importa": "Trigo, sorgo e amendoim entram na rotação e na safrinha e ajudam a pagar a terra entre uma safra de soja e outra. Com o custeio cortado pela metade, a área dessas culturas pode encolher, e a rotação que protege o solo perde espaço.",
+ "numeros": [
+  [
+   "R$ 128 mi",
+   "para amendoim, ante R$ 310 mi em 2025 (−59%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "R$ 55 mi",
+   "para trigo, ante R$ 113 mi (−51%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "R$ 125 mi",
+   "para sorgo, ante R$ 176 mi (−29%)",
+   "Banco Central (Sicor)"
+  ]
+ ],
+ "corpo": [
+  "São Paulo, principal estado no custeio desses grãos, caiu 61%, de R$ 272 milhões para R$ 106 milhões. Mato Grosso do Sul recuou 64%, o Paraná 55%, o Rio Grande do Sul 39% e Goiás 18%.",
+  "Por programa, o Pronamp caiu 52%, para R$ 102 milhões, e as operações fora de programa, 47%. No Pronaf, o valor foi de R$ 39 milhões para R$ 22 milhões. Os dados não dizem por que o volume caiu nem quanto da área plantada mudou."
+ ],
+ "no_brasil": "O levantamento soma, estado por estado, os registros mensais de emissão de julho a novembro de 2025 e de 2026 das linhas de custeio e de investimento desses produtos no Sicor. Os valores são nominais, sem correção pela inflação.",
+ "critica": [
+  {
+   "fonte": "Banco Central do Brasil (Sicor)",
+   "texto": "Os dados abertos registram valor e quantidade de contratos de custeio e de investimento por produto, estado e programa, mês a mês.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Produtores de grãos que planejam safrinha ou cultura de inverno no Plano Safra 2026/27, que vai até 30 de junho de 2027",
+  "Cooperativas e técnicos de assistência"
+ ],
+ "nao_e_para": [
+  "Os dados de dezembro ainda não foram somados",
+  "O levantamento não mostra a causa da queda nem a situação de cada banco"
+ ],
+ "veredito": "Rotação de cultura é seguro do solo, e cortar o crédito dela sai caro nas safras seguintes. Ao produtor, o conselho é planejar a safrinha com o banco antes do plantio da soja e incluir a cultura de inverno no mesmo projeto.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "30/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "30/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para trigo, sorgo e amendoim no Plano Safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil (Sicor)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Custeio de três culturas de rotação perdeu R$ 292 milhões e metade dos contratos"
+   },
+   "afinidade": {
+    "pontos": 9,
+    "porque": "Produtores de grãos usam trigo, sorgo e amendoim na rotação e na safrinha"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados de emissão até novembro de 2026 no Sicor"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados estado por estado"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Junta culturas de rotação que somem das médias gerais do crédito"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: Banco Central (2)",
+    "Agro e crédito rural (3)",
+    "Utilidade: o que levar ao banco (2)",
+    "Levantamento próprio (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, crédito para trigo, sorgo e amendoim",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-30",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; pode haver mudança de classificação dos itens no Sicor"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Crédito para trigo, sorgo e amendoim"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito rural para trigo, sorgo e amendoim",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "Pronamp"
+   ],
+   "termos": [
+    "crédito trigo 2026",
+    "custeio amendoim queda",
+    "financiamento sorgo safrinha"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor que quer fazer rotação de cultura precisa de custeio para a safrinha",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Produtores de grãos"
+  }
+ },
+ "descricao_seo": "Custeio rural de trigo, sorgo e amendoim cai 49% de julho a novembro de 2026; amendoim recua 59% e São Paulo, 61%, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a nota diz que os dados não mostram a causa; nenhum banco ou gestor acusado; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "status": "revisao",
+ "manchete": false,
+ "categoria": "chamada-agro",
+ "estudos": [],
+ "jogos": [],
+ "imagem": {
+  "arquivo": "capas/credito-trigo-sorgo-amendoim-custeio-cai-49-por-cento-amendoim-59-trigo-51-sao-paulo-61-julho-novembro-2026-sicor.jpg",
+  "credito": "Claude Monet, Medas de trigo (pôr do sol, efeito de neve) (1890-91), The Art Institute of Chicago",
+  "alt": "Pintura de Claude Monet: duas medas de trigo num campo coberto de neve, sob um céu rosado de fim de tarde",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/be0d3e50-a600-6f33-ea8f-16a34d892442/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/81545"
+ },
+ "ia": {
+  "usada": true,
+  "uso": "somas dos dados abertos do Banco Central, organização dos fatos e primeira versão do texto"
+ },
+ "publicado_em": "2026-12-30T05:33:55+00:00"
+}

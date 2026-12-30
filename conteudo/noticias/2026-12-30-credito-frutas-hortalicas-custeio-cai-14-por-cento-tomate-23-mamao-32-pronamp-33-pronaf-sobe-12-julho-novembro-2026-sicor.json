@@ -1,0 +1,179 @@
+{
+ "slug": "credito-frutas-hortalicas-custeio-cai-14-por-cento-tomate-23-mamao-32-pronamp-33-pronaf-sobe-12-julho-novembro-2026-sicor",
+ "data": "2026-12-30",
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Custeio de frutas e hortaliças cai 14%; Pronaf sobe 12% e Pronamp recua 33%",
+ "lide": "O crédito rural de custeio para tomate, banana, cebola, mamão, manga, maçã, uva, morango e cenoura somou R$ 1,70 bilhão de julho a novembro de 2026, ante R$ 1,97 bilhão no mesmo período de 2025, queda de 14%, segundo somas do portal nos dados abertos do Banco Central. No Pronaf, o valor subiu 12%.",
+ "por_que_importa": "Fruta e verdura chegam à mesa em semanas, e o custeio é o que paga muda, adubo e defensivo da próxima colheita. O agricultor familiar, pelo Pronaf, manteve o crédito; quem perdeu foi o médio produtor, atendido pelo Pronamp, que teve um terço a menos.",
+ "numeros": [
+  [
+   "R$ 707 mi",
+   "de custeio pelo Pronaf, ante R$ 632 mi em 2025 (+12%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "R$ 498 mi",
+   "pelo Pronamp, ante R$ 744 mi em 2025 (−33%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "−32%",
+   "foi a queda no mamão, de R$ 155 mi para R$ 106 mi",
+   "Banco Central (Sicor)"
+  ]
+ ],
+ "corpo": [
+  "Os contratos caíram pouco, de 10.551 para 10.110. Tomate recuou 23%, cebola 24%, manga 27% e banana 15%; uva subiu 3% e morango ficou estável. Santa Catarina e Rio Grande do Sul mantiveram o volume, enquanto Minas Gerais e Bahia caíram 27% e São Paulo, 37%.",
+  "No investimento, os mesmos produtos tiveram R$ 160 milhões, ante R$ 171 milhões (−7%); a banana, com mais de 3 mil contratos, ficou estável, e a uva caiu 31%. Alho e batata, já mostrados pelo portal em 26 de dezembro, ficaram fora da conta. Os dados não dizem por que o volume caiu."
+ ],
+ "no_brasil": "O levantamento soma, estado por estado, os registros mensais de emissão de julho a novembro de 2025 e de 2026 das linhas de custeio e de investimento desses produtos no Sicor. Os valores são nominais, sem correção pela inflação.",
+ "critica": [
+  {
+   "fonte": "Banco Central do Brasil (Sicor)",
+   "texto": "Os dados abertos registram valor e quantidade de contratos de custeio e de investimento por produto, estado e programa, mês a mês.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Produtores de frutas e hortaliças que vão pedir custeio no Plano Safra 2026/27, que vai até 30 de junho de 2027",
+  "Cooperativas e feirantes"
+ ],
+ "nao_e_para": [
+  "Os dados de dezembro ainda não foram somados",
+  "O levantamento não mostra a causa da queda nem a situação de cada banco"
+ ],
+ "veredito": "O Pronaf segurou o pequeno, e isso é bom. Mas o médio produtor de hortifrúti ficou com um terço a menos de crédito, e isso também pesa na feira. Ao produtor, o conselho é pedir o custeio cedo e conferir se cabe no Pronamp antes de partir para linha de juros livres.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "30/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "30/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 52,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para frutas e hortaliças no Plano Safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil (Sicor)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Custeio de nove frutas e hortaliças perdeu R$ 268 milhões em cinco meses"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Hortifrúti é renda de pequenos e médios produtores perto das cidades"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados de emissão até novembro de 2026 no Sicor"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados estado por estado"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Separa o Pronaf, que subiu, do Pronamp, que caiu um terço"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: Banco Central (2)",
+    "Agro e crédito rural (3)",
+    "Utilidade: o que levar ao banco (2)",
+    "Levantamento próprio (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, crédito para frutas e hortaliças",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-30",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; pode haver mudança de classificação dos itens no Sicor"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Crédito para frutas e hortaliças"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito rural para frutas e hortaliças",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "Pronamp"
+   ],
+   "termos": [
+    "crédito hortifrúti 2026",
+    "custeio tomate queda",
+    "Pronamp frutas"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Médio produtor de hortifrúti sem acesso ao Pronamp recorre a linhas mais caras",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Produtores de frutas e hortaliças"
+  }
+ },
+ "descricao_seo": "Custeio rural de frutas e hortaliças cai 14% de julho a novembro de 2026; Pronaf sobe 12% e Pronamp recua 33%, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a nota diz que os dados não mostram a causa; nenhum banco ou gestor acusado; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "status": "publicado",
+ "manchete": false,
+ "categoria": "chamada-agro",
+ "estudos": [],
+ "jogos": [],
+ "imagem": {
+  "arquivo": "capas/credito-frutas-hortalicas-custeio-cai-14-por-cento-tomate-23-mamao-32-pronamp-33-pronaf-sobe-12-julho-novembro-2026-sicor.jpg",
+  "credito": "Claude Monet, Maçãs e uvas (1880), The Art Institute of Chicago",
+  "alt": "Pintura de Claude Monet: maçãs espalhadas sobre uma toalha branca e uma cesta cheia de cachos de uva",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/c12058f4-188f-c6ed-f0fe-52b32acfb296/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/16549"
+ },
+ "ia": {
+  "usada": true,
+  "uso": "somas dos dados abertos do Banco Central, organização dos fatos e primeira versão do texto"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-30T02:33:54-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-30T02:33:54-03:00"
+}

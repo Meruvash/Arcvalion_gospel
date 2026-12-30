@@ -1,0 +1,174 @@
+{
+ "slug": "credito-citros-laranja-limao-custeio-cai-28-por-cento-investimento-48-sao-paulo-33-pronaf-sobe-13-julho-novembro-2026-sicor",
+ "data": "2026-12-30",
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Crédito para laranja e limão cai 28% no custeio e 48% no investimento",
+ "lide": "O crédito rural de custeio para laranja e limão somou R$ 631 milhões de julho a novembro de 2026, ante R$ 876 milhões no mesmo período de 2025, queda de 28%, segundo somas do portal nos dados abertos do Banco Central. O investimento em pomares caiu 48%, de R$ 235 milhões para R$ 122 milhões.",
+ "por_que_importa": "O pomar de citros é investimento de anos: muda plantada hoje leva safras para produzir em cheio. Quando o crédito para formar e manter pomar cai quase à metade, a renovação atrasa, e o efeito pode aparecer adiante na oferta de fruta.",
+ "numeros": [
+  [
+   "R$ 422 mi",
+   "de custeio em São Paulo, ante R$ 627 mi em 2025 (−33%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "+13%",
+   "foi a alta do custeio de citros pelo Pronaf, para R$ 69 mi, na contramão do total",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "R$ 113 mi",
+   "de investimento em laranja, ante R$ 221 mi em 2025 (−49%)",
+   "Banco Central (Sicor)"
+  ]
+ ],
+ "corpo": [
+  "Os contratos de custeio caíram de 2.177 para 1.982. Na laranja, o custeio foi de R$ 810 milhões para R$ 592 milhões (−27%); no limão, de R$ 66 milhões para R$ 40 milhões (−40%). No Pronamp, o custeio caiu 28%, para R$ 226 milhões, e nas operações fora de programa, 33%.",
+  "Minas Gerais recuou 30% e a Bahia, 41%, enquanto o Rio Grande do Sul subiu 27% e o Paraná, 6%. No investimento, Mato Grosso do Sul caiu 57% e Goiás, 94%; Minas subiu 63%. Os dados não dizem por que o volume caiu."
+ ],
+ "no_brasil": "O levantamento soma, estado por estado, os registros mensais de emissão de julho a novembro de 2025 e de 2026 das linhas de custeio e de investimento desses produtos no Sicor. Os valores são nominais, sem correção pela inflação.",
+ "critica": [
+  {
+   "fonte": "Banco Central do Brasil (Sicor)",
+   "texto": "Os dados abertos registram valor e quantidade de contratos de custeio e de investimento por produto, estado e programa, mês a mês.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Citricultores que planejam custeio ou renovação de pomar no Plano Safra 2026/27, que vai até 30 de junho de 2027",
+  "Cooperativas e técnicos de citros"
+ ],
+ "nao_e_para": [
+  "Os dados de dezembro ainda não foram somados",
+  "O levantamento não mostra a causa da queda nem a situação de cada banco"
+ ],
+ "veredito": "Quem planta citros pensa em décadas, e crédito curto demais trava a renovação do pomar. Ao produtor, o conselho é levar ao banco o projeto do pomar com antecedência e comparar Pronaf, Pronamp e Inovagro antes de fechar.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "30/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "30/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 51,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para laranja e limão no Plano Safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil (Sicor)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 13,
+    "porque": "Custeio de citros perdeu R$ 245 milhões e o investimento, R$ 113 milhões em cinco meses"
+   },
+   "afinidade": {
+    "pontos": 9,
+    "porque": "Citricultores de São Paulo, Minas e do Sul acompanham o crédito do pomar"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados de emissão até novembro de 2026 no Sicor"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados estado por estado"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Mostra o Pronaf crescendo enquanto o total cai, por estado e programa"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: Banco Central (2)",
+    "Agro e crédito rural (3)",
+    "Utilidade: o que levar ao banco (2)",
+    "Levantamento próprio (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, crédito para laranja e limão",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-30",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; pode haver mudança de classificação dos itens no Sicor"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Crédito para laranja e limão"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito rural para laranja e limão",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "Pronamp"
+   ],
+   "termos": [
+    "crédito laranja 2026",
+    "financiamento citros",
+    "custeio laranja queda"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Citricultor que precisa renovar pomar busca linha de prazo longo",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Citricultores de laranja e limão"
+  }
+ },
+ "descricao_seo": "Crédito rural de custeio para laranja e limão cai 28% de julho a novembro de 2026, e o investimento em pomares, 48%, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a nota diz que os dados não mostram a causa; nenhum banco ou gestor acusado; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "status": "revisao",
+ "manchete": false,
+ "categoria": "chamada-agro",
+ "estudos": [],
+ "jogos": [],
+ "imagem": {
+  "arquivo": "capas/credito-citros-laranja-limao-custeio-cai-28-por-cento-investimento-48-sao-paulo-33-pronaf-sobe-13-julho-novembro-2026-sicor.jpg",
+  "credito": "Pierre-Auguste Renoir, Frutas do Midi (1881), The Art Institute of Chicago",
+  "alt": "Pintura de Renoir: limões, romãs, pimentões, tomates e uma berinjela sobre uma toalha branca, ao lado de um prato de louça azul",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/3e005f8a-d37f-871b-15bb-89756f1ed2e9/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/16629"
+ },
+ "ia": {
+  "usada": true,
+  "uso": "somas dos dados abertos do Banco Central, organização dos fatos e primeira versão do texto"
+ },
+ "publicado_em": "2026-12-30T05:33:55+00:00"
+}
