@@ -1,0 +1,186 @@
+{
+ "slug": "lei-15599-afrmm-isencao-frete-navegacao-norte-nordeste-longo-curso-prazo-8-janeiro-2027-veto-derrubado-exportacao-graos",
+ "data": "2026-12-30",
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Isenção da taxa da Marinha Mercante no Norte e Nordeste vence em 8 de janeiro",
+ "lide": "A Lei 15.599/2026, publicada na terça-feira (29) depois da derrubada de um veto, estende a isenção do Adicional ao Frete para Renovação da Marinha Mercante à navegação de longo curso com origem ou destino em portos do Norte e do Nordeste. Pelo texto, porém, o benefício vale só até 8 de janeiro de 2027.",
+ "por_que_importa": "O AFRMM incide sobre o frete marítimo e fluvial e pesa no custo de quem embarca grãos e insumos pelos portos do Norte, como os da rota do rio Madeira. A lei amplia o alívio, mas com prazo de dez dias corridos; sem nova prorrogação, a regra volta a mudar logo no início de 2027.",
+ "numeros": [
+  [
+   "8/1/2027",
+   "é o fim do prazo da isenção fixado no texto da lei",
+   "Congresso Nacional, texto do PL 1.765/2019"
+  ],
+  [
+   "2019",
+   "é o ano do projeto, do deputado Júnior Ferrari (PSD-PA), vetado em agosto de 2025",
+   "Agência Senado"
+  ]
+ ],
+ "corpo": [
+  "O texto altera a Lei 11.482/2007 e estende a não incidência do adicional às navegações de cabotagem, interior fluvial, longo curso e lacustre, desde que a origem ou o destino final seja porto do Norte ou do Nordeste. Também revoga o artigo 24 da Lei 14.301/2022, que, segundo a Agência Senado, previa a redução gradual do benefício.",
+  "O governo vetou o projeto por inteiro em agosto de 2025, alegando que a ampliação para o longo curso não tinha estimativa de impacto orçamentário nem compensação. O Congresso derrubou o veto em 17 de dezembro de 2026, e a lei foi promulgada pelo presidente do Senado, Davi Alcolumbre."
+ ],
+ "no_brasil": "Quem exporta ou importa pelos portos do Norte e do Nordeste deve conferir com o agente de navegação se o frete embarcado até 8 de janeiro já sai sem o adicional. Depois dessa data, a isenção depende de nova lei.",
+ "critica": [
+  {
+   "fonte": "Presidência da República, mensagem de veto",
+   "texto": "A ampliação do benefício tributário não veio acompanhada da estimativa do seu impacto orçamentário e financeiro.",
+   "citacao": true,
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3cc5400c-42c4-46d3-8697-73ac82f7398f"
+  },
+  {
+   "fonte": "Agência Senado",
+   "texto": "A isenção reduz os custos logísticos e estimula a competitividade da navegação fluvial e de longo curso, especialmente em áreas como a Amazônia.",
+   "citacao": false,
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste"
+  }
+ ],
+ "para_quem": [
+  "Produtores e tradings que embarcam grãos pelos portos do Norte e do Nordeste, com prazo até 8 de janeiro de 2027",
+  "Cooperativas e transportadoras que usam a hidrovia do Madeira"
+ ],
+ "nao_e_para": [
+  "A lei não traz prorrogação além de 8 de janeiro de 2027",
+  "Não há estimativa oficial do efeito no frete de cada carga"
+ ],
+ "veredito": "Derrubar o veto foi uma vitória do Norte, mas uma vitória de dez dias. O Congresso precisa votar logo uma prorrogação com prazo longo e com a conta do impacto feita, para que o produtor da Amazônia não dependa de lei que vence antes de ser usada.",
+ "fontes": [
+  {
+   "nome": "Congresso Nacional, Dados Abertos: VET 27/2025 (veto ao PL 1.765/2019)",
+   "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=VET&numero=27&ano=2025",
+   "data": "17/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Presidência da República: Mensagem nº 1.091, com o texto do PL 1.765/2019",
+   "url": "https://legis.senado.gov.br/sdleg-getter/dadosabertos/documento/3cc5400c-42c4-46d3-8697-73ac82f7398f",
+   "data": "06/08/2025",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Senado: Prorrogada isenção de taxa de navegação de carga no Norte e Nordeste",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+   "data": "29/12/2026",
+   "tipo": "oficial"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 60,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Custo do frete de grãos e insumos pelos portos do Norte e do Nordeste"
+  },
+  "origem": {
+   "nome": "Agência Senado",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 14,
+    "porque": "Isenção alcança cargas de longo curso, cabotagem e fluviais em todos os portos do Norte e do Nordeste"
+   },
+   "afinidade": {
+    "pontos": 11,
+    "porque": "Rondônia escoa grãos pela hidrovia do Madeira, a partir de Porto Velho"
+   },
+   "atualidade": {
+    "pontos": 16,
+    "porque": "Lei publicada no Diário Oficial em 29/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Texto do projeto e razões do veto lidos no documento do Congresso, mais a Agência Senado"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Mostra, pelo texto da lei, que a isenção ampliada vence em 8 de janeiro de 2027"
+   }
+  },
+  "publico": {
+   "pontos": 10,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: texto do projeto (2)",
+    "Agro e custo do frete (3)",
+    "Perto de casa: hidrovia do Madeira (2)",
+    "Utilidade: o que conferir com o agente (2)",
+    "Ato de quem tem poder: veto derrubado (1)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Prorrogada isenção de taxa de navegação de carga no Norte e Nordeste",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Logística",
+  "coleta": "2026-12-30",
+  "verificacao": {
+   "grau_de_confianca": "médio",
+   "status": "prazo lido no texto do PL anexado à mensagem de veto",
+   "contradicoes": "o endereço da matéria da Agência Senado cita 2031, mas o texto da matéria e o da lei falam em 8 de janeiro de 2027",
+   "sem_confirmacao": "se outra norma prorroga a isenção depois de 2027; texto final no DOU, que bloqueia robôs"
+  },
+  "duplicidade": {
+   "grupo": "Logística do agro",
+   "itens": [
+    "AFRMM no Norte e Nordeste"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-conab-boletim-logistico-frete-graos-sobe-mato-grosso-milho-soja-disputam-caminhoes-arco-norte-48-por-cento-milho-exportado"
+  },
+  "seo": {
+   "intencao": "saber se o AFRMM foi prorrogado no Norte e Nordeste",
+   "entidades": [
+    "AFRMM",
+    "Congresso Nacional",
+    "Lei 15.599"
+   ],
+   "termos": [
+    "AFRMM isenção Norte Nordeste",
+    "Lei 15.599/2026",
+    "taxa marinha mercante frete grãos"
+   ],
+   "atualizacao": "atualizar se houver nova prorrogação"
+  },
+  "agro": {
+   "demanda": "Exportador e importador precisam saber se o frete embarcado no Norte ainda paga o adicional e por quanto tempo",
+   "prazo": "8 de janeiro de 2027",
+   "quem": "Produtores, tradings e cooperativas que usam portos do Norte e do Nordeste"
+  }
+ },
+ "descricao_seo": "Lei 15.599/2026 estende a isenção do AFRMM à navegação de longo curso no Norte e Nordeste, mas o prazo do benefício termina em 8 de janeiro de 2027.",
+ "instituicao": "Congresso Nacional",
+ "editora": "Congresso Nacional",
+ "ia": {
+  "usada": true,
+  "uso": "leitura do texto do projeto e da mensagem de veto, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: prazo e alcance lidos no texto do projeto; citação literal lida na mensagem de veto; a crítica mira o prazo da lei, não pessoas; a dúvida sobre prorrogação posterior está em Pontos de atenção. Sem menção à advocacia do editor.",
+ "status": "publicado",
+ "manchete": false,
+ "categoria": "chamada-agro",
+ "estudos": [],
+ "jogos": [],
+ "imagem": {
+  "arquivo": "capas/lei-15599-afrmm-isencao-frete-navegacao-norte-nordeste-longo-curso-prazo-8-janeiro-2027-veto-derrubado-exportacao-graos.jpg",
+  "credito": "Salomon van Ruysdael, Paisagem fluvial com vista de Naarden (1642), The Art Institute of Chicago",
+  "alt": "Pintura de Salomon van Ruysdael: barcos a vela e botes num rio largo sob céu nublado, com uma igreja e um moinho na margem",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/10429355-e9c3-c48d-1d2a-6fef025d140e/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/238272"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-30T02:30:43-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-30T02:30:43-03:00"
+}
