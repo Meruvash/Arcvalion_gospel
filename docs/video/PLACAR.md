@@ -67,10 +67,11 @@ YouTube: **caseiro, 1.403**. Na mesma idade: terra pisada, cerca de 2.000 (2.082
 **Validado pelo editor em 30/12:** cerca de 1.500 no YouTube e quase 7.000 no Instagram (números ditos por ele). Com 31 h, a página do canal marcava 1.542.
 
 ## Previsão escrita antes de postar: "E se o ladrão tentasse te vender a sua própria vaca?" (30/12/2026)
+- **No ar:** https://www.youtube.com/watch?v=SqHhp3rE128, 30/12, por volta das 15h25 de Brasília. Estava pronto às 6h e esperou a confirmação do editor.
 - Modelo: mecanismo do caseiro com história nova (`BASE.md`, 6E). 1 min 19 s, contra 2 min. Capa 1.
 - O que muda de propósito: vilão com menos fala; nenhuma cena de papel ou celular; prova que se vê (a vaca atende ao nome).
 - **Previsão:** 1.100 ou mais no YouTube com 24 h; 75% ou mais aos 10 s; 60% ou mais aos 40 s.
-- Se ficar abaixo de 700 com 24 h, a troca de tema pesou mais do que a fórmula. Julgar só com 24 h, 48 h e 7 dias. Sai de manhã cedo e o caseiro saiu à noite: o horário também pesa.
+- Se ficar abaixo de 700 com 24 h, a troca de tema pesou mais do que a fórmula. Julgar só com 24 h, 48 h e 7 dias. Saiu no meio da tarde e o caseiro à noite: o horário também pesa.
 
 ## Antes de declarar vencedor
 - Mesma idade, e pelo menos 3 vídeos por modelo: com um só, tema, horário e sorte pesam tanto quanto o roteiro.

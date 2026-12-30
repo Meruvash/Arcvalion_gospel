@@ -39,7 +39,7 @@ Fontes, 28/12/2026: support.vidiq.com/en/articles/15082430-vidiq-mcp, vidiq.com/
 
 ### vidIQ testado e funcionando (28/12/2026)
 Publicou "O caseiro era o dono" (2 min, 84 MB) no canal certo, público, com a capa junto. A capa entrou no Short e o envio custou 0 crédito. Sobraram 2 envios no dia; a conta zera à meia-noite do Pacífico (5h de Brasília).
-- Passos: `vidiq_video_upload` e `vidiq_upload_image` (links públicos), `vidiq_social_post_draft_create` (com `thumbnailImageId`), mostrar o rascunho ao editor, `vidiq_social_post_publish`, `vidiq_social_post_status`.
+- Passos: `vidiq_video_upload` e `vidiq_upload_image` (links públicos), `vidiq_social_post_draft_create` (com `thumbnailImageId`), com `publishAt` marcado, mostrar ao editor assim que o vídeo ficar pronto, `vidiq_social_post_publish` (o aplicativo pede a confirmação dele; sem resposta, o pedido expira e nada sai), `vidiq_social_post_status`.
 - O primeiro envio pede uma autorização do Google, feita pelo editor no celular por um link.
 - A capa vai até 2 MB. O rascunho **não tem** o campo "conteúdo para crianças": conferir depois de publicar.
 - Falta provar: mais de um canal no mesmo plano.
