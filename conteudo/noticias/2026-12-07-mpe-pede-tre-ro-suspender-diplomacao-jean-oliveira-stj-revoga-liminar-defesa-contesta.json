@@ -6,7 +6,7 @@
  "manchete": false,
  "opiniao_forte": false,
  "selo": "Vale acompanhar",
- "titulo": "TSE suspende decisão do TRE-RO e reabre caminho para Jean Oliveira tomar posse na Assembleia",
+ "titulo": "Jean Oliveira é diplomado pelo TRE-RO com liminar do TSE; recurso ainda será julgado",
  "lide": "O presidente do TSE, ministro Nunes Marques, concedeu liminar na quinta-feira (24) que suspende a decisão do TRE de Rondônia que declarou o deputado estadual reeleito Jean Oliveira (PRD) inelegível e barrou sua diplomação. O recurso ainda será julgado pelo relator, André Mendonça, informaram O Observador e o g1 Rondônia.",
  "por_que_importa": "O caso decide se uma vaga na Assembleia Legislativa de Rondônia muda de dono depois da eleição, o que mexe com o voto de milhares de eleitores. Também testa até quando a Justiça pode rever uma candidatura já autorizada.",
  "numeros": [
@@ -31,7 +31,7 @@
   "O advogado Nelson Canedo sustenta que o registro transitou em julgado sem recurso do MP e que a Súmula 47 do TSE fixa a data da eleição como limite para novas causas de inelegibilidade. A primeira suplente da federação, Rosangela Donadon, também pediu providências.",
   "Atualização (07/12): a relatora no TRE-RO, juíza Úrsula Gonçalves Theodoro de Faria Souza, adiou a análise do pedido de suspensão, pediu informações urgentes ao STJ e ao TJRO e quer que o colegiado julgue o caso antes da diplomação, informou o Rondoniagora. Atualização (14/12): por 5 votos a 2, o TRE-RO seguiu a relatora, reconheceu a inelegibilidade de Jean Oliveira (PRD), desconstituiu o registro e impediu a diplomação; os votos vão para a federação PRD/Solidariedade, com retotalização, e Rosângela Donadon será convocada, informou o Rondoniagora. Ficaram vencidos os desembargadores Daniel Lagos e Raduan Miguel."
  ],
- "no_brasil": "Atualização (25/12): com a liminar, Jean pode ser diplomado e tomar posse em 1º de fevereiro. Se o TSE rejeitar o recurso, a decisão do TRE-RO volta a valer e os votos para a Assembleia podem ser retotalizados.",
+ "no_brasil": "Atualização (25/12): com a liminar, Jean pode ser diplomado e tomar posse em 1º de fevereiro. Se o TSE rejeitar o recurso, a decisão do TRE-RO volta a valer e os votos para a Assembleia podem ser retotalizados. Atualização (31/12): Jean Oliveira foi diplomado na quarta-feira (30) no TRE-RO, com base na liminar do TSE, informou o g1 Rondônia. O recurso ainda não foi julgado.",
  "critica": [
   {
    "fonte": "Procurador regional eleitoral Leonardo Trevizani Caberlon, segundo o Rondoniagora",
@@ -97,6 +97,12 @@
    "nome": "g1 Rondônia: TSE suspende decisão que tornou Jean Oliveira inelegível em Rondônia",
    "url": "https://g1.globo.com/ro/rondonia/noticia/2026/12/25/tse-suspende-decisao-que-tornou-jean-oliveira-inelegivel-em-rondonia.ghtml",
    "data": "25/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "g1 Rondônia: Jean Oliveira é diplomado deputado estadual de Rondônia após decisão do TSE",
+   "url": "https://g1.globo.com/ro/rondonia/noticia/2026/12/30/jean-oliveira-e-diplomado.ghtml",
+   "data": "30/12/2026",
    "tipo": "reportagem"
   }
  ],
@@ -208,9 +214,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-25T14:50:13-03:00",
+  "data": "2026-12-31T02:42:20-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-12-07T02:27:40-03:00",
- "atualizado_em": "2026-12-25T14:50:13-03:00"
+ "atualizado_em": "2026-12-31T02:42:20-03:00"
 }
