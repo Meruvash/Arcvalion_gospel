@@ -153,7 +153,7 @@
  "instituicao": "Banco Central do Brasil",
  "editora": "Banco Central do Brasil",
  "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a nota diz que os dados não mostram a causa; nenhum banco ou gestor acusado; sem oferta de serviço. Sem menção à advocacia do editor.",
- "status": "revisao",
+ "status": "publicado",
  "manchete": false,
  "categoria": "chamada-agro",
  "estudos": [],
@@ -170,5 +170,10 @@
   "usada": true,
   "uso": "somas dos dados abertos do Banco Central, organização dos fatos e primeira versão do texto"
  },
- "publicado_em": "2026-12-31T05:33:47+00:00"
+ "publicado_em": "2026-12-31T02:38:25-03:00",
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-31T02:38:25-03:00",
+  "modo": "automatica"
+ }
 }
