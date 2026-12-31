@@ -6,7 +6,7 @@
  "manchete": false,
  "opiniao_forte": true,
  "selo": "Vale acompanhar",
- "titulo": "Motta e Alcolumbre pedem a Moraes que libere julgamento da Lei da Dosimetria ainda este ano",
+ "titulo": "Moraes nega a Bolsonaro e ao núcleo central redução de pena pela Lei da Dosimetria",
  "lide": "Os presidentes da Câmara, Hugo Motta, e do Senado, Davi Alcolumbre, pediram na terça-feira (17) ao ministro Alexandre de Moraes que libere para o Plenário do STF as ações contra a Lei da Dosimetria, que reduz penas de condenados pelos atos de 8 de janeiro de 2023. Horas depois, o presidente do STF, Edson Fachin, disse que o caso pode ser julgado neste ano.",
  "por_que_importa": "A lei foi aprovada pelo Congresso, vetada por Lula e promulgada depois da derrubada do veto, mas está suspensa desde maio por decisão individual de Moraes. Enquanto o Plenário não julga, nenhum condenado pode pedir o recálculo da pena com base nela.",
  "numeros": [
@@ -31,7 +31,7 @@
   "Perguntado por jornalistas se pretende julgar o caso neste ano, Fachin respondeu que sim, mas a data depende de Moraes liberar o processo. A lei faz valer só a pena mais grave quando golpe de Estado e abolição violenta do Estado Democrático de Direito ocorrem no mesmo contexto, em vez de somar as duas.",
   "Atualização (20/11): Moraes liberou o caso, e o julgamento das quatro ações contra a Lei 15.402/2026 foi marcado para o plenário virtual a partir de 4 de dezembro, segundo a Agência Brasil. O portal Claudio Dantas informa que a sessão virtual vai até 15 de dezembro. Atualização (22/12): o plenário validou a lei em 15/12, e Moraes já revisou para baixo as penas de 220 condenados pelo 8 de janeiro até 22/12, informou a Agência Brasil."
  ],
- "no_brasil": "As ações que contestam a lei foram apresentadas pela Associação Brasileira de Imprensa e pela federação PSOL-Rede. O projeto original é do deputado Marcelo Crivella. A defesa de Jair Bolsonaro, condenado a 27 anos e três meses, calcula redução de dois anos e cinco meses a três anos, segundo o portal Claudio Dantas. Atualização (28/12): Moraes reduziu mais 47 penas, chegando a 383, e negou o pedido de Daniel Silveira, informou a Agência Brasil.",
+ "no_brasil": "As ações que contestam a lei foram apresentadas pela Associação Brasileira de Imprensa e pela federação PSOL-Rede. O projeto original é do deputado Marcelo Crivella. Atualização (31/12): Moraes negou em 30/12 a redução para Bolsonaro e seis aliados do núcleo central, por entender que não agiram em contexto de multidão, informou a Agência Brasil; a pena de 27 anos e três meses foi mantida.",
  "critica": [
   {
    "fonte": "Nota conjunta de Davi Alcolumbre e Hugo Motta, publicada pela Agência Senado",
@@ -158,6 +158,18 @@
    "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-reducao-de-pena-ao-ex-deputado-daniel-silveira",
    "data": "28/12/2026",
    "tipo": "secundaria"
+  },
+  {
+   "nome": "Agência Brasil: Moraes nega aplicação da Lei da Dosimetria e mantém pena de Bolsonaro",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-nega-aplicacao-da-lei-da-dosimetria-e-mantem-pena-de-bolsonaro",
+   "data": "30/12/2026",
+   "tipo": "reportagem"
+  },
+  {
+   "nome": "Agência Brasil: Moraes mantém penas de aliados de Bolsonaro por trama golpista",
+   "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-mantem-penas-de-aliados-de-bolsonaro-por-trama-golpista",
+   "data": "30/12/2026",
+   "tipo": "reportagem"
   }
  ],
  "crivo": {
@@ -274,9 +286,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-28T14:50:35-03:00",
+  "data": "2026-12-31T02:27:28-03:00",
   "modo": "automatica"
  },
  "publicado_em": "2026-11-18T02:30:18-03:00",
- "atualizado_em": "2026-12-28T14:50:35-03:00"
+ "atualizado_em": "2026-12-31T02:27:28-03:00"
 }
