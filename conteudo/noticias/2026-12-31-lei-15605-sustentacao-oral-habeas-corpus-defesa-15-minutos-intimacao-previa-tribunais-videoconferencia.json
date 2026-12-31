@@ -1,0 +1,169 @@
+{
+ "slug": "lei-15605-sustentacao-oral-habeas-corpus-defesa-15-minutos-intimacao-previa-tribunais-videoconferencia",
+ "data": "2026-12-31",
+ "categoria": "politica-e-sociedade",
+ "status": "publicado",
+ "manchete": false,
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Lei garante à defesa 15 minutos de fala no julgamento de habeas corpus",
+ "lide": "A Lei 15.605/2026, publicada no Diário Oficial de terça-feira (29), garante a sustentação oral da defesa no julgamento de habeas corpus. Quando o pedido indicar a intenção de falar, o tribunal terá de intimar antes e informar a data da sessão, informou a Agência Câmara.",
+ "por_que_importa": "O habeas corpus protege a liberdade de quem está preso ou ameaçado de prisão ilegal. Segundo a Agência Câmara, alguns tribunais restringiam ou negavam a fala da defesa com base em regimentos internos. A lei tira essa decisão do regimento e põe a garantia por escrito.",
+ "numeros": [
+  [
+   "15 minutos",
+   "é o tempo da sustentação oral, o mesmo do artigo 937 do Código de Processo Civil, com fala possível por videoconferência",
+   "Agência Câmara"
+  ],
+  [
+   "2022",
+   "é o ano do projeto, o PL 2.231/2022, da então deputada Professora Dorinha Seabra (União-TO)",
+   "Câmara dos Deputados, dados abertos"
+  ]
+ ],
+ "corpo": [
+  "A lei também garante a sustentação oral no julgamento de recurso contra decisão individual de juiz ou relator que extinguir o habeas corpus. Para ter a fala garantida, quem impetra o pedido deve indicar na petição inicial que quer se manifestar no julgamento.",
+  "O projeto foi aprovado pela Câmara e pelo Senado e virou lei com a publicação no Diário Oficial. Segundo o Código de Processo Penal, o habeas corpus pode ser usado quando alguém sofre ou corre o risco de sofrer restrição ilegal à liberdade, como prisão sem justa causa ou além do prazo legal."
+ ],
+ "no_brasil": "A regra vale para todos os tribunais do país. Quem acompanha um parente preso deve saber que, para a defesa falar no julgamento do habeas corpus, o pedido de sustentação precisa constar já na petição inicial.",
+ "critica": [
+  {
+   "fonte": "Agência Câmara",
+   "texto": "Antes da alteração, alguns tribunais restringiam a palavra da defesa ou negavam a sustentação com base nos regimentos internos.",
+   "citacao": true,
+   "url": "https://www.camara.leg.br/noticias/1333314-nova-lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus"
+  }
+ ],
+ "para_quem": [
+  "Famílias de presos que acompanham pedidos de habeas corpus",
+  "Quem defende garantias individuais e o direito de defesa"
+ ],
+ "nao_e_para": [
+  "A lei não muda as hipóteses de cabimento do habeas corpus",
+  "A aplicação em cada tribunal depende de ajustes nos regimentos internos"
+ ],
+ "veredito": "A gente apoia a lei. Direito de defesa que depende do humor do regimento não é direito, é favor. Falar antes de o tribunal decidir sobre a liberdade de alguém é o mínimo de um processo justo, e agora está na lei.",
+ "fontes": [
+  {
+   "nome": "Câmara dos Deputados, dados abertos: PL 2.231/2022",
+   "url": "https://dadosabertos.camara.leg.br/api/v2/proposicoes/556672",
+   "data": "31/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Câmara: Nova lei garante fala da defesa no julgamento de habeas corpus",
+   "url": "https://www.camara.leg.br/noticias/1333314-nova-lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
+   "data": "30/12/2026",
+   "tipo": "oficial"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 61,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "liberdade",
+   "porque": "Garantia do direito de defesa no julgamento de habeas corpus"
+  },
+  "origem": {
+   "nome": "Agência Câmara",
+   "url": "https://www.camara.leg.br/noticias/1333314-nova-lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 16,
+    "porque": "Regra vale para todos os julgamentos de habeas corpus nos tribunais do país"
+   },
+   "afinidade": {
+    "pontos": 13,
+    "porque": "Garantias individuais e direito de defesa são eixo do portal"
+   },
+   "atualidade": {
+    "pontos": 17,
+    "porque": "Lei publicada no Diário Oficial em 29/12/2026"
+   },
+   "comprovacao": {
+    "pontos": 11,
+    "porque": "Tramitação nos dados abertos da Câmara e nota da Agência Câmara; DOU bloqueia robôs"
+   },
+   "originalidade": {
+    "pontos": 4,
+    "porque": "Explica o que a família do preso precisa pedir na petição inicial"
+   }
+  },
+  "publico": {
+   "pontos": 11,
+   "eixos": {
+    "valor": 6,
+    "viral": 2,
+    "cristao": 3
+   },
+   "criterios": [
+    "Documento primário: dados abertos da Câmara (2)",
+    "Liberdade e garantias individuais (3)",
+    "Utilidade: o que pedir na petição (2)",
+    "Ato de quem tem poder: lei federal (2)",
+    "Alcance nacional (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Nova lei garante fala da defesa no julgamento de habeas corpus",
+  "nucleo": "A - Nacional",
+  "categoria": "Política / Justiça",
+  "coleta": "2026-12-31",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "lei e tramitação conferidas na Agência Câmara e nos dados abertos",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "texto final no DOU, que bloqueia robôs"
+  },
+  "duplicidade": {
+   "grupo": "Garantias processuais",
+   "itens": [
+    "Sustentação oral em habeas corpus"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": ""
+  },
+  "seo": {
+   "intencao": "saber se a defesa pode falar no julgamento de habeas corpus",
+   "entidades": [
+    "Lei 15.605",
+    "Câmara dos Deputados",
+    "habeas corpus"
+   ],
+   "termos": [
+    "sustentação oral habeas corpus lei",
+    "Lei 15.605/2026",
+    "habeas corpus defesa 15 minutos"
+   ],
+   "atualizacao": "atualizar com a adaptação dos regimentos dos tribunais"
+  }
+ },
+ "descricao_seo": "Lei 15.605/2026 garante sustentação oral da defesa no julgamento de habeas corpus, com 15 minutos e intimação prévia da data da sessão.",
+ "instituicao": "Congresso Nacional",
+ "editora": "Congresso Nacional",
+ "estudos": [],
+ "jogos": [],
+ "ia": {
+  "usada": true,
+  "uso": "leitura da nota da Agência Câmara, organização dos fatos e primeira versão do texto"
+ },
+ "checagem_juridica": "Leitura hostil feita: fatos atribuídos à Agência Câmara; citação literal lida na nota; nenhum tribunal citado nominalmente; nenhuma oferta de serviço jurídico nem menção à advocacia do editor.",
+ "imagem": {
+  "arquivo": "capas/lei-15605-sustentacao-oral-habeas-corpus-defesa-15-minutos-intimacao-previa-tribunais-videoconferencia.jpg",
+  "credito": "Autor inglês desconhecido, Retrato de um advogado com sua toga (c. 1800), The Art Institute of Chicago",
+  "alt": "Miniatura inglesa de cerca de 1800 em moldura oval dourada: advogado de cabelos brancos com toga escura forrada de arminho, sobre fundo azul",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/c2be1a75-3b7c-71ca-c026-5e87675d31b4/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/7400"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-31T02:41:03-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-31T02:41:03-03:00"
+}
