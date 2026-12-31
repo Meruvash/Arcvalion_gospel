@@ -1,0 +1,174 @@
+{
+ "slug": "credito-energia-renovavel-rural-solar-cai-14-por-cento-inovagro-62-rio-grande-do-sul-sobe-46-julho-novembro-2026-sicor",
+ "data": "2026-12-31",
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Crédito rural para energia renovável na propriedade cai 14%; Inovagro recua 62%",
+ "lide": "O crédito rural de investimento em energia renovável e pequenas aplicações hidroenergéticas na propriedade somou R$ 413 milhões de julho a novembro de 2026, ante R$ 480 milhões no mesmo período de 2025, queda de 14%, segundo somas do portal nos dados abertos do Banco Central. Os contratos caíram de 18.623 para 14.604.",
+ "por_que_importa": "Gerar a própria energia reduz a conta de luz da granja, do resfriador de leite e da irrigação, custo que pesa todo mês. Menos crédito para isso é economia adiada para o produtor.",
+ "numeros": [
+  [
+   "R$ 334 mi",
+   "pelo Pronaf, ante R$ 359 mi em 2025 (−7%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "R$ 9 mi",
+   "pelo Inovagro, ante R$ 23 mi (−62%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "+46%",
+   "foi a alta no Rio Grande do Sul, para R$ 76 mi",
+   "Banco Central (Sicor)"
+  ]
+ ],
+ "corpo": [
+  "O Pronaf concentra a linha, com mais de 14 mil dos contratos. No Pronamp, o valor caiu 44%, para R$ 22 milhões. Santa Catarina, maior estado, recuou 12%, e o Paraná, 14%.",
+  "O Espírito Santo caiu 39%, a Bahia 28% e Minas Gerais 29%. O Rio Grande do Sul foi na direção contrária, com R$ 76 milhões. O Sicor não detalha que tipo de equipamento foi financiado. Os dados não dizem por que o volume caiu."
+ ],
+ "no_brasil": "O levantamento soma, estado por estado, os registros mensais de emissão de julho a novembro de 2025 e de 2026 das linhas de custeio e de investimento desses produtos no Sicor. Os valores são nominais, sem correção pela inflação.",
+ "critica": [
+  {
+   "fonte": "Banco Central do Brasil (Sicor)",
+   "texto": "Os dados abertos registram valor e quantidade de contratos de custeio e de investimento por produto, estado e programa, mês a mês.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Produtores que planejam energia própria na propriedade no Plano Safra 2026/27, que vai até 30 de junho de 2027",
+  "Cooperativas e técnicos de assistência"
+ ],
+ "nao_e_para": [
+  "Os dados de dezembro ainda não foram somados",
+  "O levantamento não mostra a causa da queda nem a situação de cada banco"
+ ],
+ "veredito": "Energia própria é investimento que se paga na conta de luz, e o crédito do Pronaf segura a linha. Ao produtor, o conselho é pedir ao instalador o cálculo do retorno e levá-lo ao banco junto com o projeto, comparando Pronaf e Inovagro.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "31/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "31/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para energia renovável na propriedade no Plano Safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil (Sicor)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Linha de R$ 413 milhões perdeu 4 mil contratos em cinco meses"
+   },
+   "afinidade": {
+    "pontos": 9,
+    "porque": "Produtores de leite, aves e irrigação pagam conta de energia alta"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados de emissão até novembro de 2026 no Sicor"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados estado por estado"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Abre a linha de energia renovável por programa e por estado"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: Banco Central (2)",
+    "Agro e crédito rural (3)",
+    "Utilidade: o que levar ao banco (2)",
+    "Levantamento próprio (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, crédito para energia renovável na propriedade",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-31",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; pode haver mudança de classificação dos itens no Sicor"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Crédito para energia renovável na propriedade"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito rural para energia renovável na propriedade",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "Pronamp"
+   ],
+   "termos": [
+    "crédito energia solar rural 2026",
+    "Pronaf energia renovável",
+    "financiamento energia solar propriedade rural"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor quer financiar energia própria e precisa do cálculo de retorno para o banco",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Produtores rurais, sobretudo agricultores familiares"
+  }
+ },
+ "descricao_seo": "Crédito rural para energia renovável na propriedade cai 14% de julho a novembro de 2026; Inovagro recua 62%, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a nota diz que os dados não mostram a causa; nenhum banco ou gestor acusado; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "status": "revisao",
+ "manchete": false,
+ "categoria": "chamada-agro",
+ "estudos": [],
+ "jogos": [],
+ "imagem": {
+  "arquivo": "capas/credito-energia-renovavel-rural-solar-cai-14-por-cento-inovagro-62-rio-grande-do-sul-sobe-46-julho-novembro-2026-sicor.jpg",
+  "credito": "George Inness, A lagoa do moinho (1889), The Art Institute of Chicago",
+  "alt": "Pintura de George Inness: árvores de outono vermelhas e verdes à beira de uma lagoa de moinho, num campo ensolarado",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/f837e639-5a6c-3043-3c2c-a4d5ece3bf1d/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/151108"
+ },
+ "ia": {
+  "usada": true,
+  "uso": "somas dos dados abertos do Banco Central, organização dos fatos e primeira versão do texto"
+ },
+ "publicado_em": "2026-12-31T05:33:46+00:00"
+}

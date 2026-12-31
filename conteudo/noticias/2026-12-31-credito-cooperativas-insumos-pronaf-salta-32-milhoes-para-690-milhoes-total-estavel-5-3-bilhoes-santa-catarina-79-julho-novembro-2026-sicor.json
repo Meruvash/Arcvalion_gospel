@@ -1,0 +1,174 @@
+{
+ "slug": "credito-cooperativas-insumos-pronaf-salta-32-milhoes-para-690-milhoes-total-estavel-5-3-bilhoes-santa-catarina-79-julho-novembro-2026-sicor",
+ "data": "2026-12-31",
+ "opiniao_forte": false,
+ "selo": "Boa notícia",
+ "titulo": "Pronaf para cooperativas comprarem insumos salta de R$ 32 milhões para R$ 690 milhões",
+ "lide": "O crédito rural pelo Pronaf para cooperativas comprarem insumos e repassarem aos cooperados foi de R$ 32 milhões de julho a novembro de 2025 para R$ 690 milhões no mesmo período de 2026, segundo somas do portal nos dados abertos do Banco Central. O total da linha ficou estável, em R$ 5,3 bilhões.",
+ "por_que_importa": "Quando a cooperativa compra adubo, semente e defensivo em escala e repassa ao associado, o pequeno produtor tende a pagar menos e enfrenta menos burocracia no crédito. O salto do Pronaf nessa linha mostra o crédito chegando ao agricultor familiar pela porta da cooperativa.",
+ "numeros": [
+  [
+   "120",
+   "contratos pelo Pronaf, ante 4 no mesmo período de 2025",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "R$ 4,27 bi",
+   "nas operações fora de programa, ante R$ 4,93 bi em 2025 (−13%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "+79%",
+   "foi a alta em Santa Catarina, para R$ 293 mi",
+   "Banco Central (Sicor)"
+  ]
+ ],
+ "corpo": [
+  "Os contratos da linha subiram de 395 para 491. São Paulo, maior estado, ficou em R$ 2,2 bilhões (−4%), e o Paraná caiu 14%, para R$ 1,36 bilhão. Rio Grande do Sul (+28%), Minas Gerais (+24%) e Santa Catarina (+79%) cresceram.",
+  "No Funcafé, a linha teve R$ 364 milhões, perto dos R$ 376 milhões de 2025. Em 20 de dezembro, o portal noticiou a Resolução CMN 5.357, que mexeu no Pronaf para cooperativas; os dados abertos não dizem se a alta de julho a novembro tem relação com normas anteriores."
+ ],
+ "no_brasil": "O levantamento soma, estado por estado, os registros mensais de emissão de julho a novembro de 2025 e de 2026 das linhas de custeio e de investimento desses produtos no Sicor. Os valores são nominais, sem correção pela inflação.",
+ "critica": [
+  {
+   "fonte": "Banco Central do Brasil (Sicor)",
+   "texto": "Os dados abertos registram valor e quantidade de contratos de custeio e de investimento por produto, estado e programa, mês a mês.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Agricultores familiares associados a cooperativas, no Plano Safra 2026/27, que vai até 30 de junho de 2027",
+  "Cooperativas agropecuárias"
+ ],
+ "nao_e_para": [
+  "Os dados de dezembro ainda não foram somados",
+  "O levantamento não mostra a causa da queda nem a situação de cada banco"
+ ],
+ "veredito": "É o tipo de crédito que faz sentido: a cooperativa negocia melhor e o pequeno produtor recebe o insumo na porta. Ao agricultor familiar, o conselho é perguntar na própria cooperativa se ela já opera essa linha e quais as condições para o associado.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "31/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "31/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 56,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para aquisição de insumos por cooperativas no Plano Safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil (Sicor)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 15,
+    "porque": "Linha de R$ 5,3 bilhões e Pronaf multiplicado por mais de vinte em cinco meses"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Cooperativas agrícolas atendem pequenos produtores em todo o país"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados de emissão até novembro de 2026 no Sicor"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados estado por estado"
+   },
+   "originalidade": {
+    "pontos": 9,
+    "porque": "Mostra a mudança de perfil da linha, do fora de programa para o Pronaf"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: Banco Central (2)",
+    "Agro e crédito rural (3)",
+    "Utilidade: o que levar ao banco (2)",
+    "Levantamento próprio (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, crédito para aquisição de insumos por cooperativas",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-31",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; pode haver mudança de classificação dos itens no Sicor"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Crédito para aquisição de insumos por cooperativas"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito rural para aquisição de insumos por cooperativas",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "Pronamp"
+   ],
+   "termos": [
+    "crédito cooperativa insumos Pronaf",
+    "Pronaf cooperativas 2026",
+    "financiamento insumos cooperados"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Agricultor familiar quer saber se a cooperativa pode financiar insumos pelo Pronaf",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Cooperativas e agricultores familiares associados"
+  }
+ },
+ "descricao_seo": "Pronaf para cooperativas comprarem insumos salta de R$ 32 milhões para R$ 690 milhões de julho a novembro de 2026, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a nota diz que os dados não mostram a causa; nenhum banco ou gestor acusado; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "status": "revisao",
+ "manchete": false,
+ "categoria": "chamada-agro",
+ "estudos": [],
+ "jogos": [],
+ "imagem": {
+  "arquivo": "capas/credito-cooperativas-insumos-pronaf-salta-32-milhoes-para-690-milhoes-total-estavel-5-3-bilhoes-santa-catarina-79-julho-novembro-2026-sicor.jpg",
+  "credito": "Pieter de Neyn, Viajantes chegando a uma estalagem (1639-40), The Art Institute of Chicago",
+  "alt": "Pintura de Pieter de Neyn: carroças carregadas e cavalos chegam a uma estalagem de beira de estrada, sob céu nublado",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/50931576-e0cd-3616-4668-7dbdcf6185de/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/16349"
+ },
+ "ia": {
+  "usada": true,
+  "uso": "somas dos dados abertos do Banco Central, organização dos fatos e primeira versão do texto"
+ },
+ "publicado_em": "2026-12-31T05:33:46+00:00"
+}

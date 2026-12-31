@@ -1,0 +1,174 @@
+{
+ "slug": "credito-piscicultura-peixe-custeio-sobe-5-por-cento-pronaf-80-rio-grande-do-sul-134-rondonia-cai-38-julho-novembro-2026-sicor",
+ "data": "2026-12-31",
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Custeio da piscicultura sobe 5% no país; Pronaf avança 80% e Rondônia cai 38%",
+ "lide": "O crédito rural de custeio para a criação de peixes somou R$ 567 milhões de julho a novembro de 2026, ante R$ 540 milhões no mesmo período de 2025, alta de 5%, segundo somas do portal nos dados abertos do Banco Central. Pelo Pronaf, o valor subiu 80%, para R$ 336 milhões.",
+ "por_que_importa": "A piscicultura é das poucas atividades em que o crédito cresceu nesta safra, puxada pelo agricultor familiar. Rondônia andou na direção contrária e perdeu mais de um terço do custeio, justo num ano em que o resto do país ampliou.",
+ "numeros": [
+  [
+   "R$ 336 mi",
+   "pelo Pronaf, ante R$ 187 mi em 2025 (+80%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "+134%",
+   "foi a alta no Rio Grande do Sul, para R$ 192 mi",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "R$ 21 mi",
+   "em Rondônia, ante R$ 34 mi em 2025 (−38%)",
+   "Banco Central (Sicor)"
+  ]
+ ],
+ "corpo": [
+  "Os contratos subiram de 2.167 para 2.804. No Pronamp, o valor caiu 24%, para R$ 156 milhões, e fora de programa, 49%. O Paraná, maior estado, ficou estável (−3%), e Santa Catarina subiu 4%.",
+  "Roraima recuou 36% e Minas Gerais, 39%. Em Rondônia, os contratos caíram de 70 para 52. O portal já havia mostrado em 25 de dezembro a queda da piscicultura no estado. Os dados não dizem por que o volume caiu."
+ ],
+ "no_brasil": "O levantamento soma, estado por estado, os registros mensais de emissão de julho a novembro de 2025 e de 2026 das linhas de custeio e de investimento desses produtos no Sicor. Os valores são nominais, sem correção pela inflação.",
+ "critica": [
+  {
+   "fonte": "Banco Central do Brasil (Sicor)",
+   "texto": "Os dados abertos registram valor e quantidade de contratos de custeio e de investimento por produto, estado e programa, mês a mês.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Piscicultores que vão pedir custeio no Plano Safra 2026/27, que vai até 30 de junho de 2027",
+  "Associações e cooperativas de aquicultura"
+ ],
+ "nao_e_para": [
+  "Os dados de dezembro ainda não foram somados",
+  "O levantamento não mostra a causa da queda nem a situação de cada banco"
+ ],
+ "veredito": "O crescimento pelo Pronaf é boa notícia, mas Rondônia não pode perder o lugar que construiu no peixe de tanque. O conselho ao piscicultor é procurar a assistência técnica antes do próximo ciclo e comparar Pronaf e Pronamp no banco.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "31/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "31/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 51,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para piscicultura no Plano Safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil (Sicor)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Custeio de R$ 567 milhões, com Pronaf quase dobrando e queda em Rondônia"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Piscicultura é atividade forte em Rondônia e no Sul"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados de emissão até novembro de 2026 no Sicor"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados estado por estado"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Contrapõe a alta nacional à queda de Rondônia"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: Banco Central (2)",
+    "Agro e crédito rural (3)",
+    "Utilidade: o que levar ao banco (2)",
+    "Levantamento próprio (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, crédito para piscicultura",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-31",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; pode haver mudança de classificação dos itens no Sicor"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Crédito para piscicultura"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito rural para piscicultura",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "Pronamp"
+   ],
+   "termos": [
+    "crédito piscicultura 2026",
+    "custeio peixe Pronaf",
+    "piscicultura Rondônia crédito"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Piscicultor de Rondônia busca custeio e encontra menos operações no estado",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Piscicultores"
+  }
+ },
+ "descricao_seo": "Custeio rural da piscicultura sobe 5% de julho a novembro de 2026; Pronaf avança 80%, e Rondônia recua 38%, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a nota diz que os dados não mostram a causa; nenhum banco ou gestor acusado; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "status": "revisao",
+ "manchete": false,
+ "categoria": "chamada-agro",
+ "estudos": [],
+ "jogos": [],
+ "imagem": {
+  "arquivo": "capas/credito-piscicultura-peixe-custeio-sobe-5-por-cento-pronaf-80-rio-grande-do-sul-134-rondonia-cai-38-julho-novembro-2026-sicor.jpg",
+  "credito": "Shepard Alonzo Mount, Peixes (1842), The Art Institute of Chicago",
+  "alt": "Pintura de Shepard Alonzo Mount: peixes pescados presos num galho, sobre a margem escura de um rio",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/b0b87de8-dfad-ebe4-818b-80020c029a53/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/104082"
+ },
+ "ia": {
+  "usada": true,
+  "uso": "somas dos dados abertos do Banco Central, organização dos fatos e primeira versão do texto"
+ },
+ "publicado_em": "2026-12-31T05:33:47+00:00"
+}

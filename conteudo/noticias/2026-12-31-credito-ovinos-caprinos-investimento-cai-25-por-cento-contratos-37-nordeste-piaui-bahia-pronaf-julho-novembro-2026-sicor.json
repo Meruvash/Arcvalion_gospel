@@ -1,0 +1,179 @@
+{
+ "slug": "credito-ovinos-caprinos-investimento-cai-25-por-cento-contratos-37-nordeste-piaui-bahia-pronaf-julho-novembro-2026-sicor",
+ "data": "2026-12-31",
+ "opiniao_forte": true,
+ "selo": "Vale acompanhar",
+ "titulo": "Crédito para comprar ovelhas e cabras cai 25%; contratos no Nordeste recuam 37%",
+ "lide": "O crédito rural de investimento em ovinos e caprinos somou R$ 219 milhões de julho a novembro de 2026, ante R$ 293 milhões no mesmo período de 2025, queda de 25%, segundo somas do portal nos dados abertos do Banco Central. Os contratos caíram de 26.861 para 16.853, quase todos do Pronaf no Nordeste.",
+ "por_que_importa": "Ovelhas e cabras sustentam muitas famílias do semiárido, e o pequeno criador costuma usar o Pronaf para formar ou aumentar o rebanho. Quando um em cada três contratos some, é renda de família rural que deixa de entrar.",
+ "numeros": [
+  [
+   "R$ 214 mi",
+   "pelo Pronaf, ante R$ 289 mi em 2025 (−26%)",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "8.274",
+   "contratos no Piauí, ante 11.700 em 2025",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "−36%",
+   "foi a queda no investimento em caprinos, para R$ 47 mi",
+   "Banco Central (Sicor)"
+  ]
+ ],
+ "corpo": [
+  "No investimento, ovinos foram de R$ 221 milhões para R$ 173 milhões (−22%) e caprinos, de R$ 73 milhões para R$ 47 milhões. A Bahia caiu 41%, a Paraíba 49%, o Rio Grande do Norte 44% e Pernambuco 15%.",
+  "No custeio, o valor ficou estável, em R$ 89 milhões, e os contratos subiram de 1.918 para 2.722; pelo Pronaf, o custeio cresceu 13%. Os dados não dizem por que o investimento caiu."
+ ],
+ "no_brasil": "O levantamento soma, estado por estado, os registros mensais de emissão de julho a novembro de 2025 e de 2026 das linhas de custeio e de investimento desses produtos no Sicor. Os valores são nominais, sem correção pela inflação.",
+ "critica": [
+  {
+   "fonte": "Banco Central do Brasil (Sicor)",
+   "texto": "Os dados abertos registram valor e quantidade de contratos de custeio e de investimento por produto, estado e programa, mês a mês.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Criadores de ovelhas e cabras que vão pedir investimento no Plano Safra 2026/27, que vai até 30 de junho de 2027",
+  "Sindicatos rurais e técnicos de extensão"
+ ],
+ "nao_e_para": [
+  "Os dados de dezembro ainda não foram somados",
+  "O levantamento não mostra a causa da queda nem a situação de cada banco"
+ ],
+ "veredito": "O Pronaf tem de chegar ao criador do sertão, que depende de poucos animais para viver. A gente cobra atenção dos bancos públicos do Nordeste a essa linha. Ao criador, o conselho é procurar o técnico do sindicato ou da extensão rural para montar o projeto cedo.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "31/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "31/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 51,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para ovinos e caprinos no Plano Safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil (Sicor)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 12,
+    "porque": "Investimento em ovinos e caprinos perdeu 10 mil contratos em cinco meses"
+   },
+   "afinidade": {
+    "pontos": 10,
+    "porque": "Criação de pequenos animais sustenta famílias do semiárido"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados de emissão até novembro de 2026 no Sicor"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados estado por estado"
+   },
+   "originalidade": {
+    "pontos": 7,
+    "porque": "Mostra o peso do Pronaf no Nordeste e a queda por estado"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: Banco Central (2)",
+    "Agro e crédito rural (3)",
+    "Utilidade: o que levar ao banco (2)",
+    "Levantamento próprio (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, crédito para ovinos e caprinos",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-31",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; pode haver mudança de classificação dos itens no Sicor"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Crédito para ovinos e caprinos"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito rural para ovinos e caprinos",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "Pronamp"
+   ],
+   "termos": [
+    "crédito ovinos caprinos 2026",
+    "Pronaf compra de cabras",
+    "financiamento ovinocultura Nordeste"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Pequeno criador precisa de projeto para financiar compra de animais pelo Pronaf",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Criadores de ovinos e caprinos, sobretudo agricultores familiares"
+  }
+ },
+ "descricao_seo": "Crédito rural para investir em ovinos e caprinos cai 25% de julho a novembro de 2026, e os contratos no Nordeste recuam 37%, mostram dados do BC.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a nota diz que os dados não mostram a causa; nenhum banco ou gestor acusado; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "status": "publicado",
+ "manchete": false,
+ "categoria": "chamada-agro",
+ "estudos": [],
+ "jogos": [],
+ "imagem": {
+  "arquivo": "capas/credito-ovinos-caprinos-investimento-cai-25-por-cento-contratos-37-nordeste-piaui-bahia-pronaf-julho-novembro-2026-sicor.jpg",
+  "credito": "Jean-François Millet, Em Auvergne (c. 1866-69), The Art Institute of Chicago",
+  "alt": "Pintura de Millet: pastora de vestido vermelho no alto de uma colina pedregosa, com ovelhas pastando sob céu azul",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/7a313db7-2369-1c7b-b4f7-a1d29218f778/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/81516"
+ },
+ "ia": {
+  "usada": true,
+  "uso": "somas dos dados abertos do Banco Central, organização dos fatos e primeira versão do texto"
+ },
+ "revisao": {
+  "revisor": "anderson-pelicioni-de-castro",
+  "data": "2026-12-31T02:33:45-03:00",
+  "modo": "automatica"
+ },
+ "publicado_em": "2026-12-31T02:33:45-03:00"
+}

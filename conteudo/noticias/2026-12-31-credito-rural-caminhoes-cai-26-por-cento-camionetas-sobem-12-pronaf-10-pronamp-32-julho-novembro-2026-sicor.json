@@ -1,0 +1,174 @@
+{
+ "slug": "credito-rural-caminhoes-cai-26-por-cento-camionetas-sobem-12-pronaf-10-pronamp-32-julho-novembro-2026-sicor",
+ "data": "2026-12-31",
+ "opiniao_forte": false,
+ "selo": "Vale acompanhar",
+ "titulo": "Crédito rural para caminhões cai 26%, enquanto o de camionetas sobe 12%",
+ "lide": "O crédito rural de investimento em caminhões somou R$ 278 milhões de julho a novembro de 2026, ante R$ 375 milhões no mesmo período de 2025, queda de 26%, segundo somas do portal nos dados abertos do Banco Central. Para camionetas, o valor subiu 12%, para R$ 235 milhões.",
+ "por_que_importa": "O caminhão leva a safra até o armazém, e a camioneta é o carro de trabalho do dia a dia. A troca mostra o produtor investindo no veículo menor e adiando o caminhão, justamente quando o frete de grãos pesa no custo.",
+ "numeros": [
+  [
+   "639",
+   "contratos para caminhões, ante 843 em 2025",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "2.010",
+   "contratos para camionetas, ante 1.755",
+   "Banco Central (Sicor)"
+  ],
+  [
+   "−32%",
+   "foi a queda no Pronamp para os dois veículos, para R$ 63 mi",
+   "Banco Central (Sicor)"
+  ]
+ ],
+ "corpo": [
+  "Somados, caminhões e camionetas foram de R$ 584 milhões para R$ 513 milhões (−12%). Pelo Pronaf, o valor subiu 10%, para R$ 194 milhões; fora de programa, caiu 18%.",
+  "O Espírito Santo, maior estado, recuou 9%; o Rio Grande do Sul caiu 22% e São Paulo, 28%, enquanto Minas Gerais subiu 10%. Os dados não dizem por que o volume caiu."
+ ],
+ "no_brasil": "O levantamento soma, estado por estado, os registros mensais de emissão de julho a novembro de 2025 e de 2026 das linhas de custeio e de investimento desses produtos no Sicor. Os valores são nominais, sem correção pela inflação.",
+ "critica": [
+  {
+   "fonte": "Banco Central do Brasil (Sicor)",
+   "texto": "Os dados abertos registram valor e quantidade de contratos de custeio e de investimento por produto, estado e programa, mês a mês.",
+   "citacao": false,
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  }
+ ],
+ "para_quem": [
+  "Produtores que planejam comprar caminhão ou camioneta no Plano Safra 2026/27, que vai até 30 de junho de 2027",
+  "Cooperativas com frota própria"
+ ],
+ "nao_e_para": [
+  "Os dados de dezembro ainda não foram somados",
+  "O levantamento não mostra a causa da queda nem a situação de cada banco"
+ ],
+ "veredito": "Frota de transporte própria dá ao produtor poder de negociar o frete. Ao produtor, o conselho é comparar o custo do financiamento com o do frete contratado antes de decidir, e levar a conta ao banco com o projeto.",
+ "fontes": [
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (custeio por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto",
+   "data": "31/12/2026",
+   "tipo": "primaria"
+  },
+  {
+   "nome": "Banco Central do Brasil: Sicor, dados abertos do crédito rural (investimento por produto e UF)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/InvestRegiaoUFProduto",
+   "data": "31/12/2026",
+   "tipo": "primaria"
+  }
+ ],
+ "crivo": {
+  "escala": 100,
+  "pontos": 50,
+  "trilha": "quente",
+  "abrangencia": "nacional",
+  "tema": {
+   "eixo": "agro",
+   "porque": "Crédito rural para caminhões e camionetas no Plano Safra 2026/27"
+  },
+  "origem": {
+   "nome": "Banco Central do Brasil (Sicor)",
+   "url": "https://olinda.bcb.gov.br/olinda/servico/SICOR/versao/v2/odata/CusteioRegiaoUFProduto"
+  },
+  "criterios": {
+   "impacto": {
+    "pontos": 11,
+    "porque": "Crédito para caminhões perdeu R$ 97 milhões e 204 contratos em cinco meses"
+   },
+   "afinidade": {
+    "pontos": 9,
+    "porque": "Produtores que transportam a própria safra acompanham o custo do frete"
+   },
+   "atualidade": {
+    "pontos": 10,
+    "porque": "Dados de emissão até novembro de 2026 no Sicor"
+   },
+   "comprovacao": {
+    "pontos": 12,
+    "porque": "Dados abertos do Banco Central somados estado por estado"
+   },
+   "originalidade": {
+    "pontos": 8,
+    "porque": "Contrapõe a queda dos caminhões à alta das camionetas"
+   }
+  },
+  "publico": {
+   "pontos": 9,
+   "eixos": {
+    "valor": 5,
+    "viral": 2,
+    "cristao": 2
+   },
+   "criterios": [
+    "Documento primário: Banco Central (2)",
+    "Agro e crédito rural (3)",
+    "Utilidade: o que levar ao banco (2)",
+    "Levantamento próprio (2)"
+   ]
+  }
+ },
+ "curadoria": {
+  "titulo_original": "Levantamento próprio: Sicor, crédito para caminhões e camionetas",
+  "nucleo": "A - Brasil",
+  "categoria": "Agro / Crédito rural",
+  "coleta": "2026-12-31",
+  "verificacao": {
+   "grau_de_confianca": "alto",
+   "status": "somas feitas pelo portal sobre os registros mensais de julho a novembro de 2025 e 2026 no Sicor, estado por estado",
+   "contradicoes": "nenhuma",
+   "sem_confirmacao": "causa da queda; pode haver mudança de classificação dos itens no Sicor"
+  },
+  "duplicidade": {
+   "grupo": "Crédito rural safra 2026/27",
+   "itens": [
+    "Crédito para caminhões e camionetas"
+   ],
+   "ja_publicado_por_nos": false,
+   "relacionada": "2026-12-26-custeio-credito-rural-brasil-cai-21-por-cento-julho-novembro-2026-boi-25-soja-22-milho-19-cafe-14-sicor-banco-central"
+  },
+  "seo": {
+   "intencao": "saber se caiu o crédito rural para caminhões e camionetas",
+   "entidades": [
+    "Banco Central",
+    "Sicor",
+    "Pronaf",
+    "Pronamp"
+   ],
+   "termos": [
+    "crédito rural caminhão 2026",
+    "financiamento camioneta produtor rural",
+    "Pronaf caminhão"
+   ],
+   "atualizacao": "atualizar com os dados de dezembro"
+  },
+  "agro": {
+   "demanda": "Produtor avalia financiar caminhão para transportar a própria safra",
+   "prazo": "Plano Safra 2026/27 vai até 30 de junho de 2027",
+   "quem": "Produtores e cooperativas"
+  }
+ },
+ "descricao_seo": "Crédito rural para caminhões cai 26% de julho a novembro de 2026, enquanto o de camionetas sobe 12%, mostram dados do Banco Central.",
+ "instituicao": "Banco Central do Brasil",
+ "editora": "Banco Central do Brasil",
+ "checagem_juridica": "Leitura hostil feita: números do Banco Central com o método descrito; a nota diz que os dados não mostram a causa; nenhum banco ou gestor acusado; sem oferta de serviço. Sem menção à advocacia do editor.",
+ "status": "revisao",
+ "manchete": false,
+ "categoria": "chamada-agro",
+ "estudos": [],
+ "jogos": [],
+ "imagem": {
+  "arquivo": "capas/credito-rural-caminhoes-cai-26-por-cento-camionetas-sobem-12-pronaf-10-pronamp-32-julho-novembro-2026-sicor.jpg",
+  "credito": "Joos de Momper II, Estrada de montanha com viajantes (c. 1615), The Art Institute of Chicago",
+  "alt": "Pintura de Joos de Momper: viajantes e uma carroça seguem por uma estrada entre árvores altas, com um vale e montanhas ao fundo",
+  "licenca": "Domínio público (CC0), acervo aberto do Art Institute of Chicago",
+  "origem": "https://www.artic.edu/iiif/2/5f1fda6c-f116-c251-1cee-c6bad53d8d18/full/1686,/0/default.jpg",
+  "pagina": "https://www.artic.edu/artworks/16340"
+ },
+ "ia": {
+  "usada": true,
+  "uso": "somas dos dados abertos do Banco Central, organização dos fatos e primeira versão do texto"
+ },
+ "publicado_em": "2026-12-31T05:33:47+00:00"
+}
