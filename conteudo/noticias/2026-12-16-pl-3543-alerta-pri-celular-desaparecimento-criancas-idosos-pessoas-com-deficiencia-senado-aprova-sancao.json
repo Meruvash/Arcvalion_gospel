@@ -6,7 +6,7 @@
  "manchete": false,
  "opiniao_forte": false,
  "selo": "Boa notícia",
- "titulo": "Senado aprova alerta por celular para desaparecimento de crianças, idosos e pessoas com deficiência",
+ "titulo": "Vira lei o alerta por celular para desaparecimento de crianças, idosos e pessoas com deficiência",
  "lide": "O Senado aprovou na terça-feira (15) o PL 3543/2025, que obriga as operadoras de telefonia a enviar, de graça, alerta imediato aos celulares da região onde uma criança, um adolescente, um idoso ou uma pessoa com deficiência desaparecer. O chamado Alerta Pri vai à sanção presidencial, informou a Agência Senado.",
  "por_que_importa": "Nas primeiras horas de um desaparecimento, cada pessoa avisada pode fazer diferença. O texto também manda a investigação começar logo após a comunicação, sem a espera que muitas famílias ainda ouvem nas delegacias.",
  "numeros": [
@@ -25,7 +25,7 @@
   "O projeto, do deputado Delegado Francischini (Solidariedade-PR), teve parecer favorável do senador Eduardo Girão (Novo-CE) e foi aprovado em votação simbólica. Ele altera o ECA, o Estatuto da Pessoa Idosa e o Estatuto da Pessoa com Deficiência. Os órgãos de investigação deverão avisar portos, aeroportos, polícias rodoviárias e empresas de transporte interestadual e internacional.",
   "O poder público poderá firmar convênios também com aplicativos de mensagens e redes sociais para espalhar os alertas. Uma autoridade designada pelo Executivo vai coordenar, validar e autorizar os avisos, para evitar comunicações falsas e uso indevido do sistema."
  ],
- "no_brasil": "O texto vai à sanção do presidente, que tem 15 dias úteis para sancionar ou vetar. Depois de publicada a lei, o governo precisa designar a autoridade que vai validar os alertas. Até lá, desaparecimentos devem ser comunicados à polícia de imediato.",
+ "no_brasil": "Atualização (31/12): a Lei 15.619/2026 foi publicada em 30 de dezembro, informou a Agência Senado. O governo ainda precisa designar a autoridade que vai validar os alertas e firmar convênios com as operadoras. Até lá, desaparecimentos devem ser comunicados à polícia de imediato, pelo 190.",
  "critica": [
   {
    "fonte": "Agência Senado",
@@ -60,6 +60,12 @@
    "url": "https://legis.senado.leg.br/dadosabertos/processo?sigla=PL&numero=3543&ano=2025",
    "data": "15/12/2026",
    "tipo": "primaria"
+  },
+  {
+   "nome": "Agência Senado: Alerta no celular vai divulgar desaparecimento de idosos, crianças e PcDs",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-criancas-e-pcds",
+   "data": "30/12/2026",
+   "tipo": "oficial"
   }
  ],
  "crivo": {
@@ -171,8 +177,9 @@
  },
  "revisao": {
   "revisor": "anderson-pelicioni-de-castro",
-  "data": "2026-12-16T02:31:33-03:00",
+  "data": "2026-12-31T02:28:46-03:00",
   "modo": "automatica"
  },
- "publicado_em": "2026-12-16T02:31:33-03:00"
+ "publicado_em": "2026-12-16T02:31:33-03:00",
+ "atualizado_em": "2026-12-31T02:28:46-03:00"
 }
